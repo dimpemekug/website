@@ -2,7 +2,7 @@
 title: "Scorciatoie da tastiera"
 description: "Tutte le scorciatoie da tastiera di Charta per Mac, divise per menu, e quelle che valgono su iPad con una tastiera."
 project: "charta"
-order: 10
+order: 11
 section: "Riferimento"
 ---
 
@@ -13,8 +13,10 @@ Oltre a queste valgono le scorciatoie standard di macOS: <kbd>⌘</kbd> <kbd>N</
 | Comando | Scorciatoia |
 |---|---|
 | Nuova nota nella cartella | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> |
+| Nota del giorno | <kbd>⌘</kbd> <kbd>D</kbd> |
 | Vai alla nota… | <kbd>⌘</kbd> <kbd>T</kbd> |
 | Grafo delle note | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>G</kbd> |
+| Nuovo da modello… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> |
 | Apri cartella… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> |
 | Stampa… | <kbd>⌘</kbd> <kbd>P</kbd> |
 
@@ -94,4 +96,5 @@ Oltre a queste valgono le scorciatoie standard di macOS: <kbd>⌘</kbd> <kbd>N</
 | WYSIWYG o codice | <kbd>⌘</kbd> <kbd>E</kbd> |
 | Comandi… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Vai alla nota (nelle cartelle) | <kbd>⌘</kbd> <kbd>T</kbd> |
+| Nota del giorno (nelle cartelle) | <kbd>⌘</kbd> <kbd>D</kbd> |
 | Collegamenti in entrata (nelle cartelle) | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> |

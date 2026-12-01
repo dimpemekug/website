@@ -2,7 +2,7 @@
 title: "Keyboard shortcuts"
 description: "All of Charta's keyboard shortcuts for Mac, by menu, and the ones that work on iPad with a keyboard."
 project: "charta"
-order: 10
+order: 11
 section: "Reference"
 ---
 
@@ -13,8 +13,10 @@ The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</k
 | Command | Shortcut |
 |---|---|
 | New Note in Folder | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> |
+| Daily Note | <kbd>⌘</kbd> <kbd>D</kbd> |
 | Go to Note… | <kbd>⌘</kbd> <kbd>T</kbd> |
 | Note Graph | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>G</kbd> |
+| New from Template… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> |
 | Open Folder… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> |
 | Print… | <kbd>⌘</kbd> <kbd>P</kbd> |
 
@@ -94,4 +96,5 @@ The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</k
 | WYSIWYG or Code | <kbd>⌘</kbd> <kbd>E</kbd> |
 | Commands… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Go to Note (in folders) | <kbd>⌘</kbd> <kbd>T</kbd> |
+| Daily Note (in folders) | <kbd>⌘</kbd> <kbd>D</kbd> |
 | Backlinks (in folders) | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> |

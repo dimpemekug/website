@@ -20,7 +20,7 @@ Switch between the two with <kbd>⌘</kbd> <kbd>E</kbd> or with the view switche
 - **A file**: on the Mac from the welcome window, with **File › Open…** or from Finder; on iPhone and iPad from the Files app or from Charta's launch screen.
 - **A folder**: with **File › Open Folder…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) on the Mac, or **Open Folder** on the launch screen on iPhone and iPad. The folder becomes a project, with a note tree, search, `[[note]]` links and the graph. See [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
 
-On the Mac, at launch, the **Welcome to Charta** window has **New Document**, **Open Folder…** and, on the right, recent projects and documents; reopen it from **Window › Welcome to Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>).
+On the Mac, at launch, the **Welcome to Charta** window has **New Document**, **Open Folder…** and, on the right, three tabs: **Recent** (recently opened projects and documents), **Templates** and **My Templates**. Reopen it from **Window › Welcome to Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); recent documents are also in **File › Recent Documents**. On iPhone and iPad the launch screen has **New Document**, **Open Folder** and the **Templates** row. See [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
 
 In folders, notes save themselves shortly after each change. On the Mac, the save status appears under the window title (for example "Saved 2 min ago").
 
@@ -31,6 +31,7 @@ In folders, notes save themselves shortly after each change. On the Mac, the sav
 - [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing): menus, right-click, lists, tables, paste, word goal, Focus and Typewriter Mode
 - [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes): projects, links, graph, search and images
 - [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections): tags, command palette, foldable sections, link previews, broken links and orphan notes
+- [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions): ready-made and personal templates, folder templates, the daily note, note versions and Quick Look
 - [Export and print](/en/projects/charta/docs/export-and-print): HTML, PDF, Word and EPUB, custom CSS, copy as rich text
 - [iPhone and iPad](/en/projects/charta/docs/iphone-and-ipad): the bar above the keyboard and the differences from the Mac
 - [Settings](/en/projects/charta/docs/settings) and [Keyboard shortcuts](/en/projects/charta/docs/keyboard-shortcuts)

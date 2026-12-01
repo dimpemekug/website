@@ -10,13 +10,13 @@ tags: ["macOS", "iOS", "produttività", "privacy"]
 appStore: "https://apps.apple.com/app/charta-editor-markdown/id6833536082"
 privacyDataTypes: "i documenti Markdown che apri o crei, le cartelle che apri come aree di lavoro con le immagini che contengono, i file che esporti e le preferenze dell'app"
 privacyStorageNote: "I documenti restano dove li salvi e le preferenze sul dispositivo; nessuna richiesta va allo sviluppatore. Charta si collega a Internet solo per le immagini con un indirizzo web scritte nei tuoi documenti, che editor e anteprima scaricano dal loro sito come farebbe un browser, senza cookie e senza conservarle su disco."
-privacyUpdatedAt: "10 novembre 2026"
+privacyUpdatedAt: "27 novembre 2026"
 privacyUrl: "/progetti/charta/privacy/"
 ---
 
 ## Cos'è Charta
 
-Charta è un editor Markdown per Mac, iPhone e iPad che ti fa scrivere lo stesso file in due modi. Nel **WYSIWYG** vedi il testo già formattato mentre scrivi: i segni del Markdown compaiono solo dove c'è il cursore, e tabelle, formule, diagrammi e immagini sono disegnati nel testo. Nell'**editor di codice** lavori sul Markdown così com'è, con i colori della sintassi, i numeri di riga e l'anteprima accanto. Si passa da un modo all'altro con <kbd>⌘</kbd> <kbd>E</kbd>. Puoi aprire un singolo file `.md` o una cartella intera come progetto, con le note collegate tra loro. I file restano normali file Markdown: Charta cambia solo i caratteri che scrivi tu.
+Charta è un editor Markdown per Mac, iPhone e iPad che ti fa scrivere lo stesso file in due modi. Nel **WYSIWYG** vedi il testo già formattato mentre scrivi: i segni del Markdown compaiono solo dove c'è il cursore, e tabelle, formule, diagrammi e immagini sono disegnati nel testo. Nell'**editor di codice** lavori sul Markdown così com'è, con i colori della sintassi, i numeri di riga e l'anteprima accanto. Si passa da un modo all'altro con <kbd>⌘</kbd> <kbd>E</kbd>. Puoi aprire un singolo file `.md` o una cartella intera come progetto, con le note collegate tra loro, e cominciare da un modello. I file restano normali file Markdown: Charta cambia solo i caratteri che scrivi tu.
 
 ## Funzionalità principali
 
@@ -24,18 +24,22 @@ Charta è un editor Markdown per Mac, iPhone e iPad che ti fa scrivere lo stesso
 - **Editor di codice con anteprima**: colori della sintassi, numeri di riga e riga corrente evidenziata; un selettore della vista passa tra WYSIWYG, codice e codice con l'anteprima accanto, con lo scorrimento sincronizzato. Sul Mac un doppio clic nell'anteprima porta alla riga del testo
 - **Formule e diagrammi**: formule LaTeX nel testo e a parte, disegnate con KaTeX, e diagrammi Mermaid, inclusi nell'app e senza bisogno di rete
 - **Markdown esteso**: tabelle, voci da spuntare, note a piè di pagina, front matter YAML, testo evidenziato, sommario `[TOC]`, citazioni speciali come `> [!NOTE]` e codice colorato in una trentina di linguaggi
-- **Note collegate**: una cartella si apre come progetto, con l'albero delle note e la ricerca nel testo di tutte; collegamenti `[[nota]]` completati mentre scrivi, collegamenti in entrata, link aggiornati quando rinomini una nota e grafo delle note
+- **Note collegate**: una cartella si apre come progetto, con l'albero delle note e la ricerca nel testo di tutte; collegamenti `[[nota]]` completati mentre scrivi, collegamenti in entrata con il collegamento evidenziato e il numero per nota, link aggiornati quando rinomini una nota e grafo delle note
 - **Tag e sezioni**: tag `#nome` anche annidati, raccolti nella barra laterale; sezioni ripiegabili sotto i titoli, ricordate per ogni file, e spostate trascinando i titoli nella Struttura
 - **Riquadro dei comandi**: tutti i comandi, i titoli del documento e, nelle cartelle, note e tag, da trovare scrivendone una parte (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>)
 - **Anteprima dei collegamenti**: fermando il puntatore su un `[[collegamento]]` o una nota a piè di pagina ne leggi il testo senza aprirlo; nelle cartelle l'elenco dei collegamenti rotti e delle note orfane
 - **Progetti**: progetti fissati e note recenti, ciascun progetto con il suo nome, colore e simbolo; Vai alla nota (<kbd>⌘</kbd> <kbd>T</kbd>) apre qualsiasi nota per nome
-- **Trova e sostituisci** in tutta la cartella, anche con parole intere ed espressioni regolari
+- **Modelli**: dieci modelli pronti (appunti, riunione, diario, progetto, articolo, lettera e altri) e i tuoi, nel benvenuto sul Mac e sotto il titolo della schermata iniziale su iPhone e iPad; **Salva come modello** trasforma un documento in modello. Nelle cartelle, note nuove dai modelli della cartella con titolo, data e ora già scritti
+- **Nota del giorno** (<kbd>⌘</kbd> <kbd>D</kbd>) nelle cartelle, con **Giorno prima** e **Giorno dopo**; cartella, nome del file e modello nelle impostazioni del progetto
+- **Versioni delle note**: per le note delle cartelle Charta tiene copie sul dispositivo mentre scrivi, per 90 giorni; vedi le righe aggiunte e tolte e torni a una copia precedente con **Ripristina**, che si annulla
+- **Quick Look**: la barra spaziatrice nel Finder e l'anteprima dell'app File mostrano i file Markdown formattati (da accendere in Impostazioni › Anteprima)
+- **Trova e sostituisci** in tutta la cartella, anche con parole intere ed espressioni regolari, con il numero dei risultati in tutto e per nota
 - **Tasto destro**: comandi per ciò che sta sotto il cursore, come aprire o rinominare una nota collegata, creare una nota dalla selezione, aggiungere righe e colonne, spuntare tutte le voci o spostare una sezione
 - **File cambiati da altre app**: Charta avvisa e chiede se ricaricare o tenere la versione aperta
 - **Scrivere più in fretta**: Invio continua gli elenchi, Tab passa alla cella successiva di una tabella, il testo copiato da una pagina web diventa Markdown, le immagini incollate o trascinate si salvano accanto alla nota; obiettivo di parole salvato nel file, conteggio delle parole e tempo di lettura
 - **Esporta e stampa**: HTML, PDF, Word (DOCX) ed EPUB, con lo stile dell'anteprima (GitHub, Carta o Compatto) o un tuo CSS; nel PDF indice, numeri di pagina e intestazione; in Word ed EPUB formule e diagrammi diventano immagini. **Copia come testo formattato** per incollare in Mail, Pages o Word
-- **Solo sul Mac**: finestra di benvenuto con progetti e documenti recenti, menu Formato e Inserisci con le scorciatoie da tastiera, Modalità Focus e Macchina da scrivere, documenti in schede
-- **Solo su iPhone e iPad**: barra sopra la tastiera con formato, elenchi, link, rientri e un menu per inserire tabelle, codice, formule e diagrammi; esportazioni condivise con AirDrop, Mail o File
+- **Solo sul Mac**: finestra di benvenuto con progetti e documenti recenti e i modelli, menu Formato e Inserisci con le scorciatoie da tastiera, Modalità Focus e Macchina da scrivere, documenti in schede
+- **Solo su iPhone e iPad**: barra sopra la tastiera con formato, elenchi, link, rientri e un menu per inserire tabelle, codice, formule e diagrammi; esportazioni condivise con AirDrop, Mail o File. Scorrendo una nota nella barra laterale la rinomini o la elimini; su iPhone **Nuova nota** sta in basso accanto alla ricerca
 - **Privata**: nessun account e nessun dato raccolto, i testi restano sul dispositivo; interfaccia in italiano e in inglese, tema chiaro e scuro
 - **Nessun abbonamento**: gratuita, senza pubblicità e senza acquisti in-app
 

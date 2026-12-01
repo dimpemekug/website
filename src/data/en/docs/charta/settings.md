@@ -2,7 +2,7 @@
 title: "Settings"
 description: "All of Charta's settings on Mac, iPhone and iPad, with their defaults."
 project: "charta"
-order: 9
+order: 10
 section: "Reference"
 ---
 
@@ -21,6 +21,16 @@ On the Mac: **Charta › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), with the *
 | Reload Files Changed by Other Apps Without Asking | a file with no unsaved changes reloads by itself; off, Charta asks; with unsaved changes it always asks | off |
 
 A new language takes effect at the next launch: on the Mac there's **Restart Now**, on iPhone and iPad just close and reopen Charta.
+
+### Versions
+
+| Setting | Values | Default |
+|---|---|---|
+| Note Version History | copies of folder notes as you write, kept for 90 days | on |
+| Space Used | the space the copies take on the device | |
+| Delete All Versions… | deletes the copies, not the notes; can't be undone | |
+
+Details in [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
 
 ## WYSIWYG
 
@@ -62,6 +72,12 @@ On the Mac, <kbd>⌘</kbd> <kbd>+</kbd> and <kbd>⌘</kbd> <kbd>-</kbd> change b
 
 The style is also used when exporting to HTML and PDF. On iPhone and iPad, choose the layout with the view switcher.
 
+### Quick Look
+
+| Setting | Values | Default |
+|---|---|---|
+| Formatted Preview in Quick Look | Markdown files in the Finder (Space) and in the Files app look formatted, with the preview's style and CSS; off, the plain text | off |
+
 ## Export
 
 | Setting | Values | Default |
@@ -79,4 +95,4 @@ The licenses of KaTeX and Mermaid, the libraries bundled for math and diagrams, 
 
 ## What stays on your device
 
-Settings, project settings, pinned and recent projects and recent notes stay in the app's preferences on your device; they don't sync between devices. The [privacy policy](/en/projects/charta/privacy/) explains what the app handles.
+Settings, project settings, pinned and recent projects, recent notes and documents and the list of your templates stay in the app's preferences on your device; copies of note versions are kept in the app's own space. None of this syncs between devices. The [privacy policy](/en/projects/charta/privacy/) explains what the app handles.

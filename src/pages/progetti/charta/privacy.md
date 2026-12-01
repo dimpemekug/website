@@ -4,7 +4,7 @@ title: "Informativa sulla Privacy - Charta"
 description: "Privacy di Charta per Mac, iPhone e iPad: nessun account e nessun dato raccolto, documenti Markdown sul dispositivo, formule e diagrammi senza rete."
 ---
 
-Ultimo aggiornamento: 10 novembre 2026
+Ultimo aggiornamento: 27 novembre 2026
 
 Questa Informativa sulla Privacy descrive come **Charta**, per Mac, iPhone e iPad, tratta i dati.
 
@@ -24,7 +24,8 @@ Charta tratta esclusivamente:
 - i documenti Markdown che l'utente apre o crea: dall'app File, dal Finder, con "Apri…", o all'interno di una cartella aperta come area di lavoro
 - le cartelle che l'utente sceglie di aprire come aree di lavoro, con l'elenco dei file Markdown e delle immagini che contengono
 - le immagini richiamate dai documenti, per mostrarle nell'editor e nell'anteprima
-- i file che l'app crea su richiesta dell'utente: note e cartelle nuove, immagini incollate o trascinate in una nota, esportazioni in HTML, PDF, Word (DOCX) ed EPUB
+- i file che l'app crea su richiesta dell'utente: note e cartelle nuove, immagini incollate o trascinate in una nota, esportazioni in HTML, PDF, Word (DOCX) ed EPUB, modelli personali salvati con «Salva come modello…»
+- i modelli personali: file Markdown che l'utente salva o aggiunge come modelli, letti solo per creare un documento nuovo da loro
 - le preferenze dell'app (vedi "Conservazione dei dati")
 
 ## Raccolta dei dati
@@ -77,13 +78,17 @@ L'app salva localmente sul dispositivo, nel proprio contenitore:
 - le impostazioni dei progetti: nome nell'elenco, colore, simbolo, cartella delle immagini, ordine delle note e nota iniziale
 - l'elenco dei progetti fissati e delle cartelle aperte di recente e (sul Mac) delle cartelle autorizzate, come riferimenti di sicurezza
 - l'elenco delle ultime note aperte nelle cartelle (nome e percorso del file, non il contenuto)
+- l'elenco dei modelli personali, come riferimenti ai file (segnalibri); l'app non ne tiene copie: i modelli restano dove l'utente li ha salvati
+- la cronologia delle versioni delle note delle cartelle: copie del testo delle note, tenute solo nel contenitore dell'app (mai nelle cartelle dell'utente, escluse dal backup), al più per 90 giorni e 100 copie per nota; si spegne in Impostazioni › Generali › Versioni
 
 ## Conservazione e cancellazione
 
 - I documenti e le note fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - Le note eliminate da una cartella vanno nel Cestino quando il sistema lo consente.
 - L'elenco delle cartelle recenti si cancella sul Mac con Archivio › Cartelle recenti › Cancella elenco, e su tutti i dispositivi con «Cancella i recenti» nell'elenco dei progetti. «Togli dall'elenco» dimentica un progetto e le sue impostazioni; la cartella resta dov'è.
-- La disinstallazione dell'app rimuove preferenze e riferimenti, nei limiti del comportamento del sistema operativo.
+- «Togli dai modelli» (iPhone e iPad) e «Togli dall'elenco» (Mac) dimenticano un modello personale; il file resta dov'è.
+- «Elimina tutte le versioni» (Impostazioni › Generali › Versioni) cancella le copie della cronologia delle versioni; le note non cambiano.
+- La disinstallazione dell'app rimuove preferenze, riferimenti e copie delle versioni, nei limiti del comportamento del sistema operativo.
 
 Poiché lo sviluppatore non riceve né conserva alcun dato, non può accedere, correggere o cancellare i dati dell'utente per suo conto.
 

@@ -2,7 +2,7 @@
 title: "Impostazioni"
 description: "Tutte le impostazioni di Charta su Mac, iPhone e iPad, con i valori predefiniti."
 project: "charta"
-order: 9
+order: 10
 section: "Riferimento"
 ---
 
@@ -21,6 +21,16 @@ Sul Mac: **Charta › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), con le sc
 | Ricarica senza chiedere i file cambiati da altre app | un file senza modifiche da salvare si ricarica da solo; spenta, Charta chiede; con modifiche da salvare chiede sempre | spenta |
 
 La lingua nuova vale dal prossimo avvio: sul Mac c'è **Riavvia ora**, su iPhone e iPad basta chiudere e riaprire Charta.
+
+### Versioni
+
+| Impostazione | Valori | Predefinito |
+|---|---|---|
+| Cronologia delle versioni delle note | copie delle note delle cartelle mentre scrivi, per 90 giorni | attiva |
+| Spazio occupato | lo spazio delle copie sul dispositivo | |
+| Elimina tutte le versioni… | cancella le copie, non le note; non si annulla | |
+
+Dettagli in [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
 
 ## WYSIWYG
 
@@ -62,6 +72,12 @@ Sul Mac <kbd>⌘</kbd> <kbd>+</kbd> e <kbd>⌘</kbd> <kbd>-</kbd> cambiano insie
 
 Lo stile vale anche per l'esportazione in HTML e PDF. Su iPhone e iPad la disposizione si sceglie con il selettore della vista.
 
+### Quick Look
+
+| Impostazione | Valori | Predefinito |
+|---|---|---|
+| Anteprima formattata in Quick Look | i file Markdown nel Finder (barra spaziatrice) e nell'app File si vedono formattati, con lo stile e il CSS dell'anteprima; spenta, il testo così com'è | spenta |
+
 ## Esportazione
 
 | Impostazione | Valori | Predefinito |
@@ -79,4 +95,4 @@ Le licenze di KaTeX e Mermaid, le librerie incluse per formule e diagrammi, con 
 
 ## Cosa resta sul dispositivo
 
-Le impostazioni, le impostazioni dei progetti, i progetti fissati e recenti e le note recenti restano nelle preferenze dell'app sul dispositivo; non passano da un dispositivo all'altro. L'[informativa sulla privacy](/progetti/charta/privacy/) spiega cosa tratta l'app.
+Le impostazioni, le impostazioni dei progetti, i progetti fissati e recenti, le note e i documenti recenti e l'elenco dei tuoi modelli restano nelle preferenze dell'app sul dispositivo; le copie delle versioni delle note stanno nello spazio dell'app. Niente di questo passa da un dispositivo all'altro. L'[informativa sulla privacy](/progetti/charta/privacy/) spiega cosa tratta l'app.

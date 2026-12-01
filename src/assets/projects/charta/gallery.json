@@ -21,20 +21,20 @@
       "en": "A table with aligned columns and a highlighted Python code block"
     },
     "05-backlinks": {
-      "it": "Le note che citano quella aperta, nella scheda Collegamenti della barra laterale",
-      "en": "The notes that link to the open one, in the Backlinks tab of the sidebar"
+      "it": "Le note che citano quella aperta nella scheda Collegamenti della barra laterale, con il collegamento evidenziato e il numero per nota",
+      "en": "The notes that link to the open one in the Backlinks tab of the sidebar, with the link highlighted and a count for each note"
     },
     "iphone/05-backlinks": {
-      "it": "Le note che citano quella aperta, nel foglio dei collegamenti in entrata",
-      "en": "The notes that link to the open one, in the Backlinks sheet"
+      "it": "Le note che citano quella aperta nel foglio dei collegamenti in entrata, con il collegamento evidenziato e il numero per nota",
+      "en": "The notes that link to the open one in the Backlinks sheet, with the link highlighted and a count for each note"
     },
     "06-graph": {
       "it": "Il grafo delle note della cartella, con i colori delle sottocartelle",
       "en": "The note graph of the folder, colored by subfolder"
     },
     "08-search": {
-      "it": "La ricerca nel testo di tutte le note, con le opzioni maiuscole, parola intera ed espressione regolare",
-      "en": "Full-text search across all notes, with match case, whole word and regular expression options"
+      "it": "La ricerca nel testo di tutte le note, con le opzioni maiuscole, parola intera ed espressione regolare e il numero dei risultati",
+      "en": "Full-text search across all notes, with match case, whole word and regular expression options and the number of results"
     },
     "10-dark": {
       "it": "La stessa nota con formule e diagramma nel tema scuro",
@@ -55,6 +55,14 @@
     "iphone/09-commands": {
       "it": "Il riquadro dei comandi su iPhone: scrivendo «fo» trova comandi di inserimento, vista, sezioni e formato",
       "en": "The command palette on iPhone: typing \"fo\" finds insert, view, section and format commands"
+    },
+    "iphone/08-search": {
+      "it": "La ricerca in tutte le note della cartella, con le opzioni, il numero dei risultati e «Nuova nota» accanto al campo di ricerca in basso",
+      "en": "Search across all the notes in the folder, with the options, the number of results and New Note next to the search field at the bottom"
+    },
+    "ipad/09-commands": {
+      "it": "Il riquadro dei comandi su iPad: scrivendo «fo» trova comandi di inserimento, vista, sezioni e formato",
+      "en": "The command palette on iPad: typing \"fo\" finds insert, view, section and format commands"
     }
   }
 }

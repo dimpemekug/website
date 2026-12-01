@@ -15,7 +15,7 @@ Una cartella aperta in Charta diventa un **progetto**: un insieme di note Markdo
 
 A sinistra c'è la barra delle cartelle con tre sezioni:
 
-- **Recenti**: le ultime note aperte, di tutti i progetti, con il nome del progetto sotto;
+- **Recenti**: le ultime cinque note aperte, di tutti i progetti, con il nome del progetto sotto e l'icona nel colore del progetto. Su iPhone se ne vedono tre, con **Mostra tutte** e **Mostra meno**;
 - **Progetti**: i progetti fissati e recenti, ciascuno un ramo da aprire. Il progetto della finestra mostra il suo albero; una nota di un altro progetto lo apre nella stessa finestra (o porta davanti la finestra che lo ha già aperto);
 - **Tag**: i tag delle note del progetto, con i tag annidati (vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate)).
 
@@ -23,11 +23,11 @@ Se una cartella è stata spostata o non è più raggiungibile, la finestra lo di
 
 ## Note e cartelle
 
-Il pulsante **+** (**Nuovo**) crea una **Nuova nota** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> sul Mac) o una **Nuova cartella**, e ha **Ordina per** **Nome** o **Data di modifica**. Nel testo, il tasto destro su un collegamento `[[nota]]` apre, rinomina o crea la nota e mostra i suoi collegamenti in entrata; su una selezione crea una nota nuova con quel testo (vedi [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura)).
+Sul Mac il pulsante **+** (**Nuovo**) della barra laterale crea una **Nuova nota** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) o una **Nuova cartella**, apre la **Nota del giorno** e le note da modello (vedi [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni)) e ha **Ordina per** **Nome** o **Data di modifica**. Su iPad **Nuova nota** sta in alto nella barra laterale, su iPhone in basso accanto alla ricerca; **Nuova cartella**, **Ordina per** e la nota del giorno sono nel menu **Altro** (…). Nel testo, il tasto destro su un collegamento `[[nota]]` apre, rinomina o crea la nota e mostra i suoi collegamenti in entrata; su una selezione crea una nota nuova con quel testo (vedi [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura)).
 
-Il menu contestuale di una nota o di una cartella nella barra ha, sul Mac, **Nuova nota qui**, **Nuova cartella qui**, **Apri in una finestra a parte**, **Apri con il progetto**, **Copia collegamento [[…]]**, **Rinomina…**, **Mostra nel Finder** e **Sposta nel Cestino**; su iPhone e iPad **Nuova nota qui**, **Apri con il progetto**, **Rinomina** ed **Elimina**. Le note eliminate vanno nel Cestino quando il sistema lo consente.
+Il menu contestuale di una nota o di una cartella nella barra ha, sul Mac, **Nuova nota qui**, **Nuova cartella qui**, **Apri in una finestra a parte**, **Apri con il progetto**, **Copia collegamento [[…]]**, **Rinomina…**, **Mostra nel Finder** e **Sposta nel Cestino**; su iPhone e iPad **Nuova nota qui**, **Apri con il progetto**, **Rinomina** ed **Elimina**. Su iPhone e iPad le stesse azioni si trovano scorrendo una riga: verso sinistra **Rinomina** ed **Elimina**, verso destra **Apri con il progetto** (su una cartella **Nuova nota qui**). Le note eliminate vanno nel Cestino quando il sistema lo consente.
 
-Le note si salvano da sole poco dopo l'ultimo tasto.
+Le note si salvano da sole poco dopo l'ultimo tasto, e Charta tiene le loro versioni precedenti: vedi [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
 
 ### File cambiati da altre app
 
@@ -45,7 +45,7 @@ Fermando il puntatore su un collegamento (su iPhone e iPad tenendolo premuto) ve
 
 ### Collegamenti in entrata
 
-La scheda **Collegamenti** della barra laterale (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> sul Mac) elenca le note che citano quella aperta, con la frase che contiene il collegamento. Un clic apre la nota a quel punto.
+La scheda **Collegamenti** della barra laterale (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> sul Mac) elenca le note che citano quella aperta, con la frase che contiene il collegamento. Il collegamento è evidenziato e scritto come lo leggi, senza parentesi: in `[[nota|testo]]` il testo dopo `|`, in `[[nota]]` il nome, in `[testo](nota.md)` il testo del link. Accanto al nome di ogni nota c'è il numero dei suoi collegamenti. Un clic apre la nota a quel punto.
 
 ### Rinominare una nota
 
@@ -70,6 +70,8 @@ Il campo **Cerca nelle note** in cima alla barra cerca nel testo di tutte le not
 - **Aa**: distingui maiuscole e minuscole;
 - **Parola**: solo parole intere;
 - **.\***: espressione regolare (nella sostituzione `$1`, `$2`… sono i gruppi).
+
+Sotto le opzioni, **Risultati: N** dice quante occorrenze ha trovato la ricerca, cioè quante ne cambierebbe **Tutto**; accanto al nome di ogni nota c'è il numero delle sue.
 
 **Sostituisci** apre il campo del testo nuovo. Ciò che la ricerca evidenzia è esattamente ciò che viene sostituito. **Tutto** chiede conferma con il numero di occorrenze e di note: nella nota aperta la sostituzione si annulla, nelle altre il file cambia su disco.
 

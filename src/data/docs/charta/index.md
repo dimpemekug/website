@@ -20,7 +20,7 @@ Si passa da un modo all'altro con <kbd>⌘</kbd> <kbd>E</kbd> o con il selettore
 - **Un file**: sul Mac dalla finestra di benvenuto, con **Archivio › Apri…** o dal Finder; su iPhone e iPad dall'app File o dalla schermata iniziale di Charta.
 - **Una cartella**: con **Archivio › Apri cartella…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) sul Mac, o **Apri cartella** nella schermata iniziale su iPhone e iPad. La cartella diventa un progetto, con l'albero delle note, la ricerca, i collegamenti `[[nota]]` e il grafo. Vedi [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
 
-Sul Mac, all'avvio, la finestra **Benvenuto in Charta** ha **Nuovo documento**, **Apri cartella…** e, a destra, i progetti e i documenti recenti; si riapre da **Finestra › Benvenuto in Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>).
+Sul Mac, all'avvio, la finestra **Benvenuto in Charta** ha **Nuovo documento**, **Apri cartella…** e, a destra, tre schede: **Recenti** (progetti e documenti aperti di recente), **Modelli** e **I tuoi modelli**. Si riapre da **Finestra › Benvenuto in Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); i documenti recenti sono anche in **Archivio › Documenti recenti**. Su iPhone e iPad la schermata iniziale ha **Nuovo documento**, **Apri cartella** e la fila dei **Modelli**. Vedi [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
 
 Nelle cartelle le note si salvano da sole poco dopo ogni modifica. Sul Mac, sotto il titolo della finestra, compare lo stato del salvataggio (per esempio «Salvato 2 min fa»).
 
@@ -31,6 +31,7 @@ Nelle cartelle le note si salvano da sole poco dopo ogni modifica. Sul Mac, sott
 - [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura): menu, tasto destro, elenchi, tabelle, incolla, obiettivo di parole, Focus e Macchina da scrivere
 - [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate): progetti, collegamenti, grafo, ricerca e immagini
 - [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate): tag, riquadro dei comandi, sezioni ripiegabili, anteprima dei collegamenti, collegamenti rotti e note orfane
+- [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni): modelli pronti e tuoi, modelli della cartella, nota del giorno, versioni delle note e Quick Look
 - [Esportazione e stampa](/progetti/charta/docs/esportazione-e-stampa): HTML, PDF, Word ed EPUB, CSS personalizzato, copia come testo formattato
 - [iPhone e iPad](/progetti/charta/docs/iphone-e-ipad): la barra sopra la tastiera e le differenze dal Mac
 - [Impostazioni](/progetti/charta/docs/impostazioni) e [Scorciatoie da tastiera](/progetti/charta/docs/scorciatoie)

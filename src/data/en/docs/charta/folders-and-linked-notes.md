@@ -15,7 +15,7 @@ A folder opened in Charta becomes a **project**: a set of Markdown notes (with t
 
 On the left there's the folder sidebar with three sections:
 
-- **Recent**: the latest notes you opened, from every project, with the project name below;
+- **Recent**: the last five notes you opened, from every project, with the project name below and the icon in the project's color. On iPhone three are shown, with **Show All** and **Show Less**;
 - **Projects**: pinned and recent projects, each a branch you can expand. The window's project shows its tree; a note from another project opens that project in the same window (or brings forward the window that already has it);
 - **Tags**: the tags of the project's notes, with nested tags (see [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections)).
 
@@ -23,11 +23,11 @@ If a folder was moved or can no longer be reached, the window says so and offers
 
 ## Notes and folders
 
-The **+** button (**New**) creates a **New Note** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> on the Mac) or a **New Folder**, and has **Sort By** **Name** or **Date Modified**. In the text, right-clicking a `[[note]]` link opens, renames or creates the note and shows its backlinks; on a selection it creates a new note with that text (see [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing)).
+On the Mac, the sidebar's **+** button (**New**) creates a **New Note** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) or a **New Folder**, opens the **Daily Note** and notes from templates (see [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions)), and has **Sort By** **Name** or **Date Modified**. On iPad **New Note** sits at the top of the sidebar, on iPhone at the bottom next to search; **New Folder**, **Sort By** and the daily note are in the **More** (…) menu. In the text, right-clicking a `[[note]]` link opens, renames or creates the note and shows its backlinks; on a selection it creates a new note with that text (see [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing)).
 
-The context menu of a note or folder in the sidebar has, on the Mac, **New Note Here**, **New Folder Here**, **Open in a Separate Window**, **Open with Project**, **Copy Link [[…]]**, **Rename…**, **Show in Finder** and **Move to Trash**; on iPhone and iPad **New Note Here**, **Open with Project**, **Rename** and **Delete**. Deleted notes go to the Trash when the system allows it.
+The context menu of a note or folder in the sidebar has, on the Mac, **New Note Here**, **New Folder Here**, **Open in a Separate Window**, **Open with Project**, **Copy Link [[…]]**, **Rename…**, **Show in Finder** and **Move to Trash**; on iPhone and iPad **New Note Here**, **Open with Project**, **Rename** and **Delete**. On iPhone and iPad the same actions are there when you swipe a row: to the left for **Rename** and **Delete**, to the right for **Open with Project** (**New Note Here** on a folder). Deleted notes go to the Trash when the system allows it.
 
-Notes save themselves shortly after your last keystroke.
+Notes save themselves shortly after your last keystroke, and Charta keeps their earlier versions: see [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
 
 ### Files changed by other apps
 
@@ -45,7 +45,7 @@ Rest the pointer on a link (on iPhone and iPad, press and hold it) to see the be
 
 ### Backlinks
 
-The **Backlinks** tab of the sidebar (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> on the Mac) lists the notes that link to the open one, with the sentence containing the link. Click to open the note at that point.
+The **Backlinks** tab of the sidebar (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> on the Mac) lists the notes that link to the open one, with the sentence containing the link. The link is highlighted and written the way you read it, without brackets: in `[[note|text]]` the text after `|`, in `[[note]]` the name, in `[text](note.md)` the link text. Next to each note's name is its number of links. Click to open the note at that point.
 
 ### Renaming a note
 
@@ -70,6 +70,8 @@ The **Search Notes** field at the top of the sidebar searches the text of every 
 - **Aa**: match case;
 - **Word**: whole words only;
 - **.\***: regular expression (in the replacement, `$1`, `$2`… are the groups).
+
+Below the options, **Results: N** says how many matches the search found, that is, how many **All** would change; next to each note's name is the number of its own.
 
 **Replace** opens the field for the new text. What the search highlights is exactly what gets replaced. **All** asks for confirmation with the number of matches and notes: in the open note the replacement can be undone, in the others the file changes on disk.
 

@@ -4,7 +4,7 @@ title: "Charta Privacy Policy"
 description: "Privacy policy for Charta for Mac, iPhone and iPad: no account and no data collected, Markdown documents on your device, math and diagrams without a network."
 ---
 
-Last updated: November 10, 2026
+Last updated: November 27, 2026
 
 This Privacy Policy describes how **Charta**, for Mac, iPhone, and iPad, handles data.
 
@@ -24,7 +24,8 @@ Charta handles only:
 - the Markdown documents you open or create: from the Files app, from Finder, with "Open…", or inside a folder opened as a workspace
 - the folders you choose to open as workspaces, with the list of Markdown files and images they contain
 - the images referenced by your documents, to show them in the editor and in the preview
-- the files the app creates at your request: new notes and folders, images pasted or dropped into a note, HTML, PDF, Word (DOCX) and EPUB exports
+- the files the app creates at your request: new notes and folders, images pasted or dropped into a note, HTML, PDF, Word (DOCX) and EPUB exports, personal templates saved with "Save as Template…"
+- personal templates: Markdown files you save or add as templates, read only to create a new document from them
 - the app's preferences (see "Data storage")
 
 ## Data collection
@@ -77,13 +78,17 @@ The app stores locally on your device, in its own container:
 - project settings: name in the list, color, symbol, image folder, note order, and start note
 - the list of pinned projects and recently opened folders and (on Mac) authorized folders, as security-scoped bookmarks
 - the list of the latest notes opened in folders (file name and path, not the content)
+- the list of personal templates, as references to the files (bookmarks); the app keeps no copies: templates stay where you saved them
+- the version history of notes in folders: copies of the notes' text, kept only in the app's container (never in your folders, excluded from backups), for at most 90 days and 100 copies per note; it can be turned off in Settings › General › Versions
 
 ## Retention and deletion
 
 - Documents and notes are your files and remain after the app is uninstalled.
 - Notes deleted from a folder go to the Trash when the system allows it.
 - On Mac, the list of recent folders is cleared with File › Recent Folders › Clear List, and on every device with "Clear Recents" in the project list. "Remove from List" forgets a project and its settings; the folder stays where it is.
-- Uninstalling the app removes preferences and bookmarks, within the limits of the operating system's behavior.
+- "Remove from Templates" (iPhone and iPad) and "Remove from List" (Mac) forget a personal template; the file stays where it is.
+- "Delete All Versions" (Settings › General › Versions) deletes the version history copies; your notes don't change.
+- Uninstalling the app removes preferences, bookmarks and version copies, within the limits of the operating system's behavior.
 
 Since the developer does not receive or store any data, the developer cannot access, correct, or delete user data on your behalf.
 

@@ -2,14 +2,14 @@
 title: "Export and print"
 description: "Exporting a Charta document to HTML, PDF, Word (DOCX) and EPUB and printing it, on Mac, iPhone and iPad."
 project: "charta"
-order: 7
+order: 8
 section: "Sharing"
 ---
 
 The document stays in Markdown; exports are new files, written where you choose.
 
 - **Mac**: **File › Export as HTML…**, **Export as PDF…**, **Export as Word (DOCX)…**, **Export as EPUB…** and **Print…** (<kbd>⌘</kbd> <kbd>P</kbd>). The file is saved with the save panel.
-- **iPhone and iPad**: the same items in the toolbar's **More** (…) menu. The file goes through the share sheet: save it to Files, send it with AirDrop or Mail, or open it in another app.
+- **iPhone and iPad**: in the toolbar's **More** (…) menu, the **Export** submenu (**HTML…**, **PDF…**, **Word (DOCX)…**, **EPUB…**) and **Print…**. The file goes through the share sheet: save it to Files, send it with AirDrop or Mail, or open it in another app.
 
 ## HTML
 
