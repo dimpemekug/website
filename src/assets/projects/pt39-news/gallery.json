@@ -8,13 +8,45 @@
       "it": "Un articolo, con testo nitido e foto",
       "en": "An article, with crisp text and photos"
     },
+    "ipad/02-article": {
+      "it": "Su iPad, un articolo con la colonna «Ultimi articoli» accanto al testo",
+      "en": "On iPad, an article with the «Ultimi articoli» (latest articles) column beside the text"
+    },
+    "03-gallery": {
+      "it": "Una foto dell'articolo a tutto schermo, con la didascalia",
+      "en": "A photo from the article in full screen, with its caption"
+    },
+    "04-categories": {
+      "it": "Categorie: le sezioni del sito, ognuna con il suo colore e il numero di articoli",
+      "en": "Categorie (categories): the site's sections, each with its own color and article count"
+    },
+    "05-section": {
+      "it": "La sezione «Documenti Storici», con la descrizione e gli articoli dal più recente",
+      "en": "The «Documenti Storici» (historical documents) section, with its description and newest articles first"
+    },
+    "06-search": {
+      "it": "I risultati della ricerca «Laceno» tra gli articoli",
+      "en": "Search results for «Laceno» across the articles"
+    },
+    "07-saved": {
+      "it": "Salvati: gli articoli messi da parte, leggibili anche senza connessione",
+      "en": "Salvati (saved): articles set aside, readable even offline"
+    },
+    "08-home-sections": {
+      "it": "Sezioni della home: quali mostrare e in che ordine",
+      "en": "Sezioni della home (home sections): which ones to show and in what order"
+    },
+    "09-appearance": {
+      "it": "Tema e lettura: tema, colore d'accento con le sfumature Aurora e Arcobaleno, colore della sezione e stile di lettura",
+      "en": "Tema e lettura (theme and reading): theme, accent color including the Aurora and Arcobaleno gradients, section color and reading style"
+    },
+    "10-dark": {
+      "it": "La home con il tema scuro e l'elenco cronologico",
+      "en": "The home screen in dark mode with the chronological list"
+    },
     "02-lettore": {
       "it": "Un articolo, con testo grande e senza distrazioni",
       "en": "An article, with large text and no distractions"
-    },
-    "03-categories": {
-      "it": "Le categorie: tutte le sezioni del sito",
-      "en": "Categories: every section of the site"
     },
     "03-salvati-offline": {
       "it": "Gli articoli salvati, disponibili anche senza connessione",
@@ -24,33 +56,21 @@
       "it": "Le categorie: tutte le rubriche di pt39.it",
       "en": "Categories: all of pt39.it's columns"
     },
-    "04-saved": {
-      "it": "Gli articoli salvati, leggibili anche senza connessione",
-      "en": "Saved articles, readable even offline"
-    },
-    "05-dark": {
-      "it": "La home con il tema scuro e il feed cronologico",
-      "en": "The home screen in dark mode with the chronological feed"
+    "05-ricerca": {
+      "it": "La ricerca tra gli articoli",
+      "en": "Searching the articles"
     },
     "05-impostazioni": {
       "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile e colori",
       "en": "Settings: new-article alerts, theme, style and colors"
     },
-    "05-ricerca": {
-      "it": "La ricerca tra gli articoli",
-      "en": "Searching the articles"
-    },
-    "06-appearance": {
-      "it": "Tema, colore d'accento, stile di lettura e aspetto del feed",
-      "en": "Theme, accent color, reading style and feed layout"
+    "06-impostazioni": {
+      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile e colori",
+      "en": "Settings: new-article alerts, theme, style and colors"
     },
     "06-home-tema-scuro": {
       "it": "La home con il tema scuro",
       "en": "The home screen in dark mode"
-    },
-    "06-impostazioni": {
-      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile e colori",
-      "en": "Settings: new-article alerts, theme, style and colors"
     },
     "07-home-tema-scuro": {
       "it": "La home con il tema scuro",

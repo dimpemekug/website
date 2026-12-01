@@ -11,7 +11,7 @@ appStore: "https://apps.apple.com/it/app/pt39-news/id6754684709"
 playStore: "https://play.google.com/store/apps/details?id=com.dimpemekug.pt39.news"
 website: "https://www.pt39.it"
 privacyDataTypes: "preferenze di tema, layout e notifiche locali"
-privacyUpdatedAt: "29 giugno 2026"
+privacyUpdatedAt: "12 ottobre 2026"
 privacyUrl: "https://www.pt39.it/privacy-policy-app/"
 ---
 
@@ -21,15 +21,17 @@ PT39 News è l'app del Circolo Socio-Culturale Palazzo Tenta 39, attivo dal 2007
 
 ## Funzionalità principali
 
-- **Il paese, aggiornato** — cronaca, avvisi, iniziative, sport, meteo e le rubriche storiche di pt39.it in un unico posto
+- **Il paese, aggiornato** — cronaca, avvisi, iniziative, sport, meteo e le rubriche storiche di pt39.it in un unico posto, con la ricerca in tutti gli articoli
 - **Più modi di leggere** — «In evidenza», con le notizie principali e le sezioni per argomento, o «Elenco», un flusso cronologico unico (su Android anche «Titoli», compatto); scegli tu quali sezioni mostrare e in che ordine
-- **Salva e leggi con calma** — gli articoli salvati si rileggono anche senza connessione
-- **Avvisami quando esce** — una notifica quando su pt39.it viene pubblicato un nuovo articolo, senza account né registrazione
-- **Fatta per essere letta** — testo che segue la dimensione dei caratteri scelta nel sistema, tema chiaro o scuro, colore d'accento a scelta e stili grafici diversi, tra cui uno classico con i caratteri della carta stampata
+- **Salva e leggi con calma** — gli articoli salvati si rileggono anche senza connessione; se ne togli uno per sbaglio, «Annulla» lo rimette al suo posto
+- **Avvisami quando esce** — una notifica quando su pt39.it viene pubblicato un nuovo articolo, senza account né registrazione; su iPhone e iPad le notifiche partono spente e la home propone di attivarle dopo qualche articolo letto
+- **Fatta per essere letta** — testo che segue la dimensione dei caratteri scelta nel sistema e si ingrandisce anche dall'articolo, tema chiaro o scuro, colore d'accento a scelta e stili di lettura diversi
 - **Foto e video** — gallerie a schermo intero con lo zoom e video direttamente nell'articolo
-- **Rispetto per chi legge** — nessuna pubblicità, nessun tracciamento, nessun account; preferenze e articoli salvati restano sul dispositivo
+- **Solo su iPhone e iPad** — il menu «Aa» nell'articolo per dimensione del testo e stile di lettura (anche «Classico», con i caratteri della carta stampata), una barra che mostra quanto manca alla fine e i pulsanti Salva, Condividi e Apri su pt39.it in fondo; gli articoli già letti con il titolo più tenue; i colori d'accento sfumati Aurora e Arcobaleno e l'opzione «Colore della sezione», che dà a ogni sezione e ai suoi articoli il colore della categoria; su iPad, la colonna «Ultimi articoli» accanto all'articolo
+- **Solo su Android** — i colori presi dallo sfondo del telefono (Material You) e lo stile «Editoriale»
+- **Rispetto per chi legge** — nessuna pubblicità, nessun tracciamento, nessun account; preferenze, articoli salvati e articoli letti restano sul dispositivo
 - **Nessun abbonamento** — gratuita, senza pubblicità e senza acquisti in-app
 
 ## Piattaforme
 
-Disponibile su **iPhone** e **iPad** con iOS/iPadOS 18 o successivo e su **Android** 7.0 o successivo.
+Disponibile su **iPhone** e **iPad** con iOS/iPadOS 18 o successivo e su **Android** 7.0 o successivo. L'app è in italiano.
