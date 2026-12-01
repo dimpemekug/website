@@ -29,7 +29,7 @@ The ten ready-made templates:
 
 **File › Save as Template…** saves the open document as a template, with its text, styles and page setup, in a DOCX file in the folder you choose. **Add Template…** (in **File › New from My Template** and in **Settings › Templates**) uses a Word document you already have as a template, leaving it where it is: Documenta only remembers where it is. Your templates appear in the welcome window and in **File › New from My Template**. In **Settings › Templates** you create a document from a template (**Create Document**), find it in Finder (**Show in Finder**) or remove it with **Remove from List**, which doesn't delete the file; documents already created from a template don't change.
 
-On iPhone and iPad, personal templates are files in the Templates folder and are managed from the start screen: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
+On iPhone and iPad, the start screen shows the ready-made templates except Blank (a blank document comes from **New Document**); personal templates are files in the Templates folder and are managed from the start screen: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
 
 ## Saving
 

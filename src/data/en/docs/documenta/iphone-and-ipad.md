@@ -12,14 +12,16 @@ Documenta for iPhone and iPad opens, edits and saves the same documents as the M
 
 When the app opens you see the **New Document** button, the row of **Templates** and, in a sheet you drag up, the system file browser: recents, shared, iCloud Drive and other services. Documents saved by Documenta show a preview of their first page. The browser opens DOCX, ODT, RTF, Markdown, plain text and `.doc`; documents also open from the Files app. The **Documents** button at the top left brings you back to this screen.
 
-- Tapping a template creates a new document from it.
+- **New Document** creates a blank document in the new-documents folder and opens it.
+- In the browser, the **Create Document** tile creates a blank document in the folder you're looking at and opens it.
+- Tapping a template creates a new document from it. The start screen has no Blank template, which on the Mac appears in the welcome window: the two commands above already make a blank document.
 - Touching and holding a template shows its first page large, with **Create**. Personal templates also have **Rename…** and **Delete Template**: deleting a template removes its file, not the documents already created from it.
 
 New documents go in the **Documenta** folder in iCloud Drive or on the device, as Word, OpenDocument or RTF, as you choose in **Settings › New Documents**. Those in the Documenta folder in iCloud Drive show up on the Mac; with **Handoff** a document in iCloud Drive open on one device can be picked up on the other. Saving is automatic.
 
 ## Personal templates
 
-**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder and appear on the start screen after the ten ready-made templates, with a preview of their first page. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
+**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder and appear on the start screen after the nine ready-made templates, with a preview of their first page. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
 
 ## The top bar
 

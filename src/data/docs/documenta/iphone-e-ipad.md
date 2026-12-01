@@ -12,14 +12,16 @@ Documenta per iPhone e iPad apre, modifica e salva gli stessi documenti del Mac,
 
 All'apertura compaiono il pulsante **Nuovo documento**, la fila dei **Modelli** e, in un foglio da trascinare verso l'alto, il browser dei file del sistema: recenti, condivisi, iCloud Drive e gli altri servizi. I documenti salvati da Documenta mostrano l'anteprima della loro prima pagina. Il browser apre DOCX, ODT, RTF, Markdown, testo semplice e `.doc`; i documenti si aprono anche dall'app File. Il pulsante **Documenti** in alto a sinistra torna a questa schermata.
 
-- Un tocco su un modello crea un documento nuovo da quel modello.
+- **Nuovo documento** crea un documento vuoto nella cartella dei documenti nuovi e lo apre.
+- Nel browser, la casella **Crea documento** crea un documento vuoto nella cartella che stai guardando e lo apre.
+- Un tocco su un modello crea un documento nuovo da quel modello. Tra i modelli della schermata iniziale non c'è Vuoto, che sul Mac compare nella finestra di benvenuto: il documento vuoto lo fanno già i due comandi qui sopra.
 - Tenendo premuto un modello si vede la sua prima pagina in grande, con **Crea**. I modelli personali hanno anche **Rinomina…** ed **Elimina modello**: eliminare un modello cancella il suo file, non i documenti già creati da lui.
 
 I documenti nuovi vanno nella cartella **Documenta** di iCloud Drive o sul dispositivo, in Word, OpenDocument o RTF, come scegli in **Impostazioni › Documenti nuovi**. Quelli nella cartella Documenta di iCloud Drive si ritrovano sul Mac; con **Handoff** un documento in iCloud Drive aperto su un dispositivo si riprende sull'altro. Il salvataggio è automatico.
 
 ## Modelli personali
 
-**Salva come modello…** (nel menu «…» su iPhone, nel menu del titolo su iPad) salva il documento aperto come modello. I modelli personali sono file nella cartella **Modelli** dentro la cartella dei documenti nuovi e compaiono nella schermata iniziale dopo i dieci modelli pronti, con l'anteprima della loro prima pagina. Sul Mac invece un modello personale è un documento che scegli tu, dove vuoi: vedi [Modelli, salvataggio e impostazioni](/progetti/documenta/docs/modelli-esportazione-e-impostazioni).
+**Salva come modello…** (nel menu «…» su iPhone, nel menu del titolo su iPad) salva il documento aperto come modello. I modelli personali sono file nella cartella **Modelli** dentro la cartella dei documenti nuovi e compaiono nella schermata iniziale dopo i nove modelli pronti, con l'anteprima della loro prima pagina. Sul Mac invece un modello personale è un documento che scegli tu, dove vuoi: vedi [Modelli, salvataggio e impostazioni](/progetti/documenta/docs/modelli-esportazione-e-impostazioni).
 
 ## La barra in alto
 

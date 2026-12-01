@@ -29,7 +29,7 @@ I dieci modelli pronti:
 
 **Archivio › Salva come modello…** salva il documento aperto come modello, con testo, stili e impostazioni della pagina, in un file DOCX nella cartella che scegli tu. **Aggiungi modello…** (in **Archivio › Nuovo da modello personale** e in **Impostazioni › Modelli**) usa come modello un documento Word che hai già, lasciandolo dov'è: Documenta ricorda solo dove si trova. I modelli personali compaiono nella finestra di benvenuto e in **Archivio › Nuovo da modello personale**. In **Impostazioni › Modelli** si crea un documento da un modello (**Crea documento**), lo si trova nel Finder (**Mostra nel Finder**) o lo si toglie con **Rimuovi dall'elenco**, che non cancella il file; i documenti già creati da un modello non cambiano.
 
-Su iPhone e iPad i modelli personali sono file nella cartella Modelli e si gestiscono dalla schermata iniziale: vedi [iPhone e iPad](/progetti/documenta/docs/iphone-e-ipad).
+Su iPhone e iPad la schermata iniziale mostra i modelli pronti tranne Vuoto (il documento vuoto si crea con **Nuovo documento**); i modelli personali sono file nella cartella Modelli e si gestiscono dalla schermata iniziale: vedi [iPhone e iPad](/progetti/documenta/docs/iphone-e-ipad).
 
 ## Salvataggio
 
