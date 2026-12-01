@@ -1,6 +1,6 @@
 ---
 title: "Progetti e colori"
-description: "Gestione dei progetti, tariffe orarie, IVA, archiviazione e il calcolo automatico dei colori dei progetti su Android in Time Tracker."
+description: "Progetti in Time Tracker: tariffe orarie, IVA, archiviazione, la pagina di ogni progetto e il calcolo automatico dei colori su Android."
 project: "time-tracker"
 order: 3
 section: "Progetti"
@@ -13,8 +13,23 @@ La sezione **Progetti** è il centro organizzativo di Time Tracker:
 - **Nome e note**: un titolo chiaro (es. *Restyling e-commerce*, *Consulenza cloud*, *Tesi magistrale*) e note facoltative.
 - **Periodo**: date di inizio e fine del progetto, facoltative.
 - **Fatturazione**: attivala per impostare la **tariffa oraria** (es. 65 € l'ora) e l'**aliquota IVA** (es. 22%). Per un progetto personale o non retribuito lasciala disattivata: le sue ore non entrano nella quota fatturabile.
-- **Archiviazione**: un progetto concluso si può archiviare; non compare più tra quelli proposti per le nuove attività, ma il suo storico resta per statistiche ed esportazioni.
-- **Eliminazione**: eliminando un progetto si eliminano anche le sue ore.
+- **Archiviazione**: un progetto concluso si può archiviare con **Archivia** e riportare tra gli attivi con **Ripristina**. Un progetto archiviato non compare più tra quelli proposti per le nuove attività e resta fuori dalla Dashboard e dai report PDF e CSV; le sue attività però restano, e la sua pagina le mostra ancora. Subito dopo l'archiviazione o il ripristino compare per qualche secondo **Annulla**.
+- **Eliminazione**: eliminando un progetto si eliminano anche le sue ore. Su iOS l'app chiede conferma, perché l'eliminazione non si può annullare; su Android il progetto sparisce subito e **Annulla**, nell'avviso in basso, lo rimette insieme alle sue ore.
+
+L'elenco dei progetti si filtra in **Tutti**, **Attivi** e **Archiviati**, e mostra accanto a ogni progetto le ore registrate.
+
+---
+
+## La pagina del progetto
+
+Toccando un progetto nell'elenco si apre la sua pagina:
+
+- in cima, il nome con il colore e tre totali: **Ore**, **Attività** e, se la fatturazione è attiva, **Ricavi** (*Ricavo* su Android), IVA inclusa;
+- sotto, le attività del progetto raggruppate per giorno, con il totale di ogni giornata;
+- toccando un'attività la modifichi; con gli scorrimenti la riprendi con il timer o la elimini, come nell'elenco delle attività;
+- **Modifica**, in alto, apre l'editor del progetto.
+
+Dall'elenco dei Progetti la pagina mostra tutto lo storico del progetto. Dalla [Dashboard](/progetti/time-tracker/docs/dashboard-fatturazione-ed-export), toccando la riga di un progetto, mostra solo il periodo che stavi guardando, con il suo nome sotto quello del progetto: su iOS si apre in un foglio che si chiude con **Fine**, su Android come una pagina sopra la Dashboard.
 
 ---
 

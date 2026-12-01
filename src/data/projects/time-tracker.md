@@ -21,12 +21,13 @@ Time Tracker nasce per chi ha bisogno di sapere esattamente dove va il proprio t
 
 ## Funzionalità principali
 
-- **Attività in pochi secondi** — con orario di inizio e fine oppure come totale giornaliero, con i titoli già usati proposti come suggerimenti
-- **Progetti** — colore, note, date di inizio e fine, tariffa oraria e IVA; i progetti conclusi si archiviano
+- **Attività in pochi secondi** — con orario di inizio e fine, con le durate rapide (da 15 minuti a 2 ore) e **Finita adesso**, oppure come totale giornaliero, con i titoli già usati proposti come suggerimenti
+- **Progetti** — colore, note, date di inizio e fine, tariffa oraria e IVA; i progetti conclusi si archiviano. Ogni progetto ha la sua pagina, con ore, attività e ricavi e le attività giorno per giorno
 - **Timer Pomodoro** — un cronometro ancorato all'orologio di sistema, sempre visibile in una barra dentro l'app e, fuori, nella Dynamic Island (iOS) o in una notifica con Pausa, Riprendi e Stop (Android); fermandolo, la sessione diventa un'attività. Un anello nel colore del progetto si riempie verso la fine di ogni ciclo, e la sessione appena salvata si può annullare. Il ciclo dura 25 minuti; su Android si può scegliere da 15 a 90
-- **Riepilogo** — attività raggruppate per giorno, con ricerca su titolo, note e progetto. La ricerca filtra anche per uno o più progetti, uno scorrimento su un'attività la riprende con il timer, **Duplica su oggi** la copia sulla data di oggi e le nuove attività partono dall'ultimo progetto usato
+- **Riepilogo** — attività raggruppate per giorno, con ricerca su titolo, note e progetto. La ricerca filtra anche per uno o più progetti; la scheda **Ultima attività** fa ripartire il timer con un tocco, uno scorrimento riprende qualsiasi altra attività, **Duplica su oggi** la copia sulla data di oggi e le nuove attività partono dall'ultimo progetto usato
+- **Annulla** — un'attività eliminata o un progetto archiviato per sbaglio tornano com'erano con un tocco; su Android anche un progetto eliminato
 - **Calendario attività** — un anno di lavoro in una griglia; tocchi un giorno per vederne le ore e mostrare solo quel giorno nell'elenco
-- **Dashboard** — ore per settimana, mese, anno o un intervallo a scelta, ore per progetto, quota fatturabile e ricavi; con il confronto con il periodo precedente e il grafico dell'andamento
+- **Dashboard** — ore per settimana, mese, anno o un intervallo a scelta, ore per progetto, quota fatturabile e ricavi; con il confronto con il periodo precedente, il grafico dell'andamento e le frecce per sfogliare i periodi passati. Toccando un progetto se ne apre la pagina per quel periodo
 - **Report PDF e CSV** — da inviare ai clienti o da aprire in un foglio di calcolo
 - **Backup JSON** — esporta e importa i dati quando vuoi, anche tra iPhone e Android; su iOS c'è anche la sincronizzazione iCloud facoltativa
 - **A modo tuo** — tema chiaro, scuro o di sistema, colore d'accento a scelta, sette lingue

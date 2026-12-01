@@ -8,7 +8,7 @@ section: "Piattaforme"
 
 ## Due versioni native
 
-Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e lo stesso formato di backup, e ciascuna segue da vicino le convenzioni della propria piattaforma. Le funzioni della versione 1.3.0 per iOS (anello del Pomodoro, Riprendi e Duplica su oggi, calendario attività, confronto e andamento nella Dashboard) sono anche nella 2.1.0 per Android, che in più permette di scegliere la durata del ciclo del Pomodoro.
+Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e lo stesso formato di backup, e ciascuna segue da vicino le convenzioni della propria piattaforma. Le funzioni della versione 1.4.0 per iOS (Annulla dopo un'eliminazione o un'archiviazione, Riprendi dalla scheda Ultima attività, periodi passati nella Dashboard, pagina del progetto, orari rapidi nella modifica di un'attività) sono anche nella versione per Android che segue la 2.1.0, insieme a quelle della 1.3.0 (anello del Pomodoro, Riprendi e Duplica su oggi, calendario attività, confronto e andamento). Android in più permette di scegliere la durata del ciclo del Pomodoro.
 
 ---
 
@@ -27,6 +27,9 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 | **Schermi grandi** | Barra laterale comprimibile su iPad (`.sidebarAdaptable`) | Barra laterale (*navigation rail*) e riquadri affiancati |
 | **Formato di backup** | JSON comune | JSON comune |
 | **Durata del ciclo Pomodoro** | 25 minuti | A scelta, da 15 a 90 minuti |
+| **Eliminare un progetto** | Con conferma, non si annulla | Subito, con **Annulla** che rimette anche le ore |
+| **Pagina del progetto dalla Dashboard** | In un foglio, chiuso con **Fine** | Una pagina sopra la Dashboard |
+| **Valuta Time Tracker** (Informazioni) | Finestra di valutazione dell'App Store | Finestra di recensione di Google Play, o la scheda dello store se non si apre |
 
 ---
 
@@ -41,7 +44,7 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 - **Notifica continua**: mentre il timer è attivo, una notifica di sistema mostra la sessione con i pulsanti *Pausa*, *Riprendi* e *Stop*, senza dover aprire l'app.
 - **Colore dal nome del progetto**: non c'è una tavolozza da cui scegliere; il colore viene calcolato dal nome (vedi [Progetti e colori](/progetti/time-tracker/docs/progetti-e-colori-automatici)).
 - **Material 3**: con l'accento "Sistema" su Android 12+ i colori arrivano dallo sfondo del dispositivo; in alternativa ci sono sei accenti, con tavolozze calcolate nello spazio colore CIELAB e contrasti superiori a 6:1, oltre il 4,5:1 richiesto da WCAG AA.
-- **Niente modali**: gli editor di attività e progetto sono pagine intere (o riquadri accanto all'elenco sugli schermi larghi); data e ora si scelgono dentro la riga, e le eliminazioni si annullano da una snackbar invece di chiedere conferma.
+- **Niente modali**: gli editor di attività e progetto sono pagine intere (o riquadri accanto all'elenco sugli schermi larghi); data e ora si scelgono dentro la riga, e le eliminazioni (anche quella di un progetto) si annullano dall'avviso in basso invece di chiedere conferma.
 - **Aggiunta rapida** in cima al riepilogo: titolo, progetto e via.
 - **Solo notifiche**: l'unico permesso richiesto è quello delle notifiche; l'app non accede a Internet.
 
@@ -49,4 +52,4 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 
 ## Backup compatibili
 
-Il file JSON creato da **Esporta backup** nelle Impostazioni usa gli stessi campi e tipi su iOS e Android (e nella vecchia versione Flutter). Puoi esportare i dati da un iPhone e importarli su Android, e viceversa, mantenendo ore, tariffe e colori dei progetti.
+Il file JSON creato da **Esporta dati** nelle Impostazioni usa gli stessi campi e tipi su iOS e Android (e nella vecchia versione Flutter). Puoi esportare i dati da un iPhone e importarli su Android, e viceversa, mantenendo ore, tariffe e colori dei progetti.

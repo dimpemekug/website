@@ -1,6 +1,6 @@
 ---
 title: "Timer Pomodoro e registro attività"
-description: "Il timer di concentrazione ancorato all'orologio di sistema, la Live Activity, la registrazione delle attività e i suggerimenti dei titoli in Time Tracker."
+description: "Il timer Pomodoro ancorato all'orologio di sistema, la registrazione delle attività con gli orari rapidi, Riprendi, Duplica e Annulla in Time Tracker."
 project: "time-tracker"
 order: 4
 section: "Produttività"
@@ -12,6 +12,7 @@ Il pannello **Pomodoro** di Time Tracker è un cronometro per le sessioni di lav
 
 - **Attività e progetto**: scegli l'attività (le attività sono pastiglie che puoi aggiungere e togliere, es. *Focus*, *Code review*, *Studio*) e il progetto a cui assegnare il tempo.
 - **Avvio, pausa e stop**: avvia il cronometro, mettilo in pausa quando serve e fermalo a fine sessione.
+- **Orologio leggibile**: il tempo si legge in minuti e secondi, con le ore solo quando servono (*18:28*, *1:05:12*).
 - **Ancorato all'orologio di sistema**: il tempo trascorso non dipende da un conteggio in memoria ma dall'istante di avvio salvato, quindi resta corretto anche se l'app viene sospesa o chiusa.
 - **Salvataggio come attività**: quando fermi il timer, la sessione viene registrata come attività del progetto scelto, con il nome dell'attività come titolo. Le sessioni sotto il minuto non vengono salvate.
 - **Anello del ciclo**: un anello nel colore del progetto si riempie verso la fine di ogni ciclo, e sotto il tempo compare il ciclo in corso con quanto manca (es. *Pomodoro 1 · mancano 06:31*). Il timer resta un cronometro: registra tutto il tempo trascorso, i cicli servono solo da traguardo. Il ciclo dura 25 minuti; su Android puoi cambiarlo nelle Impostazioni, alla voce **Durata del Pomodoro**: 15, 20, 25, 30, 45, 50, 60 o 90 minuti.
@@ -36,6 +37,12 @@ Per le ore registrate a posteriori apri l'editor dell'attività e indica:
 - **titolo**, **progetto** e **note**;
 - la **data** e l'**orario di inizio e fine**, oppure attiva il **totale giornaliero** e scrivi direttamente la durata.
 
+Sotto gli orari ci sono gli **orari rapidi**:
+- **Finita adesso** porta la fine al minuto corrente e sposta l'inizio di conseguenza, così la durata non cambia;
+- **15 min**, **30 min**, **1 h** e **2 h** danno all'attività quella durata, lasciando ferma la fine: di solito si registra un lavoro appena concluso.
+
+Quando modifichi un'attività esistente, in fondo alla pagina c'è **Elimina**.
+
 La nuova attività parte dal progetto dell'ultima attività registrata, se è ancora attivo; altrimenti dal primo progetto attivo.
 
 Su Android, in cima al riepilogo c'è anche un'**aggiunta rapida** con solo titolo e progetto.
@@ -45,9 +52,18 @@ Su Android, in cima al riepilogo c'è anche un'**aggiunta rapida** con solo tito
 ## Riprendere e duplicare un'attività
 
 Nell'elenco **Attività**:
+- in cima, sotto il calendario attività, la scheda **Ultima attività** mostra titolo, data e progetto dell'ultima registrazione; il pulsante rotondo ▶︎ (**Riprendi**) avvia il timer con lo stesso titolo e lo stesso progetto, e toccando la scheda si apre l'attività. Mentre un Pomodoro è in corso il pulsante non c'è;
 - scorrendo una riga verso destra compaiono **Riprendi** e **Modifica**; con uno scorrimento completo parte subito **Riprendi**, che avvia il timer con titolo e progetto dell'attività e apre il pannello Pomodoro. Se un timer è già in corso, Riprendi non c'è (su Android lo scorrimento apre allora la modifica);
 - tenendo premuta una riga si apre un menu con **Modifica**, **Riprendi**, **Duplica su oggi** ed **Elimina**. *Duplica su oggi* crea una copia con lo stesso orario e la stessa durata sulla data di oggi;
-- scorrendo verso sinistra c'è **Elimina**; su Android l'eliminazione si annulla dalla barra in basso.
+- scorrendo verso sinistra c'è **Elimina**, che non chiede conferma: l'attività si recupera con **Annulla** (vedi sotto).
+
+---
+
+## Annullare
+
+Su iOS e su Android, dopo aver eliminato un'attività (con lo scorrimento, dal menu o dalla pagina di modifica) compare in basso per 5 secondi l'avviso *Attività eliminata* con il pulsante **Annulla**, che rimette la stessa attività con gli stessi orari. Lo stesso avviso compare quando archivi o ripristini un progetto (vedi [Progetti e colori](/progetti/time-tracker/docs/progetti-e-colori-automatici)). Un avviso nuovo prende il posto del precedente, e **Annulla** disfa sempre l'azione indicata nell'avviso.
+
+Con VoiceOver (iOS) l'avviso viene letto ad alta voce; su Android resta visibile più a lungo se le impostazioni di accessibilità chiedono tempi più lunghi.
 
 ---
 
