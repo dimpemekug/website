@@ -10,7 +10,7 @@ section: "Guide d'uso"
 
 Dalla finestra di benvenuto, dal menu File o con <kbd>⌘</kbd> <kbd>N</kbd>, Archiva apre la finestra di creazione:
 
-1. **Contenuti**: trascina file e cartelle dal Finder nella finestra.
+1. **Contenuti**: trascina file e cartelle dal Finder nella finestra, oppure fai clic sull'area tratteggiata sotto l'elenco per sceglierli.
 2. **Formato**:
    - **7z**: compressione LZMA2 con il rapporto più alto, cifratura AES-256 e, se vuoi, cifratura dei nomi dei file.
    - **ZIP**: il formato universale, apribile su qualsiasi sistema, con cifratura AES-256 opzionale.
@@ -46,7 +46,7 @@ Con l'opzione **Conserva una copia dell'originale nel Cestino**, attiva di defau
 
 ## Convertire un archivio in un altro formato
 
-Dal menu File o dal menu Estrai della barra degli strumenti scegli **Converti in un altro formato…**:
+Scegli **Converti in un altro formato…** dal menu File o con il suo pulsante nella barra degli strumenti (nella vista compatta, nell'intestazione):
 
 1. Archiva estrae l'archivio in una cartella temporanea privata (`ConversionStaging`).
 2. Si apre la finestra di creazione in modalità conversione.

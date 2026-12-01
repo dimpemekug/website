@@ -10,7 +10,7 @@ section: "User Guides"
 
 From the welcome window, the File menu or with <kbd>⌘</kbd> <kbd>N</kbd>, Archiva opens the creation window:
 
-1. **Contents**: drag files and folders from the Finder into the window.
+1. **Contents**: drag files and folders from the Finder into the window, or click the dashed area below the list to choose them.
 2. **Format**:
    - **7z**: LZMA2 compression with the highest ratio, AES-256 encryption and, optionally, encrypted file names.
    - **ZIP**: the universal format that opens on any system, with optional AES-256 encryption.
@@ -46,7 +46,7 @@ With **Keep a copy of the original in the Trash**, on by default in Settings, be
 
 ## Converting an Archive to Another Format
 
-From the File menu or the toolbar's Extract menu, choose **Convert to Another Format…**:
+Choose **Convert to Another Format…** from the File menu or with its button in the toolbar (in the compact view, in the header):
 
 1. Archiva extracts the archive into a private temporary folder (`ConversionStaging`).
 2. The creation window opens in conversion mode.

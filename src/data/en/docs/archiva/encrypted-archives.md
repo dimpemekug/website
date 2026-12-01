@@ -21,6 +21,8 @@ Archiva opens and creates encrypted archives using both `libarchive` and the bun
 > - Passwords are never saved to disk or written to logs: they stay in memory only, for the open archive's window, and are discarded when you close it (<kbd>⌘</kbd> <kbd>W</kbd>).
 > - If you drag an encrypted file to the Finder, Archiva asks for the password on drop and asks again if it's wrong.
 
+When the file list is encrypted, Archiva asks for the password before showing the contents (**Protected Archive**). The eye button next to the field shows the password while you type it, so you can fix a long wrong password instead of retyping it. With **Reduce Motion** on in Accessibility settings, the field doesn't shake when the password is wrong.
+
 ## Multi-Volume Archives
 
 Archiva recognizes archives split into several files:

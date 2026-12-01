@@ -21,6 +21,8 @@ Archiva apre e crea archivi cifrati usando sia `libarchive` sia il `7zz` incluso
 > - Le password non vengono mai salvate su disco né scritte nei log: restano solo in memoria, per la finestra dell'archivio aperto, e vengono scartate quando la chiudi (<kbd>⌘</kbd> <kbd>W</kbd>).
 > - Se trascini un file cifrato nel Finder, Archiva chiede la password al rilascio e la richiede di nuovo se è sbagliata.
 
+Quando l'elenco dei file è cifrato, Archiva chiede la password prima di mostrare il contenuto (**Archivio protetto**). Il pulsante a forma di occhio accanto al campo mostra la password mentre la scrivi, così una password lunga sbagliata si corregge senza riscriverla da capo. Con **Riduci movimento** attivo nelle impostazioni di Accessibilità, il campo non si scuote quando la password è sbagliata.
+
 ## Archivi in più volumi
 
 Archiva riconosce gli archivi divisi in più file:
