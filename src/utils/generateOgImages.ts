@@ -30,7 +30,7 @@ export async function generateOgImageForTag(tagName: string) {
 }
 
 
-const SCREENSHOT_DEVICES = ["mac", "iphone", "android", "ipad", "android-tablet"];
+const SCREENSHOT_DEVICES = ["mac", "iphone", "android", "ipad", "android-tablet", "kindle"];
 
 async function pngDataUri(file: string, maxSide: number) {
   const { data, info } = await sharp(file)
@@ -56,7 +56,7 @@ export async function generateOgImageForProject(
 ) {
   const iconFile = join("src/assets/projects", project.id, "icon.webp");
   const shotFile = firstScreenshotFile(project.id);
-  const platforms = ["iOS", "macOS", "Android", "WordPress"].filter(os => project.data.tags.includes(os));
+  const platforms = ["iOS", "macOS", "Android", "WordPress", "Kindle"].filter(os => project.data.tags.includes(os));
   const svg = await projectOgImage({
     title: project.data.title,
     description: project.data.description,

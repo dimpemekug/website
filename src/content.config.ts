@@ -68,6 +68,8 @@ const projectSchema = z.object({
   website: z.url().optional(),
   // Download diretto fuori dagli store (es. DMG su GitHub Releases)
   download: z.url().optional(),
+  // Codice sorgente pubblico, per i progetti che si compilano da sé senza download pronti (es. Lectio)
+  source: z.url().optional(),
   // Repository di estensioni da aggiungere in un'app (es. Aidoku, Paperback): pagina e indirizzo da copiare
   repositories: z
     .array(z.object({ name: z.string(), page: z.url(), address: z.url() }))

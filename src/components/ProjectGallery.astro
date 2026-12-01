@@ -35,13 +35,14 @@ const images = import.meta.glob<{ default: ImageMetadata }>(
   { eager: true }
 );
 
-const DEVICES = ["iphone", "ipad", "mac", "android", "android-tablet"] as const;
+const DEVICES = ["iphone", "ipad", "mac", "android", "android-tablet", "kindle"] as const;
 const LABELS: Record<(typeof DEVICES)[number], Caption> = {
   iphone: { it: "iPhone", en: "iPhone" },
   ipad: { it: "iPad", en: "iPad" },
   mac: { it: "Mac", en: "Mac" },
   android: { it: "Android", en: "Android" },
   "android-tablet": { it: "Tablet Android", en: "Android tablet" },
+  kindle: { it: "Kindle", en: "Kindle" },
 };
 
 const gallery = galleries[`/src/assets/projects/${slug}/gallery.json`];

@@ -1,0 +1,56 @@
+{
+  "captions": {
+    "01-home": {
+      "it": "Home con la copertina di Orgoglio e pregiudizio, l'autore, il 35% letto e il menu: Continua a leggere, Libreria, Cartelle, Giochi, Impostazioni",
+      "en": "Home with the cover of Pride and Prejudice, its author, 35% read, and the menu: Continue reading, Library, Folders, Games, Settings"
+    },
+    "02-library": {
+      "it": "Libreria nella scheda Recenti, in elenco: titolo e autore di ogni libro, con la percentuale letta o Finito",
+      "en": "Library on the Recent tab as a list: title and author of each book, with the share read or Finished"
+    },
+    "03-library-covers": {
+      "it": "Libreria a copertine: una griglia di tre colonne con il titolo sotto ogni copertina e la barra di avanzamento sui libri iniziati",
+      "en": "Library as covers: a three-column grid with the title under each cover and a progress bar on the books started"
+    },
+    "04-library-authors": {
+      "it": "Scheda Autore con i libri raggruppati per autore e il numero di libri di ciascuno",
+      "en": "Author tab with the books grouped by author and the number of books for each"
+    },
+    "05-book-options": {
+      "it": "Opzioni di un libro sopra la libreria: Apri, Informazioni, Segna come finito, Togli dai recenti, Elimina",
+      "en": "Options of a book over the library: Open, Information, Mark as finished, Remove from recents, Delete"
+    },
+    "06-reader": {
+      "it": "Pagina di un libro con la barra di stato: capitolo XIX, 6 minuti rimanenti, pagina 245 di 888 e 27%",
+      "en": "A book page with the status bar: chapter XIX, 6 minutes left, page 245 of 888, and 27%"
+    },
+    "07-book-menu": {
+      "it": "Menu del libro sopra la pagina: Indice, Vai a %, Aggiungi segnalibro, Tempo rimanente, Testo, Modalità notte, Barra di stato, Screenshot, Torna ai libri",
+      "en": "Book menu over the page: Contents, Go to %, Add bookmark, Time left, Text, Night mode, Status bar, Screenshot, Back to books"
+    },
+    "08-text": {
+      "it": "Menu Testo: carattere a 22 px, tipo di carattere, allineamento, stile del libro, margini e interlinea",
+      "en": "Text menu: 22 px font size, typeface, alignment, the book's own style, margins, and line spacing"
+    },
+    "09-contents": {
+      "it": "Indice del libro con i capitoli in numeri romani e il capitolo XIX in corso già selezionato",
+      "en": "The book's contents with chapters in Roman numerals and the current chapter XIX already selected"
+    },
+    "10-night": {
+      "it": "Modalità notte: la stessa pagina in bianco su nero, con la barra di stato",
+      "en": "Night mode: the same page in white on black, with the status bar"
+    },
+    "11-settings": {
+      "it": "Prima pagina delle Impostazioni: lingua, vista della libreria, carattere, allineamento, margini, interlinea, refresh completo e barra di stato",
+      "en": "First page of Settings: language, library view, font size, alignment, margins, line spacing, full refresh, and status bar"
+    },
+    "12-usb": {
+      "it": "Schermata USB del Kindle collegato a un computer, con i formati da copiare, lo spazio libero e il numero di libri",
+      "en": "USB screen of the Kindle connected to a computer, with the formats to copy, the free space, and the number of books"
+    },
+    "13-sleep": {
+      "it": "Schermata di riposo con la copertina a tutto schermo del libro in lettura",
+      "en": "Sleep screen with the full-screen cover of the book being read"
+    }
+  }
+}

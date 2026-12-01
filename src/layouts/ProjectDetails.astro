@@ -23,7 +23,7 @@ type Props = {
 };
 
 const { project, lang = "it" } = Astro.props;
-const { title, seoTitle, seoDescription, applicationCategory, description, tags, pubDatetime, appStore, playStore, storeStatus, website, download, repositories, privacyDataTypes, privacyStorageNote, privacyUpdatedAt, privacyUrl } = project.data;
+const { title, seoTitle, seoDescription, applicationCategory, description, tags, pubDatetime, appStore, playStore, storeStatus, website, download, source, repositories, privacyDataTypes, privacyStorageNote, privacyUpdatedAt, privacyUrl } = project.data;
 
 const projectDocs = lang === "en"
   ? await getCollection("docsEn", d => !d.data.draft && (d.data.project || d.id.split("/")[0]) === project.id)
@@ -42,7 +42,8 @@ const backHref = lang === "en" ? "/en/projects/" : "/progetti/";
 const backLabel = lang === "en" ? "All projects" : "Tutti i progetti";
 const websiteLabel = lang === "en" ? "Website" : "Sito web";
 const downloadLabel = lang === "en" ? "Download from GitHub" : "Scarica da GitHub";
-const operatingSystems = ["iOS", "macOS", "Android", "WordPress"].filter(os => tags.includes(os));
+const sourceLabel = lang === "en" ? "Source on GitHub" : "Codice su GitHub";
+const operatingSystems = ["iOS", "macOS", "Android", "WordPress", "Kindle"].filter(os => tags.includes(os));
 const projectPath = lang === "en" ? `/en/projects/${project.id}/` : `/progetti/${project.id}/`;
 const ogImage = `${projectPath}og.png`;
 
@@ -76,9 +77,9 @@ const projectStructuredData = [
     ...(appStore && { installUrl: appStore }),
     ...(playStore && { downloadUrl: playStore }),
     ...(download && { downloadUrl: download }),
-    ...(website && { sameAs: website }),
+    ...((website || source) && { sameAs: [website, source].filter(Boolean) }),
     ...(repositories && !download && !playStore && { downloadUrl: repositories.map(r => r.page) }),
-    ...((appStore || playStore || download || storeStatus || repositories) && {
+    ...((appStore || playStore || download || source || storeStatus || repositories) && {
       offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
     }),
     inLanguage: lang === "it" ? "it-IT" : "en-US",
@@ -141,7 +142,7 @@ const projectStructuredData = [
 
       <!-- Store links -->
       <!-- Store & Docs links -->
-      {(hasDocs || appStore || playStore || download || storeStatus || website || repositories) && (
+      {(hasDocs || appStore || playStore || download || source || storeStatus || website || repositories) && (
         <div class="mt-6 flex flex-wrap justify-center gap-3">
           {hasDocs && (
             <a
@@ -171,6 +172,20 @@ const projectStructuredData = [
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
               {downloadLabel}
+            </a>
+          )}
+          {source && (
+            <a
+              href={source}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary"
+            >
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              {sourceLabel}
             </a>
           )}
           {repositories?.map(repository => (
