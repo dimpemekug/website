@@ -1,6 +1,6 @@
 ---
 title: "Saved places and alerts"
-description: "How to add places in rQuake and how new earthquake notifications work: magnitude, area, quiet hours, summaries, and background check limits."
+description: "Saved places in rQuake, with seismic zone and historical earthquakes in Italy, and new earthquake notifications: magnitude, area, quiet hours and limits."
 project: "rquake"
 order: 6
 section: "Features"
@@ -29,6 +29,15 @@ A place can be:
 - a point for the [estimated intensity](/en/projects/rquake/docs/event-details-and-intensity), in the details of every event within 1000 km and in alerts.
 
 Names and coordinates stay on the device. When a place is the centre of a search, the source only receives its coordinates rounded to about 1 km, never its name.
+
+### Hazard and historical earthquakes (Italy only)
+
+For a place in Italy, its page has two more sections:
+
+- **Seismic hazard**: the municipality's seismic zone, from 1 (the most dangerous zone: very strong earthquakes can occur) to 4 (the least dangerous zone: earthquakes are rare), with the municipality, province and region. It comes from the Italian Civil Protection Department's seismic classification of municipalities (May 2025), bundled with the app. If the municipality is split between zones, the app says so and shows the most dangerous one.
+- **Historical earthquakes within 50 km**: earthquakes of magnitude 4.5 or more from INGV's CPTI15 catalogue (version 4.0, from the year 1000 to 2020), strongest first, up to 12. Each one opens its page on the INGV site. Magnitudes of old events are estimated from their effects.
+
+To find the municipality the app sends the place's coordinates to Apple (MapKit); for historical earthquakes it sends them, rounded to about 1 km, to INGV's service. The place's name is never sent. If the municipality can't be found, the section says so.
 
 ## Alerts for new earthquakes
 

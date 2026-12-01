@@ -27,9 +27,15 @@ Next come the **Ongoing sequences** (up to three, see [Seismic sequences and arc
 
 The full legend is in **Settings › Colour scale**.
 
+Each day has a header with the date and the number of events, which stays at the top while you scroll. Each row has a stripe of its class colour on the left; the stronger events (from M 4, or one unit above the chosen minimum magnitude) also have a lightly tinted background. If new events arrive while you are scrolling, a **N new events** button appears and takes you back to the top.
+
+Touching and holding an event opens the quick actions: **Show on Map**, **Open in Maps**, the agency's page, **Copy Coordinates** and sharing the link or the picture (see [Event details](/en/projects/rquake/docs/event-details-and-intensity)).
+
+If no event matches the filters, the list offers **Show All Magnitudes** and **Extend to N Days** to widen them with a tap.
+
 ## Filters
 
-The filters are menus below the title and are also in **Settings › List and map**. They apply to the list, the map and the statistics.
+The filters are menus below the title; they are also at the top of the **Statistics** tab and in **Settings › List and map**. They apply to the list, the map and the statistics.
 
 - **Area**: **Italy**, **World**, **Near me** or one of your [saved places](/en/projects/rquake/docs/places-and-alerts).
 - **Minimum magnitude**: All, M ≥ 1, 2, 2.5, 3, 4 or 5.

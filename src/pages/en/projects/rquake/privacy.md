@@ -4,7 +4,7 @@ title: "rQuake Privacy Policy"
 description: "rQuake privacy policy: what it sends to the seismological sources, why your location and saved places stay on your device, and what is never collected."
 ---
 
-Last updated: 20 October 2026
+Last updated: 27 November 2026
 
 This Privacy Policy describes how **rQuake** handles data.
 
@@ -17,6 +17,8 @@ This Privacy Policy describes how **rQuake** handles data.
 - The developer does not collect personal data through the app
 - The app downloads earthquake data from the public services of INGV (Italy) and, for the rest of the
   world, USGS, EMSC or GFZ GEOFON, as chosen by the user
+- For saved places in Italy the app also queries INGV's catalogue of historical earthquakes and
+  Apple Maps, to find the municipality; the municipality's seismic zone is looked up on the device
 
 ## Earthquake data
 
@@ -76,6 +78,18 @@ The user can save places (for example home or work) with a name, a radius and th
 - To find a new place the app uses Apple Maps search (MapKit): the text typed is sent to Apple, under
   Apple's privacy policy. Alternatively the current location can be used, with no search
 
+### Hazard and historical earthquakes of a place
+
+When the user opens the page of a saved place in Italy:
+
+- the place's coordinates are sent to Apple (MapKit) to find the municipality it is in, under
+  Apple's privacy policy; with the municipality's name the app looks up its seismic zone on the
+  device, in the Italian Civil Protection Department's seismic classification table bundled with
+  the app
+- the coordinates, rounded to about 1 km, are sent to INGV's public web service
+  `emidius.mi.ingv.it`, which returns the historical earthquakes of the CPTI15 catalogue within 50 km
+- the place's name is never sent
+
 ## Notifications
 
 Alerts for new earthquakes are local notifications: the app periodically checks INGV or the source
@@ -86,9 +100,11 @@ permission, which can be revoked in the system settings.
 
 ## Siri and Shortcuts
 
-The "Latest earthquake" and "Earthquakes near me" commands work with Siri, Spotlight and the Shortcuts
-app. Voice requests are handled by Apple under its privacy policy; to answer, `rQuake` downloads the
-data with the same criteria as the app.
+The "Latest earthquake", "Earthquakes near me", "Earthquakes above a magnitude" and "Earthquakes near
+a place" commands work with Siri, Spotlight and the Shortcuts app. Voice requests are handled by Apple
+under its privacy policy; to answer, `rQuake` downloads the data with the same criteria as the app.
+With "Earthquakes near a place" the chosen place's coordinates, rounded to about 1 km, are sent as the
+centre of the search, as in the app.
 
 ## Fault and plate map
 
@@ -97,8 +113,15 @@ showing them on the map needs no connection.
 
 ## Widgets
 
-Widgets download data from INGV or the source chosen in their options, with the same criteria as
-the app, and do not use location.
+Widgets and the "Latest earthquake" control in Control Center download data from INGV or the source
+chosen in the widgets' options, with the same criteria as the app, and do not use location.
+
+## Earthquake diary and guide
+
+The "Earthquakes Felt" diary (the earthquakes the user marks with "I Felt It", how strong they were
+and a note) and the ticks of the "What to do in an earthquake" guide stay on the device and are not
+sent to anyone. The link to the questionnaires of INGV (HSIT) or USGS ("Did You Feel It?") opens
+their website: what the user fills in there is governed by their privacy policies.
 
 ## Data stored on the device
 
@@ -107,14 +130,16 @@ the app, and do not use location.
 - last known location, if the user granted access
 - cache of the latest downloaded earthquakes
 - identifiers of the earthquakes already notified in the last two days, so alerts aren't repeated
+- the diary of earthquakes felt and the guide's ticks, if the user uses them
 
 This data stays on the device and is deleted when the app is uninstalled.
 
 ## Data sharing
 
 `rQuake` does not share user data with the developer or with third parties for analytics,
-advertising, profiling or tracking. When the user shares an earthquake with the share button, the
-link is sent only to the destination the user chooses.
+advertising, profiling or tracking. When the user shares an earthquake with the share button (the
+link or the picture made on the device) or the "I'm safe" message, the content is sent only to the
+destination the user chooses.
 
 ## Children
 

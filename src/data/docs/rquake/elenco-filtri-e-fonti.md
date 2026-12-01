@@ -27,9 +27,15 @@ Seguono le **Sequenze in corso** (fino a tre, vedi [Sequenze e archivio](/proget
 
 La legenda completa è in **Impostazioni › Scala dei colori**.
 
+Ogni giorno ha un'intestazione con la data e il numero di eventi, che resta in cima mentre scorri. Ogni riga ha a sinistra una striscia del colore della sua classe; gli eventi più forti (da M 4, o da un punto sopra la magnitudo minima scelta) hanno anche lo sfondo leggermente colorato. Se arrivano eventi nuovi mentre stai scorrendo, compare il pulsante **N nuovi eventi**, che riporta in cima.
+
+Tenendo premuto un evento si aprono le azioni rapide: **Mostra sulla mappa**, **Apri in Mappe**, la pagina dell'ente, **Copia coordinate** e la condivisione del collegamento o dell'immagine (vedi [Scheda dell'evento](/progetti/rquake/docs/scheda-evento-e-intensita)).
+
+Se nessun evento corrisponde ai filtri, l'elenco offre **Mostra tutte le magnitudo** e **Estendi a N giorni** per allargarli con un tocco.
+
 ## Filtri
 
-I filtri sono dei menu sotto il titolo e si trovano anche in **Impostazioni › Elenco e mappa**. Valgono per l'elenco, la mappa e le statistiche.
+I filtri sono dei menu sotto il titolo; si trovano anche in cima alla scheda **Statistiche** e in **Impostazioni › Elenco e mappa**. Valgono per l'elenco, la mappa e le statistiche.
 
 - **Area**: **Italia**, **Mondo**, **Vicino a me** o uno dei [luoghi salvati](/progetti/rquake/docs/luoghi-e-avvisi).
 - **Magnitudo minima**: Tutte, M ≥ 1, 2, 2,5, 3, 4 o 5.

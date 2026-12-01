@@ -19,8 +19,9 @@ Il periodo considerato è quello scelto nei filtri, al massimo 30 giorni. Ogni e
 Nella scheda **Terremoti** compaiono fino a tre **Sequenze in corso**, quelle con un evento negli ultimi tre giorni. La schermata di una sequenza mostra:
 
 - il numero di eventi, la magnitudo massima, l'inizio e l'ultimo evento;
-- la mappa degli eventi;
+- la mappa degli eventi, con il pulsante **Rivedi la sequenza**: la mappa mostra gli eventi man mano che sono avvenuti, dall'inizio alla fine in circa otto secondi. Il cursore accanto porta a un momento preciso e dice quanti eventi erano avvenuti fino a lì;
 - il grafico **Magnitudo nel tempo**;
+- la **Sezione in profondità**: gli eventi disposti lungo la linea su cui si allineano gli epicentri (per esempio NW–SE), con la loro profondità. Una faglia che si è rotta lungo una linea mostra qui la sua forma e la sua inclinazione; le profondità degli eventi piccoli sono meno precise;
 - l'elenco degli **Eventi**, con la distanza da quello più forte.
 
 ## Archivio

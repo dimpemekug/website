@@ -19,8 +19,9 @@ The period considered is the one chosen in the filters, 30 days at most. Each ev
 The **Earthquakes** tab shows up to three **Ongoing sequences**, those with an event in the last three days. A sequence's screen shows:
 
 - the number of events, the maximum magnitude, the start and the latest event;
-- the map of the events;
+- the map of the events, with the **Replay the sequence** button: the map shows the events as they happened, from start to end in about eight seconds. The slider next to it goes to a given moment and says how many events had happened by then;
 - the **Magnitude over time** chart;
+- the **Depth cross-section**: the events placed along the line the epicentres follow (for example NW–SE), with their depth. A fault that ruptured along a line shows its shape and dip here; depths of small events are less precise;
 - the list of **Events**, with the distance from the strongest one.
 
 ## Archive

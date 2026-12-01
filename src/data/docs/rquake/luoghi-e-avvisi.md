@@ -1,6 +1,6 @@
 ---
 title: "Luoghi salvati e avvisi"
-description: "Come aggiungere luoghi in rQuake e come funzionano le notifiche dei nuovi terremoti: magnitudo, area, ore di silenzio, riepiloghi e limiti in background."
+description: "I luoghi salvati in rQuake, con zona sismica e terremoti storici in Italia, e le notifiche dei nuovi terremoti: magnitudo, area, ore di silenzio e limiti."
 project: "rquake"
 order: 6
 section: "Funzionalità"
@@ -29,6 +29,15 @@ Un luogo può essere:
 - un punto per l'[intensità stimata](/progetti/rquake/docs/scheda-evento-e-intensita), nella scheda di ogni evento entro 1000 km e negli avvisi.
 
 Nome e coordinate restano sul dispositivo. Quando un luogo fa da centro di una ricerca, alla fonte arrivano solo le coordinate arrotondate a circa 1 km, mai il nome.
+
+### Pericolosità e terremoti storici (solo in Italia)
+
+Per un luogo in Italia, la sua pagina ha due sezioni in più:
+
+- **Pericolosità sismica**: la zona sismica del comune, da 1 (la più pericolosa: possono verificarsi terremoti fortissimi) a 4 (la meno pericolosa: i terremoti sono rari), con il nome del comune, la provincia e la regione. Viene dalla classificazione sismica dei comuni del Dipartimento della Protezione Civile (maggio 2025), inclusa nell'app. Se il territorio del comune è diviso tra più zone, l'app lo dice e mostra la più pericolosa.
+- **Terremoti storici entro 50 km**: i terremoti di magnitudo 4,5 o più del catalogo CPTI15 dell'INGV (versione 4.0, dall'anno 1000 al 2020), i più forti per primi, fino a 12. Ognuno apre la sua pagina sul sito dell'INGV. Le magnitudo degli eventi antichi sono stimate dagli effetti.
+
+Per riconoscere il comune l'app manda le coordinate del luogo ad Apple (MapKit); per i terremoti storici le manda, arrotondate a circa 1 km, al servizio dell'INGV. Il nome del luogo non viene mai inviato. Se il comune non si trova, la sezione lo dice.
 
 ## Avvisi per i nuovi terremoti
 

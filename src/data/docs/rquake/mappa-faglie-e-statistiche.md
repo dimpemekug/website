@@ -32,11 +32,12 @@ Le faglie compaiono solo da vicino: finché la mappa è troppo ampia, la legenda
 
 ## Statistiche
 
-La scheda **Statistiche** riassume l'area e il periodo scelti nell'elenco:
+La scheda **Statistiche** riassume l'area e il periodo scelti nell'elenco. In cima ci sono gli stessi filtri dell'elenco (area, magnitudo, periodo), che si possono cambiare anche da qui. Poi:
 
 - riquadri con **Eventi totali**, **Magnitudo max**, **Magnitudo media**, **Profondità media**, **Eventi M ≥ 3** e **Al giorno (media)**;
-- **Eventi al giorno**, un grafico a barre;
-- **Magnitudo nel tempo**, un grafico a punti;
+- **Rispetto al solito**: gli eventi al giorno del periodo confrontati con la media dei 90 giorni precedenti, con gli stessi filtri. Un'etichetta dice se l'attività è **Sotto la media**, **Nella norma** (tra 0,67 e 1,5 volte la media), **Sopra la media** (fino a 3 volte) o **Molto sopra la media**. Una sequenza o uno sciame alzano il numero degli eventi: da solo non indica che stia per arrivare una scossa forte;
+- **Eventi al giorno**, un grafico a barre colorate per classe di magnitudo, con la linea tratteggiata della media; toccando una barra si legge il numero di eventi di quel giorno;
+- **Magnitudo nel tempo**, un grafico a punti: toccando un punto compare l'evento, che si apre con un altro tocco;
 - **Distribuzione per magnitudo**, il numero di eventi per classe;
 - **I più forti del periodo**, che si aprono con un tocco.
 

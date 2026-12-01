@@ -31,7 +31,7 @@ The app has four tabs:
 1. **Earthquakes**: the latest event at the top, the ongoing sequences and the list day by day. See [List, filters and sources](/en/projects/rquake/docs/list-filters-and-sources).
 2. **Map**: epicentres, faults and plates. See [Map, faults and statistics](/en/projects/rquake/docs/map-faults-and-statistics).
 3. **Statistics**: figures and charts for the chosen period.
-4. **Settings**: filters, places, alerts, appearance, language and data source.
+4. **Settings**: filters, places, alerts, appearance, language, data source and the **Safety** section, with the guide on what to do in an earthquake and the diary of earthquakes felt. See [Earthquakes felt and safety](/en/projects/rquake/docs/earthquakes-felt-and-safety).
 
 On iPad the tabs become a sidebar, and the list and the event details sit side by side.
 

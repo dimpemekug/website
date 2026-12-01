@@ -1,8 +1,8 @@
 ---
 title: "Widgets, Siri and settings"
-description: "rQuake's Home Screen and Lock Screen widgets with their options, the Siri and Shortcuts commands, and the appearance, language and About settings."
+description: "rQuake's widgets, the Control Center control, the Siri and Shortcuts commands, and the appearance, language and About settings."
 project: "rquake"
-order: 7
+order: 8
 section: "Reference"
 ---
 
@@ -23,14 +23,20 @@ Touching and holding the widget and choosing to edit it lets you set:
 
 Widgets show the last 7 days, refresh about every 15 minutes (iOS decides the exact moment) and don't use your location. Tapping an event opens its details in the app. They follow the system language, not the one chosen in the app.
 
+## Control Center
+
+The **Latest earthquake** control can be added to Control Center (and, on iPhones that allow it, to the Action button or the Lock Screen). It shows the magnitude and place of the latest event of the last 7 days, with the area and magnitude a new widget starts with (the **Automatic** options); tapping it opens the event in rQuake.
+
 ## Siri and Shortcuts
 
-rQuake adds two commands, available with Siri, in Spotlight and in the Shortcuts app with no setup:
+rQuake adds four commands, available with Siri, in Spotlight and in the Shortcuts app with no setup:
 
 - **Latest earthquake**: "Latest earthquake on rQuake". Siri reads the magnitude, place and how long ago it happened, with the same filters as the list.
 - **Earthquakes near me**: "Earthquakes near me on rQuake". Siri says how many earthquakes, of any magnitude, there were in the last 24 hours within the radius set in Settings from your last known location, and which was the strongest.
+- **Earthquakes Above a Magnitude**: "Strong earthquakes on rQuake". It says how many earthquakes reached a magnitude and which was the strongest. In the Shortcuts app you choose the **Minimum magnitude** (4 by default), the **Area** (Italy, World or Near me) and the **Period** (last 24 hours, 7 or 30 days).
+- **Earthquakes Near a Place**: "Earthquakes near a place on rQuake", or with the place's name, such as "Earthquakes near Home on rQuake". It says how many earthquakes there were in the last 24 hours within the radius of a [saved place](/en/projects/rquake/docs/places-and-alerts) and which was the strongest.
 
-If the earthquake was likely felt by you or at one of your places, Siri adds the estimated intensity. If rQuake doesn't know your location yet, it asks you to open the app once with location on.
+If the earthquake was likely felt by you or at one of your places, Siri adds the estimated intensity. If rQuake doesn't know your location yet and the command needs it, it asks you to open the app once with location on.
 
 ## Appearance and language
 

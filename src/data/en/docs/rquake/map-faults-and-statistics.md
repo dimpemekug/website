@@ -32,11 +32,12 @@ Faults appear only when zoomed in: while the map is too wide, the legend says **
 
 ## Statistics
 
-The **Statistics** tab sums up the area and period chosen in the list:
+The **Statistics** tab sums up the area and period chosen in the list. At the top are the same filters as the list (area, magnitude, period), which can be changed here too. Then:
 
 - tiles with **Total events**, **Max magnitude**, **Mean magnitude**, **Mean depth**, **Events M ≥ 3** and **Per day (average)**;
-- **Events per day**, a bar chart;
-- **Magnitude over time**, a point chart;
+- **Compared with usual**: the events per day of the period against the average of the previous 90 days, with the same filters. A label says whether activity is **Below average**, **Usual** (between 0.67 and 1.5 times the average), **Above average** (up to 3 times) or **Well above average**. A sequence or a swarm raises the number of events: on its own it doesn't mean a strong earthquake is coming;
+- **Events per day**, a bar chart coloured by magnitude class, with a dashed line for the average; tapping a bar shows that day's number of events;
+- **Magnitude over time**, a point chart: tapping a point shows the event, which opens with another tap;
 - **Distribution by magnitude**, the number of events per class;
 - **Strongest in this period**, which open with a tap.
 

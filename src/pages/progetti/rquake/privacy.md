@@ -4,7 +4,7 @@ title: "Informativa sulla Privacy - rQuake"
 description: "Privacy dell'app rQuake: quali dati invia alle fonti sismologiche, perché posizione e luoghi salvati restano sul dispositivo e cosa non viene raccolto."
 ---
 
-Ultimo aggiornamento: 20 ottobre 2026
+Ultimo aggiornamento: 27 novembre 2026
 
 Questa Informativa sulla Privacy descrive come **rQuake** tratta i dati.
 
@@ -17,6 +17,9 @@ Questa Informativa sulla Privacy descrive come **rQuake** tratta i dati.
 - Lo sviluppatore non raccoglie dati personali tramite l'app
 - L'app scarica i dati sui terremoti dai servizi pubblici dell'INGV (Italia) e, per il resto del mondo,
   dello USGS, dell'EMSC o del GFZ GEOFON, a scelta dell'utente
+- Per i luoghi salvati in Italia l'app consulta anche il catalogo dei terremoti storici dell'INGV e il
+  servizio di Apple Maps, per riconoscere il comune; la zona sismica del comune è cercata sul
+  dispositivo
 
 ## Dati sui terremoti
 
@@ -79,6 +82,18 @@ L'utente può salvare dei luoghi (per esempio casa o lavoro) con un nome, un rag
   digitato viene inviato ad Apple, secondo l'informativa sulla privacy di Apple. In alternativa si può
   usare la posizione attuale, senza ricerca
 
+### Pericolosità e terremoti storici di un luogo
+
+Quando l'utente apre la pagina di un luogo salvato in Italia:
+
+- le coordinate del luogo vengono inviate ad Apple (MapKit) per riconoscere il comune in cui si
+  trova, secondo l'informativa sulla privacy di Apple; con il nome del comune l'app cerca sul
+  dispositivo la zona sismica nella tabella della classificazione sismica del Dipartimento della
+  Protezione Civile, inclusa nell'app
+- le coordinate, arrotondate a circa 1 km, vengono inviate al servizio web pubblico dell'INGV
+  `emidius.mi.ingv.it`, che restituisce i terremoti storici del catalogo CPTI15 entro 50 km
+- il nome del luogo non viene mai inviato
+
 ## Notifiche
 
 Gli avvisi per i nuovi terremoti sono notifiche locali: l'app controlla periodicamente in background
@@ -89,9 +104,11 @@ l'autorizzazione dell'utente, revocabile dalle impostazioni di sistema.
 
 ## Siri e Comandi rapidi
 
-I comandi «Ultimo terremoto» e «Terremoti vicino a me» funzionano con Siri, Spotlight e l'app
-Comandi. Le richieste vocali sono gestite da Apple secondo la sua informativa; per rispondere `rQuake`
-scarica i dati con gli stessi criteri dell'app.
+I comandi «Ultimo terremoto», «Terremoti vicino a me», «Terremoti sopra una magnitudo» e «Terremoti
+vicino a un luogo» funzionano con Siri, Spotlight e l'app Comandi. Le richieste vocali sono gestite da
+Apple secondo la sua informativa; per rispondere `rQuake` scarica i dati con gli stessi criteri
+dell'app. Con «Terremoti vicino a un luogo» le coordinate del luogo scelto, arrotondate a circa 1 km,
+vengono inviate come centro della ricerca, come nell'app.
 
 ## Mappa di faglie e placche
 
@@ -100,8 +117,15 @@ mostrarli sulla mappa non richiede alcuna connessione.
 
 ## Widget
 
-I widget scaricano i dati dall'INGV o dalla fonte scelta nelle loro opzioni, con gli stessi criteri
-dell'app, e non usano la posizione.
+I widget e il controllo «Ultimo terremoto» del Centro di Controllo scaricano i dati dall'INGV o dalla
+fonte scelta nelle opzioni dei widget, con gli stessi criteri dell'app, e non usano la posizione.
+
+## Diario delle scosse e guida
+
+Il diario «Scosse sentite» (i terremoti che l'utente segna con «L'ho sentito», con quanto erano forti
+e una nota) e le spunte della guida «Cosa fare in caso di terremoto» restano sul dispositivo e non
+vengono inviati a nessuno. Il collegamento ai questionari dell'INGV (HSIT) o dello USGS («Did You
+Feel It?») apre il loro sito: quello che l'utente vi compila è regolato dalle loro informative.
 
 ## Dati salvati sul dispositivo
 
@@ -110,6 +134,7 @@ dell'app, e non usano la posizione.
 - ultima posizione nota, se l'utente ha concesso l'accesso
 - cache degli ultimi terremoti scaricati
 - identificativi dei terremoti già notificati negli ultimi due giorni, per non ripetere gli avvisi
+- diario delle scosse sentite e spunte della guida, se l'utente li usa
 
 Questi dati restano sul dispositivo e vengono eliminati disinstallando l'app.
 
@@ -117,7 +142,8 @@ Questi dati restano sul dispositivo e vengono eliminati disinstallando l'app.
 
 `rQuake` non condivide dati dell'utente con lo sviluppatore o con terze parti per finalità di
 analytics, pubblicità, profilazione o tracciamento. Quando l'utente condivide un terremoto con il
-pulsante di condivisione, il collegamento viene inviato solo alla destinazione scelta dall'utente.
+pulsante di condivisione (il collegamento o l'immagine creata sul dispositivo) o il messaggio «Sto
+bene», il contenuto viene inviato solo alla destinazione scelta dall'utente.
 
 ## Minori
 

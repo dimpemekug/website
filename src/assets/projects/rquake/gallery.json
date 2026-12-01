@@ -1,20 +1,20 @@
 {
   "captions": {
     "01-list": {
-      "it": "Elenco con l'ultimo evento in primo piano e le sequenze in corso",
-      "en": "List with the latest event at the top and the ongoing sequences"
+      "it": "Elenco con l'ultimo evento in primo piano, i riepiloghi e le sequenze in corso",
+      "en": "List with the latest event at the top, the summaries and the ongoing sequences"
     },
     "02-detail": {
-      "it": "Scheda di un terremoto: ora locale e UTC, profondità, magnitudo e coordinate",
-      "en": "Earthquake details: local and UTC time, depth, magnitude and coordinates"
+      "it": "Scheda di un terremoto con la mappa e l'intensità stimata nei luoghi salvati",
+      "en": "Earthquake details with the map and the estimated intensity at saved places"
     },
     "03-intensity": {
-      "it": "Intensità stimata nei luoghi salvati, altre fonti ed eventi entro 50 km",
-      "en": "Estimated intensity at saved places, other sources and events within 50 km"
+      "it": "Data, profondità, coordinate e ora UTC, il pulsante «L'ho sentito» e l'energia",
+      "en": "Date, depth, coordinates and UTC time, the I Felt It button and the energy"
     },
     "04-sequence": {
-      "it": "La sequenza dell'Italia centrale 2016 con mappa e magnitudo nel tempo",
-      "en": "The 2016 Central Italy sequence with map and magnitude over time"
+      "it": "La sequenza dell'Italia centrale 2016, da rivedere nel tempo sulla mappa",
+      "en": "The 2016 Central Italy sequence, replayed over time on the map"
     },
     "05-map": {
       "it": "Mappa dell'Italia con gli epicentri colorati per magnitudo e raggruppati",
@@ -24,17 +24,17 @@
       "it": "Faglie attive e confini delle placche sulla mappa, con la legenda per tipo",
       "en": "Active faults and plate boundaries on the map, with a legend by type"
     },
-    "07-world": {
-      "it": "Area Mondo con il tema scuro e le sequenze in corso nel mondo",
-      "en": "World area in dark mode with the ongoing sequences worldwide"
+    "07-stats": {
+      "it": "Statistiche del periodo e attività rispetto ai 90 giorni precedenti",
+      "en": "Statistics for the period and activity compared with the previous 90 days"
     },
-    "08-stats": {
-      "it": "Statistiche del periodo: totali, medie e grafico degli eventi al giorno",
-      "en": "Statistics for the period: totals, averages and a chart of events per day"
-    },
-    "09-settings": {
+    "08-settings": {
       "it": "Impostazioni con area, magnitudo, periodo, luoghi salvati e avvisi",
       "en": "Settings with area, magnitude, period, saved places and alerts"
+    },
+    "09-world": {
+      "it": "Area Mondo con il tema scuro e gli eventi raggruppati per giorno",
+      "en": "World area in dark mode with the events grouped by day"
     }
   }
 }

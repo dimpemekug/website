@@ -31,7 +31,7 @@ L'app ha quattro schede:
 1. **Terremoti**: l'ultimo evento in primo piano, le sequenze in corso e l'elenco giorno per giorno. Vedi [Elenco, filtri e fonti](/progetti/rquake/docs/elenco-filtri-e-fonti).
 2. **Mappa**: gli epicentri, le faglie e le placche. Vedi [Mappa, faglie e statistiche](/progetti/rquake/docs/mappa-faglie-e-statistiche).
 3. **Statistiche**: numeri e grafici del periodo scelto.
-4. **Impostazioni**: filtri, luoghi, avvisi, aspetto, lingua e fonte dei dati.
+4. **Impostazioni**: filtri, luoghi, avvisi, aspetto, lingua, fonte dei dati e la sezione **Sicurezza**, con la guida su cosa fare in caso di terremoto e il diario delle scosse sentite. Vedi [Scosse sentite e sicurezza](/progetti/rquake/docs/scosse-sentite-e-sicurezza).
 
 Su iPad le schede diventano una barra laterale, e l'elenco e la scheda dell'evento stanno affiancati.
 
