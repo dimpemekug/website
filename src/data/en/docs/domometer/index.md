@@ -10,7 +10,7 @@ section: "Getting Started"
 
 **DomoMeter** is a native app for **iPhone and iPad** and for **Android** that helps you keep track of your household usage from meter readings you enter by hand. Electricity, gas and water are ready to go; you can add other utilities, for example solar panels, wood pellets or a hot water meter.
 
-Instead of scattered bills, scraps of paper and mental arithmetic, DomoMeter brings all your utilities together on one screen, with a reading calendar, monthly and yearly charts, an end-of-period forecast and, if you enter your tariffs, a bill estimate.
+Instead of scattered bills, scraps of paper and mental arithmetic, DomoMeter brings all your utilities together on one screen, with a reading calendar, monthly and yearly charts, an end-of-period forecast and, if you enter your tariffs, a bill estimate and a list of your bills with their cost line by line. Tariffs follow the real ones: a single price, time bands or usage tiers, standing charges, excise duty and VAT, with bills that start on the right day ([Tariffs and bills](/en/projects/domometer/docs/tariffs-and-bills)).
 
 ---
 

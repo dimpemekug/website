@@ -27,10 +27,16 @@ DomoMeter usa lo stesso modello di calcolo e lo stesso formato di backup su entr
 | **Utenze personalizzate, fino a 10** | Sì | Sì |
 | **Note e contatore sostituito** | Sì | Sì |
 | **Tariffe con storico, bolletta, budget, valuta, CO₂** | Sì | Sì |
+| **Prezzi a scaglioni, quote fisse, quota potenza, accise e IVA** | Sì | Sì |
+| **Cicli di fatturazione con giorno di inizio ed elenco delle bollette** | Sì | Sì |
+| **Dettaglio di una bolletta** | In una pagina, anche con il consumo per fascia | In un pannello |
+| **Intervallo personalizzato** | Pagina aperta dalle bollette | Scheda in Statistiche |
 | **Promemoria di lettura** | Sì | Sì |
 | **Calendario toccabile e previsione con confronto annuale** | Sì | Sì |
 | **Lettura rapida dalla riga di un'utenza** | Tenendo premuto o, su iPhone, scorrendo verso destra | Tenendo premuto |
 | **Esportazione CSV** | Con il foglio di condivisione | In un file scelto |
+| **Importazione CSV, anche dei file esportati dall'app** | Sì | Sì |
+| **Nuova lettura** | Lettura precedente sotto il campo, consumo e avviso mentre scrivi | Lettura precedente sotto i campi |
 | **Eliminare un'utenza** | Con **Annulla** subito dopo | Con una conferma prima |
 | **Schermi grandi** | iPad | Tablet, orizzontale e pieghevoli |
 | **Lingua dell'app** | Scelta nell'app, indipendente dal sistema | Scelta nell'app, indipendente dal sistema |

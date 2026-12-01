@@ -2,8 +2,8 @@
 title: "DomoMeter"
 seoTitle: "DomoMeter: consumi di luce, gas e acqua su iPhone e Android"
 applicationCategory: "UtilitiesApplication"
-seoDescription: "Letture dei contatori di luce, gas e acqua su iPhone, iPad e Android, con fasce F1/F2/F3, bolletta e grafici. Gratuita e senza pubblicità."
-description: "App per iPhone, iPad e Android per seguire i consumi di luce, gas, acqua e di ogni altro contatore dalle letture, con fasce F1/F2/F3, grafici, previsioni e stima della bolletta. Dati sul dispositivo. Gratuita, senza pubblicità né acquisti in-app."
+seoDescription: "Letture dei contatori di luce, gas e acqua su iPhone, iPad e Android, con fasce F1/F2/F3, tariffe a scaglioni, bollette e grafici. Gratuita e senza pubblicità."
+description: "App per iPhone, iPad e Android per seguire i consumi di luce, gas, acqua e altri contatori dalle letture, con fasce F1/F2/F3, grafici, previsioni e bollette con scaglioni, quote fisse e IVA. Dati sul dispositivo. Gratuita, senza pubblicità né acquisti in-app."
 pubDatetime: 2026-05-04T00:00:00+02:00
 draft: false
 tags: ["iOS", "Android", "mobile", "utility", "privacy"]
@@ -29,11 +29,13 @@ DomoMeter nasce da un problema concreto: tenere traccia dei consumi di casa sign
 - **Consumi ripartiti tra i mesi** — anche se leggi il contatore in date irregolari, i totali mensili restano confrontabili
 - **Previsioni e confronti** — consumo del mese, del bimestre, del semestre o dell'anno, previsione di fine periodo confrontata con lo stesso periodo dell'anno prima, grafici mensili e anno su anno
 - **Limiti annuali** — un consumo previsto per ogni utenza, con la percentuale già usata
-- **Tariffe e bolletta** — prezzi con storico, anche per fascia, quota fissa, stima della bolletta in corso, budget e valuta a scelta; stima della CO₂
+- **Tariffe come quelle vere** — prezzo unico, per fasce o a scaglioni di consumo contati sulla bolletta o sull'anno, quota fissa al giorno, al mese o all'anno, quota potenza, accise a scaglioni e IVA, con storico dei prezzi
+- **Bollette** — fatturazione da mensile ad annuale, anche dal giorno in cui parte la tua bolletta; stima della bolletta in corso con lo scaglione raggiunto, budget e valuta a scelta; in Statistiche l'elenco delle bollette con consumi e costi voce per voce e i consumi tra due date qualsiasi
+- **Stima della CO₂** — per le utenze a cui assegni un fattore di emissione
 - **Promemoria di lettura** — per ogni utenza, ogni mese o ogni 2, 3, 6 o 12 mesi, nel giorno e all'ora che scegli
 - **Più abitazioni** — profili separati per casa, ufficio o seconda casa
-- **Backup e CSV** — backup completo in JSON, compatibile tra iPhone e Android; letture esportate e importate in CSV
-- **Solo su iOS** — sincronizzazione iCloud facoltativa tra iPhone e iPad
+- **Backup e CSV** — backup completo in JSON, compatibile tra iPhone e Android; letture esportate e importate in CSV, anche dai file esportati dall'app
+- **Solo su iOS** — sincronizzazione iCloud facoltativa tra iPhone e iPad; consumo calcolato mentre scrivi una lettura
 - **Solo su Android** — stile grafico Moderno o Retrò, colori dinamici di Material You, layout per tablet e pieghevoli
 - **Privacy** — nessun account, nessun tracciamento; su Android l'app non si connette a Internet
 - **Nessun abbonamento** — gratuita, senza pubblicità e senza acquisti in-app

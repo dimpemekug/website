@@ -2,7 +2,7 @@
 title: "Backup, CSV e migrazione"
 description: "Backup JSON, esportazione e importazione CSV, sincronizzazione iCloud, migrazione dalla versione Flutter e passaggio dei dati tra iOS e Android in DomoMeter."
 project: "domometer"
-order: 5
+order: 6
 section: "Dati e Backup"
 ---
 
@@ -46,6 +46,7 @@ Dalla stessa pagina puoi anche **resettare il database**, cancellando tutti i da
 
 - **Esporta CSV** crea un file per foglio di calcolo con tutte le letture di tutti i profili, dalla più recente: profilo, abitazione, utenza, fascia, data, valore nell'unità mostrata, unità e nota. Dove la lingua scrive i decimali con la virgola, le colonne sono separate da punto e virgola. Su iOS il file passa al foglio di condivisione; su Android lo salvi in una cartella che scegli.
 - **Importa CSV** aggiunge letture a un'utenza da un file esterno. Scegli l'utenza (e la fascia, se attive), poi il file: una riga per lettura, con data e valore separati da virgola o punto e virgola e, se vuoi, una terza colonna con la nota. Separatore, decimali, formato della data e riga di intestazione vengono riconosciuti da soli.
+- **Un CSV esportato da DomoMeter** si reimporta così com'è: l'app riconosce le sue colonne e prende solo le righe del profilo attivo (o dell'unico profilo del file), dell'utenza e della fascia scelte, convertendo ogni valore dall'unità scritta nella riga (per esempio da m³ a litri). Se il file ha più profili e nessuno si chiama come quello attivo, o non ha righe per l'utenza scelta, l'app lo dice e non importa niente.
 
 Prima di importare, un riepilogo mostra le **letture pronte** e le **righe escluse** con il motivo (riga illeggibile, giorno già presente, valore più basso del precedente). Niente viene salvato finché non confermi, e l'importazione aggiunge letture senza sostituire quelle esistenti.
 

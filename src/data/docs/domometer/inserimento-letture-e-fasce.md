@@ -13,7 +13,7 @@ Ogni lettura in DomoMeter è il valore progressivo che vedi sul contatore.
 ### Come inserirla
 1. Tocca il pulsante **+** oppure apri le letture di un'utenza e scegli **Nuova lettura**.
 2. Scegli la **data** della lettura: di default è oggi, ma puoi inserire anche letture passate.
-3. Digita il valore indicato dal contatore; il modulo mostra la lettura precedente come riferimento.
+3. Digita il valore indicato dal contatore; il modulo mostra la lettura precedente, con la sua data, come riferimento. Su iOS la lettura precedente sta sotto il campo e, mentre scrivi, compare il consumo che ne risulta o un avviso se il valore è più basso.
 4. Se vuoi, aggiungi una **nota** (es. "cambio fornitore", "due settimane fuori casa").
 5. Salva: l'app calcola il consumo rispetto alla lettura precedente e aggiorna grafici e previsioni.
 
@@ -50,7 +50,7 @@ Per ogni utenza puoi:
 Oltre a luce, gas e acqua puoi creare altre utenze, fino a dieci per abitazione, da **Impostazioni › Nuova utenza**. Nell'editor scegli:
 - **nome** e **icona**;
 - **unità**: kWh, Smc, litri, metri cubi, chilogrammi o un conteggio. Dopo la prima lettura l'unità si può cambiare solo tra litri e metri cubi, che misurano la stessa cosa;
-- **fasce orarie**, **periodo in Home** (mensile, bimestrale, semestrale o annuale), **limite annuo** e **tariffa**.
+- **fasce orarie**, **periodo in Home** (mensile, bimestrale, semestrale o annuale), **limite annuo** e **tariffa** (vedi [Tariffe e bollette](/progetti/domometer/docs/tariffe-e-bollette)).
 
 Ogni utenza ha il suo colore, usato nelle icone, nelle barre e nei grafici. Luce, gas e acqua si modificano allo stesso modo, e **Ripristina predefiniti** le riporta ai valori iniziali senza toccare letture e tariffe.
 

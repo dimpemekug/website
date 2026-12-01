@@ -13,7 +13,7 @@ Every reading in DomoMeter is the cumulative value you see on the meter.
 ### How to enter it
 1. Tap the **+** button, or open a utility's readings and choose **New reading**.
 2. Choose the reading **date**: it defaults to today, but you can enter past readings too.
-3. Type the value shown on the meter; the form shows the previous reading for reference.
+3. Type the value shown on the meter; the form shows the previous reading, with its date, for reference. On iOS the previous reading sits under the field and, as you type, the resulting usage appears, or a warning if the value is lower.
 4. If you like, add a **note** (e.g. "changed supplier", "away for two weeks").
 5. Save: the app calculates usage against the previous reading and updates charts and forecasts.
 
@@ -50,7 +50,7 @@ For each utility you can:
 Besides electricity, gas and water you can create other utilities, up to ten per home, from **Settings › New Utility**. In the editor you choose:
 - **name** and **icon**;
 - **unit**: kWh, Smc, litres, cubic metres, kilograms or a count. After the first reading the unit can only switch between litres and cubic metres, which measure the same thing;
-- **time bands**, **period on Home** (monthly, two-monthly, six-monthly or yearly), **yearly limit** and **tariff**.
+- **time bands**, **period on Home** (monthly, two-monthly, six-monthly or yearly), **yearly limit** and **tariff** (see [Tariffs and bills](/en/projects/domometer/docs/tariffs-and-bills)).
 
 Each utility has its own colour, used in icons, bars and charts. Electricity, gas and water can be edited the same way, and **Restore defaults** brings them back to their initial values without touching readings and tariffs.
 

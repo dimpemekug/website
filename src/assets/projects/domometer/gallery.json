@@ -41,8 +41,8 @@
       "en": "Bill estimate with the end-of-period total, beside the water readings"
     },
     "05-reading": {
-      "it": "Inserimento di una lettura con fasce F1/F2/F3, data e nota",
-      "en": "Entering a reading with F1/F2/F3 bands, date and note"
+      "it": "Una lettura per fasce F1/F2/F3, con le letture precedenti sotto i campi, la data e la nota",
+      "en": "A reading with F1/F2/F3 bands, the previous readings under the fields, the date and a note"
     },
     "05-statistics": {
       "it": "Statistiche: spesa stimata e fine periodo di ogni utenza rispetto all'anno prima",
@@ -77,14 +77,18 @@
       "en": "Settings: housing profiles, theme, visual style, dynamic colours and utilities"
     },
     "08-settings": {
-      "it": "Impostazioni: profili abitazione e utenze con consumo annuo e tariffa",
-      "en": "Settings: housing profiles and utilities with annual usage and tariff"
+      "it": "Impostazioni: profili abitazione con il menu «…» e utenze con limite annuo e media mensile",
+      "en": "Settings: housing profiles with their “…” menu, and utilities with annual limit and monthly average"
     },
     "08-dark": {
       "it": "La schermata principale con il tema scuro",
       "en": "The main screen in dark mode"
     },
-    "09-dark": {
+    "09-bill": {
+      "it": "Il dettaglio di una bolletta dell'acqua: periodo, consumo, scaglioni e costo con quota fissa e IVA",
+      "en": "A water bill in detail: period, usage, tiers and cost with standing charge and VAT"
+    },
+    "10-dark": {
       "it": "La schermata principale con il tema scuro",
       "en": "The main screen in dark mode"
     }

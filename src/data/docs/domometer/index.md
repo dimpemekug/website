@@ -10,7 +10,7 @@ section: "Iniziare"
 
 **DomoMeter** è un'app nativa per **iPhone e iPad** e per **Android** che ti aiuta a tenere sotto controllo i consumi di casa a partire dalle letture dei contatori, inserite a mano. Luce, gas e acqua sono già pronti; puoi aggiungere altre utenze, per esempio il fotovoltaico, il pellet o un contatore dell'acqua calda.
 
-Al posto di bollette sparse, foglietti e calcoli fatti a mente, DomoMeter riunisce tutte le utenze in un'unica schermata, con un calendario delle letture, grafici mensili e annuali, la previsione di fine periodo e, se inserisci le tariffe, la stima della bolletta.
+Al posto di bollette sparse, foglietti e calcoli fatti a mente, DomoMeter riunisce tutte le utenze in un'unica schermata, con un calendario delle letture, grafici mensili e annuali, la previsione di fine periodo e, se inserisci le tariffe, la stima della bolletta e l'elenco delle bollette con il loro costo voce per voce. Le tariffe seguono quelle vere: prezzo unico, per fasce o a scaglioni di consumo, quote fisse, accise e IVA, con la bolletta che parte dal giorno giusto ([Tariffe e bollette](/progetti/domometer/docs/tariffe-e-bollette)).
 
 ---
 

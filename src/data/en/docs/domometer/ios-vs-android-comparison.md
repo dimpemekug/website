@@ -27,10 +27,16 @@ DomoMeter uses the same calculation model and the same backup format on both pla
 | **Custom utilities, up to 10** | Yes | Yes |
 | **Notes and meter replacement** | Yes | Yes |
 | **Tariffs with history, bill, budget, currency, CO₂** | Yes | Yes |
+| **Tiered prices, standing and power charges, excise duty and VAT** | Yes | Yes |
+| **Billing cycles with a start day, and a list of bills** | Yes | Yes |
+| **Bill details** | On a page, with usage per time band too | In a panel |
+| **Custom range** | Page opened from the bills | Card in Statistics |
 | **Reading reminders** | Yes | Yes |
 | **Tappable calendar and forecast with yearly comparison** | Yes | Yes |
 | **Quick reading from a utility's row** | Touch and hold or, on iPhone, swipe right | Touch and hold |
 | **CSV export** | Through the share sheet | To a file you choose |
+| **CSV import, including files exported by the app** | Yes | Yes |
+| **New reading** | Previous reading under the field, usage and warning as you type | Previous reading under the fields |
 | **Deleting a utility** | With **Undo** right after | With a confirmation first |
 | **Large screens** | iPad | Tablets, landscape and foldables |
 | **App language** | Chosen in the app, independent of the system | Chosen in the app, independent of the system |

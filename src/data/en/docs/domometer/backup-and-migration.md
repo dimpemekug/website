@@ -2,7 +2,7 @@
 title: "Backup, CSV and Migration"
 description: "JSON backups, CSV export and import, iCloud sync, migration from the old Flutter version and moving data between iOS and Android in DomoMeter."
 project: "domometer"
-order: 5
+order: 6
 section: "Data & Sync"
 ---
 
@@ -46,6 +46,7 @@ From the same page you can also **reset the database**, deleting all local data,
 
 - **Export CSV** creates a spreadsheet file with every reading from every profile, newest first: profile, home, utility, series, date, value in the displayed unit, unit and note. Where the language writes decimals with a comma, columns are separated by semicolons. On iOS the file goes to the share sheet; on Android you save it to a folder you choose.
 - **Import CSV** adds readings to a utility from an external file. Choose the utility (and the band, if bands are on), then the file: one row per reading, with date and value separated by a comma or semicolon and, if you like, a third column with a note. Separator, decimals, date format and header row are recognised automatically.
+- **A CSV exported by DomoMeter** can be imported back as it is: the app recognises its columns and takes only the rows of the active profile (or of the file's only profile), the chosen utility and the chosen band, converting each value from the unit written in its row (for example from m³ to litres). If the file has several profiles and none has the active profile's name, or has no rows for the chosen utility, the app says so and imports nothing.
 
 Before importing, a summary shows the **readings ready** and the **rows skipped**, with the reason (unreadable row, a reading already on that day, value lower than the previous one). Nothing is saved until you confirm, and the import adds readings without replacing existing ones.
 
