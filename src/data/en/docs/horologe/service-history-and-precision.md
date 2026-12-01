@@ -17,13 +17,15 @@ Every watch has its own service history, on the watch page:
 ### Reminders
 Turn on **Service reminders** in Settings and set the interval (1 to 10 years) in the watch's record. Horologe schedules a local notification at 10:00 on the recommended day, or the next day if that date has passed. Sold and wishlist watches get no reminders.
 
-The notification is in the app's language (on iOS from the update after 1.3.0; before that it was always in Italian). On Android reminders are rescheduled after the phone restarts or the app is updated.
+Services overdue or due in the next 30 days are also counted in the **Services soon** tile at the top of the Collection; those already overdue appear in the **To do** section of Statistics.
+
+The notification is in the app's language (on iOS from 1.4.0; before that it was always in Italian). On Android reminders are rescheduled after the phone restarts or the app is updated.
 
 ---
 
 ## Days on the wrist
 
-- **Worn today**: from the watch page, or with a long press on its card in the Collection, mark that you're wearing it today. Tapping again removes the mark.
+- **Worn today**: mark that you're wearing the watch today with the round button on its card in the Collection grid, by swiping its row from the start in the list, with a long press, or with the **Today** button in the top bar of its page, which turns green. Tapping again removes the mark. It works for owned and in-repair watches.
 - The watch's **Calendar**: the days you wore it, which you can also fix after the fact.
 - **Wear diary**: a month-by-month calendar with the watches worn on each day. Open it from Statistics.
 - **Recently worn**: at the top of the Collection, up to ten watches with the day you wore them.
@@ -46,6 +48,8 @@ The reference time is the phone's, synced with official time: a tap a few tenths
 
 ### Manual entry
 If you measured the deviation another way, add the date and the value in seconds per day by hand.
+
+The watch page lists the latest 3 measurements; if there are more, **Show all** opens the full list and **Show less** collapses it again.
 
 ### Chart and alerts
 - **iOS**: a chart over time with a green area for the COSC tolerance (−4/+6 s/d).

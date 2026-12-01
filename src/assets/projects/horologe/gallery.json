@@ -4,6 +4,14 @@
       "it": "La collezione, con orologi indossati di recente e valore totale",
       "en": "The collection, with recently worn watches and total value"
     },
+    "iphone/01-collection": {
+      "it": "La collezione: revisioni a breve, valore totale, indossati di recente e il pulsante al polso sulle schede",
+      "en": "The collection: services soon, total value, recently worn watches and the wear button on the cards"
+    },
+    "ipad/01-collection": {
+      "it": "La collezione su iPad: revisioni a breve, valore totale, indossati di recente, filtri e griglia",
+      "en": "The collection on iPad: services soon, total value, recently worn watches, filters and grid"
+    },
     "02-detail": {
       "it": "Scheda di un orologio con galleria e dati principali",
       "en": "A watch's page with gallery and main details"
@@ -13,44 +21,60 @@
       "en": "Service history with the next due date, accuracy measurements and chart"
     },
     "03-statistics": {
-      "it": "Statistiche: valore della collezione nel tempo, marche e curiosità",
-      "en": "Statistics: collection value over time, brands and insights"
+      "it": "Statistiche: valore della collezione nel tempo, revisioni da fare e curiosità",
+      "en": "Statistics: collection value over time, services to do and insights"
     },
     "04-assistant": {
       "it": "Assistente di misura: due letture a un giorno di distanza, con l'ora del telefono",
       "en": "Measuring assistant: two readings a day apart, against the phone's clock"
     },
-    "04-care": {
-      "it": "Diario al polso, revisioni e grafico della precisione",
-      "en": "Wear log, services and accuracy chart"
-    },
-    "05-dark": {
-      "it": "La collezione con il tema scuro",
-      "en": "The collection in dark mode"
+    "04-brands": {
+      "it": "Statistiche: quanti orologi per marca e per movimento",
+      "en": "Statistics: how many watches by brand and by movement"
     },
     "05-statistics": {
       "it": "Statistiche: valore della collezione nel tempo, curiosità e pezzo più costoso",
       "en": "Statistics: collection value over time, insights and most expensive piece"
     },
-    "06-settings": {
-      "it": "Impostazioni: tema, blocco dell'app, promemoria, iCloud e backup",
-      "en": "Settings: theme, app lock, reminders, iCloud and backup"
+    "05-wear-log": {
+      "it": "Statistiche: mappa dei giorni al polso, diario e orologi più indossati",
+      "en": "Statistics: map of days on the wrist, wear diary and most worn watches"
+    },
+    "06-care": {
+      "it": "Pagina dell'orologio: giorni al polso, revisioni con la prossima scadenza e grafico della precisione",
+      "en": "Watch page: days on the wrist, services with the next due date and accuracy chart"
     },
     "06-wear": {
       "it": "Registro al polso delle ultime 20 settimane e orologi più indossati",
       "en": "Wear log for the last 20 weeks and most worn watches"
     },
+    "07-accuracy": {
+      "it": "Assistente di misura della precisione: come funziona e la prima lettura",
+      "en": "Accuracy measuring assistant: how it works and the first reading"
+    },
     "07-edit": {
       "it": "Modifica di un orologio: foto di copertina, marca, modello, referenza e dettagli",
       "en": "Editing a watch: cover photo, brand, model, reference and details"
     },
-    "07-list": {
-      "it": "La collezione in elenco, con stato e prezzo di ogni orologio",
-      "en": "The collection as a list, with each watch's status and price"
-    },
     "08-settings": {
       "it": "Impostazioni: stile, lingua, blocco dell'app, promemoria ed esportazione",
       "en": "Settings: style, language, app lock, reminders and export"
+    },
+    "iphone/08-settings": {
+      "it": "Impostazioni: tema, lingua, blocco dell'app, promemoria, iCloud e backup",
+      "en": "Settings: theme, language, app lock, reminders, iCloud and backup"
+    },
+    "ipad/08-settings": {
+      "it": "Impostazioni: tema, lingua, blocco dell'app, promemoria, iCloud e backup",
+      "en": "Settings: theme, language, app lock, reminders, iCloud and backup"
+    },
+    "09-list": {
+      "it": "La collezione in elenco, con marca, modello e prezzo di ogni orologio",
+      "en": "The collection as a list, with each watch's brand, model and price"
+    },
+    "10-dark": {
+      "it": "La collezione con il tema scuro: riepilogo, indossati di recente e schede con il pulsante al polso",
+      "en": "The collection in dark mode: summary, recently worn watches and cards with the wear button"
     }
   }
 }

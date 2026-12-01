@@ -8,7 +8,7 @@ section: "Piattaforme"
 
 ## Due versioni native, le stesse funzioni
 
-Horologe per **iOS** (1.3.0) e per **Android** (2.2.0) hanno quasi le stesse funzioni: scheda dell'orologio, galleria, allegati, revisioni con promemoria, assistente di precisione, diario al polso, statistiche, dieci ordinamenti, PDF per l'assicurazione, CSV e backup ZIP. Usano lo stesso database SQLite (schema versione 11), la stessa cartella delle immagini e lo stesso formato di backup, quindi una collezione passa da un sistema all'altro senza perdite.
+Horologe per **iOS** (1.4.0) e per **Android** (le modifiche successive alla 2.2.0) hanno quasi le stesse funzioni: scheda dell'orologio, galleria, allegati, revisioni con promemoria, assistente di precisione, diario al polso, statistiche con la sezione «Da fare», dieci ordinamenti, eliminazione annullabile, PDF per l'assicurazione, CSV e backup ZIP, con le stesse voci in **Backup e ripristino**. Usano lo stesso database SQLite (schema versione 11), la stessa cartella delle immagini e lo stesso formato di backup, quindi una collezione passa da un sistema all'altro senza perdite.
 
 Le differenze sono poche e riguardano soprattutto ciò che ciascun sistema offre.
 
@@ -19,6 +19,7 @@ Le differenze sono poche e riguardano soprattutto ciò che ciascun sistema offre
 | Caratteristica | Horologe per iOS | Horologe per Android |
 | :--- | :--- | :--- |
 | **Dispositivi e requisiti** | iPhone e iPad con iOS/iPadOS 17 o successivo | Telefoni, tablet e pieghevoli con Android 7.0 (API 24) o successivo |
+| **Navigazione** | iPhone: Collezione, Statistiche e Nuovo orologio in basso, Impostazioni dall'ingranaggio; iPad: barra laterale con Collezione, Statistiche e Impostazioni | Collezione, Statistiche e Impostazioni (in basso o, sugli schermi larghi, di lato) |
 | **Linguaggio e interfaccia** | Swift 6, SwiftUI | Kotlin, Jetpack Compose (Material 3) |
 | **Database** | GRDB su SQLite (`Documents/horologe.db`) | SQLite (`app_flutter/horologe.db`) |
 | **Sincronizzazione** | iCloud (CloudKit, database privato), facoltativa | Nessuna; i dati possono finire nel backup di Android, se attivo |
@@ -31,6 +32,7 @@ Le differenze sono poche e riguardano soprattutto ciò che ciascun sistema offre
 | **Esportazione** | Condivisione | Condivisione oppure salvataggio in una cartella scelta da te |
 | **Importazione** | Backup ZIP | Backup ZIP e vecchi backup JSON |
 | **Formato di backup** | ZIP con `manifest.json` (versione 3) e foto | Uguale |
+| **Valuta Horologe** (in Info su Horologe) | Apre la pagina dell'App Store per scrivere una recensione | Apre la finestra di recensione di Google Play dentro l'app; Google Play può anche non mostrarla |
 
 ---
 
@@ -48,8 +50,8 @@ Le differenze sono poche e riguardano soprattutto ciò che ciascun sistema offre
 - **Salvataggio su file**: backup, CSV e PDF si possono condividere oppure salvare in una cartella.
 - **Tablet e pieghevoli**: barra di navigazione laterale, griglia adattiva e pagina dell'orologio su due colonne sugli schermi larghi.
 
-### In arrivo su iOS
-Alcune funzioni nate su Android 2.2.0 arrivano su iOS con l'aggiornamento successivo alla 1.3.0: valute scritte a mano con **Altra…**, zoom nella galleria a schermo intero e notifica del promemoria nella lingua dell'app.
+### Arrivate su iOS con la 1.4.0
+Alcune funzioni nate su Android 2.2.0 sono su iOS dalla 1.4.0: valute scritte a mano con **Altra…**, zoom nella galleria a schermo intero e notifica del promemoria nella lingua dell'app.
 
 ---
 

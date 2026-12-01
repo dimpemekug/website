@@ -12,7 +12,7 @@ section: "Getting Started"
 
 Both versions are native (**SwiftUI** on iOS, **Jetpack Compose** on Android) and keep everything on the device; on iOS you can turn on sync with your private iCloud. The app is free, with no ads or in-app purchases, and available in seven languages.
 
-The app has three tabs: **Collection**, **Statistics** and **Settings**.
+On Android and iPad the app has three sections: **Collection**, **Statistics** and **Settings**. On iPhone the bottom bar has **Collection**, **Statistics** and **New watch**, and Settings opens from the gear at the top.
 
 ---
 
@@ -32,12 +32,12 @@ A cover photo, a gallery to browse full screen with zoom, and attachments such a
 ### 3. Services, accuracy and days on the wrist
 - Service history with costs and a reminder when the next service is due.
 - **Measuring assistant**: two readings a day apart, checked against your phone's clock, give the deviation in seconds per day.
-- **Worn today** and the **Wear diary**, with a month-by-month calendar.
+- **Worn today**, with one tap on the watch's card in the Collection, and the **Wear diary**, with a month-by-month calendar.
 
 See [Services, Wrist Time and Accuracy](/en/projects/horologe/docs/service-history-and-precision).
 
 ### 4. Collection and statistics
-Grid or list view, search, filters and ten sort orders; in the statistics, collection value over time, brands and movements, sales, upcoming services and your most worn pieces.
+Grid or list view, search, filters and ten sort orders, with a summary that counts the services overdue or coming up. A watch deleted by mistake comes back with **Undo** within 5 seconds. In the statistics, collection value over time, brands and movements, sales, the services **To do** and your most worn pieces.
 
 See [Collection, Filters and Statistics](/en/projects/horologe/docs/collection-filters-and-statistics).
 

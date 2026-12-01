@@ -17,13 +17,15 @@ Ogni orologio ha il suo storico degli interventi, nella pagina dell'orologio:
 ### Promemoria
 Attiva **Promemoria revisioni** nelle Impostazioni e imposta l'intervallo (da 1 a 10 anni) nella scheda dell'orologio. Horologe programma una notifica locale alle 10:00 del giorno consigliato, o del giorno dopo se la data è già passata. Gli orologi venduti o in wishlist non ricevono promemoria.
 
-La notifica è nella lingua dell'app (su iOS dall'aggiornamento successivo alla 1.3.0; prima era sempre in italiano). Su Android i promemoria vengono riprogrammati dopo un riavvio del telefono o un aggiornamento dell'app.
+Le revisioni scadute o in scadenza nei prossimi 30 giorni si contano anche nel riquadro **Revisioni a breve** in cima alla Collezione; quelle già scadute compaiono nella sezione **Da fare** delle Statistiche.
+
+La notifica è nella lingua dell'app (su iOS dalla 1.4.0; prima era sempre in italiano). Su Android i promemoria vengono riprogrammati dopo un riavvio del telefono o un aggiornamento dell'app.
 
 ---
 
 ## Giorni al polso
 
-- **Indossato oggi**: dalla pagina dell'orologio, o con una pressione prolungata sulla sua scheda nella Collezione, segni che lo indossi oggi. Un secondo tocco toglie il segno.
+- **Indossato oggi**: segni che indossi l'orologio oggi con il pulsante rotondo sulla sua scheda nella griglia della Collezione, scorrendo la sua riga dall'inizio nell'elenco, con una pressione prolungata o dal pulsante **Oggi** nella barra in alto della sua pagina, che diventa verde. Un secondo tocco toglie il segno. Vale per gli orologi posseduti o in riparazione.
 - **Calendario** dell'orologio: i giorni in cui l'hai indossato, da correggere anche a ritroso.
 - **Diario al polso**: un calendario mese per mese con gli orologi indossati in ogni giorno. Si apre dalle Statistiche.
 - **Indossati di recente**: in cima alla Collezione, fino a dieci orologi con il giorno in cui li hai portati.
@@ -46,6 +48,8 @@ L'ora di riferimento è quella del telefono, sincronizzata con l'ora ufficiale: 
 
 ### Inserimento manuale
 Se hai misurato lo scarto in altro modo, aggiungi a mano la data e il valore in secondi al giorno.
+
+La pagina dell'orologio elenca le ultime 3 misurazioni; se ce ne sono di più, **Mostra tutte** apre l'elenco completo e **Mostra meno** lo richiude.
 
 ### Grafico e avvisi
 - **iOS**: un grafico nel tempo con un'area verde per la tolleranza COSC (−4/+6 s/g).

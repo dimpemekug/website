@@ -12,7 +12,7 @@ section: "Iniziare"
 
 Le due versioni sono native (**SwiftUI** su iOS, **Jetpack Compose** su Android) e salvano tutto sul dispositivo; su iOS puoi attivare la sincronizzazione con il tuo iCloud privato. L'app è gratuita, senza pubblicità né acquisti in-app, e disponibile in sette lingue.
 
-L'app ha tre schede: **Collezione**, **Statistiche** e **Impostazioni**.
+Su Android e su iPad l'app ha tre sezioni: **Collezione**, **Statistiche** e **Impostazioni**. Su iPhone la barra in basso ha **Collezione**, **Statistiche** e **Nuovo orologio**, e le Impostazioni si aprono con l'ingranaggio in alto.
 
 ---
 
@@ -32,12 +32,12 @@ Una foto di copertina, una galleria da sfogliare a schermo intero con lo zoom e 
 ### 3. Revisioni, precisione e giorni al polso
 - Storico degli interventi con i costi e un promemoria quando è ora della prossima revisione.
 - **Assistente di misura**: due letture a un giorno di distanza, confrontate con l'ora del telefono, danno lo scarto in secondi al giorno.
-- **Indossato oggi** e **Diario al polso**, con un calendario mese per mese.
+- **Indossato oggi**, con un tocco sulla scheda dell'orologio nella Collezione, e **Diario al polso**, con un calendario mese per mese.
 
 Vedi [Revisioni, giorni al polso e precisione](/progetti/horologe/docs/revisioni-polso-e-precisione).
 
 ### 4. Collezione e statistiche
-Vista a griglia o a elenco, ricerca, filtri e dieci ordinamenti; nelle statistiche il valore della collezione nel tempo, marche e movimenti, vendite, prossime revisioni e i pezzi più indossati.
+Vista a griglia o a elenco, ricerca, filtri e dieci ordinamenti, con un riepilogo che conta le revisioni scadute o in arrivo. Un orologio eliminato per sbaglio si recupera con **Annulla** nei 5 secondi successivi. Nelle statistiche il valore della collezione nel tempo, marche e movimenti, vendite, le revisioni **Da fare** e i pezzi più indossati.
 
 Vedi [Collezione, filtri e statistiche](/progetti/horologe/docs/collezione-filtri-e-statistiche).
 

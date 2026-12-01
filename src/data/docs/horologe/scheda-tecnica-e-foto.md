@@ -23,11 +23,13 @@ L'immagine che rappresenta l'orologio nella collezione. Puoi sceglierla dalla li
 - **Movimento**: testo libero (es. automatico, carica manuale, quarzo).
 - **Diametro**: es. *39 mm*.
 - **Materiale cassa**: es. acciaio, titanio, oro, bronzo, ceramica.
+
+Come per la marca, quando tocchi **Movimento** o **Materiale cassa** compaiono sotto il campo fino a otto valori già usati nella collezione: un tocco li inserisce.
 - **Calibro**: es. *3861*, *7S26*.
 - **Anno** di produzione e **Data acquisto**.
 
 ### Prezzo e valuta
-Il prezzo d'acquisto con la sua valuta: €, $, £, CHF, ¥ oppure **Altra…**, per scrivere qualsiasi valuta fino a 5 caratteri (i codici in lettere diventano maiuscoli: `hkd` → `HKD`; simboli come `R$` restano come li scrivi). Ogni orologio può avere una valuta diversa. La voce **Altra…** c'è su Android dalla 2.2.0 e su iOS dall'aggiornamento successivo alla 1.3.0.
+Il prezzo d'acquisto con la sua valuta: €, $, £, CHF, ¥ oppure **Altra…**, per scrivere qualsiasi valuta fino a 5 caratteri (i codici in lettere diventano maiuscoli: `hkd` → `HKD`; simboli come `R$` restano come li scrivi). Ogni orologio può avere una valuta diversa. La voce **Altra…** c'è su Android dalla 2.2.0 e su iOS dalla 1.4.0.
 
 ### Stato
 **Posseduto**, **In riparazione**, **Venduto** o **Wishlist**. Per un orologio venduto si aggiungono **Data di vendita** e **Prezzo di vendita**, da cui le statistiche calcolano il guadagno o la perdita.
@@ -47,7 +49,7 @@ Se chiudi il modulo con modifiche non salvate, Horologe chiede se scartarle.
 
 ## Foto e documenti
 
-1. **Galleria**: altre foto per quadrante, lunetta, fondello, movimento o corredo. A schermo intero si sfogliano scorrendo, con il contatore *n/N*; si ingrandiscono fino a 5× con due dita o a 2,5× con un doppio tocco (su iOS lo zoom arriva con l'aggiornamento successivo alla 1.3.0).
+1. **Galleria**: altre foto per quadrante, lunetta, fondello, movimento o corredo. A schermo intero si sfogliano scorrendo, con il contatore *n/N*; si ingrandiscono fino a 5× con due dita o a 2,5× con un doppio tocco (su iOS dalla 1.4.0).
 2. **Allegati**: garanzie, certificati, fatture e ricevute, in PDF o come immagini, ciascuno con un nome.
 
 Prima di eliminare un allegato dalla pagina dell'orologio, Horologe chiede conferma.

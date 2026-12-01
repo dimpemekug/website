@@ -21,14 +21,15 @@ Horologe è l'app per chi colleziona orologi e vuole catalogarli in modo ordinat
 
 ## Funzionalità principali
 
-- **Scheda completa** — marca, modello, referenza, numero di serie, movimento, calibro, diametro, materiale, anno, scatola e documenti, più i campi personalizzati
+- **Scheda completa** — marca, modello, referenza, numero di serie, movimento, calibro, diametro, materiale, anno, scatola e documenti, più i campi personalizzati; per marca, movimento e materiale il modulo propone i valori già presenti nella collezione
 - **Foto e documenti** — copertina e galleria da sfogliare a schermo intero, con lo zoom; garanzie, ricevute e certificati allegati in PDF o come immagini
-- **Collezione a griglia o a elenco** — ricerca, filtri per stato, marca e movimento, dieci ordinamenti e gli orologi indossati di recente
+- **Collezione a griglia o a elenco** — ricerca, filtri per stato, marca e movimento, dieci ordinamenti, gli orologi indossati di recente e un riepilogo con le revisioni scadute o in arrivo nei prossimi 30 giorni
+- **Eliminazione annullabile** — un orologio eliminato sparisce subito e per 5 secondi l'avviso «Orologio eliminato» lo rimette com'era con «Annulla»
 - **Stato e wishlist** — posseduto, in riparazione, venduto o in wishlist, con il guadagno calcolato alla vendita
 - **Prezzi in qualsiasi valuta** — euro, dollaro, sterlina, franco, yen o un'altra valuta scritta da te, anche diversa per ogni orologio
-- **Revisioni e promemoria** — storico degli interventi con i costi e una notifica quando un orologio è da portare in assistenza
+- **Revisioni e promemoria** — storico degli interventi con i costi, una notifica quando un orologio è da portare in assistenza e le revisioni scadute nella sezione «Da fare» delle statistiche
 - **Assistente di precisione** — due letture a un giorno di distanza confrontate con l'ora del telefono, il risultato in secondi al giorno e il grafico nel tempo
-- **Diario al polso** — segna l'orologio che indossi oggi e ritrova i giorni in un calendario mensile
+- **Diario al polso** — segna con un tocco l'orologio che indossi oggi, dalla sua scheda nella collezione o dalla sua pagina, e ritrova i giorni in un calendario mensile
 - **Statistiche** — valore della collezione e il suo andamento, marche e movimenti, prossime revisioni, vendite, pezzi più indossati e costo per utilizzo
 - **Export e backup** — scheda PDF di ogni orologio, inventario PDF per l'assicurazione, CSV della collezione e backup ZIP con foto e allegati, compatibile tra iOS e Android; prima di importare o azzerare, una copia di sicurezza da ripristinare
 - **Blocco dell'app** — Face ID, Touch ID o codice su iOS; impronta, volto o PIN su Android

@@ -23,11 +23,13 @@ The image that represents the watch in the collection. Pick it from your library
 - **Movement**: free text (e.g. automatic, manual wind, quartz).
 - **Diameter**: e.g. *39 mm*.
 - **Case material**: e.g. steel, titanium, gold, bronze, ceramic.
+
+As with the brand, when you tap **Movement** or **Case material**, up to eight values already used in your collection appear under the field: one tap fills it in.
 - **Caliber**: e.g. *3861*, *7S26*.
 - **Year** of production and **Purchase date**.
 
 ### Price and currency
-The purchase price with its currency: €, $, £, CHF, ¥ or **Other…**, to type any currency up to 5 characters (letter codes become uppercase: `hkd` → `HKD`; symbols such as `R$` stay as you type them). Each watch can have a different currency. **Other…** is on Android from 2.2.0 and on iOS from the update after 1.3.0.
+The purchase price with its currency: €, $, £, CHF, ¥ or **Other…**, to type any currency up to 5 characters (letter codes become uppercase: `hkd` → `HKD`; symbols such as `R$` stay as you type them). Each watch can have a different currency. **Other…** is on Android from 2.2.0 and on iOS from 1.4.0.
 
 ### Status
 **Owned**, **In repair**, **Sold** or **Wishlist**. A sold watch adds **Sale date** and **Sale price**, from which the statistics work out the gain or loss.
@@ -47,7 +49,7 @@ If you close the form with unsaved changes, Horologe asks whether to discard the
 
 ## Photos and documents
 
-1. **Gallery**: more photos for dial, bezel, caseback, movement or accessories. Full screen, you swipe through them with an *n/N* counter; zoom up to 5× with two fingers or 2.5× with a double tap (on iOS zoom comes with the update after 1.3.0).
+1. **Gallery**: more photos for dial, bezel, caseback, movement or accessories. Full screen, you swipe through them with an *n/N* counter; zoom up to 5× with two fingers or 2.5× with a double tap (on iOS from 1.4.0).
 2. **Attachments**: warranties, certificates, invoices and receipts, as PDFs or images, each with a name.
 
 Horologe asks for confirmation before deleting an attachment from the watch page.

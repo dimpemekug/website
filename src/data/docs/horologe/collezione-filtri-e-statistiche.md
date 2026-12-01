@@ -1,6 +1,6 @@
 ---
 title: "Collezione, filtri e statistiche"
-description: "La Collezione di Horologe a griglia o a elenco, con ricerca, filtri, dieci ordinamenti e riepilogo, e le Statistiche su valore, vendite, revisioni e uso."
+description: "La Collezione di Horologe a griglia o a elenco, con riepilogo, filtri, dieci ordinamenti ed eliminazione annullabile; le Statistiche su valore, revisioni e uso."
 project: "horologe"
 order: 5
 section: "Funzionalità"
@@ -11,12 +11,22 @@ section: "Funzionalità"
 La prima scheda dell'app mostra i tuoi orologi.
 
 ### Riepilogo
-In cima, tre riquadri: il numero di orologi in collezione, il **valore** (una riga per valuta, se ne usi più d'una) e la **Wishlist**. Toccando il valore si aprono le Statistiche; toccando la wishlist si filtra la lista. Sotto compare il carosello **Indossati di recente**.
+In cima, tre riquadri:
+- **Revisioni a breve**: quante revisioni sono scadute o scadono nei prossimi 30 giorni, con il numero evidenziato se ce n'è almeno una. Toccandolo si aprono le Statistiche, che le elencano.
+- **Valore totale** (su Android **Valore**): il valore degli orologi in collezione, una riga per valuta se ne usi più d'una. Anche questo apre le Statistiche.
+- **Wishlist**: toccandolo si filtra la lista.
+
+Il numero di orologi in collezione è nel filtro **In collezione**. Sotto i riquadri compare il carosello **Indossati di recente**.
 
 ### Griglia o elenco
 Passi dalla griglia all'elenco con il pulsante in alto; la scelta resta. Su iPad e sugli schermi Android larghi la collezione è sempre a griglia.
 
+Nella griglia ogni scheda ha in alto a destra un pulsante rotondo: un tocco segna l'orologio come **indossato oggi** (il pulsante diventa verde con la spunta), un altro tocco toglie il segno. Nell'elenco lo stesso si fa scorrendo la riga dall'inizio (da sinistra verso destra). Il pulsante c'è solo per gli orologi posseduti o in riparazione, non per quelli in wishlist o venduti.
+
 Con una pressione prolungata su un orologio si apre un menu con le azioni più frequenti, come **Indossato oggi**.
+
+### Eliminare un orologio
+Dal menu della pressione prolungata, scorrendo una riga dell'elenco verso sinistra o dal menu della pagina dell'orologio, l'orologio sparisce subito, senza conferma. In basso compare per 5 secondi l'avviso **Orologio eliminato** con **Annulla**: un tocco lo rimette com'era, con foto, revisioni e giorni al polso. Si può annullare solo l'ultima eliminazione: eliminarne un altro, o mandare l'app in background, rende definitiva quella in attesa.
 
 ### Ricerca e filtri
 - La **ricerca** guarda in tutti i campi dell'orologio.
@@ -42,7 +52,8 @@ Con una pressione prolungata su un orologio si apre un menu con le azioni più f
 La seconda scheda raccoglie i numeri della collezione, con gli stessi contenuti su iOS e Android (su iPad su due colonne).
 
 - **Valore della collezione**: totale per valuta, numero di orologi, valore medio, pezzi *full set* (con scatola e documenti) e un grafico dell'andamento del valore negli anni.
-- **Lo sapevi?**: qualche spunto, come una revisione scaduta, un orologio che non indossi da almeno 30 giorni o il costo per utilizzo del tuo preferito.
+- **Da fare**: ogni revisione scaduta, evidenziata; toccandone una si apre l'orologio. La sezione compare solo quando c'è qualcosa da fare.
+- **Lo sapevi?**: qualche spunto, come un orologio che non indossi da almeno 30 giorni o il costo per utilizzo del tuo preferito.
 - **Valore**: il pezzo più costoso e il bilancio delle vendite, con gli orologi venduti.
 - **Cura**: numero di revisioni, quanto hai speso e le prossime revisioni.
 - **Marche** e **Movimenti**: la distribuzione della collezione; toccando una voce si apre l'elenco di quegli orologi.
