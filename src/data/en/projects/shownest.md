@@ -6,7 +6,7 @@ seoDescription: "Track TV shows and episodes on iPhone and iPad, with iCloud syn
 description: "Mobile app to track TV shows and episodes, with iCloud sync and new-episode alerts. Free, with no ads or in-app purchases, data provided by TMDB."
 pubDatetime: 2026-07-22T00:00:00+02:00
 draft: false
-tags: ["iOS", "mobile", "intrattenimento", "privacy"]
+tags: ["iOS", "mobile", "entertainment", "privacy"]
 appStore: "https://apps.apple.com/it/app/shownest/id6793853311"
 privacyDataTypes: "shows added via TMDB search (title, poster, and metadata), tracked status and episode watch progress, plus language, theme, and notification preferences"
 privacyStorageNote: "If you enable iCloud Sync (optional), a copy of your library is saved to your personal iCloud via Apple's iCloud Key-Value Storage — it never passes through our servers. The app also communicates with the TMDB API to retrieve show and episode data."
@@ -20,10 +20,12 @@ ShowNest always tells you which episode is next: follow your TV shows, mark the 
 
 ## Key Features
 
-- **Your watchlist** — the next episode of every show you follow; for shows you're caught up on, the days until the next episode; mark it as watched with the ✓ button or a swipe on the row, and take it back right away with Undo; sorting by recently watched, recently added, newest episode, title or episodes left
+- **Your watchlist** — the next episode of every show you follow; for shows you're caught up on, the days until the next episode; mark it as watched with the Watched button or a swipe on the row; sorting by recently watched, recently added, newest episode, title or episodes left
 - **Mark episodes your way** — one at a time, a whole season, the entire show or everything up to an episode with Mark up to here, as watched today or on their air date; each season's page shows how many episodes you've seen and which one is next
-- **My Shows** — your library split into Coming Up, In progress, Not started and Completed, plus an archive for finished shows, which still count in your statistics
-- **Find something to watch** — Trending, Popular, Top Rated and Airing Today, suggestions based on what you follow and search across the whole TMDB catalog, with trailers and similar titles
+- **Undo everywhere** — every change, from one episode to a removed show, can be undone from the banner at the bottom; removing a show with watched episodes asks first, and a completed season is unmarked only from its menu
+- **Shows you've already started** — on the page of a show you don't follow yet, tick off the seasons you've already seen and the show joins your library; the header tells you the years it has run and how many seasons and episodes it has
+- **My Shows** — your library split into Coming Up, In progress, Not started and Completed, plus an archive for finished shows, which still count in your statistics; shows not started tell you how many episodes they have and start with the tick on the poster, completed ones show the month you finished them
+- **Find something to watch** — Trending, Popular, Top Rated and Airing Today, picks based on what you follow and search across the whole TMDB catalog, with trailers and recommended titles you can add with one tap
 - **Statistics** — total time, episodes watched, completed shows, monthly trend with the average, yearly recap, day streaks, favorite genres and a history of everything you've watched, filterable by show
 - **New-episode notifications** — an alert on the day a new episode of your shows comes out
 - **Optional iCloud sync** — your library and watched episodes kept in step between iPhone and iPad

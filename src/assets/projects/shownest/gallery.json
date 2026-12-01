@@ -1,12 +1,12 @@
 {
   "captions": {
     "01-watchlist": {
-      "it": "La Watchlist con il prossimo episodio di ogni serie e il pulsante ✓ per segnarlo",
-      "en": "The Watchlist with the next episode of every show and the ✓ button to mark it"
+      "it": "La Watchlist con il prossimo episodio di ogni serie e il pulsante «Visto» per segnarlo",
+      "en": "The Watchlist with the next episode of every show and the Watched button to mark it"
     },
     "02-detail": {
-      "it": "La pagina di una serie con le stagioni, il prossimo episodio e una stagione in arrivo",
-      "en": "A show's page with its seasons, the next episode and an upcoming season"
+      "it": "La pagina di una serie con anni, stagioni ed episodi, il prossimo episodio da segnare e una stagione in arrivo",
+      "en": "A show's page with its years, seasons and episodes, the next episode to mark and an upcoming season"
     },
     "03-season": {
       "it": "La pagina di una stagione: episodi visti, avanzamento e prossimo episodio",
@@ -17,12 +17,20 @@
       "en": "An episode sheet with plot, air date and runtime, and arrows to the other episodes"
     },
     "05-myshows": {
-      "it": "Le mie serie: in uscita, in corso, completate",
-      "en": "My Shows: coming up, in progress, completed"
+      "it": "Le mie serie: le serie in corso con il loro avanzamento e l'invito ad archiviare quelle finite",
+      "en": "My Shows: shows in progress with their progress and a prompt to archive the finished ones"
+    },
+    "ipad/05-myshows": {
+      "it": "Le mie serie: in corso, da iniziare con il numero di episodi, completate",
+      "en": "My Shows: in progress, not started with their episode count, completed"
     },
     "06-explore": {
-      "it": "Esplora: tendenze e suggerimenti in base a ciò che segui",
-      "en": "Explore: trending shows and picks based on what you follow"
+      "it": "Esplora: una serie in evidenza, le tendenze con voto e anno e i consigli in base a ciò che segui",
+      "en": "Explore: a featured show, trending shows with rating and year, and picks based on what you follow"
+    },
+    "ipad/06-explore": {
+      "it": "Esplora: una serie in evidenza e le serie di tendenza",
+      "en": "Explore: a featured show and trending shows"
     },
     "07-stats": {
       "it": "Statistiche: tempo totale, contatori e andamento mensile con la media",
@@ -37,8 +45,8 @@
       "en": "Settings: theme, accent color, language and menu style"
     },
     "10-dark": {
-      "it": "La watchlist con il tema scuro",
-      "en": "The watchlist in dark mode"
+      "it": "La Watchlist con il tema scuro",
+      "en": "The Watchlist in dark mode"
     }
   }
 }

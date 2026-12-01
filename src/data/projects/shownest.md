@@ -20,10 +20,12 @@ ShowNest ti dice sempre qual è il prossimo episodio da vedere: segui le tue ser
 
 ## Funzionalità principali
 
-- **La tua watchlist** — il prossimo episodio di ogni serie che segui; per quelle in cui sei in pari, i giorni che mancano al prossimo episodio; lo segni come visto con il pulsante ✓ o scorrendo la riga, e lo annulli subito con «Annulla»; ordinamento per visione recente, aggiunta recente, ultimo episodio uscito, titolo o episodi rimanenti
+- **La tua watchlist** — il prossimo episodio di ogni serie che segui; per quelle in cui sei in pari, i giorni che mancano al prossimo episodio; lo segni come visto con il pulsante «Visto» o scorrendo la riga; ordinamento per visione recente, aggiunta recente, ultimo episodio uscito, titolo o episodi rimanenti
 - **Segna gli episodi come preferisci** — uno alla volta, una stagione intera, tutta la serie o tutti quelli fino a un episodio con «Segna fino a qui», come visti oggi o nel giorno in cui sono usciti; la pagina di ogni stagione mostra quanti episodi hai visto e qual è il prossimo
-- **Le mie serie** — la libreria divisa in In uscita, In corso, Da iniziare e Completate, più l'archivio per le serie finite, che restano nelle statistiche
-- **Trova cosa guardare** — Tendenze, Popolari, Più votate e In onda oggi, suggerimenti in base a ciò che segui e ricerca in tutto il catalogo di TMDB, con trailer e titoli simili
+- **Annulla ovunque** — ogni modifica, da un episodio a una serie rimossa, si annulla dall'avviso in basso; rimuovere una serie con episodi visti chiede prima conferma e una stagione completata si toglie dai visti solo dal suo menu
+- **Serie già iniziate** — dalla pagina di una serie che non segui ancora segni le stagioni che hai già visto e la serie entra nella libreria; l'intestazione dice da quanti anni va in onda e quante stagioni ed episodi ha
+- **Le mie serie** — la libreria divisa in In uscita, In corso, Da iniziare e Completate, più l'archivio per le serie finite, che restano nelle statistiche; le serie da iniziare dicono quanti episodi hanno e si iniziano con la spunta sulla locandina, quelle completate mostrano il mese in cui le hai finite
+- **Trova cosa guardare** — Di tendenza, Popolari, I più votati e In onda oggi, consigli in base a ciò che segui e ricerca in tutto il catalogo di TMDB, con trailer e titoli consigliati da aggiungere con un tocco
 - **Statistiche** — tempo totale, episodi visti, serie completate, andamento mensile con la media, riepilogo dell'anno, giorni consecutivi, generi preferiti e cronologia di ogni visione, filtrabile per serie
 - **Notifiche nuovi episodi** — un avviso il giorno in cui esce un nuovo episodio delle serie che segui
 - **Sincronizzazione iCloud facoltativa** — libreria ed episodi visti allineati tra iPhone e iPad

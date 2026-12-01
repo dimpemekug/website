@@ -18,12 +18,14 @@ I dati di serie ed episodi arrivano da **TMDB** (*The Movie Database*); la tua l
 
 ### 1. Catalogo e scoperta con TMDB
 - Cerca in tutto il catalogo di TMDB, con serie attuali e del passato.
-- Esplora le sezioni **Tendenze**, **Popolari**, **Più votate** e **In onda oggi**, più i suggerimenti basati su ciò che segui: serie simili all'ultima che hai aggiunto e altri titoli del tuo genere preferito.
-- Schede con trama, stagioni, episodi, date di uscita, poster e trailer.
+- Esplora le sezioni **Di tendenza**, **Popolari**, **I più votati** e **In onda oggi**, più i suggerimenti basati su ciò che segui: serie consigliate in base all'ultima che hai aggiunto e altri titoli del tuo genere preferito.
+- Pagine delle serie con anni, stagioni ed episodi, trama, date di uscita, poster, trailer e serie consigliate.
 
 ### 2. Watchlist e libreria
 - **Watchlist**: il prossimo episodio da vedere per ogni serie che segui; per le serie in cui sei in pari, il conto alla rovescia al prossimo episodio.
 - **Le mie serie**: la libreria divisa in **In uscita**, **In corso**, **Da iniziare** e **Completate**, più un **Archivio** per le serie che hai messo da parte.
+- **Serie già iniziate**: dalla pagina di una serie che non segui ancora segni le stagioni che hai visto e la serie entra nella libreria.
+- **Annulla**: ogni modifica, da un episodio a una serie rimossa, si annulla dall'avviso in basso; rimuovere una serie con episodi visti chiede conferma.
 
 ### 3. Statistiche
 Tempo totale di visione, episodi visti, serie completate, riepilogo dell'anno mese per mese, giorni consecutivi, generi preferiti, serie più viste e cronologia completa delle visioni.
