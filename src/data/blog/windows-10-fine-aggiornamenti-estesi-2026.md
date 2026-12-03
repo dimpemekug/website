@@ -11,7 +11,7 @@ tags:
 draft: false
 related:
   - macos-27-golden-gate-fine-intel-2026
-  - cyber-resilience-act-segnalazione-vulnerabilita-2026
+  - vecchio-kindle-senza-kindle-store-2026
   - smartphone-riparabilita-ecodesign-2026
 ---
 
