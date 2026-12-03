@@ -8,33 +8,33 @@ section: "Iniziare"
 
 Questa pagina riassume il percorso. I comandi esatti, i link ai file da scaricare e i valori da controllare sono in [`INSTALL.md`](https://github.com/dimpemekug/Lectio/blob/main/INSTALL.md) nel repository: seguilo passo per passo e leggilo tutto una volta prima di cominciare.
 
-> **Attenzione**: l'installazione riscrive la partizione di sistema del Kindle. Il backup completo del passo 4 è l'unico modo per tornare al software Amazon: non saltarlo e non perderlo. Lectio è stato provato su un solo esemplare. Se un passo non va come descritto, fermati.
+> **Attenzione**: l'installazione riscrive la partizione di sistema del Kindle. Il backup completo del passo 4 è l'unico modo per tornare al software Amazon: non saltarlo e non perderlo. Lectio è stato provato su un solo esemplare di Kindle 4. Se un passo non va come descritto, fermati.
 
 ## Cosa serve
 
-- Un Kindle 4 o un Kindle di 5ª generazione, carico oltre il 50%.
+- Un Kindle 4 senza touch (2011, argento), carico oltre il 50%. Il Kindle di 5ª generazione (2012, nero) con Lectio non è provato: vedi il passo 1.
 - Un cavo USB.
 - Un computer: `INSTALL.md` descrive Windows 10/11 con WSL (Ubuntu); funzionano anche Linux e macOS (su Mac con chip Apple con zig 0.13 e i pacchetti Homebrew indicati nel README).
 - Circa 3 GB liberi sul disco e una o due ore.
 
 ## Il percorso in otto passi
 
-1. **Controlla il Kindle**: in **Device Info** guarda il numero di serie (`9023…` per il Kindle di 5ª generazione, `B00E…` per il Kindle 4) e la versione del firmware, che deve essere **4.1.x**. Con un 4.0.x aggiorna prima a 4.1.4 con l'aggiornamento ufficiale di Amazon. Annota il numero di serie: può servire per la password di root.
+1. **Controlla il Kindle**: in **Device Info** guarda il numero di serie e la versione del firmware, che deve essere **4.1.x**. `B00E…` è il Kindle 4, l'unico su cui Lectio è stato installato. `9023…` è il Kindle di 5ª generazione: minios era nato per lui e indica la stessa disposizione del disco e gli stessi tasti, ma con Lectio non è mai stato provato, quindi saresti il primo; in ogni caso il controllo del passo 4 ti ferma se il disco è diverso. Con un 4.0.x aggiorna prima a 4.1.4 con l'aggiornamento ufficiale di Amazon. Annota il numero di serie: può servire per la password di root.
 2. **Jailbreak**: installa la chiave per sviluppatori del jailbreak per Kindle 4 di MobileRead. Se riesce, nella libreria compare il libro «You are Jailbroken».
 3. **USBNetwork**: installa il pacchetto USBNetwork di MobileRead, che fa del cavo USB una rete, e collegati al Kindle con SSH dal computer.
 4. **Backup completo**: copia sul Kindle gli strumenti di Lectio, controlla che la disposizione del disco sia quella prevista (se un valore è diverso, **fermati**), poi salva l'intera memoria del Kindle in un file di circa 2 GB e confronta le due impronte SHA-256, che devono essere uguali. Tieni una copia del file fuori dal computer.
-5. **Build**: dal ramo `main` del repository (i tag `v1.0-bare` … `v1.3-chess` sono versioni di minios: con quelli compileresti minios) esegui i test e poi `make release` indicando il tuo backup. La prima volta compila anche MuPDF e ci vuole un po'. Il risultato è la cartella `dist/lectio/` (anche come `dist/lectio-release.zip`).
+5. **Build**: dal ramo `main` del repository o da un tag di versione (`v1.0` è il primo, `v1.1` aggiunge il Trasferimento Wi-Fi) esegui i test e poi `make release` indicando il tuo backup. I tag di minios (`v1.0-bare` … `v1.3-chess`) non sono in questo repository, ma in quello di minios. La prima volta compila anche MuPDF e ci vuole un po'. Il risultato è la cartella `dist/lectio/` (anche come `dist/lectio-release.zip`).
 6. **Copia sul Kindle**: con il Kindle in modalità disco, copia `dist/lectio/` nella cartella `lectio-flash` e qualche libro nella cartella `books`.
-7. **Installazione**: via SSH avvia `flash.sh install`. Lo script controlla le impronte della release, la dimensione della partizione e la posizione del kernel, poi chiede di scrivere `FLASH`. Scrive il sistema, lo rilegge per confrontarlo, cancella il sistema di diagnostica (Lectio tiene il kernel e il bootloader di Amazon) e riavvia. Se compare `READ-BACK MISMATCH`, **non riavviare** e chiedi aiuto.
-8. **Primo avvio**: la prima volta Lectio mostra «Preparo le copertine» mentre crea le copertine dei libri.
+7. **Installazione**: via SSH avvia `flash.sh install`. Lo script controlla le impronte della release, la dimensione della partizione e la posizione del kernel, poi chiede di scrivere `FLASH`. Scrive il sistema, lo rilegge per confrontarlo, cancella il sistema di diagnostica (Lectio tiene il kernel e il bootloader di Amazon) e riavvia. Finché la scrittura di un'immagine con il ripristino USB non è stata verificata, `flash.sh` rifiuta di scrivere direttamente altre zone della memoria, come il bootloader, i dati di identificazione del Kindle e il kernel di Amazon. Se compare `READ-BACK MISMATCH`, **non riavviare** e chiedi aiuto.
+8. **Primo avvio**: Lectio parte sulla Home (Continua a leggere, Libreria, Cartelle, Trasferimento Wi-Fi, Giochi, Impostazioni). La prima volta mostra «Preparo le copertine» mentre crea le copertine dei libri; **Indietro** rimanda le altre a più tardi.
 
-Dopo l'installazione Lectio non ha più USBNetwork né SSH: per parlarci si usa il disco USB.
+Dopo l'installazione Lectio non ha più USBNetwork né SSH: per parlarci si usa il disco USB. I libri possono arrivare anche con il [Trasferimento Wi-Fi](/progetti/lectio/docs/trasferimento-wi-fi/), che però non installa aggiornamenti.
 
 ## Aggiornare Lectio
 
 Non serve SSH:
 
-1. compila la nuova versione con `make release`, come al passo 5;
+1. compila la nuova versione con `make release`, dal ramo `main` aggiornato o dal tag della versione, come al passo 5;
 2. collega il Kindle e copia il contenuto di `dist/lectio/` in `lectio-flash/`;
 3. crea un file vuoto `lectio-flash/DO_INSTALL`, espelli il disco e stacca il cavo.
 

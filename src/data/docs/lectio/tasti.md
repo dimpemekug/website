@@ -1,8 +1,8 @@
 ---
 title: "Tasti"
-description: "Tabella dei tasti di Lectio per ogni schermata del Kindle: Home, libreria, cartelle, lettura, menu, impostazioni, giochi e accensione."
+description: "Tabella dei tasti di Lectio per ogni schermata del Kindle: Home, libreria, cartelle, lettura, menu, impostazioni, Wi-Fi, giochi e accensione."
 project: "lectio"
-order: 6
+order: 7
 section: "Riferimento"
 ---
 
@@ -16,7 +16,7 @@ In fondo alle schermate principali quattro etichette ricordano cosa fanno, nell'
 |---|---|
 | Accensione | spegne il Kindle; premuto di nuovo lo riaccende |
 | Home | torna alla Home (tranne mentre il cavo USB è collegato) |
-| Cavo USB collegato | apre la schermata USB |
+| Cavo USB collegato | apre la schermata USB (e spegne il Wi-Fi, se era acceso) |
 
 ## Home
 
@@ -92,6 +92,30 @@ In fondo alle schermate principali quattro etichette ricordano cosa fanno, nell'
 | Sinistra / destra, pagina avanti / indietro | pagina successiva / precedente |
 | Centro | cambia il valore |
 | Indietro, Home | Home |
+
+## Trasferimento Wi-Fi
+
+Vedi [Trasferimento Wi-Fi](/progetti/lectio/docs/trasferimento-wi-fi/).
+
+| Tasto | Azione |
+|---|---|
+| Elenco delle reti: su / giù | rete precedente / successiva |
+| Elenco delle reti: sinistra o pagina indietro / destra o pagina avanti | pagina di reti precedente / successiva |
+| Elenco delle reti: centro | sceglie la rete (o Altra rete..., Cerca di nuovo) |
+| Elenco delle reti: Menu | cerca di nuovo le reti |
+| Elenco delle reti: Indietro | Home |
+| Tastiera: frecce | muovono il cursore sui tasti |
+| Tastiera: centro | scrive il tasto scelto; su OK conferma |
+| Tastiera: pagina indietro | cancella l'ultimo carattere |
+| Tastiera: pagina avanti | minuscole, maiuscole, simboli |
+| Tastiera: Menu | nasconde o mostra quello che scrivi |
+| Tastiera: Indietro | annulla e torna all'elenco delle reti |
+| Mentre si collega: Indietro | annulla e torna alla Home |
+| Mentre si collega: Menu | sceglie un'altra rete |
+| Pagina aperta: centro | PIN nuovo |
+| Pagina aperta: Menu | spegne il Wi-Fi e torna all'elenco delle reti |
+| Pagina aperta: Indietro, Home | spegne il Wi-Fi e torna alla Home |
+| Collegamento non riuscito: centro, Menu | elenco delle reti |
 
 ## Giochi
 

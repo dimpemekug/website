@@ -8,7 +8,7 @@ section: "Funzionalità"
 
 ## Dove mettere i libri
 
-Collega il Kindle al computer (vedi [Unità USB](/progetti/lectio/docs/impostazioni-usb-e-giochi/)) e copia i libri nella cartella **`books`**, anche in sottocartelle. Lectio in realtà cerca i libri su tutto il disco, fino a quattro livelli di cartelle, saltando `system`, `lectio-flash`, `minios-flash`, `usbnet` ed `extensions` e i file e le cartelle che iniziano con un punto.
+Collega il Kindle al computer (vedi [Unità USB](/progetti/lectio/docs/impostazioni-usb-e-giochi/)) e copia i libri nella cartella **`books`**, anche in sottocartelle. Senza cavo, il [Trasferimento Wi-Fi](/progetti/lectio/docs/trasferimento-wi-fi/) mette i libri nella stessa cartella da un browser. Lectio in realtà cerca i libri su tutto il disco, fino a quattro livelli di cartelle, saltando `system`, `lectio-flash`, `minios-flash`, `usbnet` ed `extensions` e i file e le cartelle che iniziano con un punto.
 
 - **Formati riconosciuti**: `.epub`, `.pdf`, `.mobi`, `.fb2` e `.txt`, senza DRM.
 - Restano fuori `My Clippings.txt`, `I miei ritagli.txt` e `You are Jailbroken.txt`.
@@ -16,7 +16,7 @@ Collega il Kindle al computer (vedi [Unità USB](/progetti/lectio/docs/impostazi
 
 ### Copertine
 
-Al primo avvio, e dopo ogni collegamento USB con libri nuovi, Lectio crea le copertine e mostra **Preparo le copertine**, con una barra di avanzamento. Con **Indietro** («Più tardi») si ferma dopo il libro in corso: gli altri mostrano il nome del file finché la prossima scansione non crea la loro copertina.
+Al primo avvio, e dopo ogni collegamento USB o trasferimento Wi-Fi con libri nuovi, Lectio crea le copertine e mostra **Preparo le copertine**, con una barra di avanzamento. Con **Indietro** («Più tardi») si ferma dopo il libro in corso: gli altri mostrano il nome del file finché la prossima scansione non crea la loro copertina.
 
 Per gli EPUB la copertina è quella dichiarata nei metadati del libro, così un libro che si apre con un frontespizio mostra comunque la copertina vera; per gli altri formati è la prima pagina. Titolo e autore vengono dai metadati; senza titolo resta il nome del file.
 
@@ -27,6 +27,7 @@ La Home mostra in alto il titolo del libro che stai leggendo e il livello della 
 - **Continua a leggere** (solo se hai già aperto un libro)
 - **Libreria**
 - **Cartelle**
+- **Trasferimento Wi-Fi**: vedi [Trasferimento Wi-Fi](/progetti/lectio/docs/trasferimento-wi-fi/)
 - **Giochi**
 - **Impostazioni**
 

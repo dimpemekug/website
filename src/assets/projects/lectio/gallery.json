@@ -1,8 +1,8 @@
 {
   "captions": {
     "01-home": {
-      "it": "Home con la copertina di Orgoglio e pregiudizio, l'autore, il 35% letto e il menu: Continua a leggere, Libreria, Cartelle, Giochi, Impostazioni",
-      "en": "Home with the cover of Pride and Prejudice, its author, 35% read, and the menu: Continue reading, Library, Folders, Games, Settings"
+      "it": "Home con la copertina di Orgoglio e pregiudizio, l'autore, il 27% letto e il menu: Continua a leggere, Libreria, Cartelle, Trasferimento Wi-Fi, Giochi, Impostazioni",
+      "en": "Home with the cover of Pride and Prejudice, its author, 27% read, and the menu: Continue reading, Library, Folders, Wi-Fi transfer, Games, Settings"
     },
     "02-library": {
       "it": "Libreria nella scheda Recenti, in elenco: titolo e autore di ogni libro, con la percentuale letta o Finito",
@@ -21,12 +21,12 @@
       "en": "Options of a book over the library: Open, Information, Mark as finished, Remove from recents, Delete"
     },
     "06-reader": {
-      "it": "Pagina di un libro con la barra di stato: capitolo XIX, 6 minuti rimanenti, pagina 245 di 888 e 27%",
-      "en": "A book page with the status bar: chapter XIX, 6 minutes left, page 245 of 888, and 27%"
+      "it": "Pagina di un libro con la barra di stato: capitolo XIX, 7 minuti rimanenti, pagina 245 di 888 e 27%",
+      "en": "A book page with the status bar: chapter XIX, 7 minutes left, page 245 of 888, and 27%"
     },
     "07-book-menu": {
-      "it": "Menu del libro sopra la pagina: Indice, Vai a %, Aggiungi segnalibro, Tempo rimanente, Testo, Modalità notte, Barra di stato, Screenshot, Torna ai libri",
-      "en": "Book menu over the page: Contents, Go to %, Add bookmark, Time left, Text, Night mode, Status bar, Screenshot, Back to books"
+      "it": "Menu del libro sopra la pagina: Indice, Vai a %, Aggiungi segnalibro, Tempo rimanente, Testo, Modalità notte, Barra di stato, Evidenzia, Screenshot, Torna ai libri",
+      "en": "Book menu over the page: Contents, Go to %, Add bookmark, Time left, Text, Night mode, Status bar, Highlight, Screenshot, Back to books"
     },
     "08-text": {
       "it": "Menu Testo: carattere a 22 px, tipo di carattere, allineamento, stile del libro, margini e interlinea",
@@ -48,7 +48,27 @@
       "it": "Schermata USB del Kindle collegato a un computer, con i formati da copiare, lo spazio libero e il numero di libri",
       "en": "USB screen of the Kindle connected to a computer, with the formats to copy, the free space, and the number of books"
     },
-    "13-sleep": {
+    "13-wifi-networks": {
+      "it": "Scegli una rete: le reti Wi-Fi vicine in ordine di segnale, con il tipo di accesso, poi Altra rete per una rete nascosta e Cerca di nuovo",
+      "en": "Choose a network: the Wi-Fi networks in range by signal, with their kind of login, then Other network for a hidden one and Search again"
+    },
+    "14-wifi-keyboard": {
+      "it": "La password della rete scritta con la tastiera a schermo: cifre, lettere, tasti per maiuscole e simboli, spazio, Cancella e OK",
+      "en": "The network password typed on the on-screen keyboard: digits, letters, keys for capitals and symbols, space, Erase, and OK"
+    },
+    "15-wifi-pin": {
+      "it": "Trasferimento Wi-Fi collegato: l'indirizzo da aprire nel browser, il PIN di 5 cifre, i libri ricevuti ed eliminati e lo spazio libero",
+      "en": "Wi-Fi transfer connected: the address to open in a browser, the 5-digit PIN, books received and deleted, and the free space"
+    },
+    "16-wifi-page-pin": {
+      "it": "La pagina web di Lectio in un browser chiede il PIN che compare sul Kindle",
+      "en": "Lectio's web page in a browser asks for the PIN shown on the Kindle"
+    },
+    "17-wifi-page": {
+      "it": "La pagina web in un browser dopo il PIN: scegli i libri o trascinali nel riquadro, poi Manda al Kindle",
+      "en": "The web page in a browser after the PIN: choose books or drop them on the area, then Send to the Kindle"
+    },
+    "18-sleep": {
       "it": "Schermata di riposo con la copertina a tutto schermo del libro in lettura",
       "en": "Sleep screen with the full-screen cover of the book being read"
     }

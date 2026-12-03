@@ -8,7 +8,7 @@ section: "Features"
 
 ## Where to put your books
 
-Connect the Kindle to a computer (see [USB drive](/en/projects/lectio/docs/settings-usb-and-games/)) and copy your books into the **`books`** folder, subfolders included. Lectio actually looks for books on the whole drive, down to four folder levels, skipping `system`, `lectio-flash`, `minios-flash`, `usbnet`, and `extensions`, and the files and folders whose name starts with a dot.
+Connect the Kindle to a computer (see [USB drive](/en/projects/lectio/docs/settings-usb-and-games/)) and copy your books into the **`books`** folder, subfolders included. Without a cable, [Wi-Fi transfer](/en/projects/lectio/docs/wi-fi-transfer/) puts books into the same folder from a browser. Lectio actually looks for books on the whole drive, down to four folder levels, skipping `system`, `lectio-flash`, `minios-flash`, `usbnet`, and `extensions`, and the files and folders whose name starts with a dot.
 
 - **Formats**: `.epub`, `.pdf`, `.mobi`, `.fb2`, and `.txt`, without DRM.
 - `My Clippings.txt`, `I miei ritagli.txt`, and `You are Jailbroken.txt` are left out.
@@ -16,7 +16,7 @@ Connect the Kindle to a computer (see [USB drive](/en/projects/lectio/docs/setti
 
 ### Covers
 
-On the first start, and after each USB connection that brings new books, Lectio makes the covers and shows **Preparing covers** with a progress bar. **Back** ("Later") stops after the book in progress: the others show their file name until the next scan makes their cover.
+On the first start, and after each USB connection or Wi-Fi transfer that brings new books, Lectio makes the covers and shows **Preparing covers** with a progress bar. **Back** ("Later") stops after the book in progress: the others show their file name until the next scan makes their cover.
 
 For EPUB the cover is the one declared in the book's metadata, so a book that opens on a title page still shows its real cover; for the other formats it is the first page. Title and author come from the metadata; without a title, the file name stays.
 
@@ -27,6 +27,7 @@ Home shows at the top the title of the book you are reading and the battery leve
 - **Continue reading** (only once you have opened a book)
 - **Library**
 - **Folders**
+- **Wi-Fi transfer**: see [Wi-Fi transfer](/en/projects/lectio/docs/wi-fi-transfer/)
 - **Games**
 - **Settings**
 

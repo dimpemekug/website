@@ -67,6 +67,8 @@ Lectio goes back to Home, looks for new books, and prepares their covers. While 
 
 With deep sleep on, plugging in the cable may not wake the Kindle: press power, and USB mode starts.
 
+If you plug in the cable during [Wi-Fi transfer](/en/projects/lectio/docs/wi-fi-transfer/), Lectio switches Wi-Fi off and moves to the USB screen.
+
 ## Games
 
 From Home, choose **Games**: **Sudoku**, **Checkers**, and **Chess**. Games are saved in `.lectio` and resume where you left them. **Menu** opens the game's menu, **Back** leaves (in Checkers and Chess it first drops the chosen piece), **Home** goes to Home.

@@ -1,8 +1,8 @@
 ---
 title: "Keys"
-description: "Table of Lectio's keys for every screen of the Kindle: Home, library, folders, reading, menus, settings, games, and the power key."
+description: "Table of Lectio's keys for every screen of the Kindle: Home, library, folders, reading, menus, settings, Wi-Fi, games, and the power key."
 project: "lectio"
-order: 6
+order: 7
 section: "Reference"
 ---
 
@@ -16,7 +16,7 @@ At the bottom of the main screens, four labels remind you what Back, the centre,
 |---|---|
 | Power | switches the Kindle off; pressed again, switches it on |
 | Home | goes to Home (except while the USB cable is in) |
-| USB cable plugged in | opens the USB screen |
+| USB cable plugged in | opens the USB screen (and switches Wi-Fi off, if it was on) |
 
 ## Home
 
@@ -92,6 +92,30 @@ At the bottom of the main screens, four labels remind you what Back, the centre,
 | Left / right, page forward / back | next / previous page |
 | Centre | changes the value |
 | Back, Home | Home |
+
+## Wi-Fi transfer
+
+See [Wi-Fi transfer](/en/projects/lectio/docs/wi-fi-transfer/).
+
+| Key | Action |
+|---|---|
+| List of networks: up / down | previous / next network |
+| List of networks: left or page back / right or page forward | previous / next page of networks |
+| List of networks: centre | picks the network (or Other network..., Search again) |
+| List of networks: Menu | searches for networks again |
+| List of networks: Back | Home |
+| Keyboard: arrows | move the cursor over the keys |
+| Keyboard: centre | types the chosen key; on OK, confirms |
+| Keyboard: page back | deletes the last character |
+| Keyboard: page forward | lower case, capitals, symbols |
+| Keyboard: Menu | hides or shows what you type |
+| Keyboard: Back | cancels and returns to the list of networks |
+| While connecting: Back | cancels and goes to Home |
+| While connecting: Menu | chooses another network |
+| Page open: centre | new PIN |
+| Page open: Menu | switches Wi-Fi off and goes to the list of networks |
+| Page open: Back, Home | switches Wi-Fi off and goes to Home |
+| Connection failed: centre, Menu | list of networks |
 
 ## Games
 

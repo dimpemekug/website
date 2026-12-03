@@ -67,6 +67,8 @@ Lectio torna alla Home, cerca i libri nuovi e prepara le loro copertine. Mentre 
 
 Con la sospensione profonda attiva, collegare il cavo potrebbe non risvegliare il Kindle: premi l'accensione e la modalità USB parte.
 
+Se colleghi il cavo durante il [Trasferimento Wi-Fi](/progetti/lectio/docs/trasferimento-wi-fi/), Lectio spegne il Wi-Fi e passa alla schermata USB.
+
 ## Giochi
 
 Dalla Home scegli **Giochi**: **Sudoku**, **Dama** e **Scacchi**. Le partite restano salvate in `.lectio` e riprendono da dove le avevi lasciate. **Menu** apre il menu del gioco, **Indietro** esce (a Dama e Scacchi prima lascia il pezzo scelto), **Home** torna alla Home.
