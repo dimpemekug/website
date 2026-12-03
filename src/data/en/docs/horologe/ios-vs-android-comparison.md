@@ -8,7 +8,7 @@ section: "Platforms"
 
 ## Two native versions, the same features
 
-Horologe for **iOS** (1.4.0) and for **Android** (the changes after 2.2.0) have nearly the same features: watch record, gallery, attachments, services with reminders, accuracy assistant, wear diary, statistics with the To do section, ten sort orders, undoable delete, insurance PDF, CSV and ZIP backup, with the same items under **Backup & restore**. They use the same SQLite database (schema version 11), the same image folder and the same backup format, so a collection moves from one system to the other without losing anything.
+Horologe for **iOS** (1.4.0) and for **Android** (2.3.0) have nearly the same features: watch record, gallery, attachments, services with reminders, accuracy assistant, wear diary, statistics with the To do section, ten sort orders, undoable delete, insurance PDF, CSV and ZIP backup, with the same items under **Backup & restore**. They use the same SQLite database (schema version 11), the same image folder and the same backup format, so a collection moves from one system to the other without losing anything.
 
 The differences are few and mostly come from what each system offers.
 

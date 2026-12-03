@@ -8,7 +8,7 @@ section: "Piattaforme"
 
 ## Due versioni native, le stesse funzioni
 
-Horologe per **iOS** (1.4.0) e per **Android** (le modifiche successive alla 2.2.0) hanno quasi le stesse funzioni: scheda dell'orologio, galleria, allegati, revisioni con promemoria, assistente di precisione, diario al polso, statistiche con la sezione «Da fare», dieci ordinamenti, eliminazione annullabile, PDF per l'assicurazione, CSV e backup ZIP, con le stesse voci in **Backup e ripristino**. Usano lo stesso database SQLite (schema versione 11), la stessa cartella delle immagini e lo stesso formato di backup, quindi una collezione passa da un sistema all'altro senza perdite.
+Horologe per **iOS** (1.4.0) e per **Android** (2.3.0) hanno quasi le stesse funzioni: scheda dell'orologio, galleria, allegati, revisioni con promemoria, assistente di precisione, diario al polso, statistiche con la sezione «Da fare», dieci ordinamenti, eliminazione annullabile, PDF per l'assicurazione, CSV e backup ZIP, con le stesse voci in **Backup e ripristino**. Usano lo stesso database SQLite (schema versione 11), la stessa cartella delle immagini e lo stesso formato di backup, quindi una collezione passa da un sistema all'altro senza perdite.
 
 Le differenze sono poche e riguardano soprattutto ciò che ciascun sistema offre.
 
