@@ -13,7 +13,7 @@ tags:
   - macos
   - audio
   - content-creation
-draft: true
+draft: false
 ---
 
 You bought an album in FLAC from an independent music store, and the Music app on your Mac ignores it. You need a USB stick for a car stereo that only plays MP3. You want to rip your old CDs once, without having to do it again in ten years. Three different problems, one question behind them: which audio format to use. The answer depends on where you'll listen to the files, and on one simple rule worth remembering: quality lost in a conversion never comes back.

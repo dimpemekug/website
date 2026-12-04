@@ -13,7 +13,7 @@ tags:
   - macos
   - audio
   - content-creation
-draft: true
+draft: false
 ---
 
 Hai comprato un album in FLAC da un sito di musica indipendente e l'app Musica del Mac lo ignora. Devi preparare una chiavetta per l'autoradio, che legge solo MP3. Vuoi digitalizzare i vecchi CD una volta sola, senza doverlo rifare tra dieci anni. Sono tre problemi diversi con la stessa domanda dietro: quale formato audio usare. La risposta dipende da dove ascolterai i file, e da una regola semplice da ricordare: la qualità persa in una conversione non torna più.
