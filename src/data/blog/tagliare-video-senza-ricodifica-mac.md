@@ -5,7 +5,7 @@ seoDescription: "Come tagliare un video sul Mac senza perdere qualità: cosa son
 description: Togliere l'inizio e la fine di un filmato non dovrebbe costare qualità né mezz'ora di esportazione. Cosa sono i fotogrammi chiave, quando basta copiare il video così com'è e quando ricodificare è inevitabile.
 pubDatetime: 2026-10-31T08:00:00Z
 related:
-  - macos-27-golden-gate-fine-intel-2026
+  - flac-mp3-aac-quale-formato-audio-mac
   - aprire-rar-protetto-mac
   - togliere-posizione-gps-foto-iphone-mac
 relatedProjects:

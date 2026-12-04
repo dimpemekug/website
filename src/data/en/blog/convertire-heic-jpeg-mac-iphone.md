@@ -5,7 +5,7 @@ seoDescription: "What the iPhone's HEIC format is, when it's worth keeping and h
 pubDatetime: 2026-11-18T11:00:00Z
 related:
   - togliere-posizione-gps-foto-iphone-mac
-  - data-scatto-sbagliata-foto-mac
+  - flac-mp3-aac-quale-formato-audio-mac
   - tagliare-video-senza-ricodifica-mac
 relatedProjects:
   - resizo

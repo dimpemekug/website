@@ -5,7 +5,7 @@ seoDescription: "How to trim a video on your Mac without losing quality: what ke
 description: Removing the start and end of a clip shouldn't cost you quality or half an hour of exporting. What keyframes are, when you can simply copy the video as it is, and when re-encoding can't be avoided.
 pubDatetime: 2026-10-31T08:00:00Z
 related:
-  - macos-27-golden-gate-fine-intel-2026
+  - flac-mp3-aac-quale-formato-audio-mac
   - aprire-rar-protetto-mac
   - togliere-posizione-gps-foto-iphone-mac
 relatedProjects:
