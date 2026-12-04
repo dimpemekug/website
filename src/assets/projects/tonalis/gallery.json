@@ -1,0 +1,44 @@
+{
+  "captions": {
+    "01-queue": {
+      "it": "La finestra principale mentre converte un album di otto brani, con la coda aperta e il peso di ogni file rispetto all'originale",
+      "en": "The main window converting an eight-track album, with the queue open and each file's size compared with the original"
+    },
+    "02-studio": {
+      "it": "Lo Studio con la forma d'onda, l'inizio e la fine del taglio, le dissolvenze e le misure di loudness, picco e silenzi",
+      "en": "The Studio with the waveform, trim start and end, fades, and loudness, peak, and silence measurements"
+    },
+    "03-ab": {
+      "it": "Lo Studio sul lato B con il preset Podcast: loudness e picco prima e dopo la conversione",
+      "en": "The Studio on side B with the Podcast preset: loudness and peak before and after conversion"
+    },
+    "04-studio-tags": {
+      "it": "Il pannello dei tag nello Studio, con copertina, titolo, artista, album, traccia e disco",
+      "en": "The tag panel in the Studio, with artwork, title, artist, album, track, and disc"
+    },
+    "05-tags": {
+      "it": "La finestra Tag con gli otto brani di un album scelti insieme e i campi con valori diversi",
+      "en": "The Tags window with an album's eight tracks selected together and the fields with multiple values"
+    },
+    "06-presets": {
+      "it": "Impostazioni › Preset sul preset Podcast: canali, normalizzazione a −16 LUFS, taglio dei silenzi e la regola «Genere diventa Podcast»",
+      "en": "Settings › Presets on the Podcast preset: channels, normalization to −16 LUFS, silence trimming, and the rule \"Genre becomes Podcast\""
+    },
+    "07-watched": {
+      "it": "Impostazioni › Cartelle sorvegliate con tre cartelle, ciascuna con il suo preset e le sue opzioni",
+      "en": "Settings › Watched Folders with three folders, each with its own preset and options"
+    },
+    "08-format": {
+      "it": "Formato e qualità scelti nella finestra, con tre file in attesa del pulsante Converti",
+      "en": "Format and quality chosen in the window, with three files waiting for the Convert button"
+    },
+    "09-menubar": {
+      "it": "Il menu nella barra dei menu con l'avanzamento delle conversioni e le cartelle sorvegliate",
+      "en": "The menu bar menu with conversion progress and the watched folders"
+    },
+    "10-dark": {
+      "it": "Lo Studio in tema scuro, con la forma d'onda ingrandita 8×",
+      "en": "The Studio in dark mode, with the waveform zoomed to 8×"
+    }
+  }
+}
