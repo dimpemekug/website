@@ -15,6 +15,7 @@ Lo stesso elenco è nell'app, in **Aiuto › Comandi di Tonalis** (<kbd>⌘</kbd
 | Trascina file o cartelle | Li converte; con l'avvio manuale li mette in attesa di **Converti** |
 | <kbd>⌥</kbd> + trascina | Apre i file nello Studio invece di convertirli |
 | Clic sull'area | Sceglie i file da convertire |
+| Trascina un file convertito | Lo copia nel Finder o in un'altra app, dalla coda o da «Trascina i file da qui» |
 | <kbd>↩</kbd> | **Converti**, con l'avvio manuale |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> | Converti file… |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Apri nello Studio… |
@@ -31,11 +32,13 @@ Lo stesso elenco è nell'app, in **Aiuto › Comandi di Tonalis** (<kbd>⌘</kbd
 | Clic sulla forma d'onda | Sposta la testina |
 | Trascina le maniglie | Sposta inizio e fine del tratto |
 | Trascina i pallini arancioni | Allunga le dissolvenze |
+| Trascina un file sullo Studio | Lo apre in un altro Studio |
 | <kbd>I</kbd> | Inizio alla testina |
 | <kbd>O</kbd> | Fine alla testina |
 | <kbd>←</kbd> · <kbd>→</kbd> | Indietro o avanti di 1 secondo |
 | <kbd>⇧</kbd> <kbd>←</kbd> · <kbd>⇧</kbd> <kbd>→</kbd> | Indietro o avanti di 10 secondi |
 | <kbd>↖</kbd> (<kbd>fn</kbd> <kbd>←</kbd>) | All'inizio del tratto |
+| <kbd>L</kbd> | Ripeti il tratto |
 | <kbd>⌘</kbd> <kbd>+</kbd> · <kbd>⌘</kbd> <kbd>−</kbd> | Ingrandisci, rimpicciolisci |
 | <kbd>⌘</kbd> <kbd>0</kbd> | Tutto il file nella vista |
 | Pizzico · scorrimento | Ingrandisce e sposta la forma d'onda |

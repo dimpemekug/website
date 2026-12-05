@@ -20,18 +20,18 @@ Tonalis converts audio files on your Mac. Drop them into the window, pick a pres
 
 ## Key Features
 
-- **Drop and convert**: single files or whole folders, subfolders included, converted a few at a time; the queue shows progress, errors with Try Again, and how each file's size compares with the original
+- **Drop and convert**: single files or whole folders, subfolders included, converted a few at a time; the queue shows progress and time left, errors with Try Again, how each file's size compares with the original, and the space saved; converted files can be dragged to the Finder or another app
 - **Automatic or manual start**: files start as soon as you drop them, or wait for the Convert button, so you can add more and change the format before you begin
 - **Six output formats**: AAC, Apple Lossless, FLAC, WAV, AIFF, and MP3 (with the LAME encoder); input from the formats macOS can read and the audio of MOV, MP4, and M4V videos
 - **Your choice of quality**: constant or variable bit rate, sample rate, bit depth, and channels, from mono to stereo; with an estimate of how much a minute of converted audio takes
 - **Ready-made presets**: iPhone and Music, Podcast, Lossless archive, Maximum compatibility, and Video editing, plus the ones you make
 - **The right volume**: normalization to the loudness you choose (from −24 to −9 LUFS, measured to EBU R128) without letting the peak go above −1 dBFS, and trimming of silence at the start and end
 - **File names from pieces**: original name, date, preset name, format, tags such as track, artist, and title, and your own text
-- **Studio**: a waveform with start, end, and fades you can drag or type, zoom up to 64×, undo, integrated loudness, peak, and edge silence; A/B listening between the original and the preset's result before you export
+- **Studio**: a waveform with start, end, and fades you can drag or type, zoom up to 64×, looped playback of the selection, undo, integrated loudness, peak, and edge silence; A/B listening between the original and the preset's result before you export
 - **Tags and artwork**: title, artist, album, track, disc, composer, BPM, lyrics, and artwork carry over to the converted file, in every format
-- **Tag editing without converting**: in MP3, M4A, FLAC, WAV, and AIFF, without touching the audio and with Restore Original; a whole album at once, with track numbering and tags taken from file names
+- **Tag editing without converting**: in MP3, M4A, FLAC, WAV, and AIFF, without touching the audio and with Restore Original; a whole album at once, in a list with artwork and sortable columns, with track numbering and tags taken from file names
 - **Tag rules in presets**: for example "Genre becomes Podcast" or the album taken from the folder name
-- **Watched folders**: audio files that arrive in a folder are converted automatically with that folder's preset; Tonalis waits until the copy has finished, and originals stay, move aside, or go to the Trash
+- **Watched folders**: audio files that arrive in a folder are converted automatically with that folder's preset; Tonalis waits until the copy has finished, shows how many files each folder has converted, and originals stay, move aside, or go to the Trash
 - **Always at hand**: a menu bar icon, "Convert with Tonalis", "Open in Tonalis Studio", and "Edit Tags with Tonalis" in the Finder's contextual menu, progress on the Dock icon, and a notification when it's done
 - **Private**: no account and no Internet connection; the folders Tonalis can access are listed in Settings and you remove them with one click
 - **Light, dark, or system appearance**: interface in English and Italian

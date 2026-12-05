@@ -15,6 +15,7 @@ The same list is in the app, under **Help › Tonalis Commands** (<kbd>⌘</kbd>
 | Drag files or folders | Converts them; with the manual start, puts them on hold for **Convert** |
 | <kbd>⌥</kbd> + drag | Opens the files in the Studio instead of converting them |
 | Click the area | Chooses files to convert |
+| Drag a converted file | Copies it to the Finder or another app, from the queue or from "Drag the files from here" |
 | <kbd>↩</kbd> | **Convert**, with the manual start |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> | Convert Files… |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Open in Studio… |
@@ -31,11 +32,13 @@ The same list is in the app, under **Help › Tonalis Commands** (<kbd>⌘</kbd>
 | Click the waveform | Moves the playhead |
 | Drag the handles | Moves the start and end of the selection |
 | Drag the orange dots | Lengthens the fades |
+| Drag a file onto the Studio | Opens it in another Studio |
 | <kbd>I</kbd> | Set Start at Playhead |
 | <kbd>O</kbd> | Set End at Playhead |
 | <kbd>←</kbd> · <kbd>→</kbd> | Back or forward 1 second |
 | <kbd>⇧</kbd> <kbd>←</kbd> · <kbd>⇧</kbd> <kbd>→</kbd> | Back or forward 10 seconds |
 | <kbd>↖</kbd> (<kbd>fn</kbd> <kbd>←</kbd>) | Go to Selection Start |
+| <kbd>L</kbd> | Loop Selection |
 | <kbd>⌘</kbd> <kbd>+</kbd> · <kbd>⌘</kbd> <kbd>−</kbd> | Zoom In, Zoom Out |
 | <kbd>⌘</kbd> <kbd>0</kbd> | Fit Whole File |
 | Pinch · scroll | Zooms and moves the waveform |

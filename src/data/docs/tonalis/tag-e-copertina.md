@@ -44,7 +44,7 @@ Per più file insieme, per esempio un album intero, apri la finestra Tag:
 - il servizio **Modifica i tag con Tonalis** del Finder;
 - **Modifica i tag** nel menu contestuale di un file convertito, nella coda.
 
-Trascina nella finestra file o cartelle intere, oppure usa **Aggiungi file…**. A sinistra c'è l'elenco con numero di traccia, titolo, artista, album e nome del file; a destra i tag dei file scelti.
+Trascina nella finestra file o cartelle intere, oppure usa **Aggiungi file…**. A sinistra c'è l'elenco con la miniatura della copertina, numero di traccia, titolo, artista, album e nome del file; a destra i tag dei file scelti. Un clic sull'intestazione di una colonna ordina l'elenco (per traccia: prima tutte quelle del disco 1, poi del disco 2); con il clic destro sull'intestazione puoi mostrare anche le colonne **Genere** e **Anno**.
 
 ### Più file insieme
 
@@ -53,7 +53,7 @@ Scegli più file con <kbd>⌘</kbd> o <kbd>⇧</kbd> e un clic. Dove i file hann
 Nella barra degli strumenti:
 
 - **Tag dal nome del file**: riempie i tag dei file scelti dal loro nome, secondo uno schema: «Traccia - Titolo», «Traccia Titolo», «Traccia. Titolo», «Artista - Titolo», «Traccia - Artista - Titolo» o «Artista - Album - Traccia - Titolo». Traccia e anno devono essere cifre; i file il cui nome non segue lo schema restano come sono.
-- **Numera le tracce**: numera i file scelti nell'ordine dell'elenco, 1, 2, 3…, e scrive il totale.
+- **Numera le tracce**: numera i file scelti nell'ordine dell'elenco, 1, 2, 3…, e scrive il totale. Se hai ordinato l'elenco per una colonna, conta quell'ordine.
 - **Annulla le modifiche**: rimette i tag dei file scelti com'erano.
 - **Salva** (<kbd>⌘</kbd> <kbd>S</kbd>): scrive nei file i tag modificati.
 

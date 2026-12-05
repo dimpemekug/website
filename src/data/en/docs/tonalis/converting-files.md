@@ -58,11 +58,14 @@ Because of the macOS sandbox, dropping a file gives access to that file only. Th
 
 ## The queue
 
-While converting, the area shows "Converting 8 files", the progress bar, the file being worked on, and **Cancel**. With the manual start, files dropped while the queue is working wait for the **Add to Queue** button. At the end you get **Show in Finder** and **New conversion**.
+While converting, the area shows "Converting 8 files", how many are done ("4 of 8"), the progress bar, and how long is left ("about 40 s left"; in the first few seconds "Estimating time left…"). Below are the files being worked on, each with its own small bar (beyond three, "and 2 more in progress"), and **Cancel**. With the manual start, files dropped while the queue is working wait for the **Add to Queue** button.
+
+At the end the area says how many files are ready and how much space they saved, for example "58 MB smaller · −53 %" (orange if the files grew), with **Show in Finder** and **New conversion**. Below, the **Drag the files from here** pill takes all the converted files at once to the Finder, Music, Mail, or another app.
 
 Below, the **Queue** lists every file:
 
-- the name of the file produced and how its size compares with the original, for example "−53 %"; if the converted file is larger, the percentage is orange;
+- the name of the file produced, from which format to which, and how its size compares with the original, for example "FLAC → AAC · 13.7 MB → 6.4 MB · −53 %"; if the converted file is larger, the percentage is orange. The source format comes from the extension: an `.m4a` file shows as "M4A", whether it's AAC or Apple Lossless;
+- a completed row can be dragged to the Finder or another app, to copy the converted file there;
 - for a file that failed, the full error and **Try again**;
 - on hover, buttons to show it in the Finder and to open it in the Studio;
 - double-clicking a row opens the file in the Studio;

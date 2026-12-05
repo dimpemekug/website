@@ -16,15 +16,16 @@ Files already in the folder are left as they are. To convert those too, use **Co
 
 ## Options for each folder
 
-Each folder has its own section:
+Each folder has its own section, headed by the folder's name with the path of the folder that contains it below:
 
-- **Watch this folder**: turns the folder on and off without removing it.
+- **Watch this folder**: turns the folder on and off without removing it. A folder that's off shows only this switch and the buttons at the bottom; the other options come back when you turn it on again.
+- **Activity**: how many files the folder has converted since Tonalis opened and which was the last, for example "12 files converted · last: Interview.wav, 10 minutes ago". The count isn't saved and starts again every time the app opens.
 - **Preset**: the preset to convert with.
 - **Include subfolders**: off by default. When on, Tonalis also converts files that arrive in subfolders.
 - **Converted files**: **In the "Converted" subfolder** (default) or **In another folder…**. The other folder can't be the watched folder or one of its subfolders, or converted files would be converted again.
 - **After conversion, originals**: **Stay where they are** (default), **Move to "Originals"** (a subfolder), or **Move to the Trash**. Tonalis never permanently deletes a file: you can recover it from the Trash until you empty it.
 
-The buttons at the bottom of the section are **Convert Existing Files**, **Show in Finder**, and **Remove**, which stops watching the folder (the files stay where they are).
+The buttons at the bottom of the section are **Convert Existing Files** (for folders that are on only), **Show in Finder**, and **Remove**, which stops watching the folder (the files stay where they are).
 
 The "Converted" and "Originals" subfolders take their names in the app's language at the time you add the folder. Tonalis doesn't look at the files inside them. If files arrive in subfolders, the same subfolders are recreated inside "Converted" and "Originals".
 

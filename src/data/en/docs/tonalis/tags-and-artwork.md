@@ -44,7 +44,7 @@ For several files at once, for example a whole album, open the Tags window:
 - the Finder's **Edit Tags with Tonalis** service;
 - **Edit Tags** in the contextual menu of a converted file, in the queue.
 
-Drag files or whole folders into the window, or use **Add Files…**. On the left is the list with track number, title, artist, album, and file name; on the right, the tags of the selected files.
+Drag files or whole folders into the window, or use **Add Files…**. On the left is the list with an artwork thumbnail, track number, title, artist, album, and file name; on the right, the tags of the selected files. Clicking a column header sorts the list (by track: first all the tracks of disc 1, then disc 2); right-clicking the header lets you also show the **Genre** and **Year** columns.
 
 ### Several files at once
 
@@ -53,7 +53,7 @@ Select several files with <kbd>⌘</kbd> or <kbd>⇧</kbd> and a click. Where th
 In the toolbar:
 
 - **Tags from File Name**: fills the tags of the selected files from their names, following a pattern: "Track - Title", "Track Title", "Track. Title", "Artist - Title", "Track - Artist - Title", or "Artist - Album - Track - Title". Track and year must be digits; files whose names don't follow the pattern are left as they are.
-- **Number Tracks**: numbers the selected files in list order, 1, 2, 3…, and writes the total.
+- **Number Tracks**: numbers the selected files in list order, 1, 2, 3…, and writes the total. If you sorted the list by a column, that order counts.
 - **Revert Changes**: puts the tags of the selected files back as they were.
 - **Save** (<kbd>⌘</kbd> <kbd>S</kbd>): writes the changed tags to the files.
 

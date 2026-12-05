@@ -15,7 +15,7 @@ Lo Studio lavora su un file alla volta. Serve a tagliare l'inizio e la fine, agg
 - Doppio clic su una riga della coda, o **Apri nello Studio** dal suo menu contestuale.
 - Dal Finder: **Apri con › Tonalis**, il servizio **Apri nello Studio di Tonalis**, o trascinando il file sull'icona di Tonalis nel Dock.
 
-Ogni file si apre in una finestra a sé. Si possono aprire anche i video: lo Studio ne usa l'audio.
+Ogni file si apre in una finestra a sé: anche un file trascinato su uno Studio già aperto si apre in un altro Studio, e quello aperto resta com'è. Si possono aprire anche i video: lo Studio ne usa l'audio.
 
 ## La barra in alto
 
@@ -27,6 +27,8 @@ Ogni file si apre in una finestra a sé. Si possono aprire anche i video: lo Stu
 ## Forma d'onda e taglio
 
 - **Un clic** sulla forma d'onda sposta la testina; la **barra spaziatrice** avvia e ferma l'ascolto.
+- Il pulsante con le frecce accanto ad **Ascolta**, **Ripeti il tratto** (<kbd>L</kbd>), fa ripartire l'ascolto dall'inizio del tratto quando arriva alla fine. La scelta si ricorda per gli Studio successivi.
+- Passando con il puntatore sulla forma d'onda compare il tempo in quel punto, al decimo di secondo; lo stesso succede mentre trascini maniglie e dissolvenze.
 - **Le maniglie arancioni** ai lati segnano inizio e fine del tratto da tenere: trascinale, oppure scrivi i tempi nei campi **Inizio** e **Fine**, al decimo di secondo.
 - Durante l'ascolto, <kbd>I</kbd> mette l'inizio alla testina e <kbd>O</kbd> la fine.
 - Il menu con le forbici offre **Taglia i silenzi ai bordi** e **Tutto il file**.
@@ -56,7 +58,7 @@ Sotto la forma d'onda tre riquadri descrivono il file:
 - **Picco dei campioni**, in dBFS, con la tacca a −1 dBFS: sopra quel valore compare «Rischio di distorsione».
 - **Silenzio ai bordi**: quanto silenzio c'è all'inizio e alla fine, con il pulsante **Taglia** che sposta le maniglie dove comincia e finisce il suono.
 
-Sul lato B le misure mostrano anche i valori dopo la conversione («dopo: −19,9 LUFS»).
+Sotto le barre di loudness e picco c'è una scala da −40 a 0, a passi di 10; sulla barra del picco è segnata la zona oltre −1 dBFS. Sul lato B le misure mostrano anche i valori dopo la conversione («dopo: −19,9 LUFS»).
 
 ### Normalizza questo file
 

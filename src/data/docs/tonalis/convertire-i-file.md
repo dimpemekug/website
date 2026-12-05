@@ -58,11 +58,14 @@ Per la sandbox di macOS, trascinare un file dà accesso solo a quel file. La pri
 
 ## La coda
 
-Durante la conversione l'area mostra «Converto 8 file», la barra di avanzamento, il file in lavorazione e **Annulla**. Con l'avvio manuale, i file rilasciati mentre la coda lavora aspettano il pulsante **Aggiungi alla coda**. Alla fine compaiono **Mostra nel Finder** e **Nuova conversione**.
+Durante la conversione l'area mostra «Converto 8 file», quanti sono pronti («4 di 8»), la barra di avanzamento e quanto manca («ancora circa 40 s»; nei primi secondi «Calcolo il tempo rimanente…»). Sotto ci sono i file in lavorazione, ognuno con la sua barretta (oltre i tre, «e altri 2 in corso»), e **Annulla**. Con l'avvio manuale, i file rilasciati mentre la coda lavora aspettano il pulsante **Aggiungi alla coda**.
+
+Alla fine l'area dice quanti file sono pronti e quanto spazio hanno fatto risparmiare, per esempio «58 MB in meno · −53 %» (in arancione se i file sono cresciuti), con **Mostra nel Finder** e **Nuova conversione**. Sotto, la pastiglia **Trascina i file da qui** porta tutti i file convertiti insieme nel Finder, in Musica, in Mail o in un'altra app.
 
 Sotto, la **Coda** elenca ogni file:
 
-- il nome del file prodotto e quanto pesa rispetto all'originale, per esempio «−53 %»; se il file convertito è più grande, la percentuale è in arancione;
+- il nome del file prodotto, da quale formato a quale e quanto pesa rispetto all'originale, per esempio «FLAC → AAC · 13,7 MB → 6,4 MB · −53 %»; se il file convertito è più grande, la percentuale è in arancione. Il formato di partenza viene dall'estensione: un file `.m4a` compare come «M4A», che sia AAC o Apple Lossless;
+- una riga completata si trascina nel Finder o in un'altra app, per copiarci il file convertito;
 - per un file non riuscito, l'errore per intero e **Riprova**;
 - al passaggio del mouse, i pulsanti per mostrarlo nel Finder e per aprirlo nello Studio;
 - con un doppio clic su una riga, il file si apre nello Studio;

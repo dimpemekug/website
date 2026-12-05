@@ -15,7 +15,7 @@ The Studio works on one file at a time. It's for trimming the start and end, add
 - Double-clicking a row of the queue, or **Open in Studio** from its contextual menu.
 - From the Finder: **Open With › Tonalis**, the **Open in Tonalis Studio** service, or dragging the file onto the Tonalis icon in the Dock.
 
-Each file opens in its own window. Videos open too: the Studio uses their audio.
+Each file opens in its own window: a file dragged onto a Studio that's already open also opens in another Studio, and the open one stays as it is. Videos open too: the Studio uses their audio.
 
 ## The top bar
 
@@ -27,6 +27,8 @@ Each file opens in its own window. Videos open too: the Studio uses their audio.
 ## Waveform and trimming
 
 - **Clicking** the waveform moves the playhead; the **space bar** starts and stops playback.
+- The arrows button next to **Play**, **Loop Selection** (<kbd>L</kbd>), starts playback again from the beginning of the selection when it reaches the end. The choice is remembered for later Studios.
+- Hovering over the waveform shows the time at that point, to the tenth of a second; the same happens while you drag the handles and fades.
 - **The orange handles** at the sides mark the start and end of the part to keep: drag them, or type the times in the **Start** and **End** fields, to the tenth of a second.
 - While listening, <kbd>I</kbd> sets the start at the playhead and <kbd>O</kbd> the end.
 - The scissors menu offers **Trim silence at the edges** and **Whole file**.
@@ -56,7 +58,7 @@ Below the waveform, three panels describe the file:
 - **Sample peak**, in dBFS, with a mark at −1 dBFS: above that value "May distort" appears.
 - **Silence at the edges**: how much silence there is at the start and end, with a **Trim** button that moves the handles to where the sound begins and ends.
 
-On side B the meters also show the values after conversion ("after: −19.9 LUFS").
+Below the loudness and peak bars is a scale from −40 to 0, in steps of 10; the peak bar marks the zone above −1 dBFS. On side B the meters also show the values after conversion ("after: −19.9 LUFS").
 
 ### Normalize This File
 

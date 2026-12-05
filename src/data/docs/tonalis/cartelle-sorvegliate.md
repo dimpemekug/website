@@ -16,15 +16,16 @@ I file che sono già nella cartella restano come sono. Per convertire anche quel
 
 ## Le opzioni di ogni cartella
 
-Ogni cartella ha la sua sezione:
+Ogni cartella ha la sua sezione, con in testa il nome della cartella e sotto il percorso di quella che la contiene:
 
-- **Sorveglia questa cartella**: accende e spegne la cartella senza toglierla.
+- **Sorveglia questa cartella**: accende e spegne la cartella senza toglierla. Una cartella spenta mostra solo questo interruttore e i pulsanti in fondo; le altre opzioni tornano quando la riaccendi.
+- **Attività**: quanti file ha convertito la cartella da quando Tonalis è aperta e qual è l'ultimo, per esempio «12 file convertiti · ultimo: Intervista.wav, 10 minuti fa». Il conto non si salva e riparte a ogni apertura dell'app.
 - **Preset**: il preset con cui convertire.
 - **Guarda anche nelle sottocartelle**: spenta per impostazione predefinita. Accesa, Tonalis converte anche i file che arrivano nelle sottocartelle.
 - **File convertiti**: **Nella sottocartella «Convertiti»** (predefinito) oppure **In un'altra cartella…**. L'altra cartella non può essere quella sorvegliata né una sua sottocartella, altrimenti i file convertiti verrebbero convertiti di nuovo.
 - **Dopo la conversione, gli originali**: **Restano dove sono** (predefinito), **Vanno in «Originali»** (una sottocartella) o **Vanno nel Cestino**. Tonalis non elimina mai un file definitivamente: dal Cestino si recupera finché non lo svuoti.
 
-I pulsanti in fondo alla sezione sono **Converti i file già presenti**, **Mostra nel Finder** e **Togli**, che smette di sorvegliare la cartella (i file restano dove sono).
+I pulsanti in fondo alla sezione sono **Converti i file già presenti** (solo per le cartelle accese), **Mostra nel Finder** e **Togli**, che smette di sorvegliare la cartella (i file restano dove sono).
 
 Le sottocartelle «Convertiti» e «Originali» prendono il nome nella lingua dell'app al momento in cui aggiungi la cartella. Tonalis non guarda i file che contengono. Se i file arrivano in sottocartelle, le stesse sottocartelle si ricreano dentro «Convertiti» e «Originali».
 

@@ -1,8 +1,8 @@
 {
   "captions": {
     "01-queue": {
-      "it": "La finestra principale mentre converte un album di otto brani, con la coda aperta e il peso di ogni file rispetto all'originale",
-      "en": "The main window converting an eight-track album, with the queue open and each file's size compared with the original"
+      "it": "La finestra principale mentre converte un album di otto brani: i file in corso, il tempo rimanente e la coda con il peso di ogni file rispetto all'originale",
+      "en": "The main window converting an eight-track album: the files in progress, the time left, and the queue with each file's size compared with the original"
     },
     "02-studio": {
       "it": "Lo Studio con la forma d'onda, l'inizio e la fine del taglio, le dissolvenze e le misure di loudness, picco e silenzi",
