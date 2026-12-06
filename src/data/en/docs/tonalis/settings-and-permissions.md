@@ -29,7 +29,7 @@ Settings open with **Tonalis › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>) or 
 | **Starting Conversion** | Automatic, Manual | Automatic |
 | **Save converted files** | Next to the original, In a folder | Next to the original |
 | **Recreate dropped subfolders** | on, off | on |
-| **Simultaneous conversions** | 1 to 8 | half the Mac's cores, between 2 and 6 |
+| **Simultaneous conversions** | 1 to 8 | the Mac's performance cores minus one, between 2 and 8 |
 | **Notify when conversion finishes** | on, off | on |
 
 - **In the window**: with **Presets** the window shows the preset menu, with **Format and quality** the format buttons and the quality, sample rate, and channel menus.

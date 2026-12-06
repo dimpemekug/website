@@ -20,7 +20,7 @@ Tonalis converts audio files on your Mac. Drop them into the window, pick a pres
 
 ## Key Features
 
-- **Drop and convert**: single files or whole folders, subfolders included, converted a few at a time; the queue shows progress and time left, errors with Try Again, how each file's size compares with the original, and the space saved; converted files can be dragged to the Finder or another app
+- **Drop and convert**: single files or whole folders, subfolders included, converted a few at a time; the queue shows progress and time left, with filters to find the files to do, failed, or done, errors with Try Again, how each file's size compares with the original, and the space saved; converted files can be dragged to the Finder or another app
 - **Automatic or manual start**: files start as soon as you drop them, or wait for the Convert button, so you can add more and change the format before you begin
 - **Six output formats**: AAC, Apple Lossless, FLAC, WAV, AIFF, and MP3 (with the LAME encoder); input from the formats macOS can read and the audio of MOV, MP4, and M4V videos
 - **Your choice of quality**: constant or variable bit rate, sample rate, bit depth, and channels, from mono to stereo; with an estimate of how much a minute of converted audio takes

@@ -62,18 +62,28 @@ While converting, the area shows "Converting 8 files", how many are done ("4 of 
 
 At the end the area says how many files are ready and how much space they saved, for example "58 MB smaller · −53 %" (orange if the files grew), with **Show in Finder** and **New conversion**. Below, the **Drag the files from here** pill takes all the converted files at once to the Finder, Music, Mail, or another app.
 
-Below, the **Queue** lists every file:
+Below, the **Queue** lists every file. It's open at first and Tonalis remembers if you close it; when closed, its header sums up how many files are done, failed, and still to do. Making the window larger lets the list grow until it shows every file. During conversion the list scrolls by itself to the files being worked on, except while the pointer is over it.
+
+The pills at the top filter the list, each with its count: **All**, **To Do** (waiting or converting), **Failed** (cancelled ones included), and **Done**. At the end, the "2 failed" button opens the queue already filtered on the failed files.
+
+For each file the row shows:
 
 - the name of the file produced, from which format to which, and how its size compares with the original, for example "FLAC → AAC · 13.7 MB → 6.4 MB · −53 %"; if the converted file is larger, the percentage is orange. The source format comes from the extension: an `.m4a` file shows as "M4A", whether it's AAC or Apple Lossless;
 - a completed row can be dragged to the Finder or another app, to copy the converted file there;
-- for a file that failed, the full error and **Try again**;
-- on hover, buttons to show it in the Finder and to open it in the Studio;
-- double-clicking a row opens the file in the Studio;
-- right-clicking gives **Open in Studio**, **Show in Finder**, **Edit Tags** (of the converted file), **Try again**, **Remove from queue**, and, during conversion, **Cancel**.
+- for a waiting file, its place in line ("Waiting · #3"); for one being converted, the progress bar;
+- for a file that failed, the error on one line (the full text is in the tooltip) and **Try again**;
+- on hover, buttons to show it in the Finder and to open it in the Studio.
 
-At the top of the queue are **Retry Failed** and **Remove Completed**.
+You can select several rows with <kbd>⌘</kbd> or <kbd>⇧</kbd> and a click, and act on all of them at once:
 
-Tonalis converts a few files at a time: how many is set in Settings › Conversion › **Simultaneous conversions** (1 to 8; at first half the Mac's cores, between 2 and 6).
+- **double-click** or <kbd>↩</kbd>: opens the selected files in the Studio;
+- **space bar**: Quick Look, as in the Finder (of the converted file if there is one, otherwise of the original);
+- <kbd>⌫</kbd>: removes the finished files in the selection from the queue; the ones still to do stay;
+- **right-click**: **Open in Studio** (with a single file), **Show in Finder** and **Edit Tags** (of the converted files), **Copy Error** (with a single failed file), **Try again**, **Cancel**, and **Remove from queue**, depending on the state of the selected files.
+
+Files dropped onto the list are added as they are on the drop area. At the top of the queue there are also **Retry Failed** and **Remove Completed**.
+
+Tonalis converts a few files at a time: how many is set in Settings › Conversion › **Simultaneous conversions** (1 to 8; at first the Mac's performance cores minus one, between 2 and 8).
 
 ## Dock and notification
 

@@ -62,18 +62,28 @@ Durante la conversione l'area mostra «Converto 8 file», quanti sono pronti («
 
 Alla fine l'area dice quanti file sono pronti e quanto spazio hanno fatto risparmiare, per esempio «58 MB in meno · −53 %» (in arancione se i file sono cresciuti), con **Mostra nel Finder** e **Nuova conversione**. Sotto, la pastiglia **Trascina i file da qui** porta tutti i file convertiti insieme nel Finder, in Musica, in Mail o in un'altra app.
 
-Sotto, la **Coda** elenca ogni file:
+Sotto, la **Coda** elenca ogni file. È aperta all'inizio e Tonalis ricorda se la chiudi; da chiusa, la sua intestazione riassume quanti file sono completati, non riusciti e da fare. Allargando la finestra l'elenco cresce fino a mostrare tutti i file. Durante la conversione l'elenco scorre da solo fino ai file in lavorazione, tranne quando ci tieni sopra il puntatore.
+
+Le pastiglie in cima filtrano l'elenco, ognuna con il suo conteggio: **Tutti**, **Da fare** (in attesa o in conversione), **Non riusciti** (compresi gli annullati) e **Completati**. A fine lavoro, il pulsante «2 non riusciti» apre la coda già filtrata sui non riusciti.
+
+Per ogni file la riga mostra:
 
 - il nome del file prodotto, da quale formato a quale e quanto pesa rispetto all'originale, per esempio «FLAC → AAC · 13,7 MB → 6,4 MB · −53 %»; se il file convertito è più grande, la percentuale è in arancione. Il formato di partenza viene dall'estensione: un file `.m4a` compare come «M4A», che sia AAC o Apple Lossless;
 - una riga completata si trascina nel Finder o in un'altra app, per copiarci il file convertito;
-- per un file non riuscito, l'errore per intero e **Riprova**;
-- al passaggio del mouse, i pulsanti per mostrarlo nel Finder e per aprirlo nello Studio;
-- con un doppio clic su una riga, il file si apre nello Studio;
-- con il clic destro: **Apri nello Studio**, **Mostra nel Finder**, **Modifica i tag** (del file convertito), **Riprova**, **Togli dalla coda** e, durante la conversione, **Annulla**.
+- per un file in attesa, il suo posto in fila («In attesa · 3°»); per uno in conversione, la barra di avanzamento;
+- per un file non riuscito, l'errore su una riga (il testo intero è nel suggerimento) e **Riprova**;
+- al passaggio del mouse, i pulsanti per mostrarlo nel Finder e per aprirlo nello Studio.
 
-In cima alla coda ci sono **Riprova i non riusciti** e **Togli i completati**.
+Puoi scegliere più righe con <kbd>⌘</kbd> o <kbd>⇧</kbd> e un clic, e agire su tutte insieme:
 
-Tonalis converte qualche file alla volta: quanti lo decidi in Impostazioni › Conversione › **Conversioni in parallelo** (da 1 a 8; all'inizio metà dei core del Mac, tra 2 e 6).
+- **doppio clic** o <kbd>↩</kbd>: apre nello Studio i file scelti;
+- **barra spaziatrice**: l'anteprima rapida, come nel Finder (del file convertito, se c'è, altrimenti dell'originale);
+- <kbd>⌫</kbd>: toglie dalla coda i file finiti tra quelli scelti; quelli ancora da fare restano;
+- **clic destro**: **Apri nello Studio** (con un solo file), **Mostra nel Finder** e **Modifica i tag** (dei file convertiti), **Copia l'errore** (con un solo file non riuscito), **Riprova**, **Annulla** e **Togli dalla coda**, secondo lo stato dei file scelti.
+
+I file trascinati sull'elenco si aggiungono come sull'area di rilascio. In cima alla coda ci sono anche **Riprova i non riusciti** e **Togli i completati**.
+
+Tonalis converte qualche file alla volta: quanti lo decidi in Impostazioni › Conversione › **Conversioni in parallelo** (da 1 a 8; all'inizio i core ad alte prestazioni del Mac meno uno, tra 2 e 8).
 
 ## Dock e notifica
 

@@ -20,7 +20,9 @@ Lo stesso elenco è nell'app, in **Aiuto › Comandi di Tonalis** (<kbd>⌘</kbd
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> | Converti file… |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Apri nello Studio… |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Modifica i tag… |
-| Doppio clic su una riga della coda | Apre il file nello Studio |
+| Doppio clic su una riga della coda | Apre il file nello Studio (con più righe scelte, tutti) |
+| <kbd>Spazio</kbd> nella coda | Anteprima rapida dei file scelti |
+| <kbd>⌫</kbd> nella coda | Toglie i file finiti tra quelli scelti |
 | <kbd>⌘</kbd> <kbd>,</kbd> | Impostazioni |
 | <kbd>⌘</kbd> <kbd>?</kbd> | Comandi di Tonalis |
 

@@ -29,7 +29,7 @@ Le Impostazioni si aprono con **Tonalis › Impostazioni…** (<kbd>⌘</kbd> <k
 | **Avvio della conversione** | Automatico, Manuale | Automatico |
 | **Salva i file convertiti** | Accanto all'originale, In una cartella | Accanto all'originale |
 | **Ricrea le sottocartelle trascinate** | acceso, spento | acceso |
-| **Conversioni in parallelo** | da 1 a 8 | metà dei core del Mac, tra 2 e 6 |
+| **Conversioni in parallelo** | da 1 a 8 | i core ad alte prestazioni del Mac meno uno, tra 2 e 8 |
 | **Avvisa quando la conversione è finita** | acceso, spento | acceso |
 
 - **Nella finestra**: con **Preset** la finestra mostra il menu dei preset, con **Formato e qualità** i pulsanti dei formati e i menu di qualità, frequenza e canali.

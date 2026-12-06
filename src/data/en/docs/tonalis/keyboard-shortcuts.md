@@ -20,7 +20,9 @@ The same list is in the app, under **Help › Tonalis Commands** (<kbd>⌘</kbd>
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> | Convert Files… |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Open in Studio… |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Edit Tags… |
-| Double-click a queue row | Opens the file in the Studio |
+| Double-click a queue row | Opens the file in the Studio (with several rows selected, all of them) |
+| <kbd>Space</kbd> in the queue | Quick Look of the selected files |
+| <kbd>⌫</kbd> in the queue | Removes the finished files in the selection |
 | <kbd>⌘</kbd> <kbd>,</kbd> | Settings |
 | <kbd>⌘</kbd> <kbd>?</kbd> | Tonalis Commands |
 

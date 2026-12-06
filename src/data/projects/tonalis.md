@@ -20,7 +20,7 @@ Tonalis converte i file audio sul Mac. Li trascini nella finestra, scegli un pre
 
 ## Funzionalità principali
 
-- **Trascina e converti**: file singoli o cartelle intere, sottocartelle comprese, convertiti qualche file alla volta; la coda mostra l'avanzamento e il tempo rimanente, gli errori con Riprova, quanto pesa ogni file rispetto all'originale e lo spazio risparmiato; i file convertiti si trascinano nel Finder o in un'altra app
+- **Trascina e converti**: file singoli o cartelle intere, sottocartelle comprese, convertiti qualche file alla volta; la coda mostra l'avanzamento e il tempo rimanente, con i filtri per trovare i file da fare, non riusciti o completati, gli errori con Riprova, quanto pesa ogni file rispetto all'originale e lo spazio risparmiato; i file convertiti si trascinano nel Finder o in un'altra app
 - **Avvio automatico o manuale**: i file partono appena li rilasci, oppure aspettano il pulsante Converti, così ne aggiungi altri e cambi formato prima di cominciare
 - **Sei formati in uscita**: AAC, Apple Lossless, FLAC, WAV, AIFF e MP3 (con l'encoder LAME); in entrata i formati che legge macOS e l'audio dei video MOV, MP4 e M4V
 - **Qualità a scelta**: bitrate costante o variabile, frequenza, profondità in bit e canali, da mono a stereo; con la stima di quanto pesa un minuto convertito
