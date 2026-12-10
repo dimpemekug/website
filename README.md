@@ -73,7 +73,7 @@ Il sito documenta e ospita le schede ufficiali delle seguenti applicazioni:
 | **[Horologe](src/data/projects/horologe.md)**         | iOS, Android       | Collezione di orologi con statistiche, stato, wishlist, registro al polso e blocco biometrico.                                  |  ✅  |
 | **[Time Tracker](src/data/projects/time-tracker.md)** | iOS, Android       | Tempo dedicato a progetti e clienti con timer di concentrazione, tariffe e IVA, dashboard e report PDF/CSV.                     |  ✅  |
 | **[PT39 News](src/data/projects/pt39-news.md)**       | iOS, Android       | Informazione locale per Bagnoli Irpino e l'Irpinia, a cura del Circolo Palazzo Tenta 39.                                        |  —   |
-| **[WP PT39](src/data/projects/wp-pt39.md)**           | WordPress / PHP    | Tema editoriale in PHP puro per magazine e siti di news, con homepage dal Customizer, dark mode e cookie consent GDPR.          |  —   |
+| **[WP PT39](src/data/projects/wp-pt39.md)**           | WordPress / PHP    | Tema editoriale in PHP puro per magazine e siti di news, con pagina di impostazioni, dark mode, tema natalizio e cookie GDPR.|  —   |
 
 ¹ Non ancora sugli store (`storeStatus: "coming-soon"`). ² In beta su TestFlight (`storeStatus: "testing"`).
 
