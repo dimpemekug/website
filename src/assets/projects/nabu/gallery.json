@@ -1,0 +1,60 @@
+{
+  "captions": {
+    "01-edit-text": {
+      "it": "Una fattura aperta con lo strumento Modifica testo: la riga «Packaging labels, six designs» è selezionata e si riscrive direttamente nella pagina",
+      "en": "An invoice open with the Edit Text tool: the line “Packaging labels, six designs” is selected and retyped right on the page"
+    },
+    "02-annotate": {
+      "it": "Un rapporto con una frase evidenziata e una nota a margine, con gli strumenti per cambiarne il colore o eliminarla",
+      "en": "A report with a highlighted sentence and a margin note, with the tools to change its color or delete it"
+    },
+    "03-fill-sign": {
+      "it": "Un modulo di richiesta d'affitto con i campi compilati, le caselle spuntate e la firma a mano",
+      "en": "A rental application form with its fields filled in, boxes ticked and a handwritten signature"
+    },
+    "04-redact": {
+      "it": "Una scheda del personale con numero di previdenza, telefono, email, stipendio e conto bancario coperti da oscurare, con il pulsante Applica",
+      "en": "An employee record with the social security number, phone, email, salary and bank account marked for redaction, with the Apply button"
+    },
+    "mac/05-compare": {
+      "it": "Il confronto tra due versioni di un contratto affiancate, con l'elenco delle modifiche pagina per pagina",
+      "en": "Two versions of a contract compared side by side, with the list of changes page by page"
+    },
+    "ipad/05-compare": {
+      "it": "Il confronto tra due versioni di un contratto affiancate, con l'elenco delle modifiche pagina per pagina",
+      "en": "Two versions of a contract compared side by side, with the list of changes page by page"
+    },
+    "05-compare": {
+      "it": "L'elenco delle modifiche tra due versioni di un contratto: testo tolto in rosso e testo nuovo in verde, pagina per pagina",
+      "en": "The list of changes between two versions of a contract: removed text in red and new text in green, page by page"
+    },
+    "06-scan": {
+      "it": "Migliora scansione su un contratto fotografato: prima e dopo, con le opzioni per raddrizzare il testo, togliere i bordi scuri e schiarire lo sfondo",
+      "en": "Improve Scan on a photographed lease: before and after, with options to straighten the text, remove dark borders and whiten the background"
+    },
+    "mac/07-pages": {
+      "it": "Un rapporto con due pagine affiancate e le miniature nella barra laterale",
+      "en": "A report shown as a two-page spread, with thumbnails in the sidebar"
+    },
+    "07-pages": {
+      "it": "Il foglio Pagine con le miniature del documento, da riordinare, ruotare o eliminare, e il riquadro per aggiungerne una",
+      "en": "The Pages sheet with the document's thumbnails to reorder, rotate or delete, and a tile to add a page"
+    },
+    "08-assistant": {
+      "it": "L'assistente nella barra laterale, con Riassumi documento e le domande sul documento, fatto con Apple Intelligence sul Mac",
+      "en": "The Assistant in the sidebar, with Summarize Document and questions about the document, powered by Apple Intelligence on the Mac"
+    },
+    "08-export": {
+      "it": "Il foglio Esporta: formato, annotazioni unite alle pagine, file più piccolo, ottimizzazione per il web, OCR, accessibilità, PDF/A e informazioni nascoste da togliere",
+      "en": "The Export sheet: format, annotations flattened into the pages, smaller file, web optimization, OCR, accessibility, PDF/A and hidden information to remove"
+    },
+    "09-dark": {
+      "it": "Il tema scuro: l'interfaccia è scura e le pagine restano bianche come sulla carta",
+      "en": "Dark mode: the interface is dark while the pages stay white, as on paper"
+    },
+    "mac/02-annotate": {
+      "it": "Un rapporto con una frase evidenziata e una nota; l'elenco delle annotazioni mostra il commento con le risposte",
+      "en": "A report with a highlighted sentence and a note; the annotation list shows the comment with its replies"
+    }
+  }
+}
