@@ -6,7 +6,7 @@ order: 15
 section: "Riferimento"
 ---
 
-Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in quattro schede. Su iPhone e iPad una parte sta in **Impostazioni…**, nel menu del titolo del documento. **Ripristina impostazioni predefinite…** (Mac) riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
+Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in quattro schede. Su iPhone e iPad una parte sta in **Impostazioni**, che si aprono dall'ingranaggio nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. **Ripristina impostazioni predefinite…** riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
 
 ## Generali (Mac)
 
@@ -35,14 +35,14 @@ Valgono per i documenti che apri da quel momento.
 
 | Impostazione | All'inizio |
 | :--- | :--- |
-| **Aggiungi il mio nome alle annotazioni** | Sì, con il nome che scrivi; sul Mac, se resta vuoto, quello dell'utente del Mac |
+| **Aggiungi il mio nome alle annotazioni** | Sì, con il nome che scrivi; se resta vuoto, sul Mac vale quello dell'utente del Mac, su iPhone e iPad nessun autore |
 | **Evidenziatore** | Giallo |
 | **Forme e linee** | Rosso |
 | **Testo** | Nero |
 | **Spessore della linea** | 2 pt (da 0,5 a 12) |
-| **Dimensione del testo** | 14 pt (da 6 a 144 sul Mac, da 6 a 72 su iPhone e iPad) |
+| **Dimensione del testo** | 14 pt (da 6 a 144) |
 
-Sono i valori con cui partono le finestre nuove: colori e dimensioni si cambiano per ogni annotazione nella barra Marcatura.
+In cima alla sezione un'anteprima su una pagina bianca mostra evidenziatore, forme e testo con i colori e le misure scelti, e cambia mentre li modifichi. Sono i valori con cui partono i documenti che apri da quel momento: colori e dimensioni si cambiano per ogni annotazione nella barra Marcatura.
 
 ## Esportazione (Mac)
 
@@ -59,4 +59,14 @@ I valori con cui parte **Esporta**; si possono cambiare ogni volta.
 
 ## iPhone e iPad
 
-In **Impostazioni…** ci sono **Sincronizza con iCloud**, **Aggiungi il mio nome alle annotazioni** con il nome, i tre colori, lo spessore della linea, la dimensione del testo e la **Disposizione delle pagine** per i documenti che apri. Aspetto e lingua seguono le impostazioni di sistema; la lingua di Nabu si cambia in Impostazioni › App › Nabu.
+Le **Impostazioni** si aprono dall'ingranaggio in alto nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. Contengono, dall'alto:
+
+- **Sincronizza con iCloud**;
+- **Autore**: **Aggiungi il mio nome alle annotazioni** e il nome;
+- **Annotazioni**: l'anteprima, i tre colori, lo **Spessore della linea** (scelto da un elenco con le linee di esempio, da 0,5 a 12 pt) e la **Dimensione del testo**;
+- **Apertura**: la **Disposizione delle pagine** per i documenti che apri;
+- **Lingua dell'app**, che apre la pagina di Nabu nell'app Impostazioni, dove si sceglie la lingua;
+- la versione di Nabu, **Valuta Nabu**, **Supporto** e **Informativa sulla privacy**;
+- **Ripristina impostazioni predefinite…**, con una conferma: tutto torna ai valori iniziali tranne la lingua; documenti e firme non cambiano.
+
+L'aspetto segue le impostazioni di sistema.

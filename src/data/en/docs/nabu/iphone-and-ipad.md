@@ -43,7 +43,7 @@ On iPad you can keep several documents in different windows (**Open in New Windo
 | Export a table from the context menu | Yes | No (use Export › Tables) |
 | Read Aloud with the screen off | — | Yes |
 | Creation and modification dates in Properties | No | Yes |
-| Settings | Full, in Nabu › Settings | Reduced, in the title menu |
+| Settings | Full, in Nabu › Settings | Reduced, from the gear in the documents screen or the title menu |
 | Keyboard shortcuts | Yes | No |
 
 Everything else (text editing, annotations and comments, forms and Prepare Form, handwritten and digital signatures, redaction, comparison, OCR, Improve Scan, export, print layout, Assistant, Shortcuts, Handoff) is on every device.

@@ -16,7 +16,7 @@ privacyUrl: "/progetti/nabu/privacy/"
 
 ## Cos'è Nabu
 
-Nabu è un editor PDF per Mac, iPhone e iPad. Cambia davvero il testo delle pagine: quando correggi una parola o una cifra, il testo vecchio sparisce anche dal file, invece di restare nascosto sotto un riquadro bianco. Oltre a modificare, annota, compila e firma i moduli, oscura i dati privati, confronta due versioni dello stesso documento e salva in PDF/A o in Word. Non serve un account e i documenti restano sul tuo dispositivo.
+Nabu è un editor PDF per Mac, iPhone e iPad. Cambia davvero il testo delle pagine: quando correggi una parola o una cifra, il testo vecchio sparisce anche dal file, invece di restare nascosto sotto un riquadro bianco. Lo fa con un motore PDF sviluppato apposta, che legge e riscrive il file vero e proprio. Oltre a modificare, annota, compila e firma i moduli, oscura i dati privati, confronta due versioni dello stesso documento e salva in PDF/A o in Word. Non serve un account e i documenti restano sul tuo dispositivo.
 
 ## Funzionalità principali
 

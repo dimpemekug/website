@@ -6,7 +6,7 @@ order: 15
 section: "Reference"
 ---
 
-On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in four tabs. On iPhone and iPad some of them are in **Settings…**, in the document's title menu. **Restore Default Settings…** (Mac) puts everything back to its initial value except the language; documents and signatures don't change.
+On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in four tabs. On iPhone and iPad some of them are in **Settings**, which open from the gear in the documents screen or from **Settings…** in a document's title menu. **Restore Default Settings…** puts everything back to its initial value except the language; documents and signatures don't change.
 
 ## General (Mac)
 
@@ -35,14 +35,14 @@ These apply to documents you open from then on.
 
 | Setting | At first |
 | :--- | :--- |
-| **Add my name to annotations** | On, with the name you type; on the Mac, if it's empty, the Mac user's name |
+| **Add my name to annotations** | On, with the name you type; if it's empty, the Mac uses the Mac user's name, and iPhone and iPad add no author |
 | **Highlighter** | Yellow |
 | **Shapes and lines** | Red |
 | **Text** | Black |
 | **Line width** | 2 pt (0.5 to 12) |
-| **Text size** | 14 pt (6 to 144 on the Mac, 6 to 72 on iPhone and iPad) |
+| **Text size** | 14 pt (6 to 144) |
 
-These are the values new windows start with: colors and sizes can be changed for each annotation in the Markup toolbar.
+At the top of the section, a preview on a white page shows the highlighter, shapes, and text with the chosen colors and sizes, and updates as you change them. These are the values documents you open from then on start with: colors and sizes can be changed for each annotation in the Markup toolbar.
 
 ## Export (Mac)
 
@@ -59,4 +59,14 @@ The values **Export** starts with; you can change them each time.
 
 ## iPhone and iPad
 
-**Settings…** has **Sync with iCloud**, **Add my name to annotations** with the name, the three colors, line width, text size, and the **Page layout** for documents you open. Appearance and language follow the system settings; Nabu's language is changed in Settings › Apps › Nabu.
+**Settings** open from the gear at the top of the documents screen or from **Settings…** in a document's title menu. From the top, they contain:
+
+- **Sync with iCloud**;
+- **Author**: **Add my name to annotations** and the name;
+- **Annotations**: the preview, the three colors, **Line width** (picked from a list with sample lines, 0.5 to 12 pt), and **Text size**;
+- **Opening**: the **Page layout** for documents you open;
+- **App language**, which opens Nabu's page in the Settings app, where you choose the language;
+- Nabu's version, **Rate Nabu**, **Support**, and **Privacy Policy**;
+- **Restore Default Settings…**, with a confirmation: everything goes back to its initial value except the language; documents and signatures don't change.
+
+Appearance follows the system settings.

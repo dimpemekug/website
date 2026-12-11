@@ -43,7 +43,7 @@ Su iPad puoi tenere più documenti in finestre diverse (**Apri in una nuova fine
 | Esporta una tabella dal menu contestuale | Sì | No (con Esporta › Tabelle) |
 | Lettura ad alta voce a schermo spento | — | Sì |
 | Date di creazione e modifica in Proprietà | No | Sì |
-| Impostazioni | Complete, in Nabu › Impostazioni | Ridotte, nel menu del titolo |
+| Impostazioni | Complete, in Nabu › Impostazioni | Ridotte, dall'ingranaggio della schermata dei documenti o dal menu del titolo |
 | Scorciatoie da tastiera | Sì | No |
 
 Tutto il resto (modifica del testo, annotazioni e commenti, moduli e Prepara modulo, firma a mano e digitale, oscuramento, confronto, OCR, Migliora scansione, esportazione, layout di stampa, assistente, Comandi Rapidi, Handoff) c'è su tutti i dispositivi.
