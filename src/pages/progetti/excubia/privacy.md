@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Excubia"
+title: "Privacy di Excubia"
 description: "Informativa completa sulla privacy dell'app Excubia: quali dati delle connessioni tratta il filtro, perché restano sul Mac e quando l'app si collega a internet."
+lastUpdated: 2026-11-12
 ---
-
-Ultimo aggiornamento: 12 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **Excubia** tratta i dati.
 
 ## Sintesi
@@ -92,4 +90,4 @@ Eventuali modifiche verranno pubblicate in questa pagina, con la data di aggiorn
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

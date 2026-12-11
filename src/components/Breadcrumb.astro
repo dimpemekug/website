@@ -1,17 +1,14 @@
 ---
-import IconChevronLeft from "@/assets/icons/IconChevronLeft.svg";
 import { SITE } from "@/config";
 import { buildBreadcrumbItems, type BreadcrumbItem } from "@/utils/breadcrumbs";
 
 type Props = {
-  withBackButton?: boolean;
-  backHref?: string;
   items?: BreadcrumbItem[];
   /** Label for the last item: the page title instead of the slug. */
   currentLabel?: string;
 };
 
-const { withBackButton = false, backHref, items, currentLabel } = Astro.props as Props;
+const { items, currentLabel } = Astro.props as Props;
 
 const isEn = Astro.url.pathname.startsWith("/en/") || Astro.url.pathname === "/en";
 const built = items ?? buildBreadcrumbItems(Astro.url.pathname, {
@@ -24,10 +21,8 @@ const breadcrumbs = currentLabel && built.length > 0
   : built;
 
 const homeHref = isEn ? "/en/" : "/";
-const resolvedBackHref = backHref ?? (isEn ? "/en/" : "/");
-const backLabel = isEn ? "Back" : "Indietro";
 // A top-level page ("Home / Articoli") repeats the menu: show nothing
-const show = withBackButton || breadcrumbs.length > 1;
+const show = breadcrumbs.length > 1;
 ---
 
 {show && (
@@ -35,19 +30,8 @@ const show = withBackButton || breadcrumbs.length > 1;
   class="app-layout mt-6 mb-4"
   aria-label={isEn ? "Breadcrumb" : "Percorso"}
 >
-  <div class:list={["flex items-center gap-4 text-sm", { "justify-between": withBackButton }]}>
-    {withBackButton && (
-      <a
-        id="back-button"
-        href={resolvedBackHref}
-        class="group inline-flex shrink-0 items-center gap-1 text-foreground/65 transition-colors hover:text-accent"
-      >
-        <IconChevronLeft class="size-4 transition-transform group-hover:-translate-x-0.5 rtl:rotate-180" />
-        <span>{backLabel}</span>
-      </a>
-    )}
-
-    <ol class:list={["breadcrumb-trail", { "has-back": withBackButton }]}>
+  <div class="flex items-center text-sm">
+    <ol class="breadcrumb-trail">
       <li class="breadcrumb-item">
         <a href={homeHref} class="breadcrumb-link">Home</a>
       </li>
@@ -113,56 +97,4 @@ const show = withBackButton || breadcrumbs.length > 1;
     color: var(--foreground);
   }
 
-  /* On a phone the back link is enough: keep only the current page */
-  @media (max-width: 640px) {
-    .breadcrumb-trail.has-back .breadcrumb-item:not(.is-current) {
-      display: none;
-    }
-    .breadcrumb-trail.has-back .breadcrumb-item.is-current::before {
-      content: none;
-    }
-  }
 </style>
-
-{
-  withBackButton && (
-    <script>
-      const BACK_BUTTON_SELECTOR = "#back-button";
-      const FALLBACK_BACK_URL = window.location.pathname.startsWith("/en") ? "/en/" : "/";
-
-      function toSafeBackPath(rawBackUrl: string | null) {
-        if (!rawBackUrl) return FALLBACK_BACK_URL;
-
-        try {
-          const parsedUrl = new URL(rawBackUrl, window.location.origin);
-          const isSameOrigin = parsedUrl.origin === window.location.origin;
-          const isHttpProtocol =
-            parsedUrl.protocol === "http:" || parsedUrl.protocol === "https:";
-
-          if (!isSameOrigin || !isHttpProtocol) return FALLBACK_BACK_URL;
-
-          return (
-            `${parsedUrl.pathname}${parsedUrl.search}${parsedUrl.hash}` ||
-            FALLBACK_BACK_URL
-          );
-        } catch {
-          return FALLBACK_BACK_URL;
-        }
-      }
-
-      function updateGoBackUrl() {
-        const backButton = document.querySelector<HTMLAnchorElement>(
-          BACK_BUTTON_SELECTOR
-        );
-
-        if (!backButton) return;
-
-        const rawBackUrl = sessionStorage.getItem("backUrl");
-        backButton.href = toSafeBackPath(rawBackUrl);
-      }
-
-      document.addEventListener("astro:page-load", updateGoBackUrl);
-      updateGoBackUrl();
-    </script>
-  )
-}

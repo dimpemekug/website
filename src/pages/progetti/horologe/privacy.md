@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Horologe"
+title: "Privacy di Horologe"
 description: "Privacy dell'app Horologe: quali dati vengono trattati, dove restano e come funzionano la sincronizzazione iCloud facoltativa su iOS e il backup di Android."
+lastUpdated: 2026-11-25
 ---
-
-Ultimo aggiornamento: 25 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **Horologe** tratta i dati, su iOS e su Android.
 
 ## Sintesi
@@ -81,7 +79,7 @@ Horologe non condivide dati dell'utente con lo sviluppatore o con terze parti, p
 
 L'unica eccezione è quando l'utente esporta, salva o condivide esplicitamente un backup, un CSV o un PDF: il file va solo verso la destinazione scelta dall'utente.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio spazio:
 
@@ -92,7 +90,7 @@ L'app salva sul dispositivo, nel proprio spazio:
 
 Su iOS, se la sincronizzazione iCloud è attiva, la collezione è conservata anche nel database privato CloudKit dell'utente.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Orologi, revisioni, foto e allegati si modificano o eliminano dall'app.
 - Importare un backup sostituisce i dati della collezione; la collezione precedente resta nella copia di sicurezza, che permette di tornare indietro finché un'altra azione non la sostituisce.
@@ -120,4 +118,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

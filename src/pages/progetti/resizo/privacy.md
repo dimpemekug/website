@@ -1,11 +1,10 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Resizo"
+title: "Privacy di Resizo"
 description: "Privacy dell'app Resizo: quali dati vengono trattati, come vengono gestiti i metadati delle immagini e perché nessun dato lascia il Mac."
+lastUpdated: 2026-11-17
+appVersion: "1.1.0"
 ---
-
-Ultimo aggiornamento: 17 novembre 2026 (versione 1.1.0)
-
 Questa Informativa sulla Privacy descrive come **Resizo** tratta i dati.
 
 ## Sintesi
@@ -69,14 +68,14 @@ Resizo non condivide dati dell'utente con lo sviluppatore o con terze parti, per
 
 Nessun dato lascia il Mac a opera dell'app.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac:
 
 - le preferenze (`UserDefaults`) elencate nella sezione "Dati trattati dall'app"; per la cartella di destinazione scelta dall'utente e per le cartelle autorizzate viene salvato un riferimento di sicurezza (security-scoped bookmark) che permette all'app di continuare a scriverci tra un avvio e l'altro
 - le copie ridimensionate, nella cartella di destinazione scelta
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Le copie ridimensionate sono normali file dell'utente: restano dove sono state salvate finché l'utente non le sposta o le elimina, anche dopo la disinstallazione dell'app.
 - Le preferenze possono essere riportate ai valori predefiniti da Impostazioni › Generale › "Ripristina impostazioni predefinite"; i preset si gestiscono da Impostazioni › Preset; le cartelle autorizzate si revocano da Impostazioni › Permessi.
@@ -102,4 +101,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

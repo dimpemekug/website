@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Charta"
+title: "Privacy di Charta"
 description: "Privacy di Charta per Mac, iPhone e iPad: nessun account e nessun dato raccolto, documenti Markdown sul dispositivo, formule e diagrammi senza rete."
+lastUpdated: 2026-11-27
 ---
-
-Ultimo aggiornamento: 27 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **Charta**, per Mac, iPhone e iPad, tratta i dati.
 
 ## Sintesi
@@ -70,7 +68,7 @@ Copia, Taglia e Incolla usano gli appunti del sistema solo quando l'utente li sc
 
 Charta non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul dispositivo, nel proprio contenitore:
 
@@ -81,7 +79,7 @@ L'app salva localmente sul dispositivo, nel proprio contenitore:
 - l'elenco dei modelli personali, come riferimenti ai file (segnalibri); l'app non ne tiene copie: i modelli restano dove l'utente li ha salvati
 - la cronologia delle versioni delle note delle cartelle: copie del testo delle note, tenute solo nel contenitore dell'app (mai nelle cartelle dell'utente, escluse dal backup), al più per 90 giorni e 100 copie per nota; si spegne in Impostazioni › Generali › Versioni
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - I documenti e le note fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - Le note eliminate da una cartella vanno nel Cestino quando il sistema lo consente.
@@ -110,4 +108,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

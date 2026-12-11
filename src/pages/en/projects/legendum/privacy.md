@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Legendum Privacy Policy"
 description: "Full privacy policy for the Legendum app: what data is processed, which sources and servers it connects to, and how optional iCloud sync works."
+lastUpdated: 2026-10-13
 ---
-
-Last updated: October 13, 2026
-
 This Privacy Policy describes how **Legendum** handles data.
 
 ## Summary
@@ -63,7 +61,7 @@ The app does not request access to location, camera, microphone, Photos library,
 
 Legendum does not share user data with the developer or with third parties for analytics, advertising, profiling, or tracking. The only outside communications are those described under "Network connections", started by the sources, servers, and features the user uses.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores on the device, in its own container:
 
@@ -74,7 +72,7 @@ The app stores on the device, in its own container:
 
 When iCloud sync is on, the part described under "iCloud sync" is also kept in the user's CloudKit private database.
 
-## Retention and deletion
+To delete them:
 
 - Series, downloads, extensions, and servers are removed in the app.
 - The Storage page in Settings can free downloads, temporary files, and website data (cookies and cache).
@@ -101,4 +99,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

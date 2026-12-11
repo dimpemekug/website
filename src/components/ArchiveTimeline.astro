@@ -1,0 +1,70 @@
+---
+/**
+ * The archive body, shared by /archives/ and /en/archives/: every article by year and month, one
+ * plain row each (day, title, one line of description). Years carry `id="year-<year>"` for the
+ * year chips in the page header.
+ */
+import IconGallery from "@/assets/icons/IconGallery.svg";
+import type { ContentEntry } from "@/utils/contentEntry";
+import { getEntryPath } from "@/utils/contentEntry";
+import { slugifyStr } from "@/utils/slugify";
+import getPostsByGroupCondition from "@/utils/getPostsByGroupCondition";
+import { SITE } from "@/config";
+
+type Props = { yearGroups: [string, ContentEntry[]][]; lang: "it" | "en" };
+const { yearGroups, lang } = Astro.props;
+
+const monthName = (month: number) =>
+  new Date(Date.UTC(2026, month - 1, 15)).toLocaleDateString(lang === "en" ? "en-US" : "it-IT", {
+    month: "long",
+    timeZone: SITE.timezone,
+  });
+const byDateDesc = (a: ContentEntry, b: ContentEntry) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime();
+---
+
+<div class="space-y-12">
+  {yearGroups.map(([year, yearPosts]) => {
+    const monthGroups = Object.entries(
+      getPostsByGroupCondition(yearPosts, post => post.data.pubDatetime.getMonth() + 1)
+    ).sort(([a], [b]) => Number(b) - Number(a));
+
+    return (
+      <section id={`year-${year}`} class="scroll-mt-24" aria-labelledby={`year-title-${year}`}>
+        <h2 id={`year-title-${year}`} class="flex items-baseline gap-2 text-2xl font-bold tracking-tight text-foreground">
+          {year}
+          <span class="text-sm font-medium text-foreground/50">{yearPosts.length}</span>
+        </h2>
+
+        {monthGroups.map(([month, monthPosts]) => (
+          <div class="mt-6">
+            <h3 class="mb-1 flex items-baseline gap-2 text-sm font-semibold text-foreground/60">
+              <span class="capitalize">{monthName(Number(month))}</span>
+              <span class="font-normal text-foreground/45">{monthPosts.length}</span>
+            </h3>
+            <ul class="divide-y divide-border/20 border-y border-border/20">
+              {[...monthPosts].sort(byDateDesc).map(post => (
+                <li>
+                  <a href={getEntryPath(post)} class="group grid grid-cols-[2.5rem_minmax(0,1fr)] gap-3 py-3.5 sm:grid-cols-[3rem_minmax(0,1fr)]">
+                    <span class="pt-0.5 text-sm font-semibold text-foreground/45 tabular-nums">
+                      {String(post.data.pubDatetime.getDate()).padStart(2, "0")}
+                    </span>
+                    <span class="min-w-0">
+                      <span
+                        class="flex items-center gap-2 font-semibold text-foreground transition-colors group-hover:text-accent"
+                        style={{ viewTransitionName: slugifyStr(post.data.title.replaceAll(".", "-")) }}
+                      >
+                        {post.collection === "galleries" && <IconGallery class="size-4 shrink-0 text-foreground/50" aria-hidden="true" />}
+                        {post.data.title}
+                      </span>
+                      <span class="mt-0.5 block truncate text-sm text-foreground/60">{post.data.description}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    );
+  })}
+</div>

@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Documenta"
+title: "Privacy di Documenta"
 description: "Privacy di Documenta per Mac, iPhone e iPad: nessun dato raccolto, fotocamera e foto solo su tua scelta, documenti sul dispositivo o su iCloud Drive."
+lastUpdated: 2026-11-27
 ---
-
-*Aggiornata al 27 novembre 2026*
-
 Documenta è un'app per Mac, iPhone e iPad che non raccoglie, non memorizza e non trasmette alcun
 dato personale.
 

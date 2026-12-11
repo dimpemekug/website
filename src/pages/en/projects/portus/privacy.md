@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Portus Privacy Policy"
 description: "Privacy policy for Portus, the FTP, SFTP, WebDAV and S3 client for iPhone, iPad and Mac: no data collected, passwords in the Keychain, only your servers."
+lastUpdated: 2026-12-10
 ---
-
-Last updated: December 10, 2026
-
 This Privacy Policy describes how **Portus** handles data.
 
 ## Summary
@@ -75,4 +73,4 @@ Any changes to this policy will be published on this page with the date of the l
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

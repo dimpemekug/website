@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - rExif"
+title: "Privacy di rExif"
 description: "Privacy dell'app rExif: quali dati vengono trattati, come vengono modificati i file e perché foto e video non lasciano mai il Mac."
+lastUpdated: 2026-11-16
 ---
-
-Ultimo aggiornamento: 16 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **rExif** tratta i dati.
 
 ## Sintesi
@@ -91,7 +89,7 @@ Le funzioni "Copia" del menu contestuale (ad esempio coordinate, nome o percorso
 
 rExif non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac:
 
@@ -101,7 +99,7 @@ L'app salva localmente sul Mac:
 - le eventuali copie di recupero di un salvataggio interrotto, nella cartella Application Support del contenitore dell'app
 - i file creati su richiesta dell'utente, nella destinazione scelta
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Le modifiche salvate fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - La sessione si cancella svuotando la lista (Archivio › Svuota lista) o disattivando "Riapri gli elementi della sessione precedente" in Impostazioni › Generale.
@@ -128,4 +126,4 @@ Eventuali modifiche verranno pubblicate a questo stesso indirizzo, aggiornando l
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

@@ -9,21 +9,13 @@ export const SITE = {
   // Home "recent articles": the latest as a card plus up to 15 rows beside it; the rows that do not
   // fit next to the card are hidden (HomeRecentPosts), phones show 4.
   postPerIndex: 16,
-  featuredPerIndex: 2,
   postPerPage: 12,
   scheduledPostMargin: 15 * 60 * 1000,
   showArchives: true,
   showTags: false,
   showGalleries: false,
   showGalleriesInIndex: false,
-  showBackButton: true,
-  showTagsInCards: false,
   showCoverImages: true,
-  indexPostsGrid: true,
-  heroTerminalPrompt: {
-    prefix: "~",
-    suffix: "$",
-  },
   editPost: {
     enabled: false,
     text: "Edit this post",

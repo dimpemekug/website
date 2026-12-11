@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Nabu Privacy Policy"
 description: "Privacy policy for Nabu, the PDF editor for Mac, iPhone and iPad: no data collected, documents stay on your device, network only for long-term signing."
+lastUpdated: 2026-12-10
 ---
-
-*Updated December 10, 2026*
-
 Nabu is a PDF editor for Mac, iPhone and iPad. It doesn't collect personal data and doesn't send
 any to the developer.
 

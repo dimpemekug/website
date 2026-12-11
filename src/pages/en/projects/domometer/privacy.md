@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "DomoMeter Privacy Policy"
 description: "Full privacy policy for the DomoMeter app: what data is processed, where it stays, and how optional iCloud sync on iOS and Android backup work."
+lastUpdated: 2026-11-19
 ---
-
-Last updated: November 19, 2026
-
 This Privacy Policy describes how **DomoMeter** handles data, on iOS and on Android.
 
 ## Summary
@@ -66,7 +64,7 @@ DomoMeter does not share user data with the developer or with third parties, for
 
 The only exception is when the user explicitly exports, saves, or shares a backup or a CSV file: the file goes only to the destination the user chooses.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores on the device, in its own storage:
 
@@ -75,7 +73,7 @@ The app stores on the device, in its own storage:
 
 On iOS, when iCloud sync is on, the data is also kept in the user's private iCloud database.
 
-## Retention and deletion
+To delete them:
 
 - Readings and profiles are edited or deleted in the app; importing a backup replaces the existing data.
 - Uninstalling the app, or on Android clearing its data in the system settings, removes local data.
@@ -102,4 +100,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

@@ -66,7 +66,7 @@ const latestPost = getSortedPosts(await getCollection("blogEn", ({ data }) => !d
     <!-- Search and view switch on one row -->
     <div class="posts-toolbar mb-8">
       <div class="posts-search-wrapper">
-        <div id="posts-pagefind" class="premium-search"></div>
+        <div id="posts-pagefind" class="site-search"></div>
       </div>
       {page.data.length > 0 && <PostsViewToggle lang="en" />}
     </div>

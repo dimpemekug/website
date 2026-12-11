@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - rQuake"
+title: "Privacy di rQuake"
 description: "Privacy dell'app rQuake: quali dati invia alle fonti sismologiche, perché posizione e luoghi salvati restano sul dispositivo e cosa non viene raccolto."
+lastUpdated: 2026-11-27
 ---
-
-Ultimo aggiornamento: 27 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **rQuake** tratta i dati.
 
 ## Sintesi
@@ -158,4 +156,4 @@ aggiornamento.
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

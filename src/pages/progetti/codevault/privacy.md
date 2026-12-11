@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - CodeVault"
+title: "Privacy di CodeVault"
 description: "Privacy dell'app CodeVault: quali dati vengono trattati, come funziona la sincronizzazione iCloud e perché lo sviluppatore non riceve alcun dato."
+lastUpdated: 2026-10-12
 ---
-
-Ultimo aggiornamento: 12 ottobre 2026
-
 Questa Informativa sulla Privacy descrive come **CodeVault** tratta i dati.
 
 ## Sintesi
@@ -58,7 +56,7 @@ CodeVault non contiene SDK di analytics, pubblicità, crash reporting o tracciam
 
 CodeVault non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento. Se la sincronizzazione iCloud è attiva, i dati restano nell'account iCloud privato dell'utente (vedi «Sincronizzazione iCloud»).
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio contenitore:
 
@@ -67,7 +65,7 @@ L'app salva sul dispositivo, nel proprio contenitore:
 
 Se la sincronizzazione iCloud è attiva, snippet e note sono conservati anche nel database privato CloudKit dell'utente e le preferenze nell'archivio chiave-valore di iCloud.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Gli elementi eliminati finiscono nel cestino e vengono rimossi definitivamente dopo 30 giorni, o subito con "Svuota cestino".
 - Eliminando l'app vengono rimossi i dati locali.
@@ -93,4 +91,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

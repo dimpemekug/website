@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Archiva"
+title: "Privacy di Archiva"
 description: "Privacy dell'app Archiva: quali dati vengono trattati e perché archivi e file non lasciano mai il Mac e come vengono gestite le password."
+lastUpdated: 2026-11-02
 ---
-
-Ultimo aggiornamento: 2 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **Archiva** tratta i dati.
 
 ## Sintesi
@@ -84,14 +82,14 @@ Il comando Copia e le voci "Copia nome" e "Copia percorso" del menu contestuale 
 
 Archiva non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac, nel proprio contenitore:
 
 - le preferenze (`UserDefaults`): aspetto, numero di archivi recenti, opzioni di esplorazione, estrazione, creazione e modifica
 - l'elenco degli archivi recenti e delle cartelle autorizzate, come riferimenti di sicurezza
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Gli archivi creati, modificati o estratti fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - L'elenco dei recenti si cancella con "Cancella" nella finestra di benvenuto, con File › Apri recenti › Cancella menu o in Impostazioni › Generale.
@@ -119,4 +117,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

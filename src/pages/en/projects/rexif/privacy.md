@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "rExif Privacy Policy"
 description: "Full privacy policy for the rExif app: what data is processed, how files are edited, and why your photos and videos never leave your Mac."
+lastUpdated: 2026-11-16
 ---
-
-Last updated: November 16, 2026
-
 This Privacy Policy describes how **rExif** handles data.
 
 ## Summary
@@ -91,7 +89,7 @@ The "Copy" commands in the context menu (for example coordinates, file name, or 
 
 rExif does not share user data with the developer or with third parties for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on your Mac:
 
@@ -101,7 +99,7 @@ The app stores locally on your Mac:
 - any recovery copies from an interrupted save, in the Application Support folder inside the app's container
 - the files created at your request, at the destination you chose
 
-## Retention and deletion
+To delete them:
 
 - Saved changes are part of your files and remain after the app is uninstalled.
 - The session is cleared by emptying the list (File › Clear List) or by turning off "Reopen the items from the previous session" in Settings › General.
@@ -128,4 +126,4 @@ Any changes will be published at this same address, updating the date at the top
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

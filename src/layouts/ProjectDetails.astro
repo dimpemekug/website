@@ -122,9 +122,11 @@ const heroShotPath = ["mac", "iphone", "android", "ipad", "android-tablet", "kin
 const heroShot = heroShotPath ? screenshotModules[heroShotPath].default : null;
 const heroShotIsWide = heroShot ? heroShot.width > heroShot.height : false;
 
+// The app's policy on this site, or the one it has elsewhere (PT39 News: on pt39.it)
 const privacyHref = existsSync(`src/pages/${lang === "en" ? "en/projects" : "progetti"}/${project.id}/privacy.md`)
   ? `${projectPath}privacy/`
-  : null;
+  : privacyUrl ?? null;
+const privacyExternal = Boolean(privacyHref && !privacyHref.startsWith("/"));
 
 const projectStructuredData = [
   {
@@ -260,7 +262,7 @@ const projectStructuredData = [
             </a>
           )}
           {privacyHref && (
-            <a href={privacyHref} class="filter-chip">
+            <a href={privacyHref} class="filter-chip" {...(privacyExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
               <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-8.5 15a12 12 0 0 1-8.5-15a12 12 0 0 0 8.5-3"></path>
               </svg>

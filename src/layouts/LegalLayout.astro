@@ -1,51 +1,173 @@
 ---
+/**
+ * Privacy pages: the site's (/privacy/, /en/privacy/) and each app's (/progetti/<id>/privacy/,
+ * /en/projects/<id>/privacy/). Header like the guides (pill, title, description, date of the last
+ * update from `lastUpdated` in the frontmatter), text in a reading column with the index beside
+ * it, the summary as a box, and at the end the way back: the app page and the email, or on the
+ * site's page the list of every app's privacy.
+ */
 import type { MarkdownLayoutProps } from "astro";
 import { getCollection } from "astro:content";
+import { existsSync } from "node:fs";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
+import HeroPill from "@/components/HeroPill.astro";
 import PageHero from "@/components/PageHero.astro";
+import ProjectIcon from "@/components/ProjectIcon.astro";
+import TableOfContents from "@/components/TableOfContents.astro";
 import Layout from "./Layout.astro";
 import { SITE } from "@/config";
 
-type Props = MarkdownLayoutProps<{ title: string; description?: string }>;
+type Props = MarkdownLayoutProps<{
+  title: string;
+  description?: string;
+  /** Day of the last change, YYYY-MM-DD. */
+  lastUpdated?: string | Date;
+  /** App version the policy describes, when it says so. */
+  appVersion?: string;
+}>;
 
-const { frontmatter } = Astro.props;
+const { frontmatter, headings } = Astro.props;
 
-// Le privacy stanno in /progetti/<slug>/privacy/ e /en/projects/<slug>/privacy/: l'intestazione
-// riprende quella delle documentazioni, con il nome dell'app e un link alla sua pagina.
-const match = Astro.url.pathname.match(/^\/(en\/projects|progetti)\/([^/]+)\//);
-const isEn = match?.[1] === "en/projects";
-const slug = match?.[2];
-const projects = slug ? await getCollection(isEn ? "projectsEn" : "projects") : [];
-const project = projects.find(p => p.id === slug);
-const projectHref = slug ? (isEn ? `/en/projects/${slug}/` : `/progetti/${slug}/`) : undefined;
+const appMatch = Astro.url.pathname.match(/^\/(en\/projects|progetti)\/([^/]+)\//);
+const isEn = Astro.url.pathname.startsWith("/en/");
+const lang = isEn ? "en" : "it";
+const slug = appMatch?.[2];
+const projects = await getCollection(isEn ? "projectsEn" : "projects", ({ data }) => !data.draft);
+const project = slug ? projects.find(p => p.id === slug) : undefined;
+const appHref = (id: string) => (isEn ? `/en/projects/${id}/` : `/progetti/${id}/`);
+const projectHref = slug ? appHref(slug) : undefined;
+
+// On the site's page: every app that has its own policy, by name
+const appPolicies = slug
+  ? []
+  : projects
+      .filter(p => existsSync(`src/pages/${isEn ? "en/projects" : "progetti"}/${p.id}/privacy.md`))
+      .sort((a, b) => a.data.title.localeCompare(b.data.title));
+const appsTitle = isEn ? "The apps’ privacy policies" : "Le informative delle app";
+const appsSlug = "app-policies";
+const tocHeadings = appPolicies.length > 0 ? [...headings, { depth: 2, slug: appsSlug, text: appsTitle }] : headings;
+const hasToc = tocHeadings.filter(h => h.depth === 2).length > 2;
+
+const updated = frontmatter.lastUpdated ? new Date(frontmatter.lastUpdated) : undefined;
+const updatedLabel = updated
+  ? updated.toLocaleDateString(isEn ? "en-US" : "it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+  : undefined;
+
+const email = "dimpemekug.app@gmail.com";
+const t = isEn
+  ? { updated: "Updated", version: "version", siteLabel: "Site", siteText: "no cookies or analytics", appText: "app page", questions: "Questions about privacy?", write: "Write to", back: "Back to" }
+  : { updated: "Aggiornata il", version: "versione", siteLabel: "Sito", siteText: "niente cookie né analisi", appText: "pagina dell’app", questions: "Domande sulla privacy?", write: "Scrivi a", back: "Torna a" };
 ---
 
 <Layout title={`${frontmatter.title} | ${SITE.title}`} description={frontmatter.description} noindex={true}>
   <Header />
-  <Breadcrumb />
+  <Breadcrumb currentLabel={slug ? "Privacy" : undefined} />
   <main id="main-content" class="app-layout pb-12">
-    <div class="mx-auto max-w-app">
-      <PageHero variant="plain" title={frontmatter.title}>
-        {project && (
-          <Fragment slot="before">
-            <a
-              href={projectHref}
-              class="text-xs px-2 py-0.5 rounded-md border border-accent/30 bg-accent/10 text-accent font-medium hover:bg-accent/15"
-            >
-              {project.data.title}
-            </a>
-            <span class="text-xs text-foreground/65">/ privacy</span>
-          </Fragment>
-        )}
-        {frontmatter.description && <Fragment slot="description">{frontmatter.description}</Fragment>}
-      </PageHero>
+    <PageHero variant="plain" title={frontmatter.title} class="max-w-3xl">
+      {project ? (
+        <HeroPill slot="pill" href={projectHref} label={project.data.title} text={t.appText} />
+      ) : (
+        <HeroPill slot="pill" label={t.siteLabel} text={t.siteText} />
+      )}
+      {frontmatter.description && <Fragment slot="description">{frontmatter.description}</Fragment>}
+      {updatedLabel && (
+        <p class="mt-4 text-sm text-foreground/60">
+          {t.updated} <time datetime={updated!.toISOString().slice(0, 10)}>{updatedLabel}</time>
+          {frontmatter.appVersion && <span> · {t.version} {frontmatter.appVersion}</span>}
+        </p>
+      )}
+    </PageHero>
 
-      <article class="app-prose max-w-app">
-        <slot />
-      </article>
+    <div class:list={["grid grid-cols-1 gap-6", hasToc && "lg:grid-cols-[minmax(0,48rem)_240px] lg:items-start lg:justify-between lg:gap-12"]}>
+      {hasToc && (
+        <aside class="min-w-0 max-lg:[&_#toc]:mb-0 lg:order-2 lg:sticky lg:top-24" aria-label={isEn ? "Table of contents" : "Indice"}>
+          <TableOfContents headings={tocHeadings} {lang} />
+        </aside>
+      )}
+
+      <div class="min-w-0 max-w-3xl lg:order-1">
+        <article class="legal-prose app-prose max-w-none">
+          <slot />
+        </article>
+
+        {appPolicies.length > 0 && (
+          <section class="mt-12" aria-labelledby={appsSlug}>
+            <h2 id={appsSlug} class="scroll-mt-24 text-2xl font-bold tracking-tight text-foreground">{appsTitle}</h2>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              {appPolicies.map(app => (
+                <li>
+                  <a href={`${appHref(app.id)}privacy/`} class="filter-chip pl-1.5">
+                    <ProjectIcon id={app.id} size="xs" />
+                    {app.data.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        <!-- The way out: questions by email, back to the app -->
+        <aside class="mt-12 flex flex-col gap-4 rounded-2xl border border-border/30 bg-(--card) p-5 sm:flex-row sm:items-center sm:justify-between" data-pagefind-ignore>
+          <div>
+            <p class="font-semibold text-foreground">{t.questions}</p>
+            <p class="mt-0.5 text-sm text-foreground/65">{t.write} <a href={`mailto:${email}`} class="text-accent hover:underline">{email}</a></p>
+          </div>
+          {project && (
+            <a href={projectHref} class="filter-chip shrink-0 pl-1.5">
+              <ProjectIcon id={project.id} size="xs" />
+              {t.back} {project.data.title}
+            </a>
+          )}
+        </aside>
+      </div>
     </div>
   </main>
   <Footer />
 </Layout>
+
+<style>
+  /* The summary at the top, as a box with a tick per point */
+  .legal-prose :global(:is(#sintesi, #summary)) {
+    margin-bottom: 0.75rem;
+  }
+
+  .legal-prose :global(:is(#sintesi, #summary) + ul) {
+    margin-top: 0;
+    padding: 1rem 1.25rem;
+    list-style: none;
+    border: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+    border-radius: 1rem;
+    background: var(--card);
+  }
+
+  .legal-prose :global(:is(#sintesi, #summary) + ul > li) {
+    position: relative;
+    padding-left: 1.75rem;
+    margin-block: 0.4rem;
+  }
+
+  .legal-prose :global(:is(#sintesi, #summary) + ul > li::before) {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.3em;
+    width: 1.1em;
+    height: 1.1em;
+    background: var(--accent);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  /* Phones: section titles one step smaller than in the articles */
+  @media (max-width: 639px) {
+    .legal-prose :global(h2) {
+      font-size: 1.25rem;
+    }
+  }
+
+  .legal-prose :global(h2) {
+    scroll-margin-top: 6rem;
+  }
+</style>

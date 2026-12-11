@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "rQuake Privacy Policy"
 description: "rQuake privacy policy: what it sends to the seismological sources, why your location and saved places stay on your device, and what is never collected."
+lastUpdated: 2026-11-27
 ---
-
-Last updated: 27 November 2026
-
 This Privacy Policy describes how **rQuake** handles data.
 
 ## Summary
@@ -153,4 +151,4 @@ Any changes to this policy will be published on this page, with the date of the 
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

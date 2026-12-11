@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Charta Privacy Policy"
 description: "Privacy policy for Charta for Mac, iPhone and iPad: no account and no data collected, Markdown documents on your device, math and diagrams without a network."
+lastUpdated: 2026-11-27
 ---
-
-Last updated: November 27, 2026
-
 This Privacy Policy describes how **Charta**, for Mac, iPhone, and iPad, handles data.
 
 ## Summary
@@ -70,7 +68,7 @@ Copy, Cut, and Paste use the system clipboard only when you choose them. On Mac,
 
 Charta does not share user data with the developer or with third parties for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on your device, in its own container:
 
@@ -81,7 +79,7 @@ The app stores locally on your device, in its own container:
 - the list of personal templates, as references to the files (bookmarks); the app keeps no copies: templates stay where you saved them
 - the version history of notes in folders: copies of the notes' text, kept only in the app's container (never in your folders, excluded from backups), for at most 90 days and 100 copies per note; it can be turned off in Settings › General › Versions
 
-## Retention and deletion
+To delete them:
 
 - Documents and notes are your files and remain after the app is uninstalled.
 - Notes deleted from a folder go to the Trash when the system allows it.
@@ -110,4 +108,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

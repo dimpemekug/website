@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "rMux Privacy Policy"
 description: "Full privacy policy for the rMux app: what data is processed, how videos are handled, and why no data ever leaves your Mac."
+lastUpdated: 2026-11-16
 ---
-
-Last updated: November 16, 2026
-
 This Privacy Policy describes how **rMux** handles data.
 
 ## Summary
@@ -70,7 +68,7 @@ rMux does not share user data with the developer or with third parties, for any 
 
 No data leaves the Mac through the app.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on the Mac:
 
@@ -79,7 +77,7 @@ The app stores locally on the Mac:
 - the job queue, in a file inside the app's container (Application Support), together with the security-scoped bookmarks of the files involved
 - the files created at the user's request, in the chosen destination
 
-## Retention and deletion
+To delete them:
 
 - Exported files are ordinary user files: they stay where they were saved until the user moves or deletes them, even after the app is uninstalled.
 - Exports can be removed from the job queue (Tools › Job Queue).
@@ -107,4 +105,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - rName"
+title: "Privacy di rName"
 description: "Privacy dell'app rName: quali dati vengono trattati, come vengono gestiti i file e perché nessun dato lascia il Mac."
+lastUpdated: 2026-11-17
 ---
-
-Ultimo aggiornamento: 17 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **rName** tratta i dati.
 
 ## Sintesi
@@ -101,7 +99,7 @@ Sistema › Privacy e sicurezza › Analisi e miglioramenti.
 
 rName non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac, nel proprio contenitore:
 
@@ -111,7 +109,7 @@ L'app salva localmente sul Mac, nel proprio contenitore:
 
 L'elenco dei file aperti, i metadati delle foto e le miniature non vengono salvati.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - I file rinominati fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - I permessi sulle cartelle si revocano in Impostazioni › Permessi.
@@ -139,4 +137,4 @@ cima alla pagina.
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

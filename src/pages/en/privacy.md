@@ -2,10 +2,8 @@
 layout: ../../layouts/LegalLayout.astro
 title: "Privacy Policy"
 description: "How dimpemekug.com handles visitor data: no cookies and no analytics, only hosting technical logs, the article images, and email messages."
+lastUpdated: 2026-10-22
 ---
-
-Last updated: October 22, 2026
-
 This Privacy Policy describes how the **dimpemekug.com** website handles the data of its visitors.
 Each app presented on the site has its own privacy policy, listed at the bottom of this page.
 
@@ -20,7 +18,7 @@ Each app presented on the site has its own privacy policy, listed at the bottom 
 
 ## Data controller
 
-The data controller is `dimpemekug`, who can be reached at `dimpemekug.app@gmail.com`.
+The data controller is `dimpemekug`, who can be reached at [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com).
 
 ## Website hosting
 
@@ -73,10 +71,6 @@ processed by GitHub and Unsplash you can also contact them directly.
 You always have the right to lodge a complaint with a data protection authority; in Italy this is
 the [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
 
-## App privacy policies
-
-Each app published on the site has its own privacy policy, available from its page in the
-[Projects](/en/projects/) section.
 
 ## Changes
 

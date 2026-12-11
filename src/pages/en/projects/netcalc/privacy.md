@@ -1,11 +1,9 @@
 ---
 layout: ../../../../layouts/LegalLayout.astro
-title: "NetCalc Pro Privacy Policy"
-description: "Full privacy policy for the NetCalc Pro app: what data is processed and why calculations and projects stay on your devices and in your private iCloud."
+title: "NetCalc Privacy Policy"
+description: "Full privacy policy for the NetCalc app: what data is processed and why calculations and projects stay on your devices and in your private iCloud."
+lastUpdated: 2026-10-14
 ---
-
-Last updated: October 14, 2026
-
 This Privacy Policy describes how **NetCalc Pro** handles data.
 
 ## Summary
@@ -45,7 +43,7 @@ NetCalc Pro does not request access to location, camera, microphone, Photos libr
 
 NetCalc Pro does not share user data with the developer or with third parties, for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores on the device, in its own container:
 
@@ -54,7 +52,7 @@ The app stores on the device, in its own container:
 
 If iCloud sync is on (Settings › Sync), projects, devices and preferences are also copied to the user's **private** iCloud database, so they are available on the other devices signed into the same Apple Account. This data stays in the user's iCloud account, is handled by Apple under its privacy policy, and the developer cannot read it. Sync can be turned off at any time in Settings.
 
-## Retention and deletion
+To delete them:
 
 - Projects and devices are edited or deleted in the app.
 - Uninstalling the app removes projects and preferences from the device, within the limits of operating system behavior. Copies in iCloud are deleted from Settings › [name] › iCloud › Manage Storage on the Apple device.
@@ -80,4 +78,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

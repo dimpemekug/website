@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "OmniPeer Privacy Policy"
 description: "OmniPeer for Mac privacy policy: no account, no data sent to the developer, what the eD2k, Kad and BitTorrent networks see, what stays on your Mac."
+lastUpdated: 2026-11-11
 ---
-
-Last updated: November 11, 2026
-
 This policy describes how **OmniPeer**, an eD2k, Kad, and BitTorrent client for macOS, handles data.
 
 ## Summary
@@ -55,4 +53,4 @@ Any changes to this policy will be published on this page with a new date.
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

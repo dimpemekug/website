@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Nabu"
+title: "Privacy di Nabu"
 description: "Privacy di Nabu, editor PDF per Mac, iPhone e iPad: nessun dato raccolto, documenti sul dispositivo, rete solo per la firma a lungo termine."
+lastUpdated: 2026-12-10
 ---
-
-*Aggiornata al 10 dicembre 2026*
-
 Nabu è un editor di PDF per Mac, iPhone e iPad. Non raccoglie dati personali e non li invia allo
 sviluppatore.
 

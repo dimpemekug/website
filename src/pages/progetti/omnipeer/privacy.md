@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - OmniPeer"
+title: "Privacy di OmniPeer"
 description: "Informativa sulla privacy di OmniPeer per Mac: nessun account e nessun dato allo sviluppatore, cosa vedono le reti eD2k, Kad e BitTorrent e cosa resta sul Mac."
+lastUpdated: 2026-11-11
 ---
-
-Ultimo aggiornamento: 11 novembre 2026
-
 Questa informativa descrive come **OmniPeer**, client per le reti eD2k, Kad e BitTorrent per macOS, tratta i dati.
 
 ## Sintesi
@@ -55,4 +53,4 @@ Eventuali modifiche a questa informativa saranno pubblicate in questa pagina con
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

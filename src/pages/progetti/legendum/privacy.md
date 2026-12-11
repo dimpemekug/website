@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Legendum"
+title: "Privacy di Legendum"
 description: "Privacy dell'app Legendum: quali dati vengono trattati, a quali sorgenti e server si collega e come funziona la sincronizzazione iCloud facoltativa."
+lastUpdated: 2026-10-13
 ---
-
-Ultimo aggiornamento: 13 ottobre 2026
-
 Questa Informativa sulla Privacy descrive come **Legendum** tratta i dati.
 
 ## Sintesi
@@ -63,7 +61,7 @@ L'app non richiede l'accesso a posizione, fotocamera, microfono, libreria Foto, 
 
 Legendum non condivide dati dell'utente con lo sviluppatore o con terze parti per analytics, pubblicità, profilazione o tracciamento. Le sole comunicazioni verso l'esterno sono quelle descritte in «Connessioni di rete», avviate dalle sorgenti, dai server e dalle funzioni che l'utente usa.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio contenitore:
 
@@ -74,7 +72,7 @@ L'app salva sul dispositivo, nel proprio contenitore:
 
 Se la sincronizzazione iCloud è attiva, la parte descritta in «Sincronizzazione iCloud» è conservata anche nel database privato CloudKit dell'utente.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Serie, download, estensioni e server si rimuovono dall'app.
 - Nella pagina Archiviazione delle impostazioni si possono liberare download, file temporanei e dati dei siti (cookie e cache).
@@ -101,4 +99,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

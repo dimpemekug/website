@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - DomoMeter"
+title: "Privacy di DomoMeter"
 description: "Privacy dell'app DomoMeter: quali dati vengono trattati, dove restano e come funzionano la sincronizzazione iCloud facoltativa su iOS e il backup di Android."
+lastUpdated: 2026-11-19
 ---
-
-Ultimo aggiornamento: 19 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **DomoMeter** tratta i dati, su iOS e su Android.
 
 ## Sintesi
@@ -66,7 +64,7 @@ DomoMeter non condivide dati dell'utente con lo sviluppatore o con terze parti, 
 
 L'unica eccezione è quando l'utente esporta, salva o condivide esplicitamente un backup o un file CSV: il file va solo verso la destinazione scelta dall'utente.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio spazio:
 
@@ -75,7 +73,7 @@ L'app salva sul dispositivo, nel proprio spazio:
 
 Su iOS, se la sincronizzazione iCloud è attiva, i dati sono conservati anche nel database privato iCloud dell'utente.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Letture e profili si modificano o eliminano dall'app; importare un backup sostituisce i dati presenti.
 - Disinstallare l'app, o su Android cancellarne i dati dalle impostazioni di sistema, rimuove i dati locali.
@@ -102,4 +100,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

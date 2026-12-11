@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - rMux"
+title: "Privacy di rMux"
 description: "Privacy dell'app rMux: quali dati vengono trattati, come vengono gestiti i video e perché nessun dato lascia il Mac."
+lastUpdated: 2026-11-16
 ---
-
-Ultimo aggiornamento: 16 novembre 2026
-
 Questa Informativa sulla Privacy descrive come **rMux** tratta i dati.
 
 ## Sintesi
@@ -70,7 +68,7 @@ rMux non condivide dati dell'utente con lo sviluppatore o con terze parti, per n
 
 Nessun dato lascia il Mac a opera dell'app.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac:
 
@@ -79,7 +77,7 @@ L'app salva localmente sul Mac:
 - la coda di lavoro, in un file all'interno del contenitore dell'app (Application Support), insieme ai riferimenti di sicurezza dei file coinvolti
 - i file creati su richiesta dell'utente, nella destinazione scelta
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - I file esportati sono normali file dell'utente: restano dove sono stati salvati finché l'utente non li sposta o li elimina, anche dopo la disinstallazione dell'app.
 - Le esportazioni si possono rimuovere dalla coda di lavoro (Strumenti › Coda di lavoro).
@@ -107,4 +105,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

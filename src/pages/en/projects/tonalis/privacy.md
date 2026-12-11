@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Tonalis Privacy Policy"
 description: "Full privacy policy for the Tonalis app: which files it handles, where they're converted, and why your audio never leaves your Mac, with no account or Internet."
+lastUpdated: 2026-12-04
 ---
-
-Last updated: December 4, 2026
-
 This Privacy Policy describes how **Tonalis** handles data.
 
 ## Summary
@@ -78,7 +76,7 @@ Tonalis does not request access to the network, camera, microphone, contacts, ca
 
 Tonalis does not share user data with the developer or with third parties for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores the following locally on the Mac, in its own container:
 
@@ -86,7 +84,7 @@ The app stores the following locally on the Mac, in its own container:
 - watched folders with their options, and allowed folders, as security-scoped bookmarks
 - presets created or edited by the user, in a file in the app's Application Support folder
 
-## Retention and deletion
+To delete them:
 
 - Converted and exported files are part of the user's files and remain after the app is uninstalled.
 - Watched folders are removed in Settings › Watched Folders.
@@ -116,4 +114,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

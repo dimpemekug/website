@@ -1,11 +1,9 @@
 ---
 layout: ../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy"
+title: "Informativa sulla privacy"
 description: "Come dimpemekug.com tratta i dati di chi lo visita: niente cookie né analisi, solo log tecnici dell'hosting, immagini degli articoli e messaggi email."
+lastUpdated: 2026-10-22
 ---
-
-Ultimo aggiornamento: 22 ottobre 2026
-
 Questa Informativa sulla Privacy descrive come il sito **dimpemekug.com** tratta i dati di chi lo
 visita. Le app presentate sul sito hanno ciascuna una propria informativa, indicata in fondo a questa
 pagina.
@@ -22,7 +20,7 @@ pagina.
 ## Titolare del trattamento
 
 Il titolare del trattamento è `dimpemekug`, raggiungibile all'indirizzo
-`dimpemekug.app@gmail.com`.
+[dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com).
 
 ## Hosting del sito
 
@@ -79,10 +77,6 @@ loro.
 È sempre possibile presentare un reclamo al
 [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
 
-## Informative delle app
-
-Ogni app pubblicata sul sito ha una propria informativa, raggiungibile dalla sua pagina nella sezione
-[Progetti](/progetti/).
 
 ## Modifiche
 

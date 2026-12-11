@@ -4,8 +4,8 @@ import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc";
 import timezone from "dayjs/plugin/timezone";
 import "dayjs/locale/it";
-import Card from "./Card.astro";
-import { getEntryPath } from "@/utils/contentEntry";
+import PostCard from "./PostCard.astro";
+import { getEntryPath, type ContentEntry } from "@/utils/contentEntry";
 import { getLangFromUrl } from "@/i18n/utils";
 import { SITE } from "@/config";
 
@@ -13,10 +13,13 @@ dayjs.extend(utc);
 dayjs.extend(timezone);
 
 type Props = {
-  posts: (CollectionEntry<"blog"> | CollectionEntry<"blogEn"> | CollectionEntry<"galleries">)[];
+  /** Gallery entries (off in SITE) are skipped. */
+  posts: ContentEntry[];
 };
 
-const { posts } = Astro.props;
+const posts = Astro.props.posts.filter(
+  (entry): entry is CollectionEntry<"blog"> | CollectionEntry<"blogEn"> => entry.collection !== "galleries"
+);
 const lang = getLangFromUrl(Astro.url);
 
 // Latest post as a full card, the next ones as a compact list beside it. On wide screens the list is
@@ -30,8 +33,8 @@ const formatDate = (date: Date) =>
 {
   latest && (
     <div class="grid grid-cols-1 md:grid-cols-[1.15fr_1fr] gap-5 items-stretch">
-      <ul class="[&>li]:my-0 [&>li]:h-full">
-        <Card variant="h3" {...latest} loading="eager" fetchpriority="high" />
+      <ul data-posts-view="grid" class="[&>li]:h-full">
+        <PostCard post={latest} lang={lang} eager />
       </ul>
 
       {others.length > 0 && (

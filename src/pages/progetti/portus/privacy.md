@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Portus"
+title: "Privacy di Portus"
 description: "Privacy di Portus, client FTP, SFTP, WebDAV e S3 per iPhone, iPad e Mac: nessun dato raccolto, password nel Portachiavi, solo i tuoi server."
+lastUpdated: 2026-12-10
 ---
-
-Ultimo aggiornamento: 10 dicembre 2026
-
 Questa Informativa sulla Privacy descrive come **Portus** tratta i dati.
 
 ## Sintesi
@@ -76,4 +74,4 @@ dell'ultimo aggiornamento.
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

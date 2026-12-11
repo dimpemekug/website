@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Tonalis"
+title: "Privacy di Tonalis"
 description: "Privacy dell'app Tonalis: quali file tratta, dove vengono convertiti e perché l'audio non lascia mai il Mac, senza account né connessioni a Internet."
+lastUpdated: 2026-12-04
 ---
-
-Ultimo aggiornamento: 4 dicembre 2026
-
 Questa Informativa sulla Privacy descrive come **Tonalis** tratta i dati.
 
 ## Sintesi
@@ -78,7 +76,7 @@ Tonalis non richiede l'accesso a rete, fotocamera, microfono, contatti, calendar
 
 Tonalis non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva localmente sul Mac, nel proprio contenitore:
 
@@ -86,7 +84,7 @@ L'app salva localmente sul Mac, nel proprio contenitore:
 - le cartelle sorvegliate con le loro opzioni, e le cartelle autorizzate, come riferimenti di sicurezza
 - i preset creati o modificati dall'utente, in un file nella cartella Application Support dell'app
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - I file convertiti ed esportati fanno parte dei file dell'utente e restano anche dopo la disinstallazione dell'app.
 - Le cartelle sorvegliate si tolgono in Impostazioni › Cartelle sorvegliate.
@@ -116,4 +114,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

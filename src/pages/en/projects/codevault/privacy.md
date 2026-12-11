@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "CodeVault Privacy Policy"
 description: "Full privacy policy for the CodeVault app: what data is processed, how iCloud sync works, and why the developer receives no data."
+lastUpdated: 2026-10-12
 ---
-
-Last updated: October 12, 2026
-
 This Privacy Policy describes how **CodeVault** handles data.
 
 ## Summary
@@ -58,7 +56,7 @@ CodeVault contains no analytics, advertising, crash reporting or tracking SDKs. 
 
 CodeVault does not share user data with the developer or with third parties, for any purpose: analytics, advertising, profiling, or tracking. When iCloud sync is on, data stays in the user's private iCloud account (see "iCloud sync").
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores on the device, in its own container:
 
@@ -67,7 +65,7 @@ The app stores on the device, in its own container:
 
 When iCloud sync is on, snippets and notes are also kept in the user's CloudKit private database and preferences in iCloud key-value storage.
 
-## Retention and deletion
+To delete them:
 
 - Deleted items go to the trash and are permanently removed after 30 days, or immediately with "Empty Trash".
 - Deleting the app removes local data.
@@ -93,4 +91,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

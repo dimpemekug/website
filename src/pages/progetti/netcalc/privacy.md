@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - NetCalc Pro"
-description: "Privacy dell'app NetCalc Pro: quali dati vengono trattati e perché calcoli e progetti restano sui tuoi dispositivi e nel tuo iCloud privato."
+title: "Privacy di NetCalc"
+description: "Privacy dell'app NetCalc: quali dati vengono trattati e perché calcoli e progetti restano sui tuoi dispositivi e nel tuo iCloud privato."
+lastUpdated: 2026-10-14
 ---
-
-Ultimo aggiornamento: 14 ottobre 2026
-
 Questa Informativa sulla Privacy descrive come **NetCalc Pro** tratta i dati.
 
 ## Sintesi
@@ -45,7 +43,7 @@ NetCalc Pro non richiede l'accesso a posizione, fotocamera, microfono, libreria 
 
 NetCalc Pro non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio contenitore:
 
@@ -54,7 +52,7 @@ L'app salva sul dispositivo, nel proprio contenitore:
 
 Se la sincronizzazione iCloud è attiva (Impostazioni › Sincronizzazione), progetti, dispositivi e preferenze vengono copiati anche nel database **privato** iCloud dell'utente, per averli sugli altri dispositivi collegati allo stesso account Apple. Questi dati restano nell'account iCloud dell'utente, sono gestiti da Apple secondo la sua informativa sulla privacy e lo sviluppatore non può leggerli. La sincronizzazione si spegne in qualunque momento dalle Impostazioni.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Progetti e dispositivi si modificano o eliminano dall'app.
 - La disinstallazione dell'app rimuove progetti e preferenze dal dispositivo, nei limiti del comportamento del sistema operativo. Le copie su iCloud si eliminano da Impostazioni › [nome] › iCloud › Gestisci spazio sul dispositivo Apple.
@@ -80,4 +78,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

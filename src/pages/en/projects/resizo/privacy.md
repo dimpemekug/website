@@ -2,10 +2,9 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Resizo Privacy Policy"
 description: "Full privacy policy for the Resizo app: what data is processed, how image metadata is handled, and why no data ever leaves your Mac."
+lastUpdated: 2026-11-17
+appVersion: "1.1.0"
 ---
-
-Last updated: November 17, 2026 (version 1.1.0)
-
 This Privacy Policy describes how **Resizo** handles data.
 
 ## Summary
@@ -69,14 +68,14 @@ Resizo does not share user data with the developer or with third parties, for an
 
 No data leaves the Mac through the app.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on the Mac:
 
 - the preferences (`UserDefaults`) listed in "Data the app handles"; for the destination folder chosen by the user and for authorized folders, a security-scoped bookmark is saved so the app can keep writing to them between launches
 - the resized copies, in the chosen destination folder
 
-## Retention and deletion
+To delete them:
 
 - Resized copies are ordinary user files: they stay where they were saved until the user moves or deletes them, even after the app is uninstalled.
 - Preferences can be reset to their defaults in Settings › General › "Restore Default Settings"; presets are managed in Settings › Presets; authorized folders are revoked in Settings › Permissions.
@@ -102,4 +101,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Documenta Privacy Policy"
 description: "Documenta privacy policy for Mac, iPhone and iPad: no data collected, camera and photos only when you choose, files on device or in iCloud Drive."
+lastUpdated: 2026-11-27
 ---
-
-*Updated November 27, 2026*
-
 Documenta is an app for Mac, iPhone and iPad that does not collect, store or transmit any personal
 data.
 

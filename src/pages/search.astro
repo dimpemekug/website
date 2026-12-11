@@ -9,7 +9,6 @@ import { SITE } from "@/config";
 import { useTranslations } from "@/i18n/utils";
 
 const t = useTranslations("it");
-const backUrl = SITE.showBackButton ? `${Astro.url.pathname}` : "/";
 ---
 
 <Layout title={`${t("search.title")} | ${SITE.title}`} description={t("search.description")} noindex={true} nofollow={true}>
@@ -20,61 +19,13 @@ const backUrl = SITE.showBackButton ? `${Astro.url.pathname}` : "/";
       <Fragment slot="description">{t("search.description")}</Fragment>
     </PageHero>
 
-    <!-- Search container -->
-    <div class="search-container" data-search-card>
-      <div class="search-inner">
-        <div id="pagefind-search" class="premium-search" transition:persist data-backurl={backUrl}>
-        </div>
+    <div class="max-w-3xl">
+      <div id="pagefind-search" class="site-search" transition:persist>
       </div>
     </div>
   </main>
   <Footer />
 </Layout>
-
-<script>
-  let searchCleanup: AbortController | null = null;
-
-  document.addEventListener("astro:page-load", () => {
-    // Cleanup previous listeners
-    if (searchCleanup) searchCleanup.abort();
-    searchCleanup = new AbortController();
-    const { signal } = searchCleanup;
-
-    // Search card mouse-follow
-    const card = document.querySelector("[data-search-card]") as HTMLElement;
-    const aurora = card?.querySelector("[data-card-aurora]") as HTMLElement;
-    const border = card?.querySelector("[data-card-border]") as HTMLElement;
-    if (card && aurora) {
-      card.addEventListener(
-        "mousemove",
-        e => {
-          requestAnimationFrame(() => {
-            const rect = card.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            aurora.style.setProperty("--mx", `${x}px`);
-            aurora.style.setProperty("--my", `${y}px`);
-            aurora.style.opacity = "1";
-            if (border) {
-              border.style.setProperty("--mx", `${x}px`);
-              border.style.setProperty("--my", `${y}px`);
-              border.style.opacity = "1";
-            }
-          });
-        },
-        { signal }
-      );
-      card.addEventListener(
-        "mouseleave",
-        () => {
-          aurora.style.opacity = "0";
-          if (border) border.style.opacity = "0";
-        },
-        { signal }
-      );
-    }
-  });
-</script>
 
 <script>
   import { PAGEFIND_IT_TRANSLATIONS } from "@/utils/pagefindTranslations";
@@ -115,9 +66,6 @@ const backUrl = SITE.showBackButton ? `${Astro.url.pathname}` : "/";
           params.set("q", term);
           history.replaceState(history.state, "", "?" + params.toString());
 
-          const backUrl = pageFindSearch?.dataset?.backurl;
-          sessionStorage.setItem("backUrl", backUrl + "?" + params.toString());
-
           return term;
         },
       });
@@ -143,80 +91,3 @@ const backUrl = SITE.showBackButton ? `${Astro.url.pathname}` : "/";
   document.addEventListener("astro:page-load", initSearch);
 </script>
 
-<style>
-  /* ===== Search Container ===== */
-  .search-container {
-    position: relative;
-    border-radius: 1.25rem;
-    padding: 1.5rem;
-    background: color-mix(
-      in srgb,
-      var(--color-foreground) 2%,
-      var(--color-background)
-    );
-    border: 1px solid
-      color-mix(in srgb, var(--color-foreground) 6%, transparent);
-    overflow: hidden;
-    transition:
-      border-color 0.3s ease,
-      box-shadow 0.3s ease;
-  }
-
-  .search-container:has(.pagefind-ui__search-input:focus) {
-    border-color: color-mix(in srgb, var(--color-accent) 30%, transparent);
-    box-shadow:
-      0 8px 30px -8px color-mix(in srgb, var(--color-accent) 10%, transparent),
-      0 0 0 1px color-mix(in srgb, var(--color-accent) 6%, transparent);
-  }
-
-  .search-aurora {
-    position: absolute;
-    width: 300px;
-    height: 300px;
-    border-radius: 50%;
-    background: radial-gradient(
-      circle,
-      color-mix(in srgb, var(--color-accent) 18%, transparent),
-      color-mix(in srgb, var(--color-border) 8%, transparent) 40%,
-      transparent 70%
-    );
-    filter: blur(40px);
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.35s ease;
-    transform: translate(
-      calc(var(--mx, 0px) - 150px),
-      calc(var(--my, 0px) - 150px)
-    );
-    will-change: transform;
-    z-index: 0;
-  }
-
-  .search-border-glow {
-    position: absolute;
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    background: radial-gradient(
-      circle,
-      color-mix(in srgb, var(--color-accent) 30%, transparent),
-      transparent 70%
-    );
-    filter: blur(20px);
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.35s ease;
-    transform: translate(
-      calc(var(--mx, 0px) - 75px),
-      calc(var(--my, 0px) - 75px)
-    );
-    will-change: transform;
-    z-index: 0;
-    mix-blend-mode: screen;
-  }
-
-  .search-inner {
-    position: relative;
-    z-index: 2;
-  }
-</style>

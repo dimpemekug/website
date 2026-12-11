@@ -1,67 +1,30 @@
 ---
 /**
- * PageHero — l'intestazione di ogni pagina, in quattro varianti:
+ * PageHero — l'intestazione delle pagine, in due varianti con la stessa grafica della home:
  *
- * - `landing`: home e Chi sono. Aperta, senza riquadro: etichetta, titolo grande
- *   (slot `title`), contenuto libero (slot predefinito), riga di punti salienti (slot `stats`),
- *   altro contenuto sotto (slot `footer`) e colonna facoltativa a destra (slot `aside`).
- *   `class` sostituisce lo spazio sopra e sotto (predefinito `pb-14`).
- * - `list`: pagine elenco (Articoli, App, Guide, Archivio, Tag, Cerca…), sul modello della testata
- *   della home: pillola (slot `pill`, di solito HeroPill), titolo grande, sottotitolo (slot
- *   `description`), riga dei conteggi (slot `stats`, di solito SiteCounts) e colonna facoltativa a
- *   destra da 1024 px (slot `aside`: HeroIcons o le copertine degli articoli). Senza riga sotto.
- * - `detail`: articolo. Come `list`, centrato; sotto il titolo il contenuto libero (metadati).
- * - `plain`: documentazioni e privacy. Senza riquadro: percorso (slot `before`), titolo e descrizione.
- *
- * Scala dei titoli: `landing` 36/48/60 px o 36/48 px (`size="md"`); `list` 36/48 px come la home;
- * `detail` 30/40 px; `plain` 30/36 px.
+ * - `list`: pagine elenco e di dettaglio (App, Guide, Articoli, Archivio, Cerca, Chi sono, singolo
+ *   articolo e singola app): pillola (slot `pill`, di solito HeroPill), titolo 36/48 px,
+ *   sottotitolo (slot `description`), riga dei conteggi (slot `stats`, di solito SiteCounts) e
+ *   colonna facoltativa a destra da 1024 px (slot `aside`).
+ * - `plain`: pagine di una guida e privacy, accanto a una barra laterale o dentro una colonna di
+ *   testo: pillola, titolo 30/40 px e sottotitolo, senza colonna destra.
  */
 type Props = {
-  variant: "landing" | "list" | "detail" | "plain";
-  /** Testo dell'etichetta sopra il titolo (landing, list). */
+  variant: "list" | "plain";
+  /** Testo dell'etichetta sopra il titolo (list). */
   eyebrow?: string;
   /** Titolo come testo; in alternativa lo slot `title`. */
   title?: string;
   /** Nome per le transizioni di pagina, sul titolo. */
   transitionName?: string;
-  /** Solo `landing`: dimensione del titolo. */
-  size?: "lg" | "md";
   class?: string;
 };
 
-const { variant, eyebrow, title, transitionName, size = "lg", class: className } = Astro.props;
+const { variant, eyebrow, title, transitionName, class: className } = Astro.props;
 const hasAside = Astro.slots.has("aside");
 const hasStats = Astro.slots.has("stats");
 const hasDescription = Astro.slots.has("description");
 ---
-
-{variant === "landing" && (
-  <section class:list={["relative overflow-x-clip", className ?? "pb-14"]}>
-    <div class:list={["relative z-10", hasAside ? "grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start" : "max-w-3xl"]}>
-      <div>
-        {eyebrow && (
-          <p class="mb-3 text-sm font-semibold text-accent">{eyebrow}</p>
-        )}
-        <h1
-          class:list={[
-            "font-bold tracking-tight text-foreground mb-4",
-            size === "lg" ? "text-4xl sm:text-5xl xl:text-6xl leading-[1.08]" : "text-4xl sm:text-5xl leading-[1.1]",
-          ]}
-        >
-          {title ?? <slot name="title" />}
-        </h1>
-        <slot />
-        {hasStats && (
-          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-foreground/65">
-            <slot name="stats" />
-          </div>
-        )}
-        <slot name="footer" />
-      </div>
-      {hasAside && <slot name="aside" />}
-    </div>
-  </section>
-)}
 
 {variant === "list" && (
   <header
@@ -97,50 +60,17 @@ const hasDescription = Astro.slots.has("description");
   </header>
 )}
 
-{variant === "detail" && (
-  <header class:list={["page-hero text-center", className]}>
-    <div class="relative z-10 mx-auto max-w-3xl">
-      {eyebrow && (
-        <p class="mb-2 text-sm font-semibold text-accent">{eyebrow}</p>
-      )}
-      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-foreground leading-[1.15] mb-2">
-        {transitionName ? (
-          <span class="glow-text" transition:name={transitionName}>{title ?? <slot name="title" />}</span>
-        ) : (
-          <span class="glow-text">{title ?? <slot name="title" />}</span>
-        )}
-      </h1>
-      {hasDescription && (
-        <p class="text-sm sm:text-base text-foreground/65 leading-relaxed mx-auto max-w-2xl">
-          <slot name="description" />
-        </p>
-      )}
-      {hasStats && (
-        <div class="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-foreground/65">
-          <slot name="stats" />
-        </div>
-      )}
-      <slot />
-    </div>
-  </header>
-)}
-
 {variant === "plain" && (
-  <header class:list={["mb-8 pb-6 border-b border-border/20", className]}>
-    {Astro.slots.has("before") && (
-      <div class="inline-flex items-center gap-2 mb-3">
-        <slot name="before" />
-      </div>
-    )}
-    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
+  <header class:list={["mb-8 pt-2 sm:pt-4", className]}>
+    <slot name="pill" />
+    <h1 class="text-3xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-[2.5rem]">
       {title ?? <slot name="title" />}
     </h1>
     {hasDescription && (
-      <p class="mt-3 text-base sm:text-lg text-foreground/80 leading-relaxed">
+      <p class="mt-4 text-lg leading-relaxed text-foreground/80">
         <slot name="description" />
       </p>
     )}
     <slot />
   </header>
 )}
-

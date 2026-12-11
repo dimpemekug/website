@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "rName Privacy Policy"
 description: "Full privacy policy for the rName app: what data is processed, how files are handled, and why no data ever leaves your Mac."
+lastUpdated: 2026-11-17
 ---
-
-Last updated: November 17, 2026
-
 This Privacy Policy describes how **rName** handles data.
 
 ## Summary
@@ -99,7 +97,7 @@ Improvements.
 
 rName does not share user data with the developer or with third parties, for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on the Mac, in its own container:
 
@@ -109,7 +107,7 @@ The app stores locally on the Mac, in its own container:
 
 The list of open files, photo metadata, and thumbnails are not saved.
 
-## Retention and deletion
+To delete them:
 
 - Renamed files are part of the user's files and remain even after the app is uninstalled.
 - Folder permissions are revoked in Settings › Permissions.
@@ -137,4 +135,4 @@ updated.
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

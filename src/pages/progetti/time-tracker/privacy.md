@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - Time Tracker"
+title: "Privacy di Time Tracker"
 description: "Privacy dell'app Time Tracker: quali dati vengono trattati, dove restano e come funzionano la sincronizzazione iCloud facoltativa su iOS e il backup di Android."
+lastUpdated: 2026-10-13
 ---
-
-Ultimo aggiornamento: 13 ottobre 2026
-
 Questa Informativa sulla Privacy descrive come **Time Tracker** tratta i dati, su iOS e su Android.
 
 ## Sintesi
@@ -62,7 +60,7 @@ Time Tracker non condivide dati dell'utente con lo sviluppatore o con terze part
 
 L'unica eccezione è quando l'utente esporta, salva o condivide esplicitamente un backup o un report: il file va solo verso la destinazione scelta dall'utente.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 L'app salva sul dispositivo, nel proprio spazio:
 
@@ -71,7 +69,7 @@ L'app salva sul dispositivo, nel proprio spazio:
 
 Su iOS, se la sincronizzazione iCloud è attiva, progetti e attività sono conservati anche nel database privato CloudKit dell'utente.
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 - Progetti e attività si modificano o eliminano dall'app; importare un backup sostituisce i dati presenti.
 - Disinstallare l'app, o su Android cancellarne i dati dalle impostazioni di sistema, rimuove i dati locali.
@@ -98,4 +96,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

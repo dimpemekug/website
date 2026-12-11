@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Archiva Privacy Policy"
 description: "Full privacy policy for the Archiva app: what data is processed and why archives and files never leave your Mac and how passwords are handled."
+lastUpdated: 2026-11-02
 ---
-
-Last updated: November 2, 2026
-
 This Privacy Policy describes how **Archiva** handles data.
 
 ## Summary
@@ -84,14 +82,14 @@ The Copy command and the "Copy Name" and "Copy Path" context menu items put the 
 
 Archiva does not share user data with the developer or with third parties for any purpose: analytics, advertising, profiling, or tracking.
 
-## Data storage
+## Where data stays and how to delete it
 
 The app stores locally on your Mac, in its own container:
 
 - preferences (`UserDefaults`): appearance, number of recent archives, browsing, extraction, creation, and editing options
 - the list of recent archives and authorized folders, as security-scoped bookmarks
 
-## Retention and deletion
+To delete them:
 
 - Archives you create, edit, or extract are part of your files and remain after the app is uninstalled.
 - The list of recent archives can be cleared with "Clear" in the welcome window, with File › Open Recent › Clear Menu, or in Settings › General.
@@ -119,4 +117,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

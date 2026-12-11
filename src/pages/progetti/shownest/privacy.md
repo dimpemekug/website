@@ -1,11 +1,9 @@
 ---
 layout: ../../../layouts/LegalLayout.astro
-title: "Informativa sulla Privacy - ShowNest"
+title: "Privacy di ShowNest"
 description: "Privacy dell'app ShowNest: quali dati vengono trattati, dove sono salvati e come funziona la sincronizzazione iCloud opzionale."
+lastUpdated: 2026-07-22
 ---
-
-Ultimo aggiornamento: 22 luglio 2026
-
 Questa Informativa sulla Privacy descrive come **ShowNest** tratta i dati.
 
 ## Sintesi
@@ -82,7 +80,7 @@ ShowNest non condivide dati dell'utente con lo sviluppatore o con terze parti pe
 
 Gli unici dati che lasciano il dispositivo sono: le richieste su serie/episodi inviate a TMDB per mostrare i contenuti (vedi "Servizi di terze parti"), e, se attivata dall'utente, la sincronizzazione automatica con il proprio Account Apple tramite iCloud (vedi sopra). In entrambi i casi i dati raggiungono solo l'API pubblica di TMDB o la destinazione controllata dal proprio Account Apple — mai i server dello sviluppatore.
 
-## Conservazione dei dati
+## Dove restano i dati e come cancellarli
 
 I dati dell'app vengono salvati localmente sul dispositivo, tra cui:
 
@@ -91,7 +89,7 @@ I dati dell'app vengono salvati localmente sul dispositivo, tra cui:
 
 Se attivata dall'utente, una copia compressa della libreria viene inoltre salvata nell'iCloud Key-Value Storage dell'utente, come descritto nella sezione "Sincronizzazione iCloud".
 
-## Conservazione e cancellazione
+Per cancellarli:
 
 I dati inseriti nell'app restano sul dispositivo finché l'utente non:
 
@@ -121,4 +119,4 @@ Questa Informativa sulla Privacy può essere aggiornata nelle future versioni de
 
 Sviluppatore / Editore: `dimpemekug`
 
-Email di supporto: `dimpemekug.app@gmail.com`
+Email di supporto: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

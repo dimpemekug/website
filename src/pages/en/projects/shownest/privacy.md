@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "ShowNest Privacy Policy"
 description: "Full privacy policy for the ShowNest app: what data is processed, where it is stored, and how optional iCloud sync works."
+lastUpdated: 2026-07-22
 ---
-
-Last updated: July 22, 2026
-
 This Privacy Policy describes how **ShowNest** handles data.
 
 ## Summary
@@ -82,7 +80,7 @@ ShowNest does not share user data with the developer or third parties for analyt
 
 The only data that leaves the device is: the show/episode requests sent to TMDB to display content (see "Third-party services"), and, if enabled by the user, the automatic sync with the user's own Apple Account via iCloud (see above). In both cases, data only reaches TMDB's public API or the destination controlled by the user's own Apple Account — never the developer's servers.
 
-## Data storage
+## Where data stays and how to delete it
 
 App data is stored locally on the device, including:
 
@@ -91,7 +89,7 @@ App data is stored locally on the device, including:
 
 If enabled by the user, a compressed copy of the library is also saved to the user's iCloud Key-Value Storage, as described in the "iCloud sync" section.
 
-## Retention and deletion
+To delete them:
 
 Data entered into the app remains on the device until the user:
 
@@ -121,4 +119,4 @@ This Privacy Policy may be updated in future versions of the app. The latest ver
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)

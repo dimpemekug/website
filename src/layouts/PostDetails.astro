@@ -5,6 +5,8 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import EditPost from "@/components/EditPost.astro";
 import ShareLinks from "@/components/ShareLinks.astro";
+import PostsList from "@/components/PostsList.astro";
+import ProjectIcon from "@/components/ProjectIcon.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import HeroPill from "@/components/HeroPill.astro";
@@ -241,31 +243,25 @@ const nextPost =
       <ShareLinks />
     </div>
 
-    <!-- Related articles -->
+    <!-- The apps the article is about, then the related articles: same cards as the lists -->
     {
-      (relatedPosts.length > 0 || relatedProjects.length > 0) && (
-        <section class="mt-2" aria-labelledby="related-posts-title">
-          <h2 id="related-posts-title" class="mb-3 text-lg font-semibold text-foreground">
-            {t("posts.related")}
+      relatedProjects.length > 0 && (
+        <section class="mt-10" aria-labelledby="related-apps-title">
+          <h2 id="related-apps-title" class="mb-4 text-xl font-bold tracking-tight text-foreground">
+            {lang === "en" ? "Apps in this article" : "Le app dell’articolo"}
           </h2>
-          <ul class="space-y-2">
-            {relatedPosts.map(related => (
-              <li>
-                <a
-                  href={`${getPath(related.id, related.filePath, true, lang)}/`}
-                  class="text-foreground/80 underline decoration-border/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent/50"
-                >
-                  {related.data.title}
-                </a>
-              </li>
-            ))}
+          <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {relatedProjects.map(project => (
               <li>
                 <a
                   href={lang === "en" ? `/en/projects/${project.id}/` : `/progetti/${project.id}/`}
-                  class="text-foreground/80 underline decoration-border/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent/50"
+                  class="group flex h-full items-center gap-3 rounded-2xl border border-border/30 bg-(--card) p-3 transition-colors hover:border-accent/40"
                 >
-                  {project.data.seoTitle ?? project.data.title}
+                  <ProjectIcon id={project.id} size="md" />
+                  <span class="min-w-0">
+                    <span class="block font-semibold text-foreground transition-colors group-hover:text-accent">{project.data.title}</span>
+                    <span class="block truncate text-sm text-foreground/65">{projectSubtitle(project.data.seoTitle, project.data.description)}</span>
+                  </span>
                 </a>
               </li>
             ))}
@@ -274,79 +270,48 @@ const nextPost =
       )
     }
 
-    <!-- Decorative separator before prev/next -->
-    <div class="my-6 flex items-center gap-3" aria-hidden="true">
-      <div
-        class="h-px flex-1 bg-linear-to-r from-transparent via-border/30 to-transparent"
-      >
-      </div>
-    </div>
+    {
+      relatedPosts.length > 0 && (
+        <section class="mt-10" aria-labelledby="related-posts-title">
+          <h2 id="related-posts-title" class="mb-4 text-xl font-bold tracking-tight text-foreground">
+            {t("posts.related")}
+          </h2>
+          <PostsList posts={relatedPosts} lang={lang} />
+        </section>
+      )
+    }
 
-    <!-- Previous/Next Post Navigation -->
-    <div data-pagefind-ignore class="grid grid-cols-2 gap-3">
-      {
-        prevPost ? (
-          <a
-            href={`${getPath(prevPost.id, prevPost.filePath, true, lang)}/`}
-            class="post-nav-link group relative flex flex-col gap-1 rounded-2xl border border-border/20 px-5 py-4 transition-all duration-300 hover:border-accent/30"
-          >
-            <div class="post-nav-bg" />
-            <div class="flex items-center gap-1.5">
-              <svg
-                class="size-3.5 text-accent/50 transition-transform duration-300 group-hover:-translate-x-1 rtl:rotate-180"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <line x1="19" y1="12" x2="5" y2="12" />
-                <polyline points="12 19 5 12 12 5" />
-              </svg>
-              <span class="text-xs tracking-wider text-foreground/45 uppercase">
-                Previous
+    <!-- Previous/next article -->
+    {
+      (prevPost || nextPost) && (
+        <nav data-pagefind-ignore class="mt-10 grid grid-cols-2 gap-3" aria-label={lang === "en" ? "More articles" : "Altri articoli"}>
+          {prevPost ? (
+            <a
+              href={`${getPath(prevPost.id, prevPost.filePath, true, lang)}/`}
+              class="group flex flex-col gap-1 rounded-2xl border border-border/30 bg-(--card) px-5 py-4 transition-colors hover:border-accent/40"
+            >
+              <span class="text-xs font-medium text-foreground/60">← {lang === "en" ? "Previous" : "Precedente"}</span>
+              <span class="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-accent">
+                {prevPost.title}
               </span>
-            </div>
-            <span class="line-clamp-2 text-sm leading-snug font-medium text-foreground/65 transition-colors duration-200 group-hover:text-accent">
-              {prevPost.title}
-            </span>
-          </a>
-        ) : (
-          <div />
-        )
-      }
-      {
-        nextPost && (
-          <a
-            href={`${getPath(nextPost.id, nextPost.filePath, true, lang)}/`}
-            class="post-nav-link group relative col-start-2 flex flex-col items-end gap-1 rounded-2xl border border-border/20 px-5 py-4 text-end transition-all duration-300 hover:border-accent/30"
-          >
-            <div class="post-nav-bg" />
-            <div class="flex items-center gap-1.5">
-              <span class="text-xs tracking-wider text-foreground/45 uppercase">
-                Next
+            </a>
+          ) : (
+            <div />
+          )}
+          {nextPost && (
+            <a
+              href={`${getPath(nextPost.id, nextPost.filePath, true, lang)}/`}
+              class="group col-start-2 flex flex-col items-end gap-1 rounded-2xl border border-border/30 bg-(--card) px-5 py-4 text-end transition-colors hover:border-accent/40"
+            >
+              <span class="text-xs font-medium text-foreground/60">{lang === "en" ? "Next" : "Successivo"} →</span>
+              <span class="line-clamp-2 text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-accent">
+                {nextPost.title}
               </span>
-              <svg
-                class="size-3.5 text-accent/50 transition-transform duration-300 group-hover:translate-x-1 rtl:rotate-180"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </div>
-            <span class="line-clamp-2 text-sm leading-snug font-medium text-foreground/65 transition-colors duration-200 group-hover:text-accent">
-              {nextPost.title}
-            </span>
-          </a>
-        )
-      }
-    </div>
+            </a>
+          )}
+        </nav>
+      )
+    }
   </main>
   <BackToTopButton />
   <Footer />
@@ -501,70 +466,6 @@ const nextPost =
   @media (min-width: 1024px) {
     :global(#article[data-hero-cover] > figure:first-of-type) {
       display: none;
-    }
-  }
-
-
-  /* .post-tag-badge: no backdrop-filter — parent container already has
-     backdrop-blur-md, individual badge layers add no visual benefit
-     but cost a compositing layer each */
-  .post-tag-badge {
-    /* intentionally empty — styles fully handled by Tailwind utilities */
-  }
-
-
-  .post-nav-link {
-    /* No backdrop-filter here — .post-nav-bg already provides the
-     blur effect via filter:blur(16px), avoiding a second compositing layer */
-    background: color-mix(in srgb, var(--muted) 5%, transparent);
-    position: relative;
-    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
-  }
-
-  .post-nav-link:hover {
-    background: color-mix(in srgb, var(--accent) 4%, transparent);
-    transform: translateY(-2px);
-  }
-
-  .post-nav-link:active {
-    transform: translateY(0) scale(0.98);
-  }
-
-  /* Aurora glow layer — opacity-only transition, single blur value */
-  .post-nav-bg {
-    position: absolute;
-    inset: -1px;
-    opacity: 0.4;
-    transition: opacity 0.35s ease;
-    background:
-      radial-gradient(
-        ellipse 80% 60% at 20% 80%,
-        color-mix(in oklab, var(--accent) 12%, transparent) 0%,
-        transparent 70%
-      ),
-      radial-gradient(
-        ellipse 60% 70% at 80% 20%,
-        color-mix(in oklab, var(--accent) 8%, transparent) 0%,
-        transparent 60%
-      ),
-      radial-gradient(
-        ellipse 90% 40% at 50% 100%,
-        color-mix(in oklab, var(--accent) 6%, transparent) 0%,
-        transparent 50%
-      );
-    filter: blur(16px); /* single value — no change on hover → no repaint */
-    pointer-events: none;
-    z-index: -1;
-    border-radius: inherit;
-  }
-
-  .post-nav-link:hover .post-nav-bg {
-    opacity: 1; /* only opacity transitions — compositor-friendly */
-  }
-
-  @media (pointer: fine) {
-    .post-nav-bg {
-      will-change: opacity;
     }
   }
 </style>

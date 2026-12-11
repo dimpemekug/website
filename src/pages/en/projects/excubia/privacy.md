@@ -2,10 +2,8 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Excubia Privacy Policy"
 description: "Full privacy policy for the Excubia app: what connection data the filter handles, why it stays on your Mac and when the app goes online."
+lastUpdated: 2026-11-12
 ---
-
-Last updated: November 12, 2026
-
 This Privacy Policy describes how **Excubia** handles data.
 
 ## Summary
@@ -91,4 +89,4 @@ Any changes will be published on this page, with the date of the update.
 
 Developer / Publisher: `dimpemekug`
 
-Support email: `dimpemekug.app@gmail.com`
+Support email: [dimpemekug.app@gmail.com](mailto:dimpemekug.app@gmail.com)
