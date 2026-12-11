@@ -17,10 +17,12 @@ type Props = {
   title?: string;
   /** Nome per le transizioni di pagina, sul titolo. */
   transitionName?: string;
+  /** Long titles (articles): smaller title and summary on phones, so the text starts sooner. */
+  compact?: boolean;
   class?: string;
 };
 
-const { variant, eyebrow, title, transitionName, class: className } = Astro.props;
+const { variant, eyebrow, title, transitionName, compact = false, class: className } = Astro.props;
 const hasAside = Astro.slots.has("aside");
 const hasStats = Astro.slots.has("stats");
 const hasDescription = Astro.slots.has("description");
@@ -37,7 +39,12 @@ const hasDescription = Astro.slots.has("description");
     <div class="min-w-0">
       <slot name="pill" />
       {eyebrow && <p class="mb-3 text-sm font-semibold text-accent">{eyebrow}</p>}
-      <h1 class="max-w-2xl text-4xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">
+      <h1
+        class:list={[
+          "max-w-2xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl",
+          compact ? "text-[2rem]" : "text-4xl",
+        ]}
+      >
         {transitionName ? (
           <span transition:name={transitionName}>{title ?? <slot name="title" />}</span>
         ) : (
@@ -45,7 +52,7 @@ const hasDescription = Astro.slots.has("description");
         )}
       </h1>
       {hasDescription && (
-        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-foreground/80 sm:mt-5">
+        <p class:list={["mt-4 max-w-2xl leading-relaxed text-foreground/80 sm:mt-5 sm:text-lg", compact ? "text-base" : "text-lg"]}>
           <slot name="description" />
         </p>
       )}

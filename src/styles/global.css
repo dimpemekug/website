@@ -107,6 +107,27 @@ html[data-theme="dark"] {
   .filter-chip {
     min-height: 2.75rem;
   }
+
+  .hero-pill {
+    min-height: 2.75rem;
+  }
+}
+
+/* Small text links (counts, "All apps →", meta links): on touch screens the area you can tap
+   grows to 44px tall without moving anything around them */
+@media (pointer: coarse) {
+  .tap-area {
+    position: relative;
+  }
+
+  .tap-area::after {
+    content: "";
+    position: absolute;
+    inset: 50% -0.25rem auto;
+    height: 2.75rem;
+    min-height: 100%;
+    transform: translateY(-50%);
+  }
 }
 
 .filter-chip:hover {
@@ -289,4 +310,20 @@ a.filter-chip:hover {
 .site-search .pagefind-ui__button:hover {
   border-color: color-mix(in srgb, var(--accent) 50%, transparent);
   color: var(--accent);
+}
+
+/* The "#" link after article and app headings shows on hover: touch screens have no hover, so
+   there it would sit after every heading as noise */
+@media (hover: none) {
+  .heading-link {
+    display: none;
+  }
+}
+
+/* Phones: the smallest text (dates, platforms, counts, captions) one step larger, 13px instead of
+   12px, so it stays readable outdoors and at arm's length */
+@media (max-width: 639px) {
+  :root {
+    --text-xs: 0.8125rem;
+  }
 }

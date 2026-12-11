@@ -155,7 +155,7 @@ const nextPost =
     data-pagefind-body
   >
     <!-- Post header: same layout as the other pages (pill, title, subtitle, facts, picture) -->
-    <PageHero variant="list" title={title} transitionName={slugifyStr(title)} class="!pt-2 sm:!pt-4">
+    <PageHero variant="list" title={title} transitionName={slugifyStr(title)} compact class="!pt-2 sm:!pt-4">
       {pill && <HeroPill slot="pill" {...pill} />}
       <Fragment slot="description">{description}</Fragment>
       <Fragment slot="stats">
@@ -240,7 +240,7 @@ const nextPost =
       }
 
       <!-- Share links -->
-      <ShareLinks />
+      <ShareLinks lang={lang} />
     </div>
 
     <!-- The apps the article is about, then the related articles: same cards as the lists -->
@@ -381,7 +381,7 @@ const nextPost =
       span.ariaHidden = "true";
       span.innerText = "#";
       link.appendChild(span);
-      link.ariaLabel = "link to heading";
+      link.ariaLabel = document.documentElement.lang === "en" ? "Link to this section" : "Link a questa sezione";
       heading.appendChild(link);
     }
   }

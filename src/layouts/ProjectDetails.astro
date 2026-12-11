@@ -8,6 +8,7 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import { SITE } from "@/config";
 import TableOfContents from "@/components/TableOfContents.astro";
+import PostsList from "@/components/PostsList.astro";
 import ProjectPrivacySupport from "@/components/ProjectPrivacySupport.astro";
 import ProjectGallery from "@/components/ProjectGallery.astro";
 import ProjectIcon from "@/components/ProjectIcon.astro";
@@ -18,7 +19,6 @@ import { APP_TYPE_LABELS, NEW_APP_DAYS, PLATFORM_LABELS, getAppType, getPlatform
 import { useTranslations } from "@/i18n/utils";
 import { getImage } from "astro:assets";
 import getSortedPosts from "@/utils/getSortedPosts";
-import { getPath } from "@/utils/getPath";
 
 type Props = {
   project: CollectionEntry<"projects"> | CollectionEntry<"projectsEn">;
@@ -205,24 +205,24 @@ const projectStructuredData = [
           {platforms.map((platform, index) => (
             <>
               {index > 0 && <span aria-hidden="true">·</span>}
-              <a href={`${listHref}?platform=${platform}`} class="hover:text-accent">{PLATFORM_LABELS[lang][platform]}</a>
+              <a href={`${listHref}?platform=${platform}`} class="tap-area hover:text-accent">{PLATFORM_LABELS[lang][platform]}</a>
             </>
           ))}
           {typeLabel && (
             <>
               <span aria-hidden="true">·</span>
-              <a href={`${listHref}?type=${listType}`} class="hover:text-accent">{typeLabel}</a>
+              <a href={`${listHref}?type=${listType}`} class="tap-area hover:text-accent">{typeLabel}</a>
             </>
           )}
           {!isWebProject && (
             <>
-              <span class="mx-1 h-3.5 w-px bg-border" aria-hidden="true"></span>
-              <span>{lang === "en" ? "Free, with no ads or in-app purchases" : "Gratuita, senza pubblicità né acquisti in-app"}</span>
+              <span class="mx-1 hidden h-3.5 w-px bg-border sm:inline-block" aria-hidden="true"></span>
+              <span class="basis-full sm:basis-auto">{lang === "en" ? "Free, with no ads or in-app purchases" : "Gratuita, senza pubblicità né acquisti in-app"}</span>
             </>
           )}
         </p>
 
-        <div class="mt-7 flex flex-wrap items-center gap-3">
+        <div class="app-actions mt-7 flex flex-wrap items-center gap-3">
           {appStore && (
             <a href={appStore} target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5">
               <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -270,17 +270,17 @@ const projectStructuredData = [
             </a>
           )}
           {source && (
-            <a href={source} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
+            <a href={source} target="_blank" rel="noopener noreferrer" class="tap-area text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
               {sourceLabel}
             </a>
           )}
           {repositories?.map(repository => (
-            <a href={repository.page} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
+            <a href={repository.page} target="_blank" rel="noopener noreferrer" class="tap-area text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
               {lang === "en" ? `${repository.name} repository` : `Repository ${repository.name}`}
             </a>
           ))}
           {website && (
-            <a href={website} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
+            <a href={website} target="_blank" rel="noopener noreferrer" class="tap-area text-sm font-semibold text-foreground/80 transition-colors hover:text-accent">
               {websiteLabel}
             </a>
           )}
@@ -300,8 +300,8 @@ const projectStructuredData = [
     <ProjectGallery slug={project.id} title={title} lang={lang} />
 
     {hasToc ? (
-      <div class="post-layout grid gap-8 lg:grid-cols-[minmax(0,1fr)_240px] lg:items-start">
-        <aside class="toc-sidebar lg:order-2 lg:sticky lg:top-24" aria-label={lang === "en" ? "Table of contents" : "Indice"}>
+      <div class="post-layout grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_240px] lg:items-start lg:gap-8">
+        <aside class="toc-sidebar min-w-0 max-lg:[&_#toc]:mb-0 lg:order-2 lg:sticky lg:top-24" aria-label={lang === "en" ? "Table of contents" : "Indice"}>
           <TableOfContents {headings} {lang} />
         </aside>
         <article id="article" class="app-prose w-full max-w-none lg:order-1 prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)">
@@ -327,21 +327,10 @@ const projectStructuredData = [
 
     {relatedPosts.length > 0 && (
       <section class="mt-12" aria-labelledby="project-posts-title" data-pagefind-ignore>
-        <h2 id="project-posts-title" class="mb-3 text-lg font-semibold text-foreground">
+        <h2 id="project-posts-title" class="mb-4 text-xl font-bold tracking-tight text-foreground">
           {lang === "en" ? `Articles about ${title}` : `Articoli su ${title}`}
         </h2>
-        <ul class="space-y-2">
-          {relatedPosts.map(post => (
-            <li>
-              <a
-                href={`${getPath(post.id, post.filePath, true, lang)}/`}
-                class="text-foreground/80 underline decoration-border/50 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent/50"
-              >
-                {post.data.title}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <PostsList posts={relatedPosts} lang={lang} />
       </section>
     )}
 
@@ -408,7 +397,7 @@ const projectStructuredData = [
       span.ariaHidden = "true";
       span.innerText = "#";
       link.appendChild(span);
-      link.ariaLabel = "link to heading";
+      link.ariaLabel = document.documentElement.lang === "en" ? "Link to this section" : "Link a questa sezione";
       heading.appendChild(link);
     }
   }
@@ -448,6 +437,20 @@ const projectStructuredData = [
 </script>
 
 <style>
+  /* Phones: the store button takes the whole row, guide and privacy share the next one */
+  @media (max-width: 639px) {
+    .app-actions > :global(.btn-primary),
+    .app-actions > :global(.btn-secondary) {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .app-actions > :global(.filter-chip) {
+      flex: 1 1 0;
+      justify-content: center;
+    }
+  }
+
   /* First screenshot beside the title: a Mac window fills the column, a phone stays narrow */
   .app-hero-shot {
     justify-content: flex-end;

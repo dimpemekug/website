@@ -123,10 +123,10 @@ const summary = {
 
 <p class="mt-1 mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-foreground/65" aria-live="polite">
   <span data-filter-summary></span>
-  <button type="button" data-filter-clear hidden class="font-semibold text-accent hover:underline">{text.clear}</button>
+  <button type="button" data-filter-clear hidden class="tap-area font-semibold text-accent hover:underline">{text.clear}</button>
 </p>
 
-<ul data-project-list class="grid gap-4 sm:grid-cols-2">
+<ul data-project-list class="grid grid-cols-1 gap-4 sm:grid-cols-2">
   {projects.map(project => (
     <ProjectCard project={project} href={`${base}${project.id}/`} lang={lang} typeOverride={typeOf(project.data.applicationCategory)} />
   ))}
@@ -166,6 +166,21 @@ const summary = {
 
   .chip-row::-webkit-scrollbar {
     display: none;
+  }
+
+  /* Phones: a fade on the side that has more chips, so the row reads as scrollable */
+  @media (max-width: 639px) {
+    .chip-row.fade-end {
+      mask-image: linear-gradient(to right, #000 calc(100% - 3rem), transparent);
+    }
+
+    .chip-row.fade-start {
+      mask-image: linear-gradient(to left, #000 calc(100% - 3rem), transparent);
+    }
+
+    .chip-row.fade-start.fade-end {
+      mask-image: linear-gradient(to right, transparent, #000 3rem, #000 calc(100% - 3rem), transparent);
+    }
   }
 
   @media (min-width: 640px) {

@@ -38,7 +38,7 @@ const hasExtra = Astro.slots.has("default");
       <a
         href={item.href}
         aria-current={item.key === current ? "page" : undefined}
-        class:list={["hover:text-accent", item.key === current && "font-semibold text-foreground"]}
+        class:list={["tap-area hover:text-accent", item.key === current && "font-semibold text-foreground"]}
       >
         {item.label}
       </a>
@@ -46,8 +46,9 @@ const hasExtra = Astro.slots.has("default");
   ))}
   {hasExtra && (
     <>
-      <span class="mx-1 h-3.5 w-px bg-border" aria-hidden="true"></span>
-      <slot />
+      <!-- Phones: the extra facts go on their own line, so no separator is left at a line end -->
+      <span class="mx-1 hidden h-3.5 w-px bg-border sm:inline-block" aria-hidden="true"></span>
+      <span class="flex basis-full flex-wrap items-center gap-x-2 sm:basis-auto"><slot /></span>
     </>
   )}
 </p>

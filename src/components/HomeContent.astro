@@ -89,20 +89,21 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
     <h2 id="home-apps-title" class="text-2xl font-bold tracking-tight text-foreground">
       {t("home.apps_title")}
     </h2>
-    <a href={projectsHref} class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+    <a href={projectsHref} class="tap-area inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
       <span>{t("home.apps_more")} ({projects.length})</span>
       <IconArrowRight class="size-3.5 rtl:-rotate-180" />
     </a>
   </div>
 
   <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-    {pinned.map(project => {
+    {pinned.map((project, index) => {
       const subtitle = projectSubtitle(project.data.seoTitle, project.data.description);
       const platforms = getPlatforms(project.data.tags)
         .map(platform => PLATFORM_LABELS[lang][platform])
         .join(" · ");
       return (
-        <li>
+        // Phones show the first six: the rest is one tap away in "All apps"
+        <li class:list={{ "max-sm:hidden": index >= 6 }}>
           <a
             href={projectHref(project.id)}
             class="app-tile group flex h-full min-w-0 items-center gap-3 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors duration-200 hover:border-accent/40"
@@ -128,7 +129,7 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
       <h2 id="home-posts-title" class="text-2xl font-bold tracking-tight text-foreground">
         {t("home.recent")}
       </h2>
-      <a href={postsHref} class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+      <a href={postsHref} class="tap-area inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
         <span>{allPostsLabel} ({sortedPosts.length})</span>
         <IconArrowRight class="size-3.5 rtl:-rotate-180" />
       </a>

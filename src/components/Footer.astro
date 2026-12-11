@@ -2,10 +2,8 @@
 import type { HTMLAttributes } from "astro/types";
 import { getCollection } from "astro:content";
 import { SOCIALS } from "@/constants";
-import LinkButton from "./LinkButton.astro";
 import { SITE } from "@/config";
 import Logo from "./Logo.astro";
-import IconRss from "@/assets/icons/IconRss.svg";
 import { getLangFromUrl, useTranslations, getAlternateUrl, localePath } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
 import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPlatforms";
@@ -19,8 +17,12 @@ const projectsBase = lang === "en" ? "/en/projects" : "/progetti";
 // The app list filtered by platform, for each platform that has at least one app
 const projects = await getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft);
 const platformLinks = PLATFORM_ORDER
-  .filter(platform => projects.some(project => getPlatforms(project.data.tags).includes(platform)))
-  .map(platform => ({ href: `${projectsBase}/?platform=${platform}`, label: PLATFORM_LABELS[lang][platform] }));
+  .map(platform => ({
+    href: `${projectsBase}/?platform=${platform}`,
+    label: PLATFORM_LABELS[lang][platform],
+    count: projects.filter(project => getPlatforms(project.data.tags).includes(platform)).length,
+  }))
+  .filter(link => link.count > 0);
 
 const exploreLinks = [
   { href: localePath(lang, "/"), label: t("nav.home") },
@@ -30,11 +32,16 @@ const exploreLinks = [
   { href: localePath(lang, "/about/"), label: t("nav.about") },
 ];
 
-const resourceLinks = [
+// Archive, search, feed and privacy: a column on wider screens, one line of links on phones,
+// where the header menu has the main sections but not these
+const moreLinks = [
   ...(SITE.showArchives ? [{ href: localePath(lang, "/archives/"), label: t("nav.archives") }] : []),
   ...(SITE.showTags ? [{ href: localePath(lang, "/tags/"), label: t("nav.tags") }] : []),
   { href: localePath(lang, "/search/"), label: t("nav.search") },
+  { href: "/rss.xml", label: t("footer.rss") },
+  { href: localePath(lang, "/privacy/"), label: t("footer.privacy") },
 ];
+const privacyHref = localePath(lang, "/privacy/");
 
 // Localized labels for the profile icons (SOCIALS titles are English-only)
 const socialLabels: Record<string, string> = {
@@ -47,6 +54,8 @@ const socialLinks = SOCIALS.map(social => ({
   label: socialLabels[social.name] ?? social.linkTitle,
   isExternal: /^https?:\/\//.test(social.href),
 }));
+const mailLink = socialLinks.find(social => social.href.startsWith("mailto:"));
+const mailAddress = mailLink?.href.replace(/^mailto:/, "").split("?")[0];
 
 const alternateLang = lang === "it" ? "en" : "it";
 const alternateUrl =
@@ -77,48 +86,46 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
         <a
           href={localePath(lang, "/")}
           aria-label={t("footer.home_label")}
-          class="group footer-home-link relative flex w-fit items-center gap-2 rounded-md text-lg font-bold tracking-tight"
+          class="group footer-home-link relative flex w-fit items-center rounded-md"
         >
-          <Logo class="text-lg opacity-80 transition-all duration-300 group-hover:opacity-100" />
+          <Logo class="text-xl sm:text-2xl" />
           <span class="sr-only">{SITE.title}</span>
         </a>
-        <p class="max-w-xs text-sm leading-relaxed text-foreground/65">
-          {t("footer.tagline")}
+        <p class="max-w-xs text-sm leading-relaxed text-foreground/70">
+          {t("footer.tagline").replace("{count}", String(projects.length))}
         </p>
+        {mailLink && (
+          <p class="text-sm text-foreground/70">
+            {t("footer.write")}{" "}
+            <a href={mailLink.href} class="font-medium text-foreground transition-colors hover:text-accent">{mailAddress}</a>
+          </p>
+        )}
         <ul class="mt-1 flex items-center gap-2" role="list">
-          {
-            socialLinks.map(social => (
-              <li>
-                <LinkButton
-                  href={social.href}
-                  target={social.isExternal ? "_blank" : undefined}
-                  rel={social.isExternal ? "noopener noreferrer" : undefined}
-                  aria-label={social.label}
-                  class="footer-icon-btn group"
-                  title={social.label}
-                >
-                  <social.icon class="size-4.5 fill-transparent stroke-foreground/60 stroke-[1.5px] transition-colors duration-200 group-hover:stroke-accent" />
-                  <span class="sr-only">{social.label}</span>
-                </LinkButton>
-              </li>
-            ))
-          }
-          <li>
-            <a
-              href="/rss.xml"
-              target="_blank"
-              aria-label={t("footer.rss")}
-              title={t("footer.rss")}
-              class="footer-icon-btn group"
-            >
-              <IconRss class="size-4.5 stroke-foreground/60 stroke-[1.5px] transition-colors duration-200 group-hover:stroke-accent" />
-            </a>
-          </li>
+          {socialLinks.map(social => (
+            <li>
+              <a
+                href={social.href}
+                target={social.isExternal ? "_blank" : undefined}
+                rel={social.isExternal ? "noopener noreferrer" : undefined}
+                aria-label={social.label}
+                title={social.label}
+                class="footer-icon-btn group"
+              >
+                <social.icon class="size-4.5 fill-transparent stroke-foreground/70 stroke-[1.5px] transition-colors duration-200 group-hover:stroke-accent" aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <!-- Phones: the pages the header menu does not have -->
+        <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm sm:hidden" role="list" aria-label={t("footer.resources")}>
+          {moreLinks.map(link => (
+            <li><a href={link.href} class="footer-link inline-flex min-h-11 items-center">{link.label}</a></li>
+          ))}
         </ul>
       </div>
 
-      <!-- Link columns: hidden on phones, where the header menu covers the same pages -->
-      <!-- Explore -->
+      <!-- Link columns: from 640px; on phones the header menu and the line above cover them -->
       <nav aria-labelledby="footer-explore-heading" class="hidden sm:block">
         <p id="footer-explore-heading" class="footer-heading">{t("footer.explore")}</p>
         <ul class="footer-list" role="list">
@@ -126,52 +133,60 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
         </ul>
       </nav>
 
-      <!-- Apps by platform -->
       <nav aria-labelledby="footer-apps-heading" class="hidden sm:block">
         <p id="footer-apps-heading" class="footer-heading">{t("footer.apps")}</p>
         <ul class="footer-list" role="list">
-          {platformLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
-          <li>
-            <a href={`${projectsBase}/`} class="footer-link footer-link--accent">
-              {t("footer.all_apps")} ({projects.length}) →
+          {platformLinks.map(link => (
+            <li>
+              <a href={link.href} class="footer-link inline-flex items-center gap-1.5">
+                {link.label} <span class="filter-count">{link.count}</span>
+              </a>
+            </li>
+          ))}
+          <li class="mt-1">
+            <a href={`${projectsBase}/`} class="filter-chip">
+              {t("footer.all_apps")} <span class="filter-count">{projects.length}</span>
             </a>
           </li>
         </ul>
       </nav>
 
-      <!-- Resources -->
-      <nav aria-labelledby="footer-resources-heading" class="hidden sm:block">
-        <p id="footer-resources-heading" class="footer-heading">{t("footer.resources")}</p>
+      <nav aria-labelledby="footer-more-heading" class="hidden sm:block">
+        <p id="footer-more-heading" class="footer-heading">{t("footer.resources")}</p>
         <ul class="footer-list" role="list">
-          {resourceLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
-          <li><a href="/rss.xml" target="_blank" class="footer-link">{t("footer.rss")}</a></li>
-          <li><a href={localePath(lang, "/privacy/")} class="footer-link">{t("footer.privacy")}</a></li>
+          {moreLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
         </ul>
       </nav>
     </div>
 
-    <!-- Bottom bar -->
+    <!-- Bottom bar: the promise (to the privacy page), then copyright and language -->
     <div class="mt-10 h-px w-full bg-border/30" aria-hidden="true"></div>
 
-    <div class="mt-4 flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-start">
-      <p class="text-xs tracking-wide text-foreground/45">
-        &copy; {currentYear} {SITE.title}. {t("footer.rights")}
-      </p>
-      <p class="inline-flex items-center gap-1.5 text-xs text-foreground/55">
+    <div class="mt-4 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+      <a href={privacyHref} class="inline-flex min-h-11 items-center gap-2 text-sm text-foreground/70 transition-colors hover:text-accent sm:order-2">
+        <svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-8.5 15a12 12 0 0 1-8.5-15a12 12 0 0 0 8.5-3"></path>
+          <path d="M9 12l2 2l4-4"></path>
+        </svg>
         {t("footer.no_tracking")}
-      </p>
-      <p class="text-xs tracking-wide text-foreground/45">
-        <span class="text-foreground/80" aria-current="true">{lang.toUpperCase()}</span>
-        <span aria-hidden="true"> · </span>
+      </a>
+      <!-- Phones: copyright and language on one row; wider: copyright left, language right -->
+      <div class="flex w-full items-center justify-between gap-3 sm:contents">
+        <p class="text-xs text-foreground/55 sm:order-1">&copy; {currentYear} {SITE.title}</p>
         <a
           href={alternateUrl}
           data-lang-switch
           hreflang={alternateLang}
           lang={alternateLang}
-          class="transition-colors duration-200 hover:text-accent"
+          class="filter-chip sm:order-3"
           aria-label={t("footer.switch_lang")}
-        >{alternateLang.toUpperCase()}</a>
-      </p>
+        >
+          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
+          </svg>
+          {alternateLang === "en" ? "English" : "Italiano"}
+        </a>
+      </div>
     </div>
   </div>
 </footer>
@@ -202,27 +217,25 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
   }
 
   .footer-link:hover,
-  .footer-link:focus-visible,
-  .footer-link--accent {
+  .footer-link:focus-visible {
     color: var(--accent);
   }
 
-  /* Same tone and hover as the site cards */
-  :global(.footer-icon-btn) {
+  /* Profile links: round like the chips, 44px for a finger */
+  .footer-icon-btn {
     display: flex;
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 2.75rem;
+    height: 2.75rem;
     align-items: center;
     justify-content: center;
-    border-radius: 0.75rem;
-    border: 1px solid color-mix(in srgb, var(--border) 20%, transparent);
-    background: color-mix(in srgb, var(--muted) 5%, transparent);
-    transition: border-color 0.2s ease, background-color 0.2s ease;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--color-border) 60%, transparent);
+    background: var(--card);
+    transition: border-color 0.2s ease;
   }
 
-  :global(.footer-icon-btn:hover),
-  :global(.footer-icon-btn:focus-visible) {
-    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
-    background: color-mix(in srgb, var(--muted) 20%, transparent);
+  .footer-icon-btn:hover,
+  .footer-icon-btn:focus-visible {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
   }
 </style>

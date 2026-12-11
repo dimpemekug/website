@@ -111,7 +111,7 @@ const labels = {
       {privacyUrl && (
         <a
           href={privacyUrl}
-          class="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:underline"
+          class="tap-area mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:underline"
         >
           {labels.fullPolicy}
           <svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -146,7 +146,7 @@ const labels = {
           <dt class="mb-1 text-xs font-semibold uppercase tracking-wider text-foreground/45">{labels.contact}</dt>
           <dd>
             {labels.contactBody}{" "}
-            <a href={`mailto:${email}`} class="text-accent transition-colors hover:underline">{email}</a>
+            <a href={`mailto:${email}`} class="tap-area text-accent transition-colors hover:underline">{email}</a>
             {" — "}{labels.contactReply}
           </dd>
         </div>

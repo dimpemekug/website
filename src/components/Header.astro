@@ -121,7 +121,9 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
           <button
             id="menu-btn"
             class="hamburger-btn sm:hidden"
-            aria-label="Open Menu"
+            aria-label={t("nav.menu_open")}
+            data-label-open={t("nav.menu_open")}
+            data-label-close={t("nav.menu_close")}
             aria-expanded="false"
             aria-controls="mobile-menu"
           >
@@ -206,7 +208,7 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
                 class="nav-lang-btn"
                 data-lang-switch
                 title={`Switch to ${alternateLang === "en" ? "English" : "Italiano"}`}
-                aria-label={`Switch language to ${alternateLang}`}
+                aria-label={t("footer.switch_lang")}
               >
                 {alternateLang.toUpperCase()}
               </a>
@@ -571,7 +573,7 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
     
     const closeMenu = () => {
       menuBtn.setAttribute("aria-expanded", "false");
-      menuBtn.setAttribute("aria-label", "Open Menu");
+      menuBtn.setAttribute("aria-label", menuBtn.getAttribute("data-label-open") ?? "");
       mobileMenu.classList.remove("is-open");
       mobileMenu.setAttribute("aria-hidden", "true");
     };
@@ -585,7 +587,7 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
           closeMenu();
         } else {
           menuBtn.setAttribute("aria-expanded", "true");
-          menuBtn.setAttribute("aria-label", "Close Menu");
+          menuBtn.setAttribute("aria-label", menuBtn.getAttribute("data-label-close") ?? "");
           mobileMenu.classList.add("is-open");
           mobileMenu.setAttribute("aria-hidden", "false");
         }
