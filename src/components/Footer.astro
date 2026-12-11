@@ -8,6 +8,7 @@ import Logo from "./Logo.astro";
 import IconRss from "@/assets/icons/IconRss.svg";
 import { getLangFromUrl, useTranslations, getAlternateUrl, localePath } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
+import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPlatforms";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -15,11 +16,11 @@ const t = useTranslations(lang);
 const currentYear = new Date().getFullYear();
 const projectsBase = lang === "en" ? "/en/projects" : "/progetti";
 
-// Latest apps, same order as the "Ultimi progetti" list on the home page
+// The app list filtered by platform, for each platform that has at least one app
 const projects = await getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft);
-const latestProjects = projects
-  .sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())
-  .slice(0, 4);
+const platformLinks = PLATFORM_ORDER
+  .filter(platform => projects.some(project => getPlatforms(project.data.tags).includes(platform)))
+  .map(platform => ({ href: `${projectsBase}/?platform=${platform}`, label: PLATFORM_LABELS[lang][platform] }));
 
 const exploreLinks = [
   { href: localePath(lang, "/"), label: t("nav.home") },
@@ -62,11 +63,7 @@ const { noMarginTop = false, class: className, ...attrs } = Astro.props;
   role="contentinfo"
   {...attrs}
 >
-  <!-- Top gradient border -->
-  <div
-    class="h-px w-full bg-linear-to-r from-transparent via-border/40 to-transparent"
-  >
-  </div>
+  <div class="h-px w-full bg-border/30"></div>
 
   <div class="app-layout py-10 sm:py-12">
     <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-[1.6fr_1fr_1fr_1fr] md:gap-10">
@@ -124,13 +121,11 @@ const { noMarginTop = false, class: className, ...attrs } = Astro.props;
         </ul>
       </nav>
 
-      <!-- Latest apps -->
+      <!-- Apps by platform -->
       <nav aria-labelledby="footer-apps-heading" class="hidden sm:block">
         <p id="footer-apps-heading" class="footer-heading">{t("footer.apps")}</p>
         <ul class="footer-list" role="list">
-          {latestProjects.map(project => (
-            <li><a href={`${projectsBase}/${project.id}/`} class="footer-link">{project.data.title}</a></li>
-          ))}
+          {platformLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
           <li>
             <a href={`${projectsBase}/`} class="footer-link footer-link--accent">
               {t("footer.all_apps")} ({projects.length}) →
@@ -151,17 +146,16 @@ const { noMarginTop = false, class: className, ...attrs } = Astro.props;
     </div>
 
     <!-- Bottom bar -->
-    <div class="mt-10 h-px w-full bg-linear-to-r from-transparent via-border/25 to-transparent" aria-hidden="true"></div>
+    <div class="mt-10 h-px w-full bg-border/30" aria-hidden="true"></div>
 
     <div class="mt-4 flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-start">
-      <p class="font-firacode text-xs tracking-wide text-foreground/45">
+      <p class="text-xs tracking-wide text-foreground/45">
         &copy; {currentYear} {SITE.title}. {t("footer.rights")}
       </p>
       <p class="inline-flex items-center gap-1.5 text-xs text-foreground/55">
-        <span class="size-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span>
         {t("footer.no_tracking")}
       </p>
-      <p class="font-firacode text-xs tracking-wide text-foreground/45">
+      <p class="text-xs tracking-wide text-foreground/45">
         <span class="text-foreground/80" aria-current="true">{lang.toUpperCase()}</span>
         <span aria-hidden="true"> · </span>
         <a
@@ -177,35 +171,15 @@ const { noMarginTop = false, class: className, ...attrs } = Astro.props;
 </footer>
 
 <style>
-  .footer-wrapper {
-    position: relative;
-    isolation: isolate;
-    /* Soft gradient descending to bottom */
-    background: linear-gradient(
-      to bottom,
-      color-mix(in srgb, var(--background) 30%, transparent),
-      color-mix(in srgb, var(--background) 80%, transparent) 80%
-    );
-  }
-
-  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-    .footer-wrapper {
-      backdrop-filter: blur(12px) saturate(140%);
-      -webkit-backdrop-filter: blur(12px) saturate(140%);
-    }
-  }
-
   .footer-home-link {
     outline-offset: 4px;
   }
 
   .footer-heading {
     margin-bottom: 0.75rem;
-    font-family: var(--font-firacode, ui-monospace, monospace);
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--foreground) 50%, transparent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--foreground);
     user-select: none;
   }
 

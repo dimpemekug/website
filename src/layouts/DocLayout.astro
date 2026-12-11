@@ -42,9 +42,9 @@ const projectHref = lang === "en" ? `/en/projects/${projectId}/` : `/progetti/${
 const docsRootHref = lang === "en" ? `/en/projects/${projectId}/docs/` : `/progetti/${projectId}/docs/`;
 
 const breadcrumbItems: BreadcrumbItem[] = [
-  { label: lang === "en" ? "Projects" : "Progetti", href: projectsHref },
+  { label: lang === "en" ? "Apps" : "App", href: projectsHref },
   { label: projectName, href: projectHref },
-  { label: "Docs", href: docsRootHref },
+  { label: lang === "en" ? "Guide" : "Guida", href: docsRootHref },
   { label: title, href: null },
 ];
 
@@ -86,7 +86,7 @@ const docStructuredData = [
   scrollSmooth={true}
 >
   <Header />
-  <Breadcrumb items={breadcrumbItems} withBackButton backHref={docsRootHref} />
+  <Breadcrumb items={breadcrumbItems} />
 
   <main id="main-content" class="app-layout pb-16">
 
@@ -105,14 +105,6 @@ const docStructuredData = [
       <article class="min-w-0" data-pagefind-body>
         <!-- Page Header -->
         <PageHero variant="plain" title={title}>
-          <Fragment slot="before">
-            <span class="text-xs font-firacode px-2 py-0.5 rounded-md border border-accent/30 bg-accent/10 text-accent font-medium">
-              {projectName}
-            </span>
-            <span class="text-xs text-foreground/65 font-firacode">
-              / docs / {currentSlug}
-            </span>
-          </Fragment>
           {description && <Fragment slot="description">{description}</Fragment>}
         </PageHero>
 
@@ -124,47 +116,42 @@ const docStructuredData = [
         )}
 
         <!-- Article Prose Content -->
-        <div class="app-prose max-w-none text-foreground prose-headings:scroll-mt-24 prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-foreground prose-strong:text-foreground prose-code:text-foreground prose-code:rounded prose-code:bg-muted/20 prose-code:border prose-code:border-border/30 prose-code:px-1.5 prose-code:py-0.5 prose-code:font-firacode prose-pre:border prose-pre:border-border/30 prose-table:border-collapse prose-th:border-b prose-th:border-border/30 prose-td:border-b prose-td:border-border/20">
+        <div class="app-prose max-w-none text-foreground prose-headings:scroll-mt-24 prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-foreground prose-strong:text-foreground prose-code:text-foreground prose-code:rounded prose-code:bg-muted/20 prose-code:border prose-code:border-border/30 prose-code:px-1.5 prose-code:py-0.5 prose-pre:border prose-pre:border-border/30 prose-table:border-collapse prose-th:border-b prose-th:border-border/30 prose-td:border-b prose-td:border-border/20">
           <slot />
         </div>
 
-        <!-- Pagination / Prev Next Doc navigation -->
-        <nav data-pagefind-ignore class="mt-14 pt-8 border-t border-border/20 grid grid-cols-1 sm:grid-cols-2 gap-4" aria-label="Navigazione pagine documentazione">
-          {prevDoc ? (
-            <a
-              href={formatDocHref(prevDoc.slug)}
-              class="group flex flex-col p-4 rounded-xl border border-border/20 bg-muted/5 transition-[border-color,background-color,box-shadow] duration-200 hover:bg-muted/20 hover:border-accent/40 hover:shadow-md hover:shadow-accent/5"
-            >
-              <span class="text-xs text-foreground/65 font-firacode mb-1">
-                {lang === "en" ? "← Previous" : "← Precedente"}
-              </span>
-              <span class="text-sm font-semibold text-foreground group-hover:text-accent transition-colors">
-                {prevDoc.title}
-              </span>
-            </a>
-          ) : <div />}
-
-          {nextDoc ? (
-            <a
-              href={formatDocHref(nextDoc.slug)}
-              class="group flex flex-col items-end text-right p-4 rounded-xl border border-border/20 bg-muted/5 transition-[border-color,background-color,box-shadow] duration-200 hover:bg-muted/20 hover:border-accent/40 hover:shadow-md hover:shadow-accent/5 sm:col-start-2"
-            >
-              <span class="text-xs text-foreground/65 font-firacode mb-1">
-                {lang === "en" ? "Next →" : "Successivo →"}
-              </span>
-              <span class="text-sm font-semibold text-foreground group-hover:text-accent transition-colors">
-                {nextDoc.title}
-              </span>
-            </a>
-          ) : null}
-        </nav>
+        <!-- Previous / next page, side by side, with the section each one is in -->
+        {(prevDoc || nextDoc) && (
+          <nav data-pagefind-ignore class="mt-14 pt-8 border-t border-border/20 grid grid-cols-2 gap-3 sm:gap-4" aria-label={lang === "en" ? "Guide pages" : "Pagine della guida"}>
+            {prevDoc ? (
+              <a
+                href={formatDocHref(prevDoc.slug)}
+                rel="prev"
+                class="group flex flex-col gap-0.5 rounded-xl border border-border/30 bg-(--card) p-3.5 sm:p-4 transition-colors duration-200 hover:border-accent/40"
+              >
+                <span class="text-xs text-foreground/60">‹ {lang === "en" ? "Previous" : "Precedente"}{prevDoc.section && ` · ${prevDoc.section}`}</span>
+                <span class="text-sm font-semibold text-foreground group-hover:text-accent transition-colors">{prevDoc.title}</span>
+              </a>
+            ) : <div />}
+            {nextDoc && (
+              <a
+                href={formatDocHref(nextDoc.slug)}
+                rel="next"
+                class="group col-start-2 flex flex-col items-end gap-0.5 rounded-xl border border-border/30 bg-(--card) p-3.5 sm:p-4 text-right transition-colors duration-200 hover:border-accent/40"
+              >
+                <span class="text-xs text-foreground/60">{nextDoc.section && `${nextDoc.section} · `}{lang === "en" ? "Next" : "Successivo"} ›</span>
+                <span class="text-sm font-semibold text-foreground group-hover:text-accent transition-colors">{nextDoc.title}</span>
+              </a>
+            )}
+          </nav>
+        )}
       </article>
 
       <!-- Right Column: Table of Contents (XL screens) -->
       {hasToc && (
         <aside class="hidden xl:block">
           <div class="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pl-4 border-l border-border/20 scrollbar-thin">
-            <h3 class="text-xs font-semibold uppercase tracking-wider text-foreground/65 font-firacode mb-3">
+            <h3 class="text-sm font-semibold text-foreground mb-2">
               {lang === "en" ? "On this page" : "In questa pagina"}
             </h3>
             <ul class="space-y-1 text-xs">

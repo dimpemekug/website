@@ -3,10 +3,11 @@
  * Strips markdown/MDX syntax before counting words for a more accurate result.
  *
  * @param body - Raw markdown/MDX string content
+ * @param lang - Language of the label: "3 min di lettura" or "3 min read"
  * @param wordsPerMinute - Average reading speed (default: 200 wpm)
  * @returns Formatted string like "3 min read" or "< 1 min read"
  */
-export function getReadingTime(body: string, wordsPerMinute = 200): string {
+export function getReadingTime(body: string, lang: "it" | "en" = "it", wordsPerMinute = 200): string {
   // Strip frontmatter
   const withoutFrontmatter = body.replace(/^---[\s\S]*?---\n?/, "");
 
@@ -25,5 +26,6 @@ export function getReadingTime(body: string, wordsPerMinute = 200): string {
   const wordCount = plainText.split(" ").filter(Boolean).length;
   const minutes = Math.ceil(wordCount / wordsPerMinute);
 
-  return minutes < 1 ? "< 1 min read" : `${minutes} min read`;
+  const unit = lang === "en" ? "min read" : "min di lettura";
+  return minutes < 1 ? `< 1 ${unit}` : `${minutes} ${unit}`;
 }

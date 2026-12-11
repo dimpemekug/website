@@ -6,10 +6,10 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
-import Card from "@/components/Card.astro";
+import PostsList from "@/components/PostsList.astro";
+import PostsViewToggle from "@/components/PostsViewToggle.astro";
 import Pagination from "@/components/Pagination.astro";
 import "@pagefind/default-ui/css/ui.css";
-import type { ContentEntry } from "@/utils/contentEntry";
 import getSortedPosts from "@/utils/getSortedPosts";
 import { SITE } from "@/config";
 import { withTrailingSlash } from "@/utils/rehypeTrailingSlash";
@@ -50,16 +50,15 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
   <Header />
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-4">
-    <PageHero variant="list" eyebrow="BLOG & INSIGHTS TECNICI" title={t("posts.title")}>
+    <PageHero variant="list" title={t("posts.title")}>
       <Fragment slot="description">{t("posts.description")}</Fragment>
       <Fragment slot="stats">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
-          <span class="size-1.5 rounded-full bg-accent"></span>
-          <span>{totalPosts} Articoli pubblicati</span>
+        <span class="inline-flex items-center gap-1.5">
+          <span>{totalPosts} articoli</span>
         </span>
         {
           page.lastPage > 1 && (
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
+            <span class="inline-flex items-center gap-1.5">
               <span>{t("posts.page")} {page.currentPage}/{page.lastPage}</span>
             </span>
           )
@@ -67,11 +66,12 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
       </Fragment>
     </PageHero>
 
-    <!-- Posts Toolbar -->
+    <!-- Search and view switch on one row -->
     <div class="posts-toolbar mb-8">
       <div class="posts-search-wrapper">
         <div id="posts-pagefind" class="premium-search"></div>
       </div>
+      {page.data.length > 0 && <PostsViewToggle lang="it" />}
     </div>
 
     <!-- Posts Grid -->
@@ -100,15 +100,7 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
             </p>
           </div>
         ) : (
-          <ul class="grid grid-cols-1 md:grid-cols-2 gap-5 [&>li]:my-0">
-            {page.data.map((data: ContentEntry, index) => (
-              <Card
-                {...data}
-                loading={index < 3 ? "eager" : "lazy"}
-                fetchpriority={index < 3 ? "high" : "auto"}
-              />
-            ))}
-          </ul>
+          <PostsList posts={page.data} lang="it" featureFirst={page.currentPage === 1} />
         )
       }
       
@@ -156,6 +148,12 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
         element: "#posts-pagefind",
         showImages: false,
         showSubResults: true,
+        translations: {
+          placeholder: "Cerca negli articoli",
+          clear_search: "Cancella",
+          load_more: "Altri risultati",
+          zero_results: "Nessun risultato per [SEARCH_TERM]",
+        },
       });
 
       // Toggle default posts grid visibility when typing
@@ -211,8 +209,13 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
     position: relative;
     z-index: 20;
     display: flex;
-    flex-direction: column;
-    gap: 1rem;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .posts-search-wrapper {
+    min-width: 0;
+    flex: 1;
   }
 
   /* Empty State */

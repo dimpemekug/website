@@ -2,12 +2,15 @@
 import IconDots from "@/assets/icons/IconDots.svg";
 import IconHash from "@/assets/icons/IconHash.svg";
 import IconArchive from "@/assets/icons/IconArchive.svg";
+import IconBook from "@/assets/icons/IconBook.svg";
 import IconMoon from "@/assets/icons/IconMoon.svg";
 import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 import IconDeviceDesktop from "@/assets/icons/IconDeviceDesktop.svg";
-import AccentPicker from "./AccentPicker.astro";
 
 interface Props {
+  docsHref: string;
+  docsLabel: string;
+  docsActive: boolean;
   tagsHref: string;
   tagsLabel: string;
   tagsActive: boolean;
@@ -17,7 +20,6 @@ interface Props {
   showArchives: boolean;
   showTags: boolean;
   moreLabel: string;
-  accentLabel: string;
   showThemeToggle: boolean;
   themeLabel: string;
   themeDarkLabel: string;
@@ -26,6 +28,9 @@ interface Props {
 }
 
 const {
+  docsHref,
+  docsLabel,
+  docsActive,
   tagsHref,
   tagsLabel,
   tagsActive,
@@ -35,7 +40,6 @@ const {
   showArchives,
   showTags,
   moreLabel,
-  accentLabel,
   showThemeToggle,
   themeLabel,
   themeDarkLabel,
@@ -53,7 +57,7 @@ const themeOptions = [
 <div class="more-wrap" id="more-menu-wrap">
   <button
     id="more-menu-btn"
-    class:list={["nav-icon-btn", { "nav-active": tagsActive || archivesActive }]}
+    class:list={["nav-icon-btn", { "nav-active": docsActive || tagsActive || archivesActive }]}
     title={moreLabel}
     aria-label={moreLabel}
     aria-haspopup="true"
@@ -62,6 +66,10 @@ const themeOptions = [
     <IconDots class="size-4.5" />
   </button>
   <div id="more-popover" class="more-popover" role="menu" aria-label={moreLabel} hidden>
+    <a href={docsHref} role="menuitem" class:list={["more-item", { "more-item-active": docsActive }]}>
+      <IconBook class="size-4 opacity-70" />
+      <span>{docsLabel}</span>
+    </a>
     {
       showTags && (
         <a href={tagsHref} role="menuitem" class:list={["more-item", { "more-item-active": tagsActive }]}>
@@ -78,11 +86,6 @@ const themeOptions = [
         </a>
       )
     }
-    <div class="more-divider"></div>
-    <div class="more-accent-row">
-      <span class="more-accent-label">{accentLabel}</span>
-      <AccentPicker />
-    </div>
     {
       showThemeToggle && (
         <>
@@ -270,7 +273,4 @@ const themeOptions = [
     color: color-mix(in srgb, var(--color-foreground) 60%, transparent);
   }
 
-  :global(#more-popover .accent-inline-row) {
-    justify-content: flex-start;
-  }
 </style>

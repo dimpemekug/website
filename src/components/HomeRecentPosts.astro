@@ -19,7 +19,8 @@ type Props = {
 const { posts } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 
-// Latest post as a full card, the next ones as a compact list
+// Latest post as a full card, the next ones as a compact list beside it. On wide screens the list is
+// as tall as the card and shows only the rows that fit (script below); on phones it shows 4.
 const [latest, ...others] = posts;
 
 const formatDate = (date: Date) =>
@@ -34,16 +35,17 @@ const formatDate = (date: Date) =>
       </ul>
 
       {others.length > 0 && (
-        <ul class="flex flex-col rounded-2xl border border-border/20 bg-muted/5 px-4 py-1 backdrop-blur-sm">
+        <div class="md:relative md:min-h-64" data-recent-fit>
+        <ul class="flex flex-col overflow-hidden rounded-2xl border border-border/30 bg-(--card) px-4 py-1 max-md:[&>li:nth-child(n+5)]:hidden md:absolute md:inset-0">
           {others.map(post => (
-            <li class="border-b border-border/20 last:border-b-0">
+            <li class="flex border-b border-border/20 last:border-b-0 [&.is-last]:border-b-0 in-data-fitted:flex-1">
               <a
                 href={getEntryPath(post)}
-                class="group/row -mx-2 flex flex-col gap-1 rounded-xl px-2 py-3.5 transition-colors duration-200 hover:bg-muted/20 sm:flex-row sm:items-baseline sm:gap-4"
+                class="group/row -mx-2 flex w-full self-center flex-col gap-1 rounded-xl px-2 py-3.5 transition-colors duration-200 hover:bg-muted/20 sm:flex-row sm:items-baseline sm:gap-4"
               >
                 <time
                   datetime={post.data.pubDatetime.toISOString()}
-                  class="shrink-0 font-firacode text-xs text-foreground/50 sm:w-24"
+                  class="shrink-0 text-xs text-foreground/65 sm:w-24"
                 >
                   {formatDate(post.data.pubDatetime)}
                 </time>
@@ -54,7 +56,53 @@ const formatDate = (date: Date) =>
             </li>
           ))}
         </ul>
+        </div>
       )}
     </div>
   )
 }
+
+<script>
+  // Shows in the list only the rows that fit entirely in the height of the card on its left, and
+  // spreads the space left over among them, so the two columns end together. Rows that do not fit are hidden (not just clipped), so the keyboard
+  // never lands on them.
+  const WIDE = "(min-width: 768px)";
+  let observer: ResizeObserver | null = null;
+
+  function fit(wrapper: HTMLElement) {
+    const list = wrapper.querySelector("ul");
+    if (!list) return;
+    const rows = [...list.children] as HTMLElement[];
+    // Measure the rows at their natural height, then let the visible ones share the space left over
+    delete list.dataset.fitted;
+    rows.forEach(row => {
+      row.hidden = false;
+      row.classList.remove("is-last");
+    });
+    if (!window.matchMedia(WIDE).matches) return;
+
+    const bottom = list.clientHeight - parseFloat(getComputedStyle(list).paddingBottom);
+    let lastVisible: HTMLElement | undefined;
+    rows.forEach((row, index) => {
+      const fits = row.offsetTop + row.offsetHeight <= bottom;
+      // Always keep the first row, even in a very short column
+      row.hidden = !fits && index > 0;
+      if (!row.hidden) lastVisible = row;
+    });
+    lastVisible?.classList.add("is-last");
+    list.dataset.fitted = "";
+  }
+
+  function initRecentFit() {
+    observer?.disconnect();
+    const wrappers = document.querySelectorAll<HTMLElement>("[data-recent-fit]");
+    if (wrappers.length === 0) return;
+    observer = new ResizeObserver(entries => entries.forEach(entry => fit(entry.target as HTMLElement)));
+    wrappers.forEach(wrapper => {
+      fit(wrapper);
+      observer?.observe(wrapper);
+    });
+  }
+
+  document.addEventListener("astro:page-load", initRecentFit);
+</script>

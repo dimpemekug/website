@@ -5,11 +5,12 @@ import { Image } from "astro:assets";
 import { slugifyStr } from "@/utils/slugify";
 import { getEntryPath, getGallerySlug } from "@/utils/contentEntry";
 import { getReadingTime } from "@/utils/readingTime";
+import { firstImageFromBody } from "@/utils/firstImage";
 import Datetime from "./Datetime.astro";
 import IconGallery from "@/assets/icons/IconGallery.svg";
 import IconClock from "@/assets/icons/IconClock.svg";
 import { SITE } from "@/config";
-import { getLangFromUrl, useTranslations } from "@/i18n/utils";
+import { getLangFromUrl } from "@/i18n/utils";
 
 type Props = {
   variant?: "h2" | "h3";
@@ -39,8 +40,8 @@ const isGallery = collection === "galleries";
 const headingId = `${collection}-${slugifyStr(String(id))}-title`;
 const descriptionId = `${collection}-${slugifyStr(String(id))}-description`;
 const viewTransitionName = slugifyStr(String(title).replaceAll(".", "-"));
-const readingTime = body ? getReadingTime(body) : null;
-const t = useTranslations(getLangFromUrl(Astro.url));
+const lang = getLangFromUrl(Astro.url);
+const readingTime = body ? getReadingTime(body, lang) : null;
 
 // Resolve cover image source
 let coverSrc: string | ImageMetadata | undefined;
@@ -66,7 +67,7 @@ if (SITE.showCoverImages) {
       }
     }
   } else {
-    // Blog posts: prefer frontmatter coverImage, then ogImage, fallback to dynamic OG image
+    // Blog posts: prefer frontmatter coverImage, then ogImage, then the first image of the body
     const coverImage = (data as { coverImage?: ImageMetadata }).coverImage;
     const ogImage = "ogImage" in data ? data.ogImage : undefined;
 
@@ -74,9 +75,9 @@ if (SITE.showCoverImages) {
       coverSrc = coverImage;
     } else if (ogImage) {
       coverSrc = ogImage;
-    } else if (SITE.dynamicOgImage) {
-      // Fallback: dynamically generated OG image (exists in dist/ after pnpm build)
-      coverSrc = `${href}/index.png`;
+    } else {
+      // The first photo of the article; without one the card stays text only
+      coverSrc = firstImageFromBody(body);
     }
   }
 }
@@ -87,22 +88,20 @@ if (SITE.showCoverImages) {
     "card-glow group/card relative my-3 rounded-2xl flex flex-col justify-between",
     // Use overflow-hidden when cover image is shown so the image respects border-radius
     coverSrc ? "overflow-hidden" : "",
-    "border backdrop-blur-sm",
+    "border",
     "transition-[border-color,background-color,box-shadow] duration-200 ease-out motion-reduce:transition-none",
-    "hover:shadow-md focus-within:shadow-md",
 
     // Default posts styling
     !isGallery && !featured && [
-      "border-border/20 bg-muted/5",
-      "hover:border-accent/40 hover:bg-muted/20 focus-within:border-accent/40 focus-within:bg-muted/20",
-      "hover:shadow-accent/5 focus-within:shadow-accent/5",
+      "border-border/30 bg-(--card)",
+      "hover:border-accent/40 focus-within:border-accent/40",
     ],
 
     // Featured generic posts styling
     !isGallery && featured && [
       "border-accent/40 bg-accent/8",
       "hover:border-accent/40 hover:bg-accent/15 focus-within:border-accent/40 focus-within:bg-accent/15",
-      "hover:shadow-accent/20 focus-within:shadow-accent/20",
+      "",
       "shadow-[0_0_25px_-5px_color-mix(in_srgb,var(--accent)_20%,transparent)]",
     ],
 
@@ -110,14 +109,14 @@ if (SITE.showCoverImages) {
     isGallery && !featured && [
       "border-purple-500/20 bg-purple-500/5",
       "hover:border-purple-500/40 hover:bg-purple-500/10 focus-within:border-purple-500/40 focus-within:bg-purple-500/10",
-      "hover:shadow-purple-500/10 focus-within:shadow-purple-500/10",
+      "",
     ],
 
     // Featured gallery styling
     isGallery && featured && [
       "border-purple-500/40 bg-purple-500/10",
       "hover:border-purple-500/60 hover:bg-purple-500/15 focus-within:border-purple-500/60 focus-within:bg-purple-500/15",
-      "hover:shadow-purple-500/20 focus-within:shadow-purple-500/20",
+      "",
       "shadow-[0_0_20px_-5px_rgba(168,85,247,0.15)]",
     ],
   ]}
@@ -148,7 +147,6 @@ if (SITE.showCoverImages) {
           onerror="this.closest('[data-cover]').style.display='none'"
         />
       )}
-      <div class="card-cover-overlay" aria-hidden="true"></div>
     </a>
   )}
 
@@ -203,9 +201,9 @@ if (SITE.showCoverImages) {
       </p>
     </div>
 
-    <!-- Tags & Arrow Row -->
-    <div class="relative z-20 mt-5 pt-3.5 border-t border-border/20 flex items-center justify-between gap-2 pointer-events-auto">
-      {SITE.showTagsInCards && tags.length > 0 ? (
+    <!-- Tags row (only when tags are shown on cards; the whole card is already the link) -->
+    {SITE.showTagsInCards && tags.length > 0 && (
+      <div class="relative z-20 mt-5 pt-3.5 border-t border-border/20 pointer-events-auto">
         <ul class="flex flex-wrap gap-1.5">
           {tags.slice(0, 3).map((tag: string) => (
             <li>
@@ -213,7 +211,7 @@ if (SITE.showCoverImages) {
                 href={`/tags/${slugifyStr(tag)}/`}
                 class:list={[
                   "inline-flex items-center gap-0.5 rounded-full px-2 py-0.5",
-                  "text-xs font-medium font-firacode",
+                  "text-xs font-medium",
                   "border transition-colors duration-200",
                   isGallery
                     ? "border-purple-500/25 bg-purple-500/8 text-purple-400/80 hover:border-purple-500/50 hover:bg-purple-500/15 hover:text-purple-400"
@@ -227,13 +225,8 @@ if (SITE.showCoverImages) {
             </li>
           ))}
         </ul>
-      ) : <div />}
-
-      <span class="text-xs font-semibold text-accent/80 group-hover/card:text-accent flex items-center gap-1 transition-colors shrink-0">
-        <span>{t("posts.read_more").replace(" →", "")}</span>
-        <span class="transition-transform group-hover/card:translate-x-0.5">→</span>
-      </span>
-    </div>
+      </div>
+    )}
   </div>
 </li>
 
@@ -260,26 +253,12 @@ if (SITE.showCoverImages) {
     object-position: center;
     display: block;
     /* Subtle zoom on hover via the parent group */
-    transition: transform 0.4s ease, filter 0.4s ease;
-    filter: brightness(0.95) saturate(1.05);
+    transition: transform 0.4s ease;
   }
 
   :global(.group\/card:hover) .card-cover-img,
   :global(.group\/card:focus-within) .card-cover-img {
     transform: scale(1.03);
-    filter: brightness(1) saturate(1.1);
-  }
-
-  /* Fade-to-card-background gradient at the bottom of the cover */
-  .card-cover-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-      to bottom,
-      transparent 40%,
-      color-mix(in oklab, var(--background) 60%, transparent) 100%
-    );
-    pointer-events: none;
   }
 
   @media (prefers-reduced-motion: reduce) {

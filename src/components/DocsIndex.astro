@@ -1,0 +1,227 @@
+---
+/**
+ * Body of the guide index (/docs/ and /en/docs/): one compact row per app with a guide, in the
+ * same order as the app list, with a platform filter and a name search. Without JavaScript every
+ * row stays visible and the filter bar is hidden.
+ */
+import { getCollection } from "astro:content";
+import ProjectIcon from "./ProjectIcon.astro";
+import {
+  PLATFORM_LABELS,
+  PLATFORM_ORDER,
+  getPlatforms,
+  projectSubtitle,
+  sortProjects,
+} from "@/utils/projectPlatforms";
+
+type Props = { lang: "it" | "en" };
+const { lang } = Astro.props;
+const en = lang === "en";
+
+const [docs, projects] = await Promise.all([
+  getCollection(en ? "docsEn" : "docs", ({ data }) => !data.draft),
+  getCollection(en ? "projectsEn" : "projects", ({ data }) => !data.draft),
+]);
+
+const docProject = (doc: (typeof docs)[number]) => doc.data.project || doc.id.split("/")[0];
+const pageCounts = new Map<string, number>();
+docs.forEach(doc => pageCounts.set(docProject(doc), (pageCounts.get(docProject(doc)) ?? 0) + 1));
+
+// Add-ons for another app (the manga sources for Legendum) go last: they are not apps of their own
+const ADD_ONS: Record<string, string> = { "manga-extensions": "Legendum" };
+
+const guides = sortProjects(projects.filter(project => pageCounts.has(project.id)))
+  .sort((a, b) => Number(a.id in ADD_ONS) - Number(b.id in ADD_ONS))
+  .map(project => ({
+    id: project.id,
+    title: project.data.title,
+    subtitle: projectSubtitle(project.data.seoTitle, project.data.description),
+    platforms: getPlatforms(project.data.tags),
+    addOnFor: ADD_ONS[project.id],
+    pages: pageCounts.get(project.id) ?? 0,
+    href: en ? `/en/projects/${project.id}/docs/` : `/progetti/${project.id}/docs/`,
+  }));
+
+const counts = new Map(
+  PLATFORM_ORDER.map(platform => [platform, guides.filter(guide => guide.platforms.includes(platform)).length])
+);
+const filters = PLATFORM_ORDER.filter(platform => (counts.get(platform) ?? 0) > 0);
+
+const text = en
+  ? {
+      all: "All",
+      filter: "Filter by platform",
+      search: "Find an app",
+      pages: (n: number) => (n === 1 ? "1 page" : `${n} pages`),
+      addOn: (app: string) => `for ${app}`,
+      empty: "No app matches this search.",
+    }
+  : {
+      all: "Tutte",
+      filter: "Filtra per piattaforma",
+      search: "Cerca un'app",
+      pages: (n: number) => (n === 1 ? "1 pagina" : `${n} pagine`),
+      addOn: (app: string) => `per ${app}`,
+      empty: "Nessuna app corrisponde alla ricerca.",
+    };
+---
+
+<div data-docs-tools class="mb-6 hidden flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+  <div class="flex flex-wrap gap-2" role="group" aria-label={text.filter}>
+    <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
+      {text.all} <span class="filter-count">{guides.length}</span>
+    </button>
+    {filters.map(platform => (
+      <button type="button" class="filter-chip" data-filter={platform} aria-pressed="false">
+        {PLATFORM_LABELS[lang][platform]} <span class="filter-count">{counts.get(platform)}</span>
+      </button>
+    ))}
+  </div>
+  <label class="docs-search">
+    <svg class="size-4 shrink-0 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="m20 20-3.5-3.5"></path>
+    </svg>
+    <span class="sr-only">{text.search}</span>
+    <input type="search" data-docs-search placeholder={text.search} autocomplete="off" />
+  </label>
+</div>
+
+<ul data-docs-list class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+  {guides.map(guide => (
+    <li data-platforms={guide.platforms.join(" ")} data-name={guide.title.toLowerCase()}>
+      <a
+        href={guide.href}
+        class="group flex h-full items-center gap-3.5 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors duration-200 hover:border-accent/40"
+      >
+        <ProjectIcon id={guide.id} fallback={guide.title} />
+        <span class="min-w-0 flex-1">
+          <span class="flex items-baseline justify-between gap-2">
+            <span class="truncate font-semibold text-foreground transition-colors group-hover:text-accent">
+              {guide.title}
+            </span>
+            <span class="shrink-0 text-xs text-foreground/55">{text.pages(guide.pages)}</span>
+          </span>
+          <span class="block truncate text-sm text-foreground/70">{guide.subtitle}</span>
+          <span class="block truncate text-xs text-foreground/55">
+            {guide.addOnFor
+              ? text.addOn(guide.addOnFor)
+              : guide.platforms.map(platform => PLATFORM_LABELS[lang][platform]).join(" · ")}
+          </span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ul>
+<p data-docs-empty class="hidden py-10 text-center text-sm text-foreground/60">{text.empty}</p>
+
+<style>
+  .filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-height: 2.25rem;
+    padding: 0.25rem 0.875rem;
+    border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--foreground);
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .filter-chip:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background: var(--foreground);
+    border-color: var(--foreground);
+    color: var(--background);
+  }
+
+  .filter-count {
+    font-size: 0.75rem;
+    opacity: 0.6;
+  }
+
+  .docs-search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0 0.875rem;
+    border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--foreground);
+  }
+
+  .docs-search:focus-within {
+    border-color: var(--accent);
+  }
+
+  .docs-search input {
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    font-size: 0.875rem;
+    outline: none;
+  }
+
+  @media (min-width: 640px) {
+    .docs-search {
+      width: 15rem;
+    }
+  }
+</style>
+
+<script>
+  function initDocsIndex() {
+    const tools = document.querySelector<HTMLElement>("[data-docs-tools]");
+    const list = document.querySelector<HTMLElement>("[data-docs-list]");
+    const search = document.querySelector<HTMLInputElement>("[data-docs-search]");
+    const empty = document.querySelector<HTMLElement>("[data-docs-empty]");
+    if (!tools || !list || !search || !empty) return;
+    tools.classList.remove("hidden");
+    tools.classList.add("flex");
+
+    const chips = [...tools.querySelectorAll<HTMLButtonElement>("[data-filter]")];
+    const items = [...list.querySelectorAll<HTMLElement>("li[data-platforms]")];
+    let filter = "all";
+
+    const apply = () => {
+      const query = search.value.trim().toLowerCase();
+      chips.forEach(chip => chip.setAttribute("aria-pressed", String(chip.dataset.filter === filter)));
+      let shown = 0;
+      items.forEach(item => {
+        const platformMatch = filter === "all" || (item.dataset.platforms ?? "").split(" ").includes(filter);
+        const nameMatch = !query || (item.dataset.name ?? "").includes(query);
+        item.hidden = !(platformMatch && nameMatch);
+        if (!item.hidden) shown++;
+      });
+      empty.classList.toggle("hidden", shown > 0);
+
+      const url = new URL(window.location.href);
+      if (filter === "all") url.searchParams.delete("platform");
+      else url.searchParams.set("platform", filter);
+      history.replaceState(history.state, "", url);
+    };
+
+    chips.forEach(chip =>
+      chip.addEventListener("click", () => {
+        filter = chip.dataset.filter ?? "all";
+        apply();
+      })
+    );
+    search.addEventListener("input", apply);
+
+    const requested = new URL(window.location.href).searchParams.get("platform");
+    if (requested && chips.some(chip => chip.dataset.filter === requested)) {
+      filter = requested;
+      apply();
+    }
+  }
+
+  document.addEventListener("astro:page-load", initDocsIndex);
+</script>

@@ -1,47 +1,257 @@
 ---
+/**
+ * Page not found. GitHub Pages serves this one file for every missing address, in both languages,
+ * so the page carries the Italian and English text and a script picks English under /en/.
+ * The script also suggests the app or article whose name is closest to the address, and runs the
+ * site search on the words of the address.
+ */
+import { getCollection } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
-import LinkButton from "@/components/LinkButton.astro";
-import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
+import ProjectIcon from "@/components/ProjectIcon.astro";
+import "@pagefind/default-ui/css/ui.css";
 import { SITE } from "@/config";
-import { getLangFromUrl, useTranslations } from "@/i18n/utils";
+import { getEntryPath } from "@/utils/contentEntry";
+import { projectSubtitle } from "@/utils/projectPlatforms";
 
-const lang = getLangFromUrl(Astro.url);
-const t = useTranslations(lang);
+const [projectsIt, projectsEn, postsIt, postsEn] = await Promise.all([
+  getCollection("projects", ({ data }) => !data.draft),
+  getCollection("projectsEn", ({ data }) => !data.draft),
+  getCollection("blog", ({ data }) => !data.draft),
+  getCollection("blogEn", ({ data }) => !data.draft),
+]);
+
+const apps = [
+  ...projectsIt.map(project => ({ lang: "it", project, href: `/progetti/${project.id}/` })),
+  ...projectsEn.map(project => ({ lang: "en", project, href: `/en/projects/${project.id}/` })),
+];
+
+// Articles are matched on the last part of their address ("convertire-heic-jpeg-mac")
+const articles = [...postsIt, ...postsEn].map(post => {
+  const href = getEntryPath(post);
+  return {
+    lang: post.collection === "blogEn" ? "en" : "it",
+    key: href.split("/").filter(Boolean).at(-1) ?? "",
+    title: post.data.title,
+    href,
+  };
+});
+
+const sections = [
+  { it: "App", en: "Apps", hrefIt: "/progetti/", hrefEn: "/en/projects/" },
+  { it: "Articoli", en: "Articles", hrefIt: "/posts/", hrefEn: "/en/posts/" },
+  { it: "Guide", en: "Guides", hrefIt: "/docs/", hrefEn: "/en/docs/" },
+  { it: "Home", en: "Home", hrefIt: "/", hrefEn: "/en/" },
+];
 ---
 
-<Layout title={`404 Not Found | ${SITE.title}`} noindex={true} nofollow={true} canonicalURL={null}>
+<Layout title={`Pagina non trovata | ${SITE.title}`} noindex={true} nofollow={true} canonicalURL={null}>
   <Header />
 
-  <main
-    id="main-content"
-    class="app-layout flex flex-1 items-center justify-center py-16"
-  >
-    <div class="page-hero relative overflow-hidden rounded-3xl border border-border/20 bg-muted/10 p-10 sm:p-14 backdrop-blur-md text-center max-w-xl mx-auto">
-      <div class="pointer-events-none absolute -top-16 left-1/2 -translate-x-1/2 w-[450px] h-[200px] bg-gradient-to-b from-accent/20 to-transparent blur-3xl opacity-70" aria-hidden="true"></div>
-      <div class="relative z-10">
-        <div class="badge mb-4">
-          <span class="size-2 rounded-full bg-accent animate-pulse"></span>
-          <span>ERROR 404</span>
-        </div>
-        <h1 class="text-7xl sm:text-8xl font-extrabold tracking-tight mb-2">
-          <span class="glow-text">404</span>
-        </h1>
-        <p class="text-xl sm:text-2xl font-bold text-foreground mb-2">{t("404.title")}</p>
-        <p class="text-sm text-foreground/65 leading-relaxed max-w-sm mx-auto mb-6">
-          {t("404.message")}
-        </p>
-        <LinkButton
-          href={lang === "en" ? "/en" : "/"}
-          class="group inline-flex items-center gap-2 rounded-xl border border-accent/30 bg-accent/10 px-6 py-3 text-sm font-bold text-accent transition-all duration-300 hover:border-accent hover:bg-accent/20 hover:shadow-xl hover:shadow-accent/20 hover:-translate-y-0.5"
-        >
-          <span>{t("404.back_home")}</span>
-          <IconArrowRight class="size-4 rtl:-rotate-180 transition-transform group-hover:translate-x-0.5" />
-        </LinkButton>
+  <main id="main-content" class="app-layout pt-12 pb-20 sm:pt-16" data-not-found>
+    <div class="max-w-2xl">
+      <p class="mb-3 text-sm font-semibold text-foreground/50">404</p>
+      <h1 class="text-4xl font-bold tracking-tight text-foreground sm:text-5xl" data-en="Page not found">
+        Pagina non trovata
+      </h1>
+      <p class="mt-4 text-lg leading-relaxed text-foreground/80">
+        <code data-nf-path class="rounded-md bg-muted/30 px-1.5 py-0.5 text-base break-all"></code>
+        <span data-en="doesn't exist, or it has moved.">non esiste, o è stato spostato.</span>
+      </p>
+
+      <!-- The closest app or article, filled in by the script -->
+      <div data-nf-suggest hidden class="mt-8">
+        <p class="mb-3 text-sm font-semibold text-foreground/60" data-en="Were you looking for…">Forse cercavi…</p>
+        <ul>
+          {apps.map(({ lang, project, href }) => (
+            <li hidden data-nf-app={project.id} data-lang={lang} data-name={project.data.title.toLowerCase()}>
+              <a
+                href={href}
+                class="group flex items-center gap-3.5 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors hover:border-accent/40"
+              >
+                <ProjectIcon id={project.id} fallback={project.data.title} size="lg" />
+                <span class="min-w-0">
+                  <span class="block font-semibold text-foreground group-hover:text-accent">{project.data.title}</span>
+                  <span class="block truncate text-sm text-foreground/65">
+                    {projectSubtitle(project.data.seoTitle, project.data.description)}
+                  </span>
+                </span>
+              </a>
+            </li>
+          ))}
+          <li hidden data-nf-article>
+            <a
+              href="/"
+              class="group block rounded-2xl border border-border/30 bg-(--card) p-4 transition-colors hover:border-accent/40"
+            >
+              <span class="block text-xs text-foreground/60" data-en="Article">Articolo</span>
+              <span data-nf-article-title class="block font-semibold text-foreground group-hover:text-accent"></span>
+            </a>
+          </li>
+        </ul>
       </div>
+
+      <!-- Site search on the words of the address -->
+      <div class="mt-10">
+        <h2 class="mb-3 text-sm font-semibold text-foreground/60" data-en="Search the site">Cerca nel sito</h2>
+        <div id="nf-search" class="premium-search"></div>
+      </div>
+
+      <nav class="mt-10" aria-label="Sezioni" data-en-aria="Sections">
+        <ul class="flex flex-wrap gap-2">
+          {sections.map(section => (
+            <li>
+              <a href={section.hrefIt} data-href-en={section.hrefEn} class="btn-secondary px-4 py-2 text-sm" data-en={section.en}>
+                {section.it}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <p class="mt-10 text-sm text-foreground/60">
+        <a
+          data-nf-report
+          href="mailto:dimpemekug.app@gmail.com"
+          class="underline decoration-foreground/30 underline-offset-4 hover:text-accent"
+          data-en="Report the broken link"
+        >
+          Segnala il link rotto
+        </a>
+      </p>
     </div>
   </main>
 
   <Footer />
 </Layout>
+
+<script is:inline define:vars={{ articles }}>
+  window.__notFoundArticles = articles;
+</script>
+
+<script>
+  type Article = { lang: "it" | "en"; key: string; title: string; href: string };
+
+  // Words that are part of the site's addresses, not of what the reader was looking for
+  const SECTION_WORDS = new Set(["en", "progetti", "projects", "posts", "docs", "tags", "privacy", "archives", "search"]);
+
+  const normalize = (text: string) =>
+    text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+  function distance(a: string, b: string): number {
+    const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      let previous = row[0];
+      row[0] = i;
+      for (let j = 1; j <= b.length; j++) {
+        const current = row[j];
+        row[j] = Math.min(row[j] + 1, row[j - 1] + 1, previous + (a[i - 1] === b[j - 1] ? 0 : 1));
+        previous = current;
+      }
+    }
+    return row[b.length];
+  }
+
+  /** 1 for the same text, 0 for nothing in common. */
+  function similarity(asked: string, key: string): number {
+    if (!asked || !key) return 0;
+    if (asked === key) return 1;
+    if (asked.length >= 4 && (key.startsWith(asked) || asked.startsWith(key))) return 0.9;
+    return 1 - distance(asked, key) / Math.max(asked.length, key.length);
+  }
+
+  function initNotFound() {
+    const main = document.querySelector<HTMLElement>("[data-not-found]");
+    if (!main) return;
+
+    const path = decodeURIComponent(window.location.pathname);
+    const lang: "it" | "en" = /^\/en(\/|$)/.test(path) ? "en" : "it";
+
+    // Language: swap texts, links and the tab title
+    if (lang === "en") {
+      document.documentElement.lang = "en";
+      document.title = document.title.replace("Pagina non trovata", "Page not found");
+      main.querySelectorAll<HTMLElement>("[data-en]").forEach(element => {
+        element.textContent = element.dataset.en ?? "";
+      });
+      main.querySelectorAll<HTMLAnchorElement>("[data-href-en]").forEach(link => {
+        link.href = link.dataset.hrefEn ?? link.href;
+      });
+      main.querySelectorAll<HTMLElement>("[data-en-aria]").forEach(element => {
+        element.setAttribute("aria-label", element.dataset.enAria ?? "");
+      });
+    }
+
+    const pathCode = main.querySelector<HTMLElement>("[data-nf-path]");
+    if (pathCode) pathCode.textContent = path;
+
+    const report = main.querySelector<HTMLAnchorElement>("[data-nf-report]");
+    if (report) {
+      const subject = lang === "en" ? "Broken link" : "Link rotto";
+      report.href = `mailto:dimpemekug.app@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(window.location.href)}`;
+    }
+
+    // What the reader asked for: the parts of the address that are not section names
+    const parts = path.split("/").map(normalize).filter(part => part && !SECTION_WORDS.has(part));
+
+    // Closest app (by id or name) and closest article (by the last part of its address)
+    let best: { score: number; show: () => void } = { score: 0, show: () => {} };
+    const appItems = [...main.querySelectorAll<HTMLElement>(`[data-nf-app][data-lang="${lang}"]`)];
+    for (const item of appItems) {
+      const keys = [item.dataset.nfApp ?? "", normalize(item.dataset.name ?? "")];
+      const score = Math.max(...parts.flatMap(part => keys.map(key => similarity(part, key))));
+      if (score > best.score) best = { score, show: () => (item.hidden = false) };
+    }
+    const articles = ((window as unknown as { __notFoundArticles?: Article[] }).__notFoundArticles ?? []).filter(
+      article => article.lang === lang
+    );
+    const last = parts.at(-1) ?? "";
+    for (const article of articles) {
+      const score = similarity(last, article.key);
+      if (score > best.score) {
+        best = {
+          score,
+          show: () => {
+            const item = main.querySelector<HTMLElement>("[data-nf-article]");
+            const link = item?.querySelector("a");
+            const title = item?.querySelector("[data-nf-article-title]");
+            if (!item || !link || !title) return;
+            link.href = article.href;
+            title.textContent = article.title;
+            item.hidden = false;
+          },
+        };
+      }
+    }
+    if (best.score >= 0.6) {
+      best.show();
+      main.querySelector<HTMLElement>("[data-nf-suggest]")?.removeAttribute("hidden");
+    }
+
+    // Site search, started on the words of the address
+    const query = parts.join(" ").replace(/-/g, " ").trim();
+    const onIdle = window.requestIdleCallback || ((callback: () => void) => setTimeout(callback, 1));
+    onIdle(async () => {
+      const { PagefindUI } = await import("@pagefind/default-ui");
+      const search = new PagefindUI({
+        element: "#nf-search",
+        showImages: false,
+        showSubResults: false,
+        resetStyles: false,
+        translations:
+          lang === "en"
+            ? { placeholder: "Search the site" }
+            : {
+                placeholder: "Cerca nel sito",
+                clear_search: "Cancella",
+                load_more: "Altri risultati",
+                zero_results: "Nessun risultato per [SEARCH_TERM]",
+              },
+      });
+      if (query) search.triggerSearch(query);
+    });
+  }
+
+  document.addEventListener("astro:page-load", initNotFound);
+</script>

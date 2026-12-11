@@ -1,6 +1,8 @@
 ---
 import IconSearch from "@/assets/icons/IconSearch.svg";
 import IconGallery from "@/assets/icons/IconGallery.svg";
+import IconMoon from "@/assets/icons/IconMoon.svg";
+import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 import Logo from "./Logo.astro";
 import LinkButton from "./LinkButton.astro";
 import MobileMenu from "./MobileMenu.astro";
@@ -92,6 +94,21 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
             <IconSearch class="size-4.5" />
           </button>
 
+          {
+            SITE.lightAndDarkMode && (
+              <button
+                type="button"
+                data-theme-toggle
+                class="mobile-search-btn sm:hidden"
+                title={t("nav.theme_toggle")}
+                aria-label={t("nav.theme_toggle")}
+              >
+                <IconMoon class="theme-icon-moon size-4.5" />
+                <IconSunHigh class="theme-icon-sun size-4.5" />
+              </button>
+            )
+          }
+
           <!-- Mobile hamburger (animated lines) -->
           <button
             id="menu-btn"
@@ -121,13 +138,6 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
                 href={navProjects}
                 class:list={["nav-link", { "nav-active": isActive("projects") }]}
                 >{t("nav.projects")}</a
-              >
-            </li>
-            <li>
-              <a
-                href={navDocs}
-                class:list={["nav-link", { "nav-active": sectionRoot === "docs" }]}
-                >Docs</a
               >
             </li>
             <li>
@@ -193,8 +203,28 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
               </a>
             </li>
 
+            {
+              SITE.lightAndDarkMode && (
+                <li class="flex items-center">
+                  <button
+                    type="button"
+                    data-theme-toggle
+                    class="nav-icon-btn"
+                    title={t("nav.theme_toggle")}
+                    aria-label={t("nav.theme_toggle")}
+                  >
+                    <IconMoon class="theme-icon-moon size-4.5" />
+                    <IconSunHigh class="theme-icon-sun size-4.5" />
+                  </button>
+                </li>
+              )
+            }
+
             <li class="flex items-center">
               <MoreMenu
+                docsHref={navDocs}
+                docsLabel={t("nav.guides")}
+                docsActive={sectionRoot === "docs"}
                 tagsHref={navTags}
                 tagsLabel={t("nav.tags")}
                 tagsActive={isActive("tags")}
@@ -204,7 +234,6 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
                 showArchives={SITE.showArchives}
                 showTags={SITE.showTags}
                 moreLabel={t("nav.more")}
-                accentLabel={t("nav.accent")}
                 showThemeToggle={SITE.lightAndDarkMode}
                 themeLabel={t("nav.theme")}
                 themeDarkLabel={t("nav.theme_dark")}
@@ -219,10 +248,10 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
   </div>
   <MobileMenu currentPath={currentPath} />
 
-  <!-- Bottom border with gradient -->
+  <!-- Bottom border, shown once the page scrolls -->
   <div
     id="header-border"
-    class="header-border-line opacity-0 transition-opacity duration-300 h-px w-full bg-linear-to-r from-transparent via-border/40 to-transparent"
+    class="header-border-line opacity-0 transition-opacity duration-300 h-px w-full bg-border/30"
   >
   </div>
 </header>
@@ -234,8 +263,13 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
   }
   
   :global(.header-scrolled) {
-    background: color-mix(in srgb, var(--background) 80%, transparent) !important;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+    background: color-mix(in srgb, var(--background) 92%, transparent) !important;
+  }
+
+  /* The toggle shows the theme it switches to */
+  :global(html[data-theme="dark"] .theme-icon-moon),
+  :global(html:not([data-theme="dark"]) .theme-icon-sun) {
+    display: none;
   }
 
   :global(.header-scrolled .header-scrolled-filter) {
@@ -288,7 +322,6 @@ const navGalleries = lang === "en" ? "/en/galleries/" : "/galleries/";
     height: 0.35rem;
     border-radius: 50%;
     background: var(--accent);
-    box-shadow: 0 0 6px color-mix(in srgb, var(--accent) 80%, transparent);
   }
 
   .nav-icon-btn {

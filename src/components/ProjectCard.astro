@@ -1,162 +1,48 @@
 ---
-import { getCollection, type CollectionEntry } from "astro:content";
-import { slugifyStr } from "@/utils/slugify";
-import Datetime from "./Datetime.astro";
+/**
+ * One app in the app list: icon, name, one-line subtitle and platforms. The whole card is the link;
+ * `data-platforms` lets the platform filter of the list show or hide it.
+ */
+import type { CollectionEntry } from "astro:content";
 import ProjectIcon from "./ProjectIcon.astro";
-import StoreStatus from "./StoreStatus.astro";
+import { useTranslations } from "@/i18n/utils";
+import { PLATFORM_LABELS, getPlatforms, projectSubtitle } from "@/utils/projectPlatforms";
 
 type Props = {
   project: CollectionEntry<"projects"> | CollectionEntry<"projectsEn">;
   href: string;
   lang?: "it" | "en";
-  featured?: boolean;
 };
 
-const { project, href, lang = "it", featured = false } = Astro.props;
-const { title, description, pubDatetime, appStore, playStore, storeStatus, website, download, source } = project.data;
-
-const projectDocs = lang === "en"
-  ? await getCollection("docsEn", d => !d.data.draft && (d.data.project || d.id.split("/")[0]) === project.id)
-  : await getCollection("docs", d => !d.data.draft && (d.data.project || d.id.split("/")[0]) === project.id);
-const hasDocs = projectDocs.length > 0;
-
-const appStoreLabel = "App Store";
-const playStoreLabel = "Google Play";
-const websiteLabel = lang === "en" ? "Website" : "Sito web";
-const downloadLabel = lang === "en" ? "Download" : "Scarica";
-
-const headingId = `project-${slugifyStr(String(project.id))}-title`;
-const descriptionId = `project-${slugifyStr(String(project.id))}-description`;
+const { project, href, lang = "it" } = Astro.props;
+const { title, seoTitle, description, tags, storeStatus } = project.data;
+const t = useTranslations(lang);
+const platforms = getPlatforms(tags);
+const subtitle = projectSubtitle(seoTitle, description);
 ---
 
-<li
-  class:list={[
-    "card-glow group/card relative my-3 rounded-2xl",
-    "border backdrop-blur-sm",
-    "transition-[border-color,background-color,box-shadow] duration-200 ease-out motion-reduce:transition-none",
-    "hover:shadow-md focus-within:shadow-md",
-    !featured && [
-      "border-border/20 bg-muted/5",
-      "hover:border-accent/40 hover:bg-muted/20 focus-within:border-accent/40 focus-within:bg-muted/20",
-      "hover:shadow-accent/5 focus-within:shadow-accent/5",
-    ],
-    featured && [
-      "border-accent/30 bg-accent/5",
-      "hover:border-accent/40 hover:bg-accent/10 focus-within:border-accent/40 focus-within:bg-accent/10",
-      "hover:shadow-accent/15 focus-within:shadow-accent/15",
-      "shadow-[0_0_20px_-5px_color-mix(in_oklab,var(--color-accent)_15%,transparent)]",
-    ],
-  ]}
->
-  <div class="relative z-5 p-4 sm:p-5">
-    <div class="flex items-center justify-between gap-2">
-      <div class="flex min-w-0 items-center gap-3">
-        <ProjectIcon id={project.id} />
-        <a
-        href={href}
-        class="text-lg font-semibold text-foreground transition-colors duration-200 group-hover/card:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background rounded-sm"
-        aria-labelledby={headingId}
-        aria-describedby={descriptionId}
-      >
-        <h2 id={headingId}>{title}</h2>
-        <span class="absolute -inset-4 sm:-inset-5 z-10" aria-hidden="true"></span>
-        </a>
-      </div>
-
-      {hasDocs && (
-        <a
-          href={lang === "en" ? `/en/projects/${project.id}/docs/` : `/progetti/${project.id}/docs/`}
-          class="relative z-20 inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/15 px-2.5 py-0.5 text-xs font-firacode font-medium text-accent hover:bg-accent hover:text-background transition-all shadow-sm"
-          title={`${projectDocs.length} guide disponibili`}
-        >
-          <span>Docs</span>
-          <span class="size-1 rounded-full bg-accent animate-pulse"></span>
-        </a>
-      )}
-    </div>
-
-    <div class="relative z-20 mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 pointer-events-none">
-      <Datetime pubDatetime={pubDatetime} />
-    </div>
-
-    <p
-      id={descriptionId}
-      class="relative z-20 mt-2 line-clamp-2 text-sm leading-relaxed text-foreground/80 pointer-events-auto select-text"
-    >
-      {description}
-    </p>
-
-    {(hasDocs || appStore || playStore || download || source || storeStatus || website) && (
-      <div class="relative z-20 mt-4 flex flex-wrap gap-2 pointer-events-auto">
-        {hasDocs && (
-          <a
-            href={lang === "en" ? `/en/projects/${project.id}/docs/` : `/progetti/${project.id}/docs/`}
-            class="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/15 px-3 py-1 text-xs font-semibold text-accent transition-all hover:bg-accent hover:text-background"
-          >
-            <span>Wiki & Docs</span>
-            <span class="text-xs font-firacode opacity-75">({projectDocs.length})</span>
-          </a>
-        )}
-        {download && (
-          <a
-            href={download}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border/30 bg-muted/20 px-3 py-1 text-xs font-medium text-foreground/65 transition-colors hover:border-accent/40 hover:text-accent"
-          >
-            {downloadLabel}
-          </a>
-        )}
-        {source && (
-          <a
-            href={source}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border/30 bg-muted/20 px-3 py-1 text-xs font-medium text-foreground/65 transition-colors hover:border-accent/40 hover:text-accent"
-          >
-            {lang === "en" ? "Source on GitHub" : "Codice su GitHub"}
-          </a>
-        )}
-        {appStore && (
-          <a
-            href={appStore}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border/30 bg-muted/20 px-3 py-1 text-xs font-medium text-foreground/65 transition-colors hover:border-accent/40 hover:text-accent"
-          >
-            {appStoreLabel}
-          </a>
-        )}
-        {playStore && (
-          <a
-            href={playStore}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border/30 bg-muted/20 px-3 py-1 text-xs font-medium text-foreground/65 transition-colors hover:border-accent/40 hover:text-accent"
-          >
-            {playStoreLabel}
-          </a>
-        )}
+<li data-platforms={platforms.join(" ")}>
+  <a
+    href={href}
+    class="group flex h-full min-w-0 items-start gap-4 rounded-2xl border border-border/30 bg-(--card) p-4 transition-colors duration-200 hover:border-accent/40"
+  >
+    <ProjectIcon id={project.id} fallback={title} size="lg" />
+    <span class="min-w-0 flex-1">
+      <span class="flex items-center gap-2">
+        <span class="truncate text-base font-semibold text-foreground transition-colors group-hover:text-accent">{title}</span>
         {storeStatus && (
-          <StoreStatus status={storeStatus} lang={lang} class="rounded-full px-3 py-1 text-xs" />
+          <span class="shrink-0 rounded-full bg-muted/60 px-2 py-0.5 text-xs text-foreground/65">
+            {t(`projects.status.${storeStatus}`)}
+          </span>
         )}
-        {website && (
-          <a
-            href={website}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 rounded-full border border-border/30 bg-muted/20 px-3 py-1 text-xs font-medium text-foreground/65 transition-colors hover:border-accent/40 hover:text-accent"
-          >
-            {websiteLabel}
-          </a>
-        )}
-      </div>
-    )}
-  </div>
+      </span>
+      <span class="mt-0.5 block text-sm font-medium text-foreground/80">{subtitle}</span>
+      <span class="mt-1 line-clamp-2 text-sm leading-relaxed text-foreground/65">{description}</span>
+      {platforms.length > 0 && (
+        <span class="mt-2 block text-xs text-foreground/45">
+          {platforms.map(platform => PLATFORM_LABELS[lang][platform]).join(" · ")}
+        </span>
+      )}
+    </span>
+  </a>
 </li>
-
-<style>
-  .card-glow {
-    contain: paint;
-  }
-</style>

@@ -5,27 +5,33 @@ export interface Props {
   id: string;
   /** Text whose first letter stands in for a missing icon; without it nothing is shown. */
   fallback?: string;
+  /**
+   * xs: 16 px (inline), md: 40 px (lists), lg: 48 px (home tiles), xl: 80 px (app page),
+   * fill: as wide as its box, up to 128 px (home icon mosaic).
+   */
+  size?: "xs" | "md" | "lg" | "xl" | "fill";
 }
 
-const { id, fallback } = Astro.props;
+const { id, fallback, size: sizeName = "md" } = Astro.props;
+const px = { xs: 16, md: 40, lg: 48, xl: 80, fill: 128 }[sizeName];
 
 const icons = import.meta.glob<{ default: ImageMetadata }>("/src/assets/projects/*/icon{,-dark}.webp");
 const light = icons[`/src/assets/projects/${id}/icon.webp`];
 const dark = icons[`/src/assets/projects/${id}/icon-dark.webp`];
 const hasIcon = `/src/assets/projects/${id}/icon.webp` in icons && `/src/assets/projects/${id}/icon-dark.webp` in icons;
-const size = "size-10 shrink-0 rounded-[22%]";
+const size = `${{ xs: "size-4", md: "size-10", lg: "size-12", xl: "size-20", fill: "w-full h-auto aspect-square" }[sizeName]} shrink-0 rounded-[22%]`;
 ---
 
 {light && dark && (
   <>
-    <Image src={(await light()).default} alt="" width={40} height={40} densities={[1, 2]} class:list={[size, "dark:hidden"]} />
-    <Image src={(await dark()).default} alt="" width={40} height={40} densities={[1, 2]} class:list={[size, "hidden dark:block"]} />
+    <Image src={(await light()).default} alt="" width={px} height={px} densities={[1, 2]} class:list={[size, "dark:hidden"]} />
+    <Image src={(await dark()).default} alt="" width={px} height={px} densities={[1, 2]} class:list={[size, "hidden dark:block"]} />
   </>
 )}
 {!hasIcon && fallback && (
   <span
     aria-hidden="true"
-    class:list={[size, "flex items-center justify-center bg-accent/15 font-bold text-accent text-lg"]}
+    class:list={[size, "flex items-center justify-center bg-accent/15 font-bold text-accent", sizeName === "xl" || sizeName === "fill" ? "text-3xl" : "text-lg"]}
   >
     {fallback.charAt(0).toUpperCase()}
   </span>

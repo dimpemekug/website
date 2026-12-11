@@ -4,7 +4,6 @@ import IconSearch from "@/assets/icons/IconSearch.svg";
 import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 import IconDeviceDesktop from "@/assets/icons/IconDeviceDesktop.svg";
 import { SITE } from "@/config";
-import AccentPicker from "./AccentPicker.astro";
 import { getLangFromUrl, useTranslations, getAlternateUrl } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
 
@@ -66,14 +65,6 @@ const themeOptions = [
             <span>{t("nav.projects")}</span>
           </a>
           <a
-            href={navDocs}
-            class:list={["mobile-nav-link", { active: sectionRoot === "docs" }]}
-            style="--i:2"
-          >
-            <span class="mobile-nav-indicator"></span>
-            <span>Docs</span>
-          </a>
-          <a
             href={navPosts}
             class:list={["mobile-nav-link", { active: isActive("posts") }]}
             style="--i:3"
@@ -100,6 +91,14 @@ const themeOptions = [
           >
             <span class="mobile-nav-indicator"></span>
             <span>{t("nav.about")}</span>
+          </a>
+          <a
+            href={navDocs}
+            class:list={["mobile-nav-link", { active: sectionRoot === "docs" }]}
+            style="--i:6"
+          >
+            <span class="mobile-nav-indicator"></span>
+            <span>{t("nav.guides")}</span>
           </a>
           {
             SITE.showArchives && (
@@ -129,11 +128,6 @@ const themeOptions = [
 
         <!-- Divider -->
         <div class="mobile-menu-divider"></div>
-
-        <!-- Accent color picker -->
-        <div class="mobile-accent-row">
-          <AccentPicker />
-        </div>
 
         <!-- Theme selector -->
         {
@@ -299,23 +293,6 @@ const themeOptions = [
 
   .mobile-nav-link.active .mobile-nav-indicator {
     box-shadow: 0 0 8px color-mix(in srgb, var(--accent) 50%, transparent);
-  }
-
-  /* ─── Accent picker row ─── */
-  .mobile-accent-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0.5rem 0.25rem;
-    opacity: 0;
-    transform: translateY(6px);
-    transition: opacity 0.25s ease, transform 0.25s ease;
-    transition-delay: 0.3s;
-  }
-
-  .mobile-menu.is-open .mobile-accent-row {
-    opacity: 1;
-    transform: translateY(0);
   }
 
   /* ─── Theme selector row ─── */

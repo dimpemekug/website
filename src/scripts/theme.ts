@@ -87,6 +87,17 @@ function setThemeFeature(): void {
       });
     });
 
+  // One-click switch in the header: flips the theme the page shows now
+  document
+    .querySelectorAll<HTMLElement>("[data-theme-toggle]")
+    .forEach(btn => {
+      const freshBtn = btn.cloneNode(true) as HTMLElement;
+      btn.replaceWith(freshBtn);
+      freshBtn.addEventListener("click", () => {
+        setPreference(themeValue === DARK ? LIGHT : DARK);
+      });
+    });
+
   reflectPreference();
 }
 

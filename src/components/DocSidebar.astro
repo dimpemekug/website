@@ -1,4 +1,6 @@
 ---
+import { getCollection } from "astro:content";
+import ProjectIcon from "./ProjectIcon.astro";
 export interface DocItem {
   id: string;
   slug: string;
@@ -16,91 +18,119 @@ interface Props {
 }
 
 const { projectId, projectName, currentSlug, sections, lang = "it" } = Astro.props;
+const en = lang === "en";
 
-const backLabel = lang === "en" ? "← Back to project" : "← Scheda progetto";
-const backHref = lang === "en" ? `/en/projects/${projectId}/` : `/progetti/${projectId}/`;
-const docsLabel = lang === "en" ? "Documentation" : "Documentazione";
+const appHref = en ? `/en/projects/${projectId}/` : `/progetti/${projectId}/`;
+const docHref = (slug: string) =>
+  slug === "index"
+    ? `${appHref}docs/`
+    : `${appHref}docs/${slug}/`;
+const isCurrent = (slug: string) => currentSlug === slug || (currentSlug === "" && slug === "index");
+
+const current = sections
+  .flatMap(sec => sec.items.map(item => ({ section: sec.section, item })))
+  .find(({ item }) => isCurrent(item.slug));
+
+// Where to get the app, for whoever reads the guide before installing it
+const project = (await getCollection(en ? "projectsEn" : "projects")).find(p => p.id === projectId);
+const { appStore, playStore, download, storeStatus } = project?.data ?? {};
+const getApp = appStore
+  ? { href: appStore, label: "App Store" }
+  : playStore
+    ? { href: playStore, label: "Google Play" }
+    : download
+      ? { href: download, label: en ? "Download" : "Scarica" }
+      : null;
+const statusLabel =
+  storeStatus === "testing" ? (en ? "In beta" : "In beta") : storeStatus === "coming-soon" ? (en ? "Coming soon" : "In arrivo") : null;
+
+const t = en
+  ? { guide: "Guide", nav: `${projectName} guide`, open: "Guide pages" }
+  : { guide: "Guida", nav: `Guida di ${projectName}`, open: "Pagine della guida" };
 ---
 
 <aside class="doc-sidebar w-full lg:w-64 shrink-0">
-  <!-- Mobile toggle bar -->
-  <div class="lg:hidden mb-4 p-3 rounded-xl border border-border/20 bg-muted/10 flex items-center justify-between">
-    <div class="flex items-center gap-2 text-sm font-medium">
-      <span class="size-2 rounded-full bg-accent animate-pulse"></span>
-      <span>{projectName} Docs</span>
-    </div>
-    <button
-      id="doc-menu-btn"
-      class="text-xs px-2.5 py-1 rounded-lg border border-border/30 bg-muted/10 font-firacode hover:border-accent/40"
-      aria-expanded="false"
-      aria-controls="doc-nav-drawer"
-    >
-      Menu ▾
-    </button>
-  </div>
+  <!-- Phone: a bar with where you are, which opens the page list -->
+  <button
+    id="doc-menu-btn"
+    type="button"
+    class="lg:hidden mb-4 flex min-h-12 w-full items-center gap-3 rounded-xl border border-border/30 bg-(--card) px-3.5 py-2.5 text-left"
+    aria-expanded="false"
+    aria-controls="doc-nav-drawer"
+  >
+    <ProjectIcon id={projectId} fallback={projectName} size="xs" />
+    <span class="min-w-0 flex-1 truncate text-sm">
+      <span class="sr-only">{t.open}: </span>
+      {current && <span class="text-foreground/60">{current.section} › </span>}
+      <span class="font-medium text-foreground">{current?.item.title ?? t.guide}</span>
+    </span>
+    <svg class="doc-menu-chevron size-4 shrink-0 text-foreground/60 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m6 9 6 6 6-6"></path>
+    </svg>
+  </button>
 
   <div
     id="doc-nav-drawer"
-    class="doc-nav-content hidden lg:block sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-2 pb-8 space-y-6 scrollbar-thin"
+    class="doc-nav-content hidden lg:block lg:sticky top-24 lg:max-h-[calc(100vh-7rem)] overflow-y-auto pr-2 pb-8 space-y-6 scrollbar-thin max-lg:mb-6 max-lg:rounded-xl max-lg:border max-lg:border-border/30 max-lg:bg-(--card) max-lg:p-3"
   >
-    <!-- Project Header inside sidebar -->
-    <div class="pb-4 border-b border-border/20">
-      <a
-        href={backHref}
-        class="inline-flex items-center gap-1.5 text-xs text-foreground/65 hover:text-accent transition-colors font-medium mb-2.5"
-      >
-        {backLabel}
+    <!-- The app: icon, name (to its page) and where to get it -->
+    <div class="max-lg:hidden pb-4 border-b border-border/20">
+      <a href={appHref} class="group flex items-center gap-3">
+        <ProjectIcon id={projectId} fallback={projectName} />
+        <span class="min-w-0">
+          <span class="block truncate font-bold text-foreground group-hover:text-accent transition-colors">{projectName}</span>
+          <span class="block text-xs text-foreground/60">{t.guide}</span>
+        </span>
       </a>
-      <div class="flex items-center justify-between">
-        <h2 class="text-lg font-bold tracking-tight text-foreground flex items-center gap-2">
-          <span>{projectName}</span>
-          <span class="text-xs uppercase font-firacode px-1.5 py-0.5 rounded-md border border-accent/30 bg-accent/10 text-accent font-semibold">
-            Docs
-          </span>
-        </h2>
-      </div>
+      {getApp ? (
+        <a
+          href={getApp.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-secondary mt-3 w-full justify-center px-3 py-2 text-sm"
+        >
+          {getApp.label} ↗
+        </a>
+      ) : statusLabel && (
+        <p class="mt-3 text-xs text-foreground/60">{statusLabel}</p>
+      )}
     </div>
 
-    <!-- Navigation Tree -->
-    <nav class="space-y-5" aria-label={`${projectName} ${docsLabel}`}>
+    <nav class="space-y-5" aria-label={t.nav}>
       {sections.map(sec => (
         <div>
-          <h3 class="text-xs font-semibold uppercase tracking-wider text-foreground/65 font-firacode mb-2 px-2">
+          <h3 class="text-xs font-semibold text-foreground/55 mb-1.5 px-2.5">
             {sec.section}
           </h3>
           <ul class="space-y-0.5">
-            {sec.items.map(item => {
-              const itemHref = item.slug === "index"
-                ? (lang === "en" ? `/en/projects/${projectId}/docs/` : `/progetti/${projectId}/docs/`)
-                : (lang === "en" ? `/en/projects/${projectId}/docs/${item.slug}/` : `/progetti/${projectId}/docs/${item.slug}/`);
-              
-              const isCurrent = currentSlug === item.slug || (currentSlug === "" && item.slug === "index");
-
-              return (
-                <li>
-                  <a
-                    href={itemHref}
-                    class:list={[
-                      "group flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition-all duration-150",
-                      isCurrent
-                        ? "bg-accent/10 text-accent font-medium border-l-2 border-accent pl-2"
-                        : "text-foreground/80 hover:bg-muted/10 hover:text-foreground"
-                    ]}
-                  >
-                    <span class="truncate">{item.title}</span>
-                    {isCurrent && (
-                      <span class="size-1.5 rounded-full bg-accent shrink-0"></span>
-                    )}
-                  </a>
-                </li>
-              );
-            })}
+            {sec.items.map(item => (
+              <li>
+                <a
+                  href={docHref(item.slug)}
+                  aria-current={isCurrent(item.slug) ? "page" : undefined}
+                  class:list={[
+                    "block truncate rounded-lg px-2.5 py-1.5 text-sm transition-colors duration-150",
+                    isCurrent(item.slug)
+                      ? "bg-accent/10 text-accent font-medium"
+                      : "text-foreground/80 hover:bg-muted/20 hover:text-foreground"
+                  ]}
+                >
+                  {item.title}
+                </a>
+              </li>
+            ))}
           </ul>
         </div>
       ))}
     </nav>
   </div>
 </aside>
+
+<style>
+  #doc-menu-btn[aria-expanded="true"] .doc-menu-chevron {
+    transform: rotate(180deg);
+  }
+</style>
 
 <script>
   function initDocSidebar() {
@@ -109,13 +139,11 @@ const docsLabel = lang === "en" ? "Documentation" : "Documentazione";
     if (!btn || !drawer) return;
 
     btn.addEventListener("click", () => {
-      const isExpanded = btn.getAttribute("aria-expanded") === "true";
-      btn.setAttribute("aria-expanded", String(!isExpanded));
-      drawer.classList.toggle("hidden", isExpanded);
-      btn.textContent = isExpanded ? "Menu ▾" : "Chiudi ▴";
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", String(open));
+      drawer.classList.toggle("hidden", !open);
     });
   }
 
-  document.addEventListener("DOMContentLoaded", initDocSidebar);
   document.addEventListener("astro:page-load", initDocSidebar);
 </script>

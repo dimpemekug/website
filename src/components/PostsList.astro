@@ -1,0 +1,77 @@
+---
+/**
+ * Article list in the view chosen with PostsViewToggle (grid by default). The inline script applies
+ * the saved view before the list is painted, so a reader who picked the list never sees the grid first.
+ */
+import { getCollection, type CollectionEntry } from "astro:content";
+import PostCard from "./PostCard.astro";
+import type { ContentEntry } from "@/utils/contentEntry";
+
+type Article = CollectionEntry<"blog"> | CollectionEntry<"blogEn">;
+
+type Props = {
+  /** Gallery entries (off in SITE) are skipped: the cards are made for articles. */
+  posts: ContentEntry[];
+  lang: "it" | "en";
+  /** Show the first article as a wide card (first page of the article list). */
+  featureFirst?: boolean;
+};
+
+const { lang, featureFirst = false } = Astro.props;
+const posts = Astro.props.posts.filter((entry): entry is Article => entry.collection !== "galleries");
+
+const projects = await getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft);
+const appFor = (post: Article) => {
+  const project = post.data.relatedProjects
+    .map(id => projects.find(candidate => candidate.id === id))
+    .find(Boolean);
+  return project ? { id: project.id, title: project.data.title } : undefined;
+};
+---
+
+<ul data-posts-view="grid" class="posts-list">
+  {posts.map((post, index) => (
+    <PostCard
+      post={post}
+      lang={lang}
+      app={appFor(post)}
+      featured={featureFirst && index === 0}
+      eager={index < 3}
+    />
+  ))}
+</ul>
+<script is:inline>
+  (function () {
+    var view = localStorage.getItem("posts-view");
+    if (view !== "list") return;
+    document.querySelectorAll("[data-posts-view]").forEach(function (list) {
+      list.setAttribute("data-posts-view", "list");
+    });
+  })();
+</script>
+
+<style>
+  .posts-list[data-posts-view="grid"] {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .posts-list[data-posts-view="grid"] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .posts-list[data-posts-view="grid"] {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .posts-list[data-posts-view="list"] {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+  }
+</style>

@@ -5,18 +5,18 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
-import ProjectCard from "@/components/ProjectCard.astro";
+import ProjectsList from "@/components/ProjectsList.astro";
+import { sortProjects } from "@/utils/projectPlatforms";
 import { SITE } from "@/config";
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
 
-const projects = (await getCollection("projectsEn", ({ data }) => !data.draft))
-  .sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime());
+const projects = sortProjects(await getCollection("projectsEn", ({ data }) => !data.draft));
 
 const structuredData = [
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Projects",
+    name: "Apps",
     url: new URL("/en/projects/", SITE.website).href,
     inLanguage: "en-US",
     mainEntity: {
@@ -31,45 +31,23 @@ const structuredData = [
   },
   breadcrumbStructuredData([
     { name: "Home", href: "/en/" },
-    { name: "Projects" },
+    { name: "Apps" },
   ]),
 ];
 ---
 
-<Layout structuredData={structuredData} title={`Projects | ${SITE.title}`} description="Free apps for iPhone, iPad, Mac and Android, with no ads or in-app purchases, plus websites built with privacy in mind.">
+<Layout structuredData={structuredData} title={`All apps for Mac, iPhone and Android | ${SITE.title}`} description="Free apps for iPhone, iPad, Mac and Android, with no ads or in-app purchases, plus websites built with privacy in mind.">
   <Header />
   <Breadcrumb />
-  <main id="main-content" class="app-layout pb-4">
-    <PageHero variant="list" eyebrow="PORTFOLIO & NATIVE SOFTWARE" title="Projects">
-      <Fragment slot="description">macOS software, mobile applications, and web tools built with privacy-by-design, local-first architecture, and clean code.</Fragment>
-      <Fragment slot="stats">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
-          <span class="size-1.5 rounded-full bg-accent"></span>
-          <span>{projects.length} Published Projects</span>
-        </span>
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
-          <span class="size-1.5 rounded-full bg-emerald-400"></span>
-          <span>100% Free Forever</span>
-        </span>
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
-          <span class="size-1.5 rounded-full bg-sky-400"></span>
-          <span>Zero Ads & Tracking</span>
-        </span>
-      </Fragment>
+  <main id="main-content" class="app-layout pb-16">
+    <PageHero variant="list" title="Apps">
+      <Fragment slot="description">Free apps for Mac, iPhone, iPad, and Android, with no ads or in-app purchases. Each one has its own guide and privacy policy.</Fragment>
     </PageHero>
 
     {projects.length > 0 ? (
-      <ul class="mt-6 grid gap-4 sm:grid-cols-2 [&>li]:my-0">
-        {projects.map(project => (
-          <ProjectCard
-            project={project}
-            href={`/en/projects/${project.id}/`}
-            lang="en"
-          />
-        ))}
-      </ul>
+      <ProjectsList projects={projects} lang="en" />
     ) : (
-      <p class="mt-8 text-foreground/65 italic">No projects yet. Coming soon.</p>
+      <p class="mt-8 text-foreground/65">No apps yet.</p>
     )}
   </main>
   <Footer />

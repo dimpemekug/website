@@ -6,7 +6,8 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
-import Card from "@/components/Card.astro";
+import PostsList from "@/components/PostsList.astro";
+import PostsViewToggle from "@/components/PostsViewToggle.astro";
 import Pagination from "@/components/Pagination.astro";
 import getUniqueTags from "@/utils/getUniqueTags";
 import getPostsByTag from "@/utils/getPostsByTag";
@@ -61,16 +62,15 @@ const nextURL = page.url.next
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-12">
 
-    <PageHero variant="list" eyebrow="TOPIC TAG" transitionName={tag}>
+    <PageHero variant="list" transitionName={tag}>
       <Fragment slot="title">#{tagName}</Fragment>
       <Fragment slot="description">All published articles and technical notes filed under #{tagName}.</Fragment>
       <Fragment slot="stats">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
-          <span class="size-1.5 rounded-full bg-accent"></span>
+        <span class="inline-flex items-center gap-1.5">
           <span>{page.total} {page.total === 1 ? "article" : "articles"}</span>
         </span>
         {page.lastPage > 1 && (
-          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-border/30 bg-muted/20">
+          <span class="inline-flex items-center gap-1.5">
             <span>Page {page.currentPage}/{page.lastPage}</span>
           </span>
         )}
@@ -81,15 +81,12 @@ const nextURL = page.url.next
     {page.data.length === 0 ? (
       <p class="py-12 text-center opacity-50">No posts found.</p>
     ) : (
-      <ul class="grid grid-cols-1 md:grid-cols-2 gap-5 [&>li]:my-0">
-        {page.data.map((data, index) => (
-          <Card
-            {...data}
-            loading={index < 3 ? "eager" : "lazy"}
-            fetchpriority={index < 3 ? "high" : "auto"}
-          />
-        ))}
-      </ul>
+      <>
+        <div class="mb-6 flex justify-end">
+          <PostsViewToggle lang="en" />
+        </div>
+        <PostsList posts={page.data} lang="en" />
+      </>
     )}
 
     <Pagination {page} />

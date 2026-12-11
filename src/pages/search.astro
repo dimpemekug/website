@@ -16,14 +16,12 @@ const backUrl = SITE.showBackButton ? `${Astro.url.pathname}` : "/";
   <Header />
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-12">
-    <PageHero variant="list" eyebrow="MOTORE DI RICERCA" title={t("search.title")}>
+    <PageHero variant="list" title={t("search.title")}>
       <Fragment slot="description">{t("search.description")}</Fragment>
     </PageHero>
 
     <!-- Search container -->
     <div class="search-container" data-search-card>
-      <div class="search-aurora" data-card-aurora></div>
-      <div class="search-border-glow" data-card-border></div>
       <div class="search-inner">
         <div id="pagefind-search" class="premium-search" transition:persist data-backurl={backUrl}>
         </div>

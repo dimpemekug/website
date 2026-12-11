@@ -1,0 +1,90 @@
+---
+/**
+ * Two buttons that switch the article lists on the page between grid and list. The choice is
+ * saved in localStorage ("posts-view") and applied by PostsList on the next pages.
+ */
+type Props = { lang: "it" | "en" };
+const { lang } = Astro.props;
+const labels = lang === "en"
+  ? { group: "Article view", grid: "Grid view", list: "List view" }
+  : { group: "Vista degli articoli", grid: "Vista a griglia", list: "Vista a elenco" };
+---
+
+<div class="view-toggle" role="group" aria-label={labels.group} data-posts-view-toggle>
+  <button type="button" data-view="grid" aria-pressed="true" title={labels.grid} aria-label={labels.grid}>
+    <svg class="size-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="4" y="4" width="6" height="6" rx="1"></rect>
+      <rect x="14" y="4" width="6" height="6" rx="1"></rect>
+      <rect x="4" y="14" width="6" height="6" rx="1"></rect>
+      <rect x="14" y="14" width="6" height="6" rx="1"></rect>
+    </svg>
+  </button>
+  <button type="button" data-view="list" aria-pressed="false" title={labels.list} aria-label={labels.list}>
+    <svg class="size-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M9 6h11"></path>
+      <path d="M9 12h11"></path>
+      <path d="M9 18h11"></path>
+      <path d="M5 6v.01"></path>
+      <path d="M5 12v.01"></path>
+      <path d="M5 18v.01"></path>
+    </svg>
+  </button>
+</div>
+
+<style>
+  .view-toggle {
+    display: inline-flex;
+    flex-shrink: 0;
+    padding: 0.2rem;
+    border: 1px solid color-mix(in srgb, var(--border) 50%, transparent);
+    border-radius: 0.875rem;
+    background: var(--card);
+  }
+
+  .view-toggle button {
+    display: inline-flex;
+    width: 2.75rem;
+    height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.65rem;
+    color: color-mix(in srgb, var(--foreground) 60%, transparent);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .view-toggle button:hover {
+    color: var(--accent);
+  }
+
+  .view-toggle button[aria-pressed="true"] {
+    background: var(--foreground);
+    color: var(--background);
+  }
+</style>
+
+<script>
+  const KEY = "posts-view";
+
+  function applyView(view: "grid" | "list") {
+    document.querySelectorAll<HTMLElement>("[data-posts-view]").forEach(list => {
+      list.dataset.postsView = view;
+    });
+    document.querySelectorAll<HTMLButtonElement>("[data-posts-view-toggle] [data-view]").forEach(button => {
+      button.setAttribute("aria-pressed", String(button.dataset.view === view));
+    });
+  }
+
+  function initViewToggle() {
+    const saved = localStorage.getItem(KEY) === "list" ? "list" : "grid";
+    applyView(saved);
+    document.querySelectorAll<HTMLButtonElement>("[data-posts-view-toggle] [data-view]").forEach(button => {
+      button.addEventListener("click", () => {
+        const view = button.dataset.view === "list" ? "list" : "grid";
+        localStorage.setItem(KEY, view);
+        applyView(view);
+      });
+    });
+  }
+
+  document.addEventListener("astro:page-load", initViewToggle);
+</script>

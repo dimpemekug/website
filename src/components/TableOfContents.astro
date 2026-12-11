@@ -9,51 +9,50 @@ interface Props {
 const { headings, lang = "it" } = Astro.props;
 
 const filtered = headings.filter(h => h.depth === 2 || h.depth === 3);
-const label = lang === "en" ? "Table of Contents" : "Indice";
+const label = lang === "en" ? "On this page" : "In questa pagina";
 ---
 
 {filtered.length > 1 && (
   <nav
     id="toc"
-    class="toc-nav mb-8 rounded-2xl border border-border/20 bg-muted/10 px-5 py-4 backdrop-blur-sm"
+    class="toc-nav mb-8 rounded-2xl border border-border/30 bg-(--card) px-4 py-3"
     data-pagefind-ignore
     aria-label={label}
   >
-    <div class="toc-header mb-3 flex items-center justify-between">
-      <span class="font-firacode text-xs font-bold tracking-widest text-accent uppercase select-none">
+    <div class="toc-header mb-1 flex items-center justify-between">
+      <span class="px-2 text-sm font-semibold text-foreground select-none">
         {label}
       </span>
       <button
         id="toc-toggle"
-        class="toc-toggle-btn ml-auto flex items-center gap-1 rounded-md px-2 py-0.5 font-firacode text-xs text-foreground/65 transition-colors hover:text-accent md:hidden"
+        type="button"
+        class="toc-toggle-btn ml-auto flex size-11 items-center justify-center rounded-lg text-foreground/65 transition-colors hover:text-accent md:hidden"
+        aria-label={label}
         aria-expanded="true"
         aria-controls="toc-list"
       >
-        <svg id="toc-chevron" class="size-3 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <svg id="toc-chevron" class="size-4 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <polyline points="18 15 12 9 6 15" />
         </svg>
       </button>
     </div>
 
-    <ol id="toc-list" class="toc-list space-y-0.5">
-      {filtered.map((h, i) => (
+    <ul id="toc-list" class="toc-list space-y-0.5">
+      {filtered.map(h => (
         <li class:list={["toc-item", { "pl-4": h.depth === 3 }]}>
           <a
             href={`#${h.slug}`}
             class:list={[
-              "toc-link group flex items-start gap-2 rounded-lg px-2 py-1.5 text-sm leading-snug text-foreground/80 transition-all duration-150 hover:bg-accent/5 hover:text-accent",
+              "toc-link group flex items-start rounded-lg px-2 py-1.5 text-sm leading-snug text-foreground/80 transition-all duration-150 hover:bg-accent/5 hover:text-accent",
               { "text-[0.8rem]": h.depth === 3 },
             ]}
             data-toc-link
           >
-            <span class="toc-num mt-0.5 shrink-0 font-firacode text-xs text-accent/60 transition-colors duration-150 group-hover:text-accent">
-              {String(i + 1).padStart(2, "0")}
-            </span>
             <span class="toc-text">{h.text}</span>
           </a>
         </li>
       ))}
-    </ol>
+    </ul>
   </nav>
 )}
 
@@ -119,9 +118,6 @@ const label = lang === "en" ? "Table of Contents" : "Indice";
   .toc-active {
     color: var(--color-accent) !important;
     background-color: color-mix(in oklab, var(--color-accent) 8%, transparent);
-  }
-  .toc-active .toc-num {
-    color: color-mix(in oklab, var(--color-accent) 60%, transparent) !important;
   }
   .toc-active .toc-text {
     font-weight: 500;

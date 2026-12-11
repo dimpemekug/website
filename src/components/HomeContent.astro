@@ -1,0 +1,206 @@
+---
+/**
+ * Body of the home page, shared by / and /en/: a short promise with the newest app, shortcuts by
+ * device and the site's numbers beside a mosaic of app icons, then the app catalogue as icon
+ * tiles, then the latest articles.
+ */
+import { getCollection } from "astro:content";
+import ProjectIcon from "@/components/ProjectIcon.astro";
+import HomeRecentPosts from "@/components/HomeRecentPosts.astro";
+import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { SITE } from "@/config";
+import { useTranslations } from "@/i18n/utils";
+import {
+  PINNED_PROJECT_IDS,
+  PLATFORM_LABELS,
+  getPlatforms,
+  projectSubtitle,
+} from "@/utils/projectPlatforms";
+
+type Props = { lang: "it" | "en" };
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const [posts, projects, docs] = await Promise.all([
+  getCollection(lang === "en" ? "blogEn" : "blog"),
+  getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft),
+  getCollection(lang === "en" ? "docsEn" : "docs", ({ data }) => !data.draft),
+]);
+const sortedPosts = getSortedPosts(posts);
+
+const pinned = PINNED_PROJECT_IDS
+  .map(id => projects.find(project => project.id === id))
+  .filter((project): project is (typeof projects)[number] => Boolean(project));
+
+const projectsHref = lang === "en" ? "/en/projects/" : "/progetti/";
+const docsHref = lang === "en" ? "/en/docs/" : "/docs/";
+const guideCount = new Set(docs.map(doc => doc.data.project || doc.id.split("/")[0])).size;
+
+// "Client FTP…" reads "Portus, client FTP…"; acronyms ("FTP, SFTP…") keep their capitals
+const lowerFirst = (text: string) => (/^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text);
+
+// The newest app, announced above the title for 60 days after it is published (as of the build)
+const NEW_FOR_MS = 60 * 24 * 60 * 60 * 1000;
+const newest = [...projects].sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())[0];
+const newApp =
+  newest && Date.now() - newest.data.pubDatetime.getTime() < NEW_FOR_MS
+    ? { id: newest.id, title: newest.data.title, subtitle: lowerFirst(projectSubtitle(newest.data.seoTitle, newest.data.description)) }
+    : null;
+
+// Shortcuts to the app list already filtered for the reader's device
+const devices = (["mac", "ios", "android"] as const)
+  .map(platform => ({
+    platform,
+    label: PLATFORM_LABELS[lang][platform],
+    count: projects.filter(project => getPlatforms(project.data.tags).includes(platform)).length,
+  }))
+  .filter(device => device.count > 0);
+const postsHref = lang === "en" ? "/en/posts/" : "/posts/";
+const projectHref = (id: string) => `${projectsHref}${id}/`;
+const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
+---
+
+<section class="grid items-center gap-10 pt-8 pb-10 sm:pt-14 sm:pb-14 grid-cols-1 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-14">
+  <div class="min-w-0">
+    {newApp && (
+      <a
+        href={projectHref(newApp.id)}
+        class="mb-5 flex w-fit max-w-full items-center gap-2 rounded-full bg-accent/10 px-3 py-1 text-sm text-accent transition-colors hover:bg-accent/15"
+      >
+        <span class="font-semibold">{t("home.new")}</span>
+        <span aria-hidden="true">·</span>
+        <span class="min-w-0 truncate">{newApp.title}, {newApp.subtitle}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    )}
+    <h1 class="max-w-2xl text-4xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">
+      {t("home.title")}
+    </h1>
+    <p class="mt-4 max-w-2xl text-lg leading-relaxed text-foreground/80 sm:mt-5">
+      {t("home.subtitle")}
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-2 sm:mt-8" role="group" aria-label={t("home.devices")}>
+      {devices.map(device => (
+        <a href={`${projectsHref}?platform=${device.platform}`} class="device-chip">
+          {device.label}
+          <span class="text-xs opacity-60">{device.count}</span>
+        </a>
+      ))}
+    </div>
+
+    <p class="mt-5 flex flex-wrap gap-x-2 text-sm text-foreground/60">
+      <a href={projectsHref} class="hover:text-accent">{projects.length} {t("home.count_apps")}</a>
+      <span aria-hidden="true">·</span>
+      <a href={docsHref} class="hover:text-accent">{guideCount} {t("home.count_guides")}</a>
+      <span aria-hidden="true">·</span>
+      <a href={postsHref} class="hover:text-accent">{sortedPosts.length} {t("home.count_posts")}</a>
+    </p>
+  </div>
+
+  <!-- Wide screens: the icons of the apps listed just below, as a picture of what the site is about.
+       Hidden from screen readers and the keyboard: the same links follow in the app list. -->
+  <div class="hidden w-full max-w-[30rem] justify-self-end lg:grid grid-cols-4 gap-4" aria-hidden="true">
+    {pinned.map(project => (
+      <a href={projectHref(project.id)} tabindex="-1" title={project.data.title} class="mosaic-icon">
+        <ProjectIcon id={project.id} fallback={project.data.title} size="fill" />
+      </a>
+    ))}
+  </div>
+</section>
+
+<style>
+  .device-chip {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1.1rem;
+    border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+    border-radius: 999px;
+    background: var(--card);
+    font-weight: 600;
+    color: var(--foreground);
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .device-chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .mosaic-icon {
+    display: block;
+    border-radius: 22%;
+    box-shadow: 0 6px 18px -8px color-mix(in srgb, var(--foreground) 35%, transparent);
+    transition: transform 0.2s ease;
+  }
+
+  .mosaic-icon:hover {
+    transform: translateY(-3px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .mosaic-icon {
+      transition: none;
+    }
+
+    .mosaic-icon:hover {
+      transform: none;
+    }
+  }
+</style>
+
+<section id="projects" class="pb-16" aria-labelledby="home-apps-title">
+  <div class="mb-5 flex items-end justify-between gap-4">
+    <h2 id="home-apps-title" class="text-2xl font-bold tracking-tight text-foreground">
+      {t("home.apps_title")}
+    </h2>
+    <a href={projectsHref} class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+      <span>{t("home.apps_more")} ({projects.length})</span>
+      <IconArrowRight class="size-3.5 rtl:-rotate-180" />
+    </a>
+  </div>
+
+  <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    {pinned.map(project => {
+      const subtitle = projectSubtitle(project.data.seoTitle, project.data.description);
+      const platforms = getPlatforms(project.data.tags)
+        .map(platform => PLATFORM_LABELS[lang][platform])
+        .join(" · ");
+      return (
+        <li>
+          <a
+            href={projectHref(project.id)}
+            class="app-tile group flex h-full min-w-0 items-center gap-3 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors duration-200 hover:border-accent/40"
+          >
+            <ProjectIcon id={project.id} fallback={project.data.title} size="lg" />
+            <span class="min-w-0">
+              <span class="block truncate font-semibold text-foreground transition-colors group-hover:text-accent">
+                {project.data.title}
+              </span>
+              <span class="block truncate text-sm text-foreground/65" title={subtitle}>{subtitle}</span>
+              {platforms && <span class="block truncate text-xs text-foreground/45">{platforms}</span>}
+            </span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</section>
+
+{sortedPosts.length > 0 && (
+  <section id="recent-posts" class="pb-16" aria-labelledby="home-posts-title">
+    <div class="mb-5 flex items-end justify-between gap-4">
+      <h2 id="home-posts-title" class="text-2xl font-bold tracking-tight text-foreground">
+        {t("home.recent")}
+      </h2>
+      <a href={postsHref} class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+        <span>{allPostsLabel} ({sortedPosts.length})</span>
+        <IconArrowRight class="size-3.5 rtl:-rotate-180" />
+      </a>
+    </div>
+    <HomeRecentPosts posts={sortedPosts.slice(0, SITE.postPerIndex)} />
+  </section>
+)}

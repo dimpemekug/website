@@ -1,0 +1,107 @@
+---
+/**
+ * The app list page body, shared by /progetti/ and /en/projects/: platform filter and app cards.
+ * Without JavaScript every app stays visible and the filter is hidden.
+ */
+import type { CollectionEntry } from "astro:content";
+import ProjectCard from "./ProjectCard.astro";
+import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPlatforms";
+
+type Props = {
+  projects: (CollectionEntry<"projects"> | CollectionEntry<"projectsEn">)[];
+  lang: "it" | "en";
+};
+
+const { projects, lang } = Astro.props;
+const base = lang === "en" ? "/en/projects/" : "/progetti/";
+const counts = new Map(
+  PLATFORM_ORDER.map(platform => [
+    platform,
+    projects.filter(project => getPlatforms(project.data.tags).includes(platform)).length,
+  ])
+);
+const filters = PLATFORM_ORDER.filter(platform => (counts.get(platform) ?? 0) > 0);
+const allLabel = lang === "en" ? "All" : "Tutte";
+const filterLabel = lang === "en" ? "Filter by platform" : "Filtra per piattaforma";
+---
+
+<div data-project-filter class="mb-6 hidden flex-wrap gap-2" role="group" aria-label={filterLabel}>
+  <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
+    {allLabel} <span class="filter-count">{projects.length}</span>
+  </button>
+  {filters.map(platform => (
+    <button type="button" class="filter-chip" data-filter={platform} aria-pressed="false">
+      {PLATFORM_LABELS[lang][platform]} <span class="filter-count">{counts.get(platform)}</span>
+    </button>
+  ))}
+</div>
+
+<ul data-project-list class="grid gap-4 sm:grid-cols-2">
+  {projects.map(project => (
+    <ProjectCard project={project} href={`${base}${project.id}/`} lang={lang} />
+  ))}
+</ul>
+
+<style>
+  .filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-height: 2.25rem;
+    padding: 0.25rem 0.875rem;
+    border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--foreground);
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+
+  .filter-chip:hover {
+    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  }
+
+  .filter-chip[aria-pressed="true"] {
+    background: var(--foreground);
+    border-color: var(--foreground);
+    color: var(--background);
+  }
+
+  .filter-count {
+    font-size: 0.75rem;
+    opacity: 0.6;
+  }
+</style>
+
+<script>
+  function initProjectFilter() {
+    const bar = document.querySelector<HTMLElement>("[data-project-filter]");
+    const list = document.querySelector<HTMLElement>("[data-project-list]");
+    if (!bar || !list) return;
+    bar.classList.remove("hidden");
+    bar.classList.add("flex");
+
+    const chips = [...bar.querySelectorAll<HTMLButtonElement>("[data-filter]")];
+    const items = [...list.querySelectorAll<HTMLElement>("li[data-platforms]")];
+
+    const apply = (filter: string) => {
+      chips.forEach(chip => chip.setAttribute("aria-pressed", String(chip.dataset.filter === filter)));
+      items.forEach(item => {
+        const platforms = (item.dataset.platforms ?? "").split(" ");
+        item.hidden = filter !== "all" && !platforms.includes(filter);
+      });
+      const url = new URL(window.location.href);
+      if (filter === "all") url.searchParams.delete("platform");
+      else url.searchParams.set("platform", filter);
+      history.replaceState(history.state, "", url);
+    };
+
+    chips.forEach(chip => chip.addEventListener("click", () => apply(chip.dataset.filter ?? "all")));
+
+    // A link like /progetti/?platform=mac opens the list already filtered
+    const requested = new URL(window.location.href).searchParams.get("platform");
+    if (requested && chips.some(chip => chip.dataset.filter === requested)) apply(requested);
+  }
+
+  document.addEventListener("astro:page-load", initProjectFilter);
+</script>

@@ -16,27 +16,11 @@ html[data-theme="light"] {
 html[data-theme="dark"] {
   --background: #090d16;
   --foreground: #f8fafc;
-  --accent: #6366f1;
+  --accent: #818cf8;
   --muted: #182235;
   --border: #25314a;
   --card: #0f1626;
 }
-
-/* ── Accent palette variants (data-accent overrides --accent per theme) ── */
-html[data-accent="cyan"]                            { --accent: #0284c7; }
-html[data-theme="dark"][data-accent="cyan"]         { --accent: #38bdf8; }
-
-html[data-accent="purple"]                          { --accent: #7c3aed; }
-html[data-theme="dark"][data-accent="purple"]       { --accent: #a78bfa; }
-
-html[data-accent="green"]                           { --accent: #16a34a; }
-html[data-theme="dark"][data-accent="green"]        { --accent: #34d399; }
-
-html[data-accent="rose"]                            { --accent: #e11d48; }
-html[data-theme="dark"][data-accent="rose"]         { --accent: #fb7185; }
-
-html[data-accent="orange"]                          { --accent: #ea580c; }
-html[data-theme="dark"][data-accent="orange"]       { --accent: #fb923c; }
 
 @theme inline {
   --font-app: var(--font-wotfard);
@@ -106,66 +90,16 @@ html[data-theme="dark"][data-accent="orange"]       { --accent: #fb923c; }
   @apply text-accent;
 }
 
-/* ===== Shared Page Hero (Linear Modern Glass) ===== */
+/* ===== Intestazione delle pagine elenco e dettaglio: piatta, separata da una riga ===== */
 .page-hero {
   position: relative;
-  overflow: hidden;
-  border-radius: 1.5rem;
-  padding: 2.25rem 1.75rem;
-  margin-bottom: 2.5rem;
-  background: color-mix(in srgb, var(--color-foreground) 2.5%, var(--color-background));
-  border: 1px solid color-mix(in srgb, var(--color-border) 25%, transparent);
-  backdrop-filter: blur(16px);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.2);
-}
-@media (min-width: 640px) {
-  .page-hero { padding: 2.75rem 2.5rem; border-radius: 1.75rem; }
-}
-
-.page-hero::before {
-  content: "";
-  position: absolute;
-  top: -40px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 680px;
-  height: 240px;
-  background: radial-gradient(ellipse at top, color-mix(in srgb, var(--color-accent) 22%, transparent), transparent 70%);
-  pointer-events: none;
-  filter: blur(40px);
-}
-
-.aurora-mouse {
-  position: absolute;
-  width: 320px; height: 320px; border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    color-mix(in srgb, var(--color-accent) 15%, transparent),
-    transparent 70%
-  );
-  filter: blur(40px);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  transform: translate(calc(var(--mx, 0px) - 160px), calc(var(--my, 0px) - 160px));
-  will-change: transform;
-  z-index: 1;
+  padding: 0.5rem 0 1.75rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-border) 30%, transparent);
 }
 
 .glow-text {
-  background: linear-gradient(
-    135deg,
-    var(--accent) 0%,
-    color-mix(in oklab, var(--accent) 50%, var(--foreground)) 20%,
-    var(--foreground) 35%,
-    var(--foreground) 65%,
-    color-mix(in oklab, var(--accent) 50%, var(--foreground)) 80%,
-    var(--accent) 100%
-  );
-  background-size: 250% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--foreground);
 }
 
 /* Source: https://piccalil.li/blog/a-more-modern-css-reset/ */
