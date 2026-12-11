@@ -110,9 +110,10 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
     </nav>
 
     <!-- The name across the whole width: decoration only (the header has the logo), so it is
-         hidden from screen readers and search. An SVG with textLength fills the width exactly. -->
+         hidden from screen readers and search. The script below fits the SVG's viewBox to the
+         word as drawn, so it fills the width in every browser (Safari ignores textLength). -->
     <div class="mt-12 select-none sm:mt-16" aria-hidden="true" data-pagefind-ignore>
-      <svg class="footer-wordmark block w-full" viewBox="0 0 1000 196" preserveAspectRatio="xMidYMax meet" focusable="false">
+      <svg class="footer-wordmark block w-full" viewBox="0 -37 1052 233" preserveAspectRatio="xMidYMid meet" focusable="false">
         <defs>
           <linearGradient id="footer-wordmark-fade" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="currentColor" stop-opacity="0.14"></stop>
@@ -120,7 +121,7 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
             <stop offset="1" stop-color="currentColor" stop-opacity="0"></stop>
           </linearGradient>
         </defs>
-        <text x="0" y="150" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#footer-wordmark-fade)">{SITE.title.replace(/\..*$/, "")}</text>
+        <text x="0" y="150" fill="url(#footer-wordmark-fade)">{SITE.title.replace(/\..*$/, "")}</text>
       </svg>
     </div>
 
@@ -154,6 +155,21 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
     </div>
   </div>
 </footer>
+
+<script>
+  // Fit each wordmark's viewBox to the word's own box once the web font has loaded
+  function fitWordmarks() {
+    document.querySelectorAll<SVGSVGElement>("svg.footer-wordmark").forEach(svg => {
+      const text = svg.querySelector("text");
+      if (!text) return;
+      const box = text.getBBox();
+      if (box.width > 0) svg.setAttribute("viewBox", `${box.x} ${box.y} ${box.width} ${box.height}`);
+    });
+  }
+  fitWordmarks();
+  document.fonts?.ready.then(fitWordmarks);
+  document.addEventListener("astro:page-load", fitWordmarks);
+</script>
 
 <style>
   .footer-link {
