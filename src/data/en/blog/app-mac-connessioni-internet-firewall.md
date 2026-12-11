@@ -7,7 +7,7 @@ pubDatetime: 2026-11-18T13:00:00Z
 related:
   - torrent-sicuri-mac-2026
   - agenti-ai-mac-accesso-completo-disco-macos-27-3
-  - aprire-rar-protetto-mac
+  - ftp-ftps-sftp-differenze
 relatedProjects:
   - excubia
 tags:

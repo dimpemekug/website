@@ -13,7 +13,7 @@ tags:
   - macos
   - productivity
   - privacy
-draft: true
+draft: false
 ---
 
 Nel curriculum c'è un numero di telefono vecchio, nel preventivo una data sbagliata, nel contratto un refuso nel nome. Il file è un PDF, l'originale in Word non c'è più, e la correzione è di tre caratteri. Sul Mac la prima cosa che si prova è aprirlo in Anteprima, che però non lascia cambiare il testo già scritto. Capire perché aiuta a scegliere lo strumento giusto, e soprattutto a evitare una correzione che sembra fatta ma lascia il testo vecchio nel file.

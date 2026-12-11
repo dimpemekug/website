@@ -13,7 +13,7 @@ tags:
   - macos
   - productivity
   - privacy
-draft: true
+draft: false
 ---
 
 Your résumé has an old phone number, a quote has the wrong date, a contract has a typo in a name. The file is a PDF, the original Word document is long gone, and the fix is three characters. On a Mac the first thing you try is Preview, which won't let you change text that's already there. Knowing why helps you pick the right tool, and above all avoid a fix that looks done but leaves the old text in the file.
