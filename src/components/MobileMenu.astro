@@ -9,13 +9,16 @@ import { pairedPath } from "@/utils/pageIndex";
 
 interface Props {
   currentPath: string;
+  lang?: "it" | "en";
+  alternateHref?: string;
 }
 
 const { currentPath } = Astro.props;
-const lang = getLangFromUrl(Astro.url);
+const lang = Astro.props.lang ?? getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const alternateLang = lang === "it" ? "en" : "it";
-const alternateUrl = pairedPath(Astro.url.pathname, alternateLang) ?? getAlternateUrl(Astro.url, alternateLang);
+const alternateUrl =
+  Astro.props.alternateHref ?? pairedPath(Astro.url.pathname, alternateLang) ?? getAlternateUrl(Astro.url, alternateLang);
 
 const sectionRoot = currentPath.replace(/^\/en/, "").split("/").filter(Boolean)[0] ?? "";
 const isActive = (section: string) =>
@@ -160,6 +163,7 @@ const themeOptions = [
           </button>
           <a
             href={alternateUrl}
+            data-lang-switch
             class="mobile-action-btn flex-1 justify-center"
             title={`Switch to ${alternateLang === "en" ? "English" : "Italiano"}`}
           >

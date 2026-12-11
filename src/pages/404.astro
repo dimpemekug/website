@@ -1,140 +1,271 @@
 ---
 /**
  * Page not found. GitHub Pages serves this one file for every missing address, in both languages,
- * so the page carries the Italian and English text and a script picks English under /en/.
- * The script also suggests the app or article whose name is closest to the address, and runs the
- * site search on the words of the address.
+ * so the page carries everything twice: the Italian header and footer in the page, the English ones
+ * in <template>s that an inline script swaps in under /en/ before anything is painted, and every
+ * text of the page as an `it`/`en` pair, one hidden by CSS according to <html lang>.
+ *
+ * The script then picks up to three apps or articles close to the missing address (its words
+ * against their address, name, title and description, apps first after /progetti/, articles
+ * after /posts/), or the latest ones when nothing is close, points the language switch at the
+ * same suggestion in the other language, and runs the site search on the words of the address.
  */
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import PageHero from "@/components/PageHero.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import HeroIcons from "@/components/HeroIcons.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
 import ProjectIcon from "@/components/ProjectIcon.astro";
 import "@pagefind/default-ui/css/ui.css";
 import { SITE } from "@/config";
 import { getEntryPath } from "@/utils/contentEntry";
-import { projectSubtitle } from "@/utils/projectPlatforms";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { postTopic } from "@/utils/postTopic";
+import { PINNED_PROJECT_IDS, PLATFORM_LABELS, getPlatforms, projectSubtitle } from "@/utils/projectPlatforms";
 
-const [projectsIt, projectsEn, postsIt, postsEn] = await Promise.all([
+type Lang = "it" | "en";
+type Project = CollectionEntry<"projects"> | CollectionEntry<"projectsEn">;
+type Post = CollectionEntry<"blog"> | CollectionEntry<"blogEn">;
+
+const [projectsIt, projectsEn, postsIt, postsEn, docsIt, docsEn] = await Promise.all([
   getCollection("projects", ({ data }) => !data.draft),
   getCollection("projectsEn", ({ data }) => !data.draft),
   getCollection("blog", ({ data }) => !data.draft),
   getCollection("blogEn", ({ data }) => !data.draft),
+  getCollection("docs", ({ data }) => !data.draft),
+  getCollection("docsEn", ({ data }) => !data.draft),
 ]);
 
+const appHref = (lang: Lang, id: string) => (lang === "en" ? `/en/projects/${id}/` : `/progetti/${id}/`);
+const home = (lang: Lang) => (lang === "en" ? "/en/" : "/");
+const other = (lang: Lang): Lang => (lang === "en" ? "it" : "en");
+
+/** Words a reader might type in an address: lower case, no accents, three letters or more. */
+const words = (...texts: (string | undefined)[]) =>
+  [
+    ...new Set(
+      texts
+        .join(" ")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[̀-ͯ]/g, "")
+        .split(/[^a-z0-9]+/)
+        .filter(word => word.length >= 3)
+    ),
+  ].join(" ");
+
+const appItems = (lang: Lang, projects: Project[], others: Project[], docs: { data: { project?: string } }[]) =>
+  projects.map(project => ({
+    lang,
+    project,
+    href: appHref(lang, project.id),
+    alt: others.some(candidate => candidate.id === project.id) ? appHref(other(lang), project.id) : home(other(lang)),
+    key: project.id,
+    words: words(project.id, project.data.title, project.data.seoTitle, project.data.description),
+    subtitle: projectSubtitle(project.data.seoTitle, project.data.description),
+    platforms: getPlatforms(project.data.tags).map(platform => PLATFORM_LABELS[lang][platform]).join(" · "),
+    guide: docs.some(doc => doc.data.project === project.id) ? `${appHref(lang, project.id)}docs/` : undefined,
+  }));
+
+const postItems = (lang: Lang, posts: Post[], others: Post[]) =>
+  (getSortedPosts(posts) as Post[]).map((post, index) => {
+    const href = getEntryPath(post);
+    const pair = others.find(candidate => candidate.id === post.id);
+    return {
+      lang,
+      post,
+      href,
+      alt: pair ? getEntryPath(pair) : home(other(lang)),
+      key: href.split("/").filter(Boolean).at(-1) ?? "",
+      words: words(post.data.title, post.data.description, post.data.tags.join(" ")),
+      topic: postTopic(post.data.tags, lang),
+      latest: index < 2,
+    };
+  });
+
 const apps = [
-  ...projectsIt.map(project => ({ lang: "it", project, href: `/progetti/${project.id}/` })),
-  ...projectsEn.map(project => ({ lang: "en", project, href: `/en/projects/${project.id}/` })),
+  ...appItems("it", projectsIt, projectsEn, docsIt),
+  ...appItems("en", projectsEn, projectsIt, docsEn),
 ];
+const posts = [...postItems("it", postsIt, postsEn), ...postItems("en", postsEn, postsIt)];
 
-// Articles are matched on the last part of their address ("convertire-heic-jpeg-mac")
-const articles = [...postsIt, ...postsEn].map(post => {
-  const href = getEntryPath(post);
-  return {
-    lang: post.collection === "blogEn" ? "en" : "it",
-    key: href.split("/").filter(Boolean).at(-1) ?? "",
-    title: post.data.title,
-    href,
-  };
-});
+// "What's new" when nothing is close: the newest app of each language, then the two latest articles
+const newestApp = (projects: Project[]) =>
+  [...projects].sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())[0]?.id;
+const latestApp: Record<Lang, string | undefined> = { it: newestApp(projectsIt), en: newestApp(projectsEn) };
 
-const sections = [
-  { it: "App", en: "Apps", hrefIt: "/progetti/", hrefEn: "/en/projects/" },
-  { it: "Articoli", en: "Articles", hrefIt: "/posts/", hrefEn: "/en/posts/" },
-  { it: "Guide", en: "Guides", hrefIt: "/docs/", hrefEn: "/en/docs/" },
-  { it: "Home", en: "Home", hrefIt: "/", hrefEn: "/en/" },
-];
+const heroIcons = (lang: Lang, projects: Project[]) =>
+  PINNED_PROJECT_IDS.slice(0, 8)
+    .map(id => projects.find(project => project.id === id))
+    .filter((project): project is Project => Boolean(project))
+    .map(project => ({ id: project.id, title: project.data.title, href: appHref(lang, project.id) }));
+
+const dateLabel = (date: Date, lang: Lang) =>
+  date.toLocaleDateString(lang === "en" ? "en-US" : "it-IT", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: SITE.timezone,
+  });
+
+const email = "dimpemekug.app@gmail.com";
 ---
 
 <Layout title={`Pagina non trovata | ${SITE.title}`} noindex={true} nofollow={true} canonicalURL={null}>
-  <Header />
+  <div class="contents" data-nf-part="header">
+    <Header lang="it" alternateHref="/en/" />
+  </div>
+  <template data-nf-en="header"><Header lang="en" alternateHref="/" /></template>
+  <script is:inline>
+    // Under /en/: English page language and header, before the page is painted
+    (function () {
+      if (!/^\/en(\/|$)/.test(location.pathname)) return;
+      document.documentElement.lang = "en";
+      document.title = document.title.replace("Pagina non trovata", "Page not found");
+      var it = document.querySelector('[data-nf-part="header"]');
+      var en = document.querySelector('template[data-nf-en="header"]');
+      if (it && en) it.replaceWith(en.content.cloneNode(true));
+    })();
+  </script>
 
-  <main id="main-content" class="app-layout pt-12 pb-20 sm:pt-16" data-not-found>
-    <div class="max-w-2xl">
-      <p class="mb-3 text-sm font-semibold text-foreground/50">404</p>
-      <h1 class="text-4xl font-bold tracking-tight text-foreground sm:text-5xl" data-en="Page not found">
-        Pagina non trovata
-      </h1>
-      <p class="mt-4 text-lg leading-relaxed text-foreground/80">
-        <code data-nf-path class="rounded-md bg-muted/30 px-1.5 py-0.5 text-base break-all"></code>
-        <span data-en="doesn't exist, or it has moved.">non esiste, o è stato spostato.</span>
-      </p>
+  <main id="main-content" class="app-layout pb-16" data-not-found>
+    <PageHero variant="list">
+      <Fragment slot="pill">
+        <div data-nf-lang="it"><HeroPill label="Errore 404" text="l’indirizzo è sbagliato o è cambiato" /></div>
+        <div data-nf-lang="en"><HeroPill label="Error 404" text="the address is wrong or has changed" /></div>
+      </Fragment>
+      <Fragment slot="title">
+        <span data-nf-lang="it">Pagina non trovata</span>
+        <span data-nf-lang="en">Page not found</span>
+      </Fragment>
+      <Fragment slot="description">
+        <strong data-nf-path class="font-semibold break-all text-foreground"></strong>
+        <span data-nf-lang="it">non esiste, o è stato spostato. Ecco dove trovare quello che cercavi.</span>
+        <span data-nf-lang="en">doesn’t exist, or it has moved. Here is where to find what you were after.</span>
+      </Fragment>
+      <Fragment slot="stats">
+        <div data-nf-lang="it" class="contents"><SiteCounts lang="it" /></div>
+        <div data-nf-lang="en" class="contents"><SiteCounts lang="en" /></div>
+      </Fragment>
+      <div slot="aside" class="hidden lg:block">
+        <div data-nf-lang="it"><HeroIcons items={heroIcons("it", projectsIt)} class="max-w-[26rem]" /></div>
+        <div data-nf-lang="en"><HeroIcons items={heroIcons("en", projectsEn)} class="max-w-[26rem]" /></div>
+      </div>
+    </PageHero>
 
-      <!-- The closest app or article, filled in by the script -->
-      <div data-nf-suggest hidden class="mt-8">
-        <p class="mb-3 text-sm font-semibold text-foreground/60" data-en="Were you looking for…">Forse cercavi…</p>
-        <ul>
-          {apps.map(({ lang, project, href }) => (
-            <li hidden data-nf-app={project.id} data-lang={lang} data-name={project.data.title.toLowerCase()}>
-              <a
-                href={href}
-                class="group flex items-center gap-3.5 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors hover:border-accent/40"
-              >
-                <ProjectIcon id={project.id} fallback={project.data.title} size="lg" />
-                <span class="min-w-0">
-                  <span class="block font-semibold text-foreground group-hover:text-accent">{project.data.title}</span>
-                  <span class="block truncate text-sm text-foreground/65">
-                    {projectSubtitle(project.data.seoTitle, project.data.description)}
+    <div class="max-w-3xl">
+      <!-- Close to the address, or the latest when nothing is: chosen by the script -->
+      <section>
+        <h2 class="mb-3 text-sm font-semibold text-foreground/60">
+          <span data-nf-close><span data-nf-lang="it">Forse cercavi…</span><span data-nf-lang="en">Were you looking for…</span></span>
+          <span data-nf-latest-title hidden><span data-nf-lang="it">Le novità</span><span data-nf-lang="en">What’s new</span></span>
+        </h2>
+        <ul class="grid grid-cols-1 gap-3" data-nf-list>
+          {apps.map(app => (
+            <li
+              hidden
+              data-nf-item
+              data-kind="app"
+              data-lang={app.lang}
+              data-key={app.key}
+              data-words={app.words}
+              data-alt={app.alt}
+              data-latest={latestApp[app.lang] === app.project.id ? "" : undefined}
+            >
+              <div class="flex items-center gap-3.5 rounded-2xl border border-border/30 bg-(--card) p-3.5 transition-colors hover:border-accent/40">
+                <a href={app.href} class="group flex min-w-0 flex-1 items-center gap-3.5">
+                  <ProjectIcon id={app.project.id} fallback={app.project.data.title} size="lg" />
+                  <span class="min-w-0">
+                    <span class="block font-semibold text-foreground group-hover:text-accent">{app.project.data.title}</span>
+                    <span class="block truncate text-sm text-foreground/65">{app.subtitle}</span>
+                    {app.platforms && <span class="block text-xs text-foreground/50">{app.platforms}</span>}
                   </span>
+                </a>
+                {app.guide && (
+                  <a href={app.guide} class="filter-chip hidden shrink-0 sm:inline-flex">{app.lang === "en" ? "Guide" : "Guida"}</a>
+                )}
+              </div>
+            </li>
+          ))}
+          {posts.map(item => (
+            <li
+              hidden
+              data-nf-item
+              data-kind="post"
+              data-lang={item.lang}
+              data-key={item.key}
+              data-words={item.words}
+              data-alt={item.alt}
+              data-latest={item.latest ? "" : undefined}
+            >
+              <a href={item.href} class="group block rounded-2xl border border-border/30 bg-(--card) p-4 transition-colors hover:border-accent/40">
+                <span class="block text-xs text-foreground/60">
+                  {item.topic ?? (item.lang === "en" ? "Article" : "Articolo")} · {dateLabel(item.post.data.pubDatetime, item.lang)}
                 </span>
+                <span class="mt-0.5 block font-semibold text-foreground group-hover:text-accent">{item.post.data.title}</span>
+                <span class="mt-0.5 block truncate text-sm text-foreground/65">{item.post.data.description}</span>
               </a>
             </li>
           ))}
-          <li hidden data-nf-article>
-            <a
-              href="/"
-              class="group block rounded-2xl border border-border/30 bg-(--card) p-4 transition-colors hover:border-accent/40"
-            >
-              <span class="block text-xs text-foreground/60" data-en="Article">Articolo</span>
-              <span data-nf-article-title class="block font-semibold text-foreground group-hover:text-accent"></span>
-            </a>
-          </li>
         </ul>
-      </div>
+      </section>
 
       <!-- Site search on the words of the address -->
-      <div class="mt-10">
-        <h2 class="mb-3 text-sm font-semibold text-foreground/60" data-en="Search the site">Cerca nel sito</h2>
+      <section class="mt-10">
+        <h2 class="mb-3 text-sm font-semibold text-foreground/60">
+          <span data-nf-lang="it">Cerca nel sito</span><span data-nf-lang="en">Search the site</span>
+        </h2>
         <div id="nf-search" class="site-search"></div>
-      </div>
+      </section>
 
-      <nav class="mt-10" aria-label="Sezioni" data-en-aria="Sections">
-        <ul class="flex flex-wrap gap-2">
-          {sections.map(section => (
-            <li>
-              <a href={section.hrefIt} data-href-en={section.hrefEn} class="btn-secondary px-4 py-2 text-sm" data-en={section.en}>
-                {section.it}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-
-      <p class="mt-10 text-sm text-foreground/60">
-        <a
-          data-nf-report
-          href="mailto:dimpemekug.app@gmail.com"
-          class="underline decoration-foreground/30 underline-offset-4 hover:text-accent"
-          data-en="Report the broken link"
-        >
-          Segnala il link rotto
+      <!-- Reporting the link -->
+      <aside class="mt-12 flex flex-col gap-4 rounded-2xl border border-border/30 bg-(--card) p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p class="font-semibold text-foreground">
+            <span data-nf-lang="it">Hai seguito un link da un’altra pagina?</span>
+            <span data-nf-lang="en">Did you follow a link from another page?</span>
+          </p>
+          <p class="mt-0.5 text-sm text-foreground/65">
+            <span data-nf-lang="it">Segnalalo: l’email contiene già l’indirizzo sbagliato.</span>
+            <span data-nf-lang="en">Report it: the email already contains the wrong address.</span>
+          </p>
+        </div>
+        <a data-nf-report href={`mailto:${email}`} class="btn-secondary shrink-0 px-5">
+          <span data-nf-lang="it">Segnala il link rotto</span><span data-nf-lang="en">Report the broken link</span>
         </a>
-      </p>
+      </aside>
     </div>
   </main>
 
-  <Footer />
+  <div class="contents" data-nf-part="footer">
+    <Footer lang="it" alternateHref="/en/" />
+  </div>
+  <template data-nf-en="footer"><Footer lang="en" alternateHref="/" /></template>
+  <script is:inline>
+    (function () {
+      if (!/^\/en(\/|$)/.test(location.pathname)) return;
+      var it = document.querySelector('[data-nf-part="footer"]');
+      var en = document.querySelector('template[data-nf-en="footer"]');
+      if (it && en) it.replaceWith(en.content.cloneNode(true));
+    })();
+  </script>
 </Layout>
 
-<script is:inline define:vars={{ articles }}>
-  window.__notFoundArticles = articles;
-</script>
+<style is:global>
+  /* One language at a time; <html lang> is set before the page is painted */
+  html:not([lang="en"]) [data-not-found] [data-nf-lang="en"],
+  html[lang="en"] [data-not-found] [data-nf-lang="it"] {
+    display: none;
+  }
+</style>
 
 <script>
-  type Article = { lang: "it" | "en"; key: string; title: string; href: string };
-
   // Words that are part of the site's addresses, not of what the reader was looking for
-  const SECTION_WORDS = new Set(["en", "progetti", "projects", "posts", "docs", "tags", "privacy", "archives", "search"]);
+  const SECTION_WORDS = new Set(["en", "progetti", "projects", "posts", "docs", "tags", "privacy", "archives", "search", "about"]);
+  const APP_SECTIONS = new Set(["progetti", "projects"]);
 
   const normalize = (text: string) =>
     text.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -161,6 +292,17 @@ const sections = [
     return 1 - distance(asked, key) / Math.max(asked.length, key.length);
   }
 
+  /** Share of the asked words found among the item's words (a word counts if one starts the other). */
+  function wordScore(asked: string[], itemWords: string[]): number {
+    if (asked.length === 0) return 0;
+    const found = asked.filter(word =>
+      itemWords.some(
+        candidate => candidate === word || (word.length >= 4 && candidate.length >= 4 && (candidate.startsWith(word) || word.startsWith(candidate)))
+      )
+    );
+    return found.length / asked.length;
+  }
+
   function initNotFound() {
     const main = document.querySelector<HTMLElement>("[data-not-found]");
     if (!main) return;
@@ -168,66 +310,51 @@ const sections = [
     const path = decodeURIComponent(window.location.pathname);
     const lang: "it" | "en" = /^\/en(\/|$)/.test(path) ? "en" : "it";
 
-    // Language: swap texts, links and the tab title
-    if (lang === "en") {
-      document.documentElement.lang = "en";
-      document.title = document.title.replace("Pagina non trovata", "Page not found");
-      main.querySelectorAll<HTMLElement>("[data-en]").forEach(element => {
-        element.textContent = element.dataset.en ?? "";
-      });
-      main.querySelectorAll<HTMLAnchorElement>("[data-href-en]").forEach(link => {
-        link.href = link.dataset.hrefEn ?? link.href;
-      });
-      main.querySelectorAll<HTMLElement>("[data-en-aria]").forEach(element => {
-        element.setAttribute("aria-label", element.dataset.enAria ?? "");
-      });
-    }
-
-    const pathCode = main.querySelector<HTMLElement>("[data-nf-path]");
-    if (pathCode) pathCode.textContent = path;
+    const pathText = main.querySelector<HTMLElement>("[data-nf-path]");
+    if (pathText) pathText.textContent = path;
 
     const report = main.querySelector<HTMLAnchorElement>("[data-nf-report]");
     if (report) {
       const subject = lang === "en" ? "Broken link" : "Link rotto";
-      report.href = `mailto:dimpemekug.app@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(window.location.href)}`;
+      const from = document.referrer ? `\n\n${lang === "en" ? "From" : "Da"}: ${document.referrer}` : "";
+      report.href = `mailto:dimpemekug.app@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(window.location.href + from)}`;
     }
 
     // What the reader asked for: the parts of the address that are not section names
-    const parts = path.split("/").map(normalize).filter(part => part && !SECTION_WORDS.has(part));
+    const segments = path.split("/").map(normalize).filter(Boolean);
+    const parts = segments.filter(part => !SECTION_WORDS.has(part));
+    const asked = [...new Set(parts.flatMap(part => part.split("-")).filter(word => word.length >= 3))];
+    const prefer = segments.some(part => APP_SECTIONS.has(part)) ? "app" : segments.includes("posts") ? "post" : null;
 
-    // Closest app (by id or name) and closest article (by the last part of its address)
-    let best: { score: number; show: () => void } = { score: 0, show: () => {} };
-    const appItems = [...main.querySelectorAll<HTMLElement>(`[data-nf-app][data-lang="${lang}"]`)];
-    for (const item of appItems) {
-      const keys = [item.dataset.nfApp ?? "", normalize(item.dataset.name ?? "")];
-      const score = Math.max(...parts.flatMap(part => keys.map(key => similarity(part, key))));
-      if (score > best.score) best = { score, show: () => (item.hidden = false) };
+    const items = [...main.querySelectorAll<HTMLElement>(`[data-nf-item][data-lang="${lang}"]`)];
+    const close = items
+      .map(item => {
+        const key = item.dataset.key ?? "";
+        const bySlug = Math.max(0, ...parts.map(part => similarity(part, key)));
+        const byWords = wordScore(asked, (item.dataset.words ?? "").split(" ")) * 0.95;
+        const bonus = prefer && item.dataset.kind === prefer ? 0.05 : 0;
+        return { item, score: Math.max(bySlug, byWords) + bonus };
+      })
+      .filter(entry => entry.score >= 0.6)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 3)
+      .map(entry => entry.item);
+
+    // Nothing close: the newest app and the two latest articles
+    const shown = close.length > 0 ? close : items.filter(item => item.dataset.latest !== undefined);
+    const list = main.querySelector("[data-nf-list]");
+    shown.forEach(item => {
+      item.hidden = false;
+      list?.append(item);
+    });
+    if (close.length === 0) {
+      main.querySelector("[data-nf-close]")?.setAttribute("hidden", "");
+      main.querySelector("[data-nf-latest-title]")?.removeAttribute("hidden");
     }
-    const articles = ((window as unknown as { __notFoundArticles?: Article[] }).__notFoundArticles ?? []).filter(
-      article => article.lang === lang
-    );
-    const last = parts.at(-1) ?? "";
-    for (const article of articles) {
-      const score = similarity(last, article.key);
-      if (score > best.score) {
-        best = {
-          score,
-          show: () => {
-            const item = main.querySelector<HTMLElement>("[data-nf-article]");
-            const link = item?.querySelector("a");
-            const title = item?.querySelector("[data-nf-article-title]");
-            if (!item || !link || !title) return;
-            link.href = article.href;
-            title.textContent = article.title;
-            item.hidden = false;
-          },
-        };
-      }
-    }
-    if (best.score >= 0.6) {
-      best.show();
-      main.querySelector<HTMLElement>("[data-nf-suggest]")?.removeAttribute("hidden");
-    }
+
+    // The language switch leads to the best suggestion in the other language, or to its home page
+    const alternate = close[0]?.dataset.alt ?? (lang === "en" ? "/" : "/en/");
+    document.querySelectorAll<HTMLAnchorElement>("[data-lang-switch]").forEach(link => (link.href = alternate));
 
     // Site search, started on the words of the address
     const query = parts.join(" ").replace(/-/g, " ").trim();
@@ -250,6 +377,10 @@ const sections = [
               },
       });
       if (query) search.triggerSearch(query);
+      // With a keyboard (a computer) the field is ready to type in; on a phone the keyboard stays closed
+      if (window.matchMedia("(pointer: fine)").matches) {
+        main.querySelector<HTMLInputElement>(".pagefind-ui__search-input")?.focus({ preventScroll: true });
+      }
     });
   }
 
