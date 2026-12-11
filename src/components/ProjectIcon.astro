@@ -3,13 +3,16 @@ import { Image } from "astro:assets";
 
 export interface Props {
   id: string;
+  /** Text whose first letter stands in for a missing icon; without it nothing is shown. */
+  fallback?: string;
 }
 
-const { id } = Astro.props;
+const { id, fallback } = Astro.props;
 
 const icons = import.meta.glob<{ default: ImageMetadata }>("/src/assets/projects/*/icon{,-dark}.webp");
 const light = icons[`/src/assets/projects/${id}/icon.webp`];
 const dark = icons[`/src/assets/projects/${id}/icon-dark.webp`];
+const hasIcon = `/src/assets/projects/${id}/icon.webp` in icons && `/src/assets/projects/${id}/icon-dark.webp` in icons;
 const size = "size-10 shrink-0 rounded-[22%]";
 ---
 
@@ -18,4 +21,12 @@ const size = "size-10 shrink-0 rounded-[22%]";
     <Image src={(await light()).default} alt="" width={40} height={40} densities={[1, 2]} class:list={[size, "dark:hidden"]} />
     <Image src={(await dark()).default} alt="" width={40} height={40} densities={[1, 2]} class:list={[size, "hidden dark:block"]} />
   </>
+)}
+{!hasIcon && fallback && (
+  <span
+    aria-hidden="true"
+    class:list={[size, "flex items-center justify-center bg-accent/15 font-bold text-accent text-lg"]}
+  >
+    {fallback.charAt(0).toUpperCase()}
+  </span>
 )}

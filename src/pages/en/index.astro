@@ -1,6 +1,5 @@
 ---
 import ProjectIcon from "@/components/ProjectIcon.astro";
-import StoreStatus from "@/components/StoreStatus.astro";
 import { getCollection } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
@@ -40,7 +39,7 @@ const latestProjects = [...allProjects]
   .sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())
   .slice(0, 4);
 
-const pinnedProjectIds = ["portus", "nabu", "tonalis", "lectio", "omnipeer", "documenta", "archiva", "rexif", "codevault", "rmux"];
+const pinnedProjectIds = ["portus", "nabu", "tonalis", "lectio", "excubia", "charta", "omnipeer", "documenta", "archiva", "rexif", "codevault", "rmux"];
 const pinnedProjects = pinnedProjectIds
   .map(id => allProjects.find(project => project.id === id))
   .filter((project): project is (typeof allProjects)[number] => Boolean(project));
@@ -221,96 +220,33 @@ const pinnedProjects = pinnedProjectIds
           </a>
         </div>
 
-        <!-- Featured Projects Grid (2 Columns, Compact, No Tags) -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Featured Projects Grid (4 columns, minimal rows: icon, name, one-line subtitle) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {pinnedProjects.map(project => {
-            const hasDocs = projectsWithDocsSet.has(project.id);
-            const { title, description, appStore, playStore, storeStatus, website } = project.data;
+            const { title, seoTitle, description } = project.data;
+            // The part of seoTitle after the colon, without the platforms ("per Mac, iPhone e iPad"):
+            // the card has room for one short line.
+            const short = seoTitle?.includes(":")
+              ? seoTitle.slice(seoTitle.indexOf(":") + 1).replace(/\s+(per|su|for|on)\s+(Mac|iPhone|iPad)\b.*$/i, "").trim()
+              : description;
+            // Capital first letter, but not for names like "eD2k" that have their own case.
+            const subtitle = /^[a-z]{2}/.test(short) ? short.charAt(0).toUpperCase() + short.slice(1) : short;
 
             return (
-              <div class="group relative rounded-xl border border-border/20 bg-muted/10 p-4 sm:p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:bg-muted/10 hover:shadow-lg hover:shadow-accent/10 flex flex-col justify-between">
-                <div>
-                  <!-- Card Header: Title & Badges -->
-                  <div class="flex items-center justify-between gap-3 mb-2">
-                    <div class="flex min-w-0 items-center gap-3">
-                      <ProjectIcon id={project.id} />
-                    <h3 class="text-base sm:text-lg font-bold tracking-tight text-foreground group-hover:text-accent transition-colors">
-                      <a href={`/en/projects/${project.id}/`} class="focus-visible:outline-none">
-                        <span class="absolute inset-0 rounded-xl z-0" aria-hidden="true"></span>
-                        {title}
-                      </a>
-                    </h3>
-                    </div>
-
-                    {hasDocs && (
-                      <a
-                        href={`/en/projects/${project.id}/docs/`}
-                        class="relative z-10 inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/15 px-2.5 py-0.5 text-xs font-firacode font-semibold text-accent hover:bg-accent hover:text-background transition-all shadow-xs shrink-0"
-                        title="Open documentation"
-                      >
-                        <span>Docs</span>
-                        <span class="size-1.5 rounded-full bg-accent animate-pulse"></span>
-                      </a>
-                    )}
-                  </div>
-
-                  <!-- Description -->
-                  <p class="text-xs text-foreground/65 leading-relaxed line-clamp-2 mb-3.5 select-text">
-                    {description}
+              <a
+                href={`/en/projects/${project.id}/`}
+                class="group flex min-w-0 items-center gap-3 rounded-xl border border-border/20 bg-muted/10 p-3 backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-lg hover:shadow-accent/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                <ProjectIcon id={project.id} fallback={title} />
+                <div class="min-w-0">
+                  <h3 class="truncate text-sm font-bold tracking-tight text-foreground transition-colors group-hover:text-accent">
+                    {title}
+                  </h3>
+                  <p class="truncate text-xs text-foreground/65" title={subtitle}>
+                    {subtitle}
                   </p>
                 </div>
-
-                <!-- Footer: Actions Row -->
-                <div class="pt-3 border-t border-border/20 flex items-center justify-between gap-2 relative z-10 text-xs">
-                  <div class="flex items-center gap-1.5">
-                    {appStore && (
-                      <a
-                        href={appStore}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-border/30 bg-muted/20 font-medium text-xs text-foreground/65 hover:border-accent/40 hover:text-accent transition-colors"
-                        title="View on App Store"
-                      >
-                        <svg class="size-3" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                        <span>App Store</span>
-                      </a>
-                    )}
-                    {playStore && (
-                      <a
-                        href={playStore}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-border/30 bg-muted/20 font-medium text-xs text-foreground/65 hover:border-accent/40 hover:text-accent transition-colors"
-                        title="View on Google Play"
-                      >
-                        <span>Play Store</span>
-                      </a>
-                    )}
-                    {storeStatus && (
-                      <StoreStatus status={storeStatus} lang="en" class="rounded-md px-2 py-0.5 text-xs" />
-                    )}
-                    {website && (
-                      <a
-                        href={website}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-border/30 bg-muted/20 font-medium text-xs text-foreground/65 hover:border-accent/40 hover:text-accent transition-colors"
-                        title="Visit website"
-                      >
-                        <span>Web</span>
-                      </a>
-                    )}
-                  </div>
-
-                  <a
-                    href={`/en/projects/${project.id}/`}
-                    class="font-semibold text-accent flex items-center gap-1 hover:translate-x-0.5 transition-transform"
-                  >
-                    <span>Details</span>
-                    <span>→</span>
-                  </a>
-                </div>
-              </div>
+              </a>
             );
           })}
         </div>
