@@ -1,15 +1,23 @@
 ---
 /**
  * The pill above a page title, pointing at what is new on that page: "Nuova · Portus, client FTP…".
- * Same look on every page (`.hero-pill` in global.css).
+ * Same look on every page (`.hero-pill` in global.css). Without `href` it is a plain label.
  */
-type Props = { href: string; label: string; text: string };
+type Props = { href?: string; label: string; text?: string };
 const { href, label, text } = Astro.props;
 ---
 
-<a href={href} class="hero-pill">
-  <span class="font-semibold">{label}</span>
-  <span aria-hidden="true">·</span>
-  <span class="min-w-0 truncate">{text}</span>
-  <span aria-hidden="true">→</span>
-</a>
+{href ? (
+  <a href={href} class="hero-pill">
+    <span class="font-semibold">{label}</span>
+    {text && <span aria-hidden="true">·</span>}
+    {text && <span class="min-w-0 truncate">{text}</span>}
+    <span aria-hidden="true">→</span>
+  </a>
+) : (
+  <p class="hero-pill hero-pill-static">
+    <span class="font-semibold">{label}</span>
+    {text && <span aria-hidden="true">·</span>}
+    {text && <span class="min-w-0 truncate">{text}</span>}
+  </p>
+)}

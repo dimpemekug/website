@@ -3,11 +3,18 @@ import { getCollection, render, type CollectionEntry } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
-import Datetime from "@/components/Datetime.astro";
 import EditPost from "@/components/EditPost.astro";
 import ShareLinks from "@/components/ShareLinks.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import { postTopic } from "@/utils/postTopic";
+import { firstImageFromBody } from "@/utils/firstImage";
+import { lowerFirst, projectSubtitle } from "@/utils/projectPlatforms";
+import dayjs from "dayjs";
+import utc from "dayjs/plugin/utc";
+import tz from "dayjs/plugin/timezone";
+import "dayjs/locale/it";
 import BackToTopButton from "@/components/BackToTopButton.astro";
 import GalleryEmbed from "@/components/GalleryEmbed.astro";
 import TableOfContents from "@/components/TableOfContents.astro";
@@ -87,6 +94,38 @@ const relatedProjects = await getCollection(lang === "en" ? "projectsEn" : "proj
   post.data.relatedProjects.includes(id)
 );
 
+/* ========== Header ========== */
+
+dayjs.extend(utc);
+dayjs.extend(tz);
+const zone = timezone || SITE.timezone;
+// "11 dicembre 2026" / "December 11, 2026"
+const longDate = (date: Date) => dayjs(date).tz(zone).locale(lang).format(lang === "en" ? "MMMM D, YYYY" : "D MMMM YYYY");
+const isUpdated = Boolean(modDatetime && dayjs(modDatetime).isAfter(dayjs(pubDatetime), "day"));
+const topic = postTopic(tags, lang);
+const postsHref = lang === "en" ? "/en/posts/" : "/posts/";
+
+// The pill: the app the article is about, else its topic
+const aboutApp = post.data.relatedProjects
+  .map(id => relatedProjects.find(project => project.id === id))
+  .find(Boolean);
+const pill = aboutApp
+  ? {
+      href: lang === "en" ? `/en/projects/${aboutApp.id}/` : `/progetti/${aboutApp.id}/`,
+      label: lang === "en" ? "About" : "Si parla di",
+      text: `${aboutApp.data.title}, ${lowerFirst(projectSubtitle(aboutApp.data.seoTitle, aboutApp.data.description))}`,
+    }
+  : topic
+    ? { label: topic }
+    : null;
+
+// Cover beside the title from 1024px up: the first picture of the article, when it opens the
+// text inside a <figure>. That figure is then hidden in the text on those screens, not repeated.
+const body = post.body ?? "";
+const firstFigure = body.match(/<figure>\s*<img[^>]*\ssrc=["']([^"']+)["'][^>]*?(?:\salt=["']([^"']*)["'])?[^>]*\/?>/i);
+const coverOpensText = Boolean(firstFigure && body.indexOf("<figure") === body.search(/<figure|<img|!\[/));
+const cover = coverOpensText ? { src: firstImageFromBody(body) ?? firstFigure![1], alt: firstFigure![2] ?? "" } : null;
+
 const allPosts = posts.map(({ data: { title }, id, filePath }) => ({
   id,
   title,
@@ -102,129 +141,60 @@ const nextPost =
 
 <Layout {...layoutProps}>
   <Header />
-  {SITE.showBackButton && <Breadcrumb withBackButton currentLabel={title} />}
+  <Breadcrumb
+    items={[
+      { label: t("posts.title"), href: postsHref },
+      { label: topic ?? title, href: null },
+    ]}
+  />
   <main
     id="main-content"
-    class:list={["relative app-layout pb-12", { "mt-8": !SITE.showBackButton }]}
+    class="relative app-layout pb-12"
     data-pagefind-body
   >
-    <!-- Post header section -->
-    <PageHero variant="detail" title={title} transitionName={slugifyStr(title)}>
-      <!-- Tags as badges -->
-      {
-        SITE.showTags && (
-          <div class="mt-4 flex flex-wrap justify-center gap-2">
-            {tags.map((tag: string) => (
-              <a
-                href={`/tags/${slugifyStr(tag)}/`}
-                class="post-tag-badge inline-flex items-center gap-1 rounded-full border border-accent/30 bg-accent/5 px-2.5 py-0.5 text-xs text-accent transition-all duration-200 hover:border-accent/40 hover:bg-accent/10"
-              >
-                <span class="opacity-50">#</span>
-                {tag}
-              </a>
-            ))}
-          </div>
-        )
-      }
-
-      <!-- Metadata row -->
-      <div
-        class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm"
-      >
-        <!-- Author chip -->
-        <div
-          class="inline-flex items-center gap-1.5 "
-        >
-          <svg
-            class="size-3.5 text-accent/70"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-            <circle cx="12" cy="7" r="4"></circle>
-          </svg>
-          <span class="opacity-70">{author}</span>
-        </div>
-
-        <!-- Date chip -->
-        <div
-          class="inline-flex items-center gap-1.5 "
-        >
-          <svg
-            class="size-3.5 text-accent/70"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-            <line x1="16" y1="2" x2="16" y2="6"></line>
-            <line x1="8" y1="2" x2="8" y2="6"></line>
-            <line x1="3" y1="10" x2="21" y2="10"></line>
-          </svg>
-          <Datetime
-            {pubDatetime}
-            {modDatetime}
-            {timezone}
-            size="sm"
-            class="opacity-70 [&>svg]:hidden"
-          />
-        </div>
-
-        <!-- Reading time chip -->
-        {readingTime && (
-          <div
-            class="inline-flex items-center gap-1.5 "
-          >
-            <svg
-              class="size-3.5 text-accent/70"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
-              <path d="M12 7v5l3 3" />
-            </svg>
-            <span class="text-sm opacity-70">{readingTime}</span>
-          </div>
-        )}
-
-        <!-- Views chip -->
-        <div
-          class="inline-flex items-center gap-1.5 "
-        >
-          <ViewCounter slug={`${lang}-${post.id}`} label={t("posts.views")} />
-        </div>
-
-        <!-- Edit post -->
-        <EditPost
-          {hideEditPost}
-          {post}
-          class="flex rounded-lg border border-border/20 bg-muted/10 px-2.5 py-1 opacity-70 transition-all duration-200 hover:border-accent/30 hover:opacity-100 [&>svg]:size-3.5"
-        />
-      </div>
-
-
+    <!-- Post header: same layout as the other pages (pill, title, subtitle, facts, picture) -->
+    <PageHero variant="list" title={title} transitionName={slugifyStr(title)} class="!pt-2 sm:!pt-4">
+      {pill && <HeroPill slot="pill" {...pill} />}
+      <Fragment slot="description">{description}</Fragment>
+      <Fragment slot="stats">
+        <p class="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <time datetime={pubDatetime.toISOString()}>{longDate(pubDatetime)}</time>
+          {readingTime && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{readingTime}</span>
+            </>
+          )}
+          {isUpdated && modDatetime && (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>
+                {lang === "en" ? "updated " : "aggiornato il "}
+                <time datetime={modDatetime.toISOString()}>{longDate(modDatetime)}</time>
+              </span>
+            </>
+          )}
+          <span aria-hidden="true" hidden>·</span>
+          <ViewCounter slug={`${lang}-${post.id}`} label={t("posts.views")} variant="text" />
+        </p>
+        <EditPost {hideEditPost} {post} />
+      </Fragment>
+      {cover && (
+        <figure slot="aside" class="post-hero-cover hidden lg:block" aria-hidden="true">
+          <img src={cover.src} alt="" width="800" height="450" loading="eager" fetchpriority="high" decoding="async" />
+        </figure>
+      )}
     </PageHero>
 
     {hasToc ? (
-      <div class="post-layout grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_240px] lg:items-start">
-        <aside class="toc-sidebar min-w-0 lg:order-2 lg:sticky lg:top-24" aria-label={lang === "en" ? "Table of contents" : "Indice"}>
+      <div class="post-layout grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_240px] lg:items-start lg:gap-8">
+        <aside class="toc-sidebar min-w-0 max-lg:[&_#toc]:mb-0 lg:order-2 lg:sticky lg:top-24" aria-label={lang === "en" ? "Table of contents" : "Indice"}>
           <TableOfContents {headings} {lang} />
         </aside>
         <article
           id="article"
-          class="app-prose mt-8 w-full min-w-0 max-w-none lg:order-1 prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
+          data-hero-cover={cover ? "" : undefined}
+          class="app-prose w-full min-w-0 max-w-none lg:order-1 prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
         >
           <Content components={{ GalleryEmbed }} />
         </article>
@@ -232,7 +202,8 @@ const nextPost =
     ) : (
       <article
         id="article"
-        class="app-prose mt-8 w-full max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
+        data-hero-cover={cover ? "" : undefined}
+        class="app-prose w-full max-w-app prose-pre:bg-(--shiki-light-bg) dark:prose-pre:bg-(--shiki-dark-bg)"
       >
         <Content components={{ GalleryEmbed }} />
       </article>
@@ -508,6 +479,31 @@ const nextPost =
 </script>
 
 <style>
+  .post-hero-cover {
+    width: 100%;
+    max-width: 30rem;
+    justify-self: end;
+    margin: 0;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+    box-shadow: 0 10px 28px -12px color-mix(in srgb, var(--foreground) 40%, transparent);
+  }
+
+  .post-hero-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* The opening picture moved beside the title: not repeated at the top of the text */
+  @media (min-width: 1024px) {
+    :global(#article[data-hero-cover] > figure:first-of-type) {
+      display: none;
+    }
+  }
+
 
   /* .post-tag-badge: no backdrop-filter — parent container already has
      backdrop-blur-md, individual badge layers add no visual benefit

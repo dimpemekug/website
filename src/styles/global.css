@@ -158,7 +158,7 @@ a.filter-chip:hover {
   transition: background-color 0.2s ease;
 }
 
-.hero-pill:hover {
+.hero-pill:not(.hero-pill-static):hover {
   background: color-mix(in srgb, var(--accent) 15%, transparent);
 }
 

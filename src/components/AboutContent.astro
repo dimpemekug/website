@@ -6,6 +6,8 @@
 import { getCollection } from "astro:content";
 import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
 import ProjectIcon from "@/components/ProjectIcon.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
 import { SITE } from "@/config";
 import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms, type Platform } from "@/utils/projectPlatforms";
 
@@ -13,17 +15,13 @@ type Props = { lang: "it" | "en" };
 const { lang } = Astro.props;
 const en = lang === "en";
 
-const [projects, docs, posts] = await Promise.all([
-  getCollection(en ? "projectsEn" : "projects", ({ data }) => !data.draft),
-  getCollection(en ? "docsEn" : "docs", ({ data }) => !data.draft),
-  getCollection(en ? "blogEn" : "blog", ({ data }) => !data.draft),
-]);
+const projects = await getCollection(en ? "projectsEn" : "projects", ({ data }) => !data.draft);
 const appCount = projects.length;
-const guideCount = new Set(docs.map(doc => doc.data.project || doc.id.split("/")[0])).size;
 const byDate = [...projects].sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime());
 const latest = byDate[0];
-const firstYear = byDate.at(-1)?.data.pubDatetime.getFullYear();
+const first = byDate.at(-1);
 const platformsUsed = PLATFORM_ORDER.filter(platform => projects.some(p => getPlatforms(p.data.tags).includes(platform)));
+const platformCount = (platform: Platform) => projects.filter(p => getPlatforms(p.data.tags).includes(platform)).length;
 const countFor = (platforms: Platform[]) =>
   projects.filter(p => getPlatforms(p.data.tags).some(platform => platforms.includes(platform))).length;
 
@@ -32,6 +30,7 @@ const years = [...new Set(byDate.map(p => p.data.pubDatetime.getFullYear()))].ma
   year,
   apps: byDate.filter(p => p.data.pubDatetime.getFullYear() === year),
 }));
+const busiestYear = Math.max(1, ...years.map(group => group.apps.length));
 const monthYear = (date: Date) =>
   date.toLocaleDateString(en ? "en-US" : "it-IT", { month: "short", year: "numeric", timeZone: SITE.timezone });
 
@@ -44,12 +43,11 @@ const copy = {
     ],
     appsLink: `Vedi le ${appCount} app`,
     brief: "In breve",
-    apps: "app",
-    guides: "guide",
-    articles: "articoli",
     platforms: "Piattaforme",
     since: "Prima app",
-    latest: "Ultima",
+    perYear: "App per anno",
+    allYears: "Tutte, anno per anno",
+    latestApp: "Ultima app",
     toolApps: (n: number) => (n === 1 ? "1 app" : `${n} app`),
     thisSite: "Questo sito",
     timelineTitle: "Le app, anno per anno",
@@ -82,12 +80,11 @@ const copy = {
     ],
     appsLink: `See the ${appCount} apps`,
     brief: "At a glance",
-    apps: "apps",
-    guides: "guides",
-    articles: "articles",
     platforms: "Platforms",
     since: "First app",
-    latest: "Latest",
+    perYear: "Apps per year",
+    allYears: "All of them, year by year",
+    latestApp: "Latest app",
     toolApps: (n: number) => (n === 1 ? "1 app" : `${n} apps`),
     thisSite: "This site",
     timelineTitle: "The apps, year by year",
@@ -115,8 +112,6 @@ const copy = {
 }[lang];
 
 const appsHref = lang === "en" ? "/en/projects/" : "/progetti/";
-const docsHref = en ? "/en/docs/" : "/docs/";
-const postsHref = en ? "/en/posts/" : "/posts/";
 const appHref = (id: string) => `${appsHref}${id}/`;
 
 // Where each tool card leads, in the order of copy.tools
@@ -137,19 +132,25 @@ const valueIcons = [
 ];
 ---
 
-<section class="grid gap-8 pt-8 pb-14 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-12">
+<!-- Same grid, spacing and type sizes as the header of the other pages (PageHero list) -->
+<section class="grid grid-cols-1 items-start gap-10 pt-8 pb-12 sm:pt-14 sm:pb-14 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-14">
   <div class="min-w-0">
-    <div class="mb-6 flex items-center gap-5">
-      <span
-        aria-hidden="true"
-        class="flex size-20 shrink-0 items-center justify-center rounded-full bg-accent text-4xl font-bold text-(--background) sm:size-24 sm:text-5xl"
+    {latest && (
+      <HeroPill href={appHref(latest.id)} label={copy.latestApp} text={`${latest.data.title}, ${monthYear(latest.data.pubDatetime)}`} />
+    )}
+    <h1 class="max-w-2xl text-4xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">{copy.title}</h1>
+    {copy.intro.map((paragraph, index) => (
+      <p
+        class:list={[
+          "max-w-2xl leading-relaxed",
+          index === 0 ? "mt-4 text-lg text-foreground/80 sm:mt-5" : "mt-4 text-base text-foreground/65",
+        ]}
       >
-        {SITE.author.charAt(0)}
-      </span>
-      <h1 class="text-4xl font-bold tracking-tight text-foreground sm:text-5xl">{copy.title}</h1>
-    </div>
-    <div class="max-w-2xl space-y-4 text-lg leading-relaxed text-foreground/80">
-      {copy.intro.map(paragraph => <p>{paragraph}</p>)}
+        {paragraph}
+      </p>
+    ))}
+    <div class="mt-5">
+      <SiteCounts lang={lang} />
     </div>
     <a href={appsHref} class="btn-primary mt-8 px-5 py-2.5">
       <span>{copy.appsLink}</span>
@@ -157,38 +158,48 @@ const valueIcons = [
     </a>
   </div>
 
-  <aside class="self-start rounded-2xl border border-border/30 bg-(--card) p-5" aria-labelledby="about-brief">
-    <h2 id="about-brief" class="mb-4 text-sm font-semibold text-foreground/60">{copy.brief}</h2>
-    <p class="flex flex-wrap gap-x-2 text-lg font-semibold text-foreground">
-      <a href={appsHref} class="hover:text-accent">{appCount} {copy.apps}</a>
-      <span aria-hidden="true" class="text-foreground/40">·</span>
-      <a href={docsHref} class="hover:text-accent">{guideCount} {copy.guides}</a>
-      <span aria-hidden="true" class="text-foreground/40">·</span>
-      <a href={postsHref} class="hover:text-accent">{posts.length} {copy.articles}</a>
-    </p>
-    <dl class="mt-4 space-y-2.5 border-t border-border/20 pt-4 text-sm">
-      <div>
-        <dt class="text-foreground/60">{copy.platforms}</dt>
-        <dd class="text-foreground">{platformsUsed.map(platform => PLATFORM_LABELS[lang][platform]).join(" · ")}</dd>
-      </div>
-      {firstYear && (
-        <div>
-          <dt class="text-foreground/60">{copy.since}</dt>
-          <dd class="text-foreground">{firstYear}</dd>
-        </div>
-      )}
-      {latest && (
-        <div>
-          <dt class="text-foreground/60">{copy.latest}</dt>
-          <dd>
-            <a href={appHref(latest.id)} class="inline-flex items-center gap-1.5 text-foreground hover:text-accent">
-              <ProjectIcon id={latest.id} fallback={latest.data.title} size="xs" />
-              <span>{latest.data.title}, {monthYear(latest.data.pubDatetime)}</span>
-            </a>
-          </dd>
-        </div>
-      )}
-    </dl>
+  <!-- At a glance: where the apps run, how many came out each year, where it all started -->
+  <aside
+    class="w-full max-w-[26rem] justify-self-start rounded-2xl border border-border/30 bg-(--card) p-6 lg:justify-self-end"
+    aria-labelledby="about-brief"
+  >
+    <h2 id="about-brief" class="text-sm font-semibold text-foreground/60">{copy.brief}</h2>
+
+    <h3 class="mt-5 mb-2.5 text-sm font-semibold text-foreground">{copy.platforms}</h3>
+    <div class="flex flex-wrap gap-2">
+      {platformsUsed.map(platform => (
+        <a href={`${appsHref}?platform=${platform}`} class="filter-chip">
+          {PLATFORM_LABELS[lang][platform]} <span class="filter-count">{platformCount(platform)}</span>
+        </a>
+      ))}
+    </div>
+
+    <h3 class="mt-6 mb-2.5 text-sm font-semibold text-foreground">{copy.perYear}</h3>
+    <ul class="space-y-2">
+      {years.map(group => (
+        <li class="grid grid-cols-[3rem_minmax(0,1fr)_2rem] items-center gap-3 text-sm">
+          <span class="font-medium text-foreground/70 tabular-nums">{group.year}</span>
+          <span class="h-2.5 overflow-hidden rounded-full bg-muted/60" aria-hidden="true">
+            <span class="block h-full rounded-full bg-accent" style={`width: ${(group.apps.length / busiestYear) * 100}%`}></span>
+          </span>
+          <span class="text-right font-semibold text-foreground tabular-nums">{group.apps.length}</span>
+        </li>
+      ))}
+    </ul>
+    <a href="#about-timeline" class="mt-2.5 inline-block text-sm font-semibold text-accent hover:underline">{copy.allYears} ↓</a>
+
+    {first && (
+      <>
+        <h3 class="mt-6 mb-2.5 text-sm font-semibold text-foreground">{copy.since}</h3>
+        <a href={appHref(first.id)} class="group flex items-center gap-3">
+          <ProjectIcon id={first.id} fallback={first.data.title} size="md" />
+          <span class="min-w-0">
+            <span class="block truncate font-semibold text-foreground group-hover:text-accent">{first.data.title}</span>
+            <span class="block text-sm text-foreground/60">{monthYear(first.data.pubDatetime)}</span>
+          </span>
+        </a>
+      </>
+    )}
   </aside>
 </section>
 

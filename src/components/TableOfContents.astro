@@ -10,32 +10,34 @@ const { headings, lang = "it" } = Astro.props;
 
 const filtered = headings.filter(h => h.depth === 2 || h.depth === 3);
 const label = lang === "en" ? "On this page" : "In questa pagina";
+const sections = filtered.filter(h => h.depth === 2).length || filtered.length;
+const sectionsLabel = lang === "en" ? `${sections} sections` : `${sections} sezioni`;
 ---
 
 {filtered.length > 1 && (
   <nav
     id="toc"
+    data-collapsed="true"
     class="toc-nav mb-8 rounded-2xl border border-border/30 bg-(--card) px-4 py-3"
     data-pagefind-ignore
     aria-label={label}
   >
-    <div class="toc-header mb-1 flex items-center justify-between">
-      <span class="px-2 text-sm font-semibold text-foreground select-none">
-        {label}
+    <!-- Phones: closed, the whole row opens it. Wider screens: always open, no button. -->
+    <button
+      id="toc-toggle"
+      type="button"
+      class="toc-header flex min-h-11 w-full items-center justify-between gap-3 px-2 text-left md:hidden"
+      aria-expanded="false"
+      aria-controls="toc-list"
+    >
+      <span class="text-sm font-semibold text-foreground">
+        {label}<span class="ml-1.5 font-normal text-foreground/60">· {sectionsLabel}</span>
       </span>
-      <button
-        id="toc-toggle"
-        type="button"
-        class="toc-toggle-btn ml-auto flex size-11 items-center justify-center rounded-lg text-foreground/65 transition-colors hover:text-accent md:hidden"
-        aria-label={label}
-        aria-expanded="true"
-        aria-controls="toc-list"
-      >
-        <svg id="toc-chevron" class="size-4 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polyline points="18 15 12 9 6 15" />
-        </svg>
-      </button>
-    </div>
+      <svg class="toc-chevron size-4 shrink-0 text-foreground/65 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9" />
+      </svg>
+    </button>
+    <p class="toc-header mb-1 hidden px-2 py-1 text-sm font-semibold text-foreground select-none md:block">{label}</p>
 
     <ul id="toc-list" class="toc-list space-y-0.5">
       {filtered.map(h => (
@@ -63,17 +65,19 @@ const label = lang === "en" ? "On this page" : "In questa pagina";
 
     // ── Mobile collapse toggle ──
     const toggle = document.getElementById("toc-toggle") as HTMLButtonElement | null;
-    const list = document.getElementById("toc-list");
-    const chevron = document.getElementById("toc-chevron");
-
-    if (toggle && list && chevron) {
-      toggle.addEventListener("click", () => {
-        const expanded = toggle.getAttribute("aria-expanded") === "true";
-        toggle.setAttribute("aria-expanded", String(!expanded));
-        list.style.display = expanded ? "none" : "";
-        chevron.style.transform = expanded ? "rotate(180deg)" : "";
-      });
-    }
+    toggle?.addEventListener("click", () => {
+      const open = nav.dataset.collapsed === "true";
+      nav.dataset.collapsed = String(!open);
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    // Following a link on a phone closes the list again
+    nav.querySelectorAll("[data-toc-link]").forEach(link =>
+      link.addEventListener("click", () => {
+        if (!toggle || getComputedStyle(toggle).display === "none") return;
+        nav.dataset.collapsed = "true";
+        toggle.setAttribute("aria-expanded", "false");
+      })
+    );
 
     // ── Scroll spy via IntersectionObserver ──
     const links = Array.from(nav.querySelectorAll<HTMLAnchorElement>("[data-toc-link]"));
@@ -115,6 +119,20 @@ const label = lang === "en" ? "On this page" : "In questa pagina";
 </script>
 
 <style>
+  @media (max-width: 767px) {
+    #toc[data-collapsed="true"] .toc-list {
+      display: none;
+    }
+
+    #toc[data-collapsed="false"] .toc-list {
+      margin-top: 0.25rem;
+    }
+
+    #toc[data-collapsed="false"] .toc-chevron {
+      transform: rotate(180deg);
+    }
+  }
+
   .toc-active {
     color: var(--color-accent) !important;
     background-color: color-mix(in oklab, var(--color-accent) 8%, transparent);

@@ -6,20 +6,21 @@ export interface Props {
   /** Text whose first letter stands in for a missing icon; without it nothing is shown. */
   fallback?: string;
   /**
-   * xs: 16 px (inline), md: 40 px (lists), lg: 48 px (home tiles), xl: 80 px (app page),
+   * xs: 16 px (inline), md: 40 px (lists), lg: 48 px (home tiles), title: 56/72 px (beside the
+   * app page title), xl: 80 px,
    * fill: as wide as its box, up to 128 px (home icon mosaic).
    */
-  size?: "xs" | "md" | "lg" | "xl" | "fill";
+  size?: "xs" | "md" | "lg" | "title" | "xl" | "fill";
 }
 
 const { id, fallback, size: sizeName = "md" } = Astro.props;
-const px = { xs: 16, md: 40, lg: 48, xl: 80, fill: 128 }[sizeName];
+const px = { xs: 16, md: 40, lg: 48, title: 72, xl: 80, fill: 128 }[sizeName];
 
 const icons = import.meta.glob<{ default: ImageMetadata }>("/src/assets/projects/*/icon{,-dark}.webp");
 const light = icons[`/src/assets/projects/${id}/icon.webp`];
 const dark = icons[`/src/assets/projects/${id}/icon-dark.webp`];
 const hasIcon = `/src/assets/projects/${id}/icon.webp` in icons && `/src/assets/projects/${id}/icon-dark.webp` in icons;
-const size = `${{ xs: "size-4", md: "size-10", lg: "size-12", xl: "size-20", fill: "w-full h-auto aspect-square" }[sizeName]} shrink-0 rounded-[22%]`;
+const size = `${{ xs: "size-4", md: "size-10", lg: "size-12", title: "size-14 sm:size-[4.5rem]", xl: "size-20", fill: "w-full h-auto aspect-square" }[sizeName]} shrink-0 rounded-[22%]`;
 ---
 
 {light && dark && (
@@ -31,7 +32,7 @@ const size = `${{ xs: "size-4", md: "size-10", lg: "size-12", xl: "size-20", fil
 {!hasIcon && fallback && (
   <span
     aria-hidden="true"
-    class:list={[size, "flex items-center justify-center bg-accent/15 font-bold text-accent", sizeName === "xl" || sizeName === "fill" ? "text-3xl" : "text-lg"]}
+    class:list={[size, "flex items-center justify-center bg-accent/15 font-bold text-accent", sizeName === "xl" || sizeName === "fill" || sizeName === "title" ? "text-3xl" : "text-lg"]}
   >
     {fallback.charAt(0).toUpperCase()}
   </span>

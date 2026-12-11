@@ -5,6 +5,10 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import HeroCovers from "@/components/HeroCovers.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
+import getSortedPosts from "@/utils/getSortedPosts";
 import IconGallery from "@/assets/icons/IconGallery.svg";
 import { getEntryPath } from "@/utils/contentEntry";
 import { slugifyStr } from "@/utils/slugify";
@@ -42,11 +46,11 @@ const months = [
   "Dicembre",
 ];
 
-const totalPosts = posts.length;
 
 const yearGroups = Object.entries(
   getPostsByGroupCondition(posts, post => post.data.pubDatetime.getFullYear())
 ).sort(([a], [b]) => Number(b) - Number(a));
+const latestPost = getSortedPosts(blogPosts)[0];
 ---
 
 <Layout title={`${t("archives.title")} | ${SITE.title}`} description={t("archives.description")} noindex={true}>
@@ -54,15 +58,23 @@ const yearGroups = Object.entries(
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-12">
     <PageHero variant="list" title={t("archives.title")}>
+      {latestPost && (
+        <HeroPill slot="pill" href={getEntryPath(latestPost)} label="Ultimo" text={latestPost.data.title} />
+      )}
       <Fragment slot="description">{t("archives.description")}</Fragment>
-      <Fragment slot="stats">
-        <span class="inline-flex items-center gap-1.5">
-          <span>{totalPosts} articoli</span>
-        </span>
-        <span class="inline-flex items-center gap-1.5">
-          <span>{yearGroups.length} {yearGroups.length === 1 ? t("archives.year") : t("archives.years")} di archivio</span>
-        </span>
-      </Fragment>
+      <SiteCounts slot="stats" lang="it" current="posts">
+        <span>{yearGroups.length} {yearGroups.length === 1 ? t("archives.year") : t("archives.years")} di archivio</span>
+      </SiteCounts>
+      {yearGroups.length > 1 && (
+        <nav class="mt-6 flex flex-wrap gap-2" aria-label="Anni">
+          {yearGroups.map(([year, yearPosts]) => (
+            <a href={`#year-${year}`} class="filter-chip">
+              {year} <span class="filter-count">{yearPosts.length}</span>
+            </a>
+          ))}
+        </nav>
+      )}
+      <HeroCovers slot="aside" lang="it" />
     </PageHero>
 
     <!-- Timeline -->
@@ -77,7 +89,7 @@ const yearGroups = Object.entries(
           ).sort(([a], [b]) => Number(b) - Number(a));
 
           return (
-            <div class="year-section">
+            <div class="year-section" id={`year-${year}`}>
               {/* Year marker */}
               <div class="year-marker" data-archive-card>
                 <span class="year-label">{year}</span>

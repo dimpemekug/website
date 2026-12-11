@@ -1,6 +1,5 @@
 ---
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
-import StoreStatus from "@/components/StoreStatus.astro";
 import { render, getCollection, type CollectionEntry } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
@@ -12,7 +11,11 @@ import TableOfContents from "@/components/TableOfContents.astro";
 import ProjectPrivacySupport from "@/components/ProjectPrivacySupport.astro";
 import ProjectGallery from "@/components/ProjectGallery.astro";
 import ProjectIcon from "@/components/ProjectIcon.astro";
-import { PLATFORM_LABELS, getPlatforms, projectSubtitle } from "@/utils/projectPlatforms";
+import HeroPill from "@/components/HeroPill.astro";
+import { Image } from "astro:assets";
+import { existsSync } from "node:fs";
+import { APP_TYPE_LABELS, NEW_APP_DAYS, PLATFORM_LABELS, getAppType, getPlatforms, listAppType, projectSubtitle } from "@/utils/projectPlatforms";
+import { useTranslations } from "@/i18n/utils";
 import { getImage } from "astro:assets";
 import getSortedPosts from "@/utils/getSortedPosts";
 import { getPath } from "@/utils/getPath";
@@ -44,11 +47,7 @@ const docsHref = lang === "en" ? `/en/projects/${project.id}/docs/` : `/progetti
 const guideLabel = lang === "en" ? "Guide" : "Guida";
 const subtitle = projectSubtitle(seoTitle, description);
 const platforms = getPlatforms(tags);
-const platformLabels = platforms.map(platform => PLATFORM_LABELS[lang][platform]).join(" · ");
 const isWebProject = platforms.length > 0 && platforms.every(platform => platform === "web");
-const freeLine = lang === "en"
-  ? "Free · no ads · no in-app purchases"
-  : "Gratuita · senza pubblicità · senza acquisti in-app";
 const websiteLabel = lang === "en" ? "Website" : "Sito web";
 const downloadLabel = lang === "en" ? "Download from GitHub" : "Scarica da GitHub";
 const sourceLabel = lang === "en" ? "Source on GitHub" : "Codice su GitHub";
@@ -71,6 +70,61 @@ const screenshotURLs = await Promise.all(
       return new URL(image.src, SITE.website).href;
     })
 );
+
+/* ========== Header ========== */
+
+const t = useTranslations(lang);
+const allProjects = await getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft);
+const listHref = lang === "en" ? "/en/projects/" : "/progetti/";
+
+// Kind of app: links to the list filtered by it; the breadcrumb names the real kind when it has a label
+const listType = listAppType(allProjects, applicationCategory);
+const ownType = getAppType(applicationCategory);
+const typeLabel = ownType !== "other" ? APP_TYPE_LABELS[lang][ownType] : null;
+
+// What the description shows: without the closing "free, no ads" sentence, said in the facts line
+const shownDescription = description.replace(
+  /\s*(Gratuit[ae], senza pubblicità né acquisti in-app|Free, with no ads or in-app purchases)\.$/,
+  ""
+);
+
+// The pill: status for apps not out yet, else "new" for 60 days, else the articles about it
+const isNew = Date.now() - project.data.pubDatetime.getTime() < NEW_APP_DAYS * 24 * 60 * 60 * 1000;
+const longDate = (date: Date) =>
+  date.toLocaleDateString(lang === "en" ? "en-US" : "it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: SITE.timezone });
+const pill = storeStatus && !appStore && !playStore
+  ? {
+      label: t(`projects.status.${storeStatus}`),
+      ...(hasDocs && { href: docsHref, text: lang === "en" ? "the guide is ready" : "la guida è già pronta" }),
+    }
+  : isNew
+    ? {
+        label: lang === "en" ? "New" : "Nuova",
+        text: lang === "en" ? `published ${longDate(project.data.pubDatetime)}` : `pubblicata il ${longDate(project.data.pubDatetime)}`,
+      }
+    : relatedPosts.length > 0
+      ? {
+          href: "#project-posts-title",
+          label:
+            lang === "en"
+              ? `${relatedPosts.length === 1 ? "1 article" : `${relatedPosts.length} articles`} about ${title}`
+              : `${relatedPosts.length === 1 ? "1 articolo" : `${relatedPosts.length} articoli`} su ${title}`,
+        }
+      : null;
+
+// First screenshot beside the title, in the order of the preview image: Mac, iPhone, Android, iPad
+const heroShotPath = ["mac", "iphone", "android", "ipad", "android-tablet", "kindle"]
+  .flatMap(device =>
+    Object.keys(screenshotModules)
+      .filter(path => path.startsWith(`/src/assets/projects/${project.id}/${device}/`))
+      .sort()
+  )[0];
+const heroShot = heroShotPath ? screenshotModules[heroShotPath].default : null;
+const heroShotIsWide = heroShot ? heroShot.width > heroShot.height : false;
+
+const privacyHref = existsSync(`src/pages/${lang === "en" ? "en/projects" : "progetti"}/${project.id}/privacy.md`)
+  ? `${projectPath}privacy/`
+  : null;
 
 const projectStructuredData = [
   {
@@ -115,23 +169,58 @@ const projectStructuredData = [
   scrollSmooth={true}
 >
   <Header />
-  {SITE.showBackButton && <Breadcrumb withBackButton currentLabel={title} />}
+  <Breadcrumb
+    items={[
+      { label: lang === "en" ? "Apps" : "App", href: listHref },
+      { label: typeLabel ?? title, href: null },
+    ]}
+  />
   <main
     id="main-content"
-    class:list={["relative app-layout pb-12", { "mt-8": !SITE.showBackButton }]}
+    class="relative app-layout pb-12"
     data-pagefind-body
   >
 
-    <!-- Product header: icon, name, what it does, where it runs, how to get it -->
-    <header class="mb-10 flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-7">
-      <ProjectIcon id={project.id} fallback={title} size="xl" />
-      <div class="min-w-0 flex-1">
-        <h1 class="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">{title}</h1>
-        <p class="mt-1 text-lg font-medium text-foreground/80">{subtitle}</p>
-        {platformLabels && <p class="mt-1 text-sm text-foreground/65">{platformLabels}</p>}
-        {description && <p class="mt-4 max-w-2xl leading-relaxed text-foreground/80">{description}</p>}
+    <!-- Product header, same layout as the other pages: pill, icon and name, what it does,
+         where it runs, how to get it; the first screenshot beside it from 1024px up -->
+    <header
+      class:list={[
+        "grid grid-cols-1 items-center gap-10 pt-2 pb-10 sm:pt-4",
+        heroShot && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-14",
+      ]}
+    >
+      <div class="min-w-0">
+        {pill && <HeroPill {...pill} />}
+        <div class="flex items-center gap-4 sm:gap-5">
+          <ProjectIcon id={project.id} fallback={title} size="title" />
+          <h1 class="min-w-0 text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl">{title}</h1>
+        </div>
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-foreground/80 sm:mt-5">{subtitle}</p>
+        {shownDescription && <p class="mt-3 max-w-2xl leading-relaxed text-foreground/65">{shownDescription}</p>}
 
-        <div class="mt-6 flex flex-wrap items-center gap-3">
+        <!-- Facts: where it runs and what kind of app it is, as links to the filtered list -->
+        <p class="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-foreground/60">
+          {platforms.map((platform, index) => (
+            <>
+              {index > 0 && <span aria-hidden="true">·</span>}
+              <a href={`${listHref}?platform=${platform}`} class="hover:text-accent">{PLATFORM_LABELS[lang][platform]}</a>
+            </>
+          ))}
+          {typeLabel && (
+            <>
+              <span aria-hidden="true">·</span>
+              <a href={`${listHref}?type=${listType}`} class="hover:text-accent">{typeLabel}</a>
+            </>
+          )}
+          {!isWebProject && (
+            <>
+              <span class="mx-1 h-3.5 w-px bg-border" aria-hidden="true"></span>
+              <span>{lang === "en" ? "Free, with no ads or in-app purchases" : "Gratuita, senza pubblicità né acquisti in-app"}</span>
+            </>
+          )}
+        </p>
+
+        <div class="mt-7 flex flex-wrap items-center gap-3">
           {appStore && (
             <a href={appStore} target="_blank" rel="noopener noreferrer" class="btn-primary px-5 py-2.5">
               <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -158,11 +247,8 @@ const projectStructuredData = [
               {downloadLabel}
             </a>
           )}
-          {storeStatus && !appStore && !playStore && (
-            <StoreStatus status={storeStatus} lang={lang} class="rounded-xl px-4 py-2.5 text-sm" />
-          )}
           {hasDocs && (
-            <a href={docsHref} class="btn-secondary px-5 py-2.5">
+            <a href={docsHref} class="filter-chip">
               <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"></path>
                 <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"></path>
@@ -170,8 +256,15 @@ const projectStructuredData = [
                 <path d="M12 6l0 13"></path>
                 <path d="M21 6l0 13"></path>
               </svg>
-              <span>{guideLabel}</span>
-              <span class="text-xs text-accent/75">{projectDocs.length}</span>
+              {guideLabel} <span class="filter-count">{projectDocs.length}</span>
+            </a>
+          )}
+          {privacyHref && (
+            <a href={privacyHref} class="filter-chip">
+              <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-8.5 15a12 12 0 0 1-8.5-15a12 12 0 0 0 8.5-3"></path>
+              </svg>
+              Privacy
             </a>
           )}
           {source && (
@@ -190,11 +283,16 @@ const projectStructuredData = [
             </a>
           )}
         </div>
-
-        {!isWebProject && (
-          <p class="mt-4 text-sm text-foreground/65">{freeLine}</p>
-        )}
       </div>
+
+      {heroShot && (
+        <div
+          class:list={["app-hero-shot hidden lg:flex", heroShotIsWide ? "is-wide" : "is-tall"]}
+          aria-hidden="true"
+        >
+          <Image src={heroShot} alt="" width={heroShotIsWide ? 960 : 420} loading="eager" fetchpriority="high" />
+        </div>
+      )}
     </header>
 
     <ProjectGallery slug={project.id} title={title} lang={lang} />
@@ -348,5 +446,28 @@ const projectStructuredData = [
 </script>
 
 <style>
+  /* First screenshot beside the title: a Mac window fills the column, a phone stays narrow */
+  .app-hero-shot {
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  .app-hero-shot :global(img) {
+    border-radius: 1rem;
+    box-shadow: 0 14px 34px -14px color-mix(in srgb, var(--foreground) 45%, transparent);
+  }
+
+  .app-hero-shot.is-wide :global(img) {
+    width: 100%;
+    max-width: 34rem;
+    height: auto;
+  }
+
+  .app-hero-shot.is-tall :global(img) {
+    width: auto;
+    max-height: 26rem;
+    border-radius: 1.5rem;
+  }
+
 
 </style>

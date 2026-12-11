@@ -87,7 +87,7 @@ export const sortAvailableFirst = <T extends { id: string; data: { pubDatetime: 
 };
 
 // "Client FTP…" reads "Portus, client FTP…"; acronyms ("FTP, SFTP…") keep their capitals
-const lowerFirst = (text: string) => (/^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text);
+export const lowerFirst = (text: string) => (/^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text);
 
 /** How long an app is announced as new, counted from its publication to the build. */
 export const NEW_APP_DAYS = 60;
@@ -103,4 +103,17 @@ export const getNewApp = <T extends { id: string; data: { title: string; seoTitl
     title: newest.data.title,
     subtitle: lowerFirst(projectSubtitle(newest.data.seoTitle, newest.data.description)),
   };
+};
+
+/**
+ * The kinds the app list offers as filters: those with at least two apps. An app of a rarer kind
+ * is filed under "other", so its kind link and filter still lead somewhere.
+ */
+export const listAppType = (
+  projects: { data: { applicationCategory?: string } }[],
+  category: string | undefined
+): AppType => {
+  const type = getAppType(category);
+  if (type === "other") return type;
+  return projects.filter(p => getAppType(p.data.applicationCategory) === type).length > 1 ? type : "other";
 };
