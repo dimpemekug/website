@@ -1,0 +1,40 @@
+{
+  "captions": {
+    "01-servers": {
+      "it": "L'elenco dei server in gruppi Casa e Lavoro, con colori, protocollo e cartelle preferite sotto i server",
+      "en": "The server list in Home and Work groups, with colors, protocol and favorite folders under the servers"
+    },
+    "02-browse": {
+      "it": "Una cartella di immagini su un server SFTP, con le miniature caricate dal server",
+      "en": "A folder of images on an SFTP server, with thumbnails loaded from the server"
+    },
+    "03-transfers": {
+      "it": "La coda dei trasferimenti con file in attesa, in corso e completati",
+      "en": "The transfer queue with files waiting, in progress and completed"
+    },
+    "04-editor": {
+      "it": "Il file nginx.conf aperto nell'editor di testo, direttamente sul server",
+      "en": "The nginx.conf file open in the text editor, right on the server"
+    },
+    "05-sync": {
+      "it": "L'anteprima di una sincronizzazione dal dispositivo al server: file nuovi, cambiati, da eliminare e già uguali",
+      "en": "The preview of a sync from the device to the server: new, changed, to-delete and unchanged files"
+    },
+    "06-s3": {
+      "it": "Le cartelle di un bucket Amazon S3",
+      "en": "The folders of an Amazon S3 bucket"
+    },
+    "07-server-editor": {
+      "it": "Il modulo di un server SFTP con host, porta, cartella e accesso con chiave privata",
+      "en": "The editor of an SFTP server with host, port, folder and private key sign-in"
+    },
+    "08-lock-dark": {
+      "it": "Portus bloccato in tema scuro, con il pulsante per sbloccare con Face ID",
+      "en": "Portus locked in dark mode, with the button to unlock with Face ID"
+    },
+    "mac/08-lock-dark": {
+      "it": "Portus bloccato in tema scuro sul Mac, con il pulsante per sbloccare con Touch ID",
+      "en": "Portus locked in dark mode on the Mac, with the button to unlock with Touch ID"
+    }
+  }
+}
