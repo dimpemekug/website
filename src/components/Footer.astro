@@ -12,7 +12,6 @@ import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPl
 const lang = Astro.props.lang ?? getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const currentYear = new Date().getFullYear();
 const projectsBase = lang === "en" ? "/en/projects" : "/progetti";
 
 // The app list filtered by platform, for each platform that has at least one app
@@ -170,53 +169,49 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
       </nav>
     </div>
 
-    <!-- Bottom bar: the promise (to the privacy page), copyright, language. "Back to top" is the
-         floating button the layout already has. -->
-    <div class="mt-12 h-px w-full bg-border/30" aria-hidden="true"></div>
+    <!-- The name across the whole width: decoration only (the header has the logo), so it is
+         hidden from screen readers and search. An SVG with textLength fills the width exactly. -->
+    <div class="mt-12 select-none sm:mt-16" aria-hidden="true" data-pagefind-ignore>
+      <svg class="footer-wordmark block w-full" viewBox="0 0 1000 196" preserveAspectRatio="xMidYMax meet" focusable="false">
+        <defs>
+          <linearGradient id="footer-wordmark-fade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="currentColor" stop-opacity="0.14"></stop>
+            <stop offset="0.75" stop-color="currentColor" stop-opacity="0.05"></stop>
+            <stop offset="1" stop-color="currentColor" stop-opacity="0"></stop>
+          </linearGradient>
+        </defs>
+        <text x="0" y="150" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#footer-wordmark-fade)">{SITE.title.replace(/\..*$/, "")}</text>
+      </svg>
+    </div>
 
-    <div class="mt-4 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
-      <a href={privacyHref} class="inline-flex min-h-11 items-center gap-2 text-sm text-foreground/70 transition-colors hover:text-accent sm:order-2">
+    <!-- Bottom bar: the promise (to the privacy page) on the left, language on the right.
+         "Back to top" is the floating button the layout already has. -->
+    <div class="mt-6 h-px w-full bg-border/30 sm:mt-8" aria-hidden="true"></div>
+
+    <div class="mt-3 flex flex-nowrap items-center justify-between gap-3 pb-6">
+      <a href={privacyHref} class="inline-flex min-h-11 min-w-0 items-center gap-2 text-sm text-foreground/70 transition-colors hover:text-accent">
         <svg class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1-8.5 15a12 12 0 0 1-8.5-15a12 12 0 0 0 8.5-3"></path>
           <path d="M9 12l2 2l4-4"></path>
         </svg>
-        {t("footer.no_tracking")}
+        <!-- Phones get the short wording, so promise and language fit on one row -->
+        <span class="truncate sm:hidden">{t("footer.no_tracking_short")}</span>
+        <span class="max-sm:hidden">{t("footer.no_tracking")}</span>
       </a>
-      <!-- Phones: copyright and language on one row; wider: copyright left, language right -->
-      <div class="flex w-full items-center justify-between gap-3 sm:contents">
-        <p class="text-xs text-foreground/55 sm:order-1">&copy; {currentYear} {SITE.title}</p>
-        <div class="flex items-center gap-2 sm:order-3">
-          <a
-            href={alternateUrl}
-            data-lang-switch
-            hreflang={alternateLang}
-            lang={alternateLang}
-            class="filter-chip"
-            aria-label={t("footer.switch_lang")}
-          >
-            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
-            </svg>
-            {alternateLang === "en" ? "English" : "Italiano"}
-          </a>
-        </div>
-      </div>
+      <a
+        href={alternateUrl}
+        data-lang-switch
+        hreflang={alternateLang}
+        lang={alternateLang}
+        class="filter-chip shrink-0"
+        aria-label={t("footer.switch_lang")}
+      >
+        <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
+        </svg>
+        {alternateLang === "en" ? "English" : "Italiano"}
+      </a>
     </div>
-  </div>
-
-  <!-- The name across the whole width: decoration only (the header has the logo), so it is
-       hidden from screen readers and search. An SVG with textLength fills the width exactly. -->
-  <div class="app-layout mt-6 select-none sm:mt-8" aria-hidden="true" data-pagefind-ignore>
-    <svg class="footer-wordmark block w-full" viewBox="0 0 1000 196" preserveAspectRatio="xMidYMax meet" focusable="false">
-      <defs>
-        <linearGradient id="footer-wordmark-fade" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="currentColor" stop-opacity="0.14"></stop>
-          <stop offset="0.75" stop-color="currentColor" stop-opacity="0.05"></stop>
-          <stop offset="1" stop-color="currentColor" stop-opacity="0"></stop>
-        </linearGradient>
-      </defs>
-      <text x="0" y="150" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#footer-wordmark-fade)">{SITE.title.replace(/\..*$/, "")}</text>
-    </svg>
   </div>
 </footer>
 
