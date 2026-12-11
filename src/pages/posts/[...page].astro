@@ -7,6 +7,10 @@ import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import PostsList from "@/components/PostsList.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import HeroCovers from "@/components/HeroCovers.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
+import { getEntryPath } from "@/utils/contentEntry";
 import PostsViewToggle from "@/components/PostsViewToggle.astro";
 import Pagination from "@/components/Pagination.astro";
 import "@pagefind/default-ui/css/ui.css";
@@ -31,7 +35,6 @@ export const getStaticPaths = (async ({ paginate }) => {
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
-const totalPosts = page.total;
 
 // Prevent duplicate metadata in pagination
 const metaTitle = page.currentPage > 1
@@ -44,6 +47,7 @@ const metaDesc = page.currentPage > 1
 
 const prevURL = page.url.prev ? new URL(withTrailingSlash(page.url.prev), SITE.website).toString() : undefined;
 const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.website).toString() : undefined;
+const latestPost = getSortedPosts(await getCollection("blog", ({ data }) => !data.draft))[0];
 ---
 
 <Layout title={metaTitle} description={metaDesc} prev={prevURL} next={nextURL} noindex={page.currentPage > 1}>
@@ -51,19 +55,14 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-4">
     <PageHero variant="list" title={t("posts.title")}>
+      {latestPost && (
+        <HeroPill slot="pill" href={getEntryPath(latestPost)} label="Ultimo" text={latestPost.data.title} />
+      )}
       <Fragment slot="description">{t("posts.description")}</Fragment>
-      <Fragment slot="stats">
-        <span class="inline-flex items-center gap-1.5">
-          <span>{totalPosts} articoli</span>
-        </span>
-        {
-          page.lastPage > 1 && (
-            <span class="inline-flex items-center gap-1.5">
-              <span>{t("posts.page")} {page.currentPage}/{page.lastPage}</span>
-            </span>
-          )
-        }
-      </Fragment>
+      <SiteCounts slot="stats" lang="it" current="posts">
+        {page.lastPage > 1 && <span>pagina {page.currentPage} di {page.lastPage}</span>}
+      </SiteCounts>
+      <HeroCovers slot="aside" lang="it" />
     </PageHero>
 
     <!-- Search and view switch on one row -->

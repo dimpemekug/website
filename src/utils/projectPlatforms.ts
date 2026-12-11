@@ -14,8 +14,8 @@ const TAG_TO_PLATFORM: Record<string, Platform> = {
 export const PLATFORM_ORDER: Platform[] = ["mac", "ios", "android", "kindle", "web"];
 
 export const PLATFORM_LABELS: Record<"it" | "en", Record<Platform, string>> = {
-  it: { mac: "Mac", ios: "iPhone e iPad", android: "Android", kindle: "Kindle", web: "Web" },
-  en: { mac: "Mac", ios: "iPhone and iPad", android: "Android", kindle: "Kindle", web: "Web" },
+  it: { mac: "Mac", ios: "iPhone e iPad", android: "Android", kindle: "Kindle", web: "WordPress" },
+  en: { mac: "Mac", ios: "iPhone and iPad", android: "Android", kindle: "Kindle", web: "WordPress" },
 };
 
 export const getPlatforms = (tags: readonly string[] = []): Platform[] => {
@@ -52,4 +52,55 @@ export const sortProjects = <T extends { id: string; data: { pubDatetime: Date }
   return [...projects].sort(
     (a, b) => rank(a.id) - rank(b.id) || b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime()
   );
+};
+
+/** Kind of app, from the schema.org applicationCategory each app declares. */
+export type AppType = "utilities" | "media" | "work" | "dev" | "fun" | "other";
+
+const CATEGORY_TO_TYPE: Record<string, AppType> = {
+  UtilitiesApplication: "utilities",
+  MultimediaApplication: "media",
+  BusinessApplication: "work",
+  ProductivityApplication: "work",
+  DeveloperApplication: "dev",
+  EntertainmentApplication: "fun",
+};
+
+export const APP_TYPE_ORDER: AppType[] = ["utilities", "media", "work", "dev", "fun", "other"];
+
+export const APP_TYPE_LABELS: Record<"it" | "en", Record<AppType, string>> = {
+  it: { utilities: "Utilità", media: "Multimedia", work: "Lavoro", dev: "Sviluppo", fun: "Intrattenimento", other: "Altro" },
+  en: { utilities: "Utilities", media: "Media", work: "Work", dev: "Development", fun: "Entertainment", other: "Other" },
+};
+
+export const getAppType = (category: string | undefined): AppType => CATEGORY_TO_TYPE[category ?? ""] ?? "other";
+
+/** An app is available unless it is still in testing or coming soon. */
+export const isAvailable = (data: { storeStatus?: string }) => !data.storeStatus;
+
+/** sortProjects, with the apps you can get today before those still in testing or coming soon. */
+export const sortAvailableFirst = <T extends { id: string; data: { pubDatetime: Date; storeStatus?: string } }>(
+  projects: T[]
+): T[] => {
+  const sorted = sortProjects(projects);
+  return [...sorted.filter(p => isAvailable(p.data)), ...sorted.filter(p => !isAvailable(p.data))];
+};
+
+// "Client FTP…" reads "Portus, client FTP…"; acronyms ("FTP, SFTP…") keep their capitals
+const lowerFirst = (text: string) => (/^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text);
+
+/** How long an app is announced as new, counted from its publication to the build. */
+export const NEW_APP_DAYS = 60;
+
+/** The newest app, while it is still new: shown in the pill above the home and app list titles. */
+export const getNewApp = <T extends { id: string; data: { title: string; seoTitle?: string; description: string; pubDatetime: Date } }>(
+  projects: T[]
+): { id: string; title: string; subtitle: string } | null => {
+  const newest = [...projects].sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime())[0];
+  if (!newest || Date.now() - newest.data.pubDatetime.getTime() >= NEW_APP_DAYS * 24 * 60 * 60 * 1000) return null;
+  return {
+    id: newest.id,
+    title: newest.data.title,
+    subtitle: lowerFirst(projectSubtitle(newest.data.seoTitle, newest.data.description)),
+  };
 };

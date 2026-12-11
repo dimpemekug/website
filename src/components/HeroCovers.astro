@@ -1,0 +1,89 @@
+---
+/**
+ * The pictures of the three latest articles, fanned out beside the article list title from 1024px
+ * up. Decorative: hidden from screen readers and the keyboard, the same articles follow below.
+ */
+import { getCollection } from "astro:content";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { getEntryPath } from "@/utils/contentEntry";
+import { postImage } from "@/utils/postImage";
+
+type Props = { lang: "it" | "en" };
+const { lang } = Astro.props;
+
+const posts = getSortedPosts(await getCollection(lang === "en" ? "blogEn" : "blog"));
+const covers = posts
+  .map(post => ({ href: getEntryPath(post), title: post.data.title, src: postImage(post) }))
+  .filter((cover): cover is { href: string; title: string; src: string } => Boolean(cover.src))
+  .slice(0, 3);
+---
+
+{covers.length > 0 && (
+  <div class="hero-covers hidden lg:block" aria-hidden="true">
+    {covers.map((cover, index) => (
+      <a href={cover.href} tabindex="-1" title={cover.title} class={`hero-cover is-${index}`}>
+        <img src={cover.src} alt="" width="480" height="270" loading="eager" decoding="async" />
+      </a>
+    ))}
+  </div>
+)}
+
+<style>
+  .hero-covers {
+    position: relative;
+    width: 100%;
+    max-width: 28rem;
+    height: 15rem;
+    justify-self: end;
+  }
+
+  .hero-cover {
+    position: absolute;
+    width: 72%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+    background: var(--card);
+    box-shadow: 0 10px 28px -12px color-mix(in srgb, var(--foreground) 40%, transparent);
+    transition: transform 0.25s ease;
+  }
+
+  .hero-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* The newest in front, in the middle; the two before it behind, tilted to the sides */
+  .hero-cover.is-0 {
+    left: 14%;
+    top: 18%;
+    z-index: 3;
+  }
+
+  .hero-cover.is-1 {
+    left: 0;
+    top: 4%;
+    z-index: 2;
+    transform: rotate(-6deg);
+  }
+
+  .hero-cover.is-2 {
+    right: 0;
+    top: 0;
+    z-index: 1;
+    transform: rotate(6deg);
+  }
+
+  .hero-cover:hover {
+    z-index: 4;
+    transform: translateY(-4px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-cover {
+      transition: none;
+    }
+  }
+</style>

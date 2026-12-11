@@ -1,0 +1,22 @@
+---
+/**
+ * App icons beside a page title, from 1024px up: a picture of what the page is about.
+ * Hidden from screen readers and the keyboard, because the same links follow in the page.
+ */
+import ProjectIcon from "./ProjectIcon.astro";
+
+type Props = {
+  items: { id: string; title: string; href: string }[];
+  /** Tailwind max width of the grid; the icons grow to fill four columns. */
+  class?: string;
+};
+const { items, class: className = "max-w-[30rem]" } = Astro.props;
+---
+
+<div class:list={["hidden w-full justify-self-end lg:grid grid-cols-4 gap-4", className]} aria-hidden="true">
+  {items.map(item => (
+    <a href={item.href} tabindex="-1" title={item.title} class="mosaic-icon">
+      <ProjectIcon id={item.id} fallback={item.title} size="fill" />
+    </a>
+  ))}
+</div>

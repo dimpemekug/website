@@ -6,13 +6,14 @@
  *   (slot `title`), contenuto libero (slot predefinito), riga di punti salienti (slot `stats`),
  *   altro contenuto sotto (slot `footer`) e colonna facoltativa a destra (slot `aside`).
  *   `class` sostituisce lo spazio sopra e sotto (predefinito `pb-14`).
- * - `list`: pagine elenco (Articoli, App, Guide, Archivio, Tag, Cerca…). Titolo e descrizione
- *   (slot `description`) allineati a sinistra, separati dal contenuto da una riga; `stats` è una
- *   riga di note sotto la descrizione.
+ * - `list`: pagine elenco (Articoli, App, Guide, Archivio, Tag, Cerca…), sul modello della testata
+ *   della home: pillola (slot `pill`, di solito HeroPill), titolo grande, sottotitolo (slot
+ *   `description`), riga dei conteggi (slot `stats`, di solito SiteCounts) e colonna facoltativa a
+ *   destra da 1024 px (slot `aside`: HeroIcons o le copertine degli articoli). Senza riga sotto.
  * - `detail`: articolo. Come `list`, centrato; sotto il titolo il contenuto libero (metadati).
  * - `plain`: documentazioni e privacy. Senza riquadro: percorso (slot `before`), titolo e descrizione.
  *
- * Scala dei titoli: `landing` 36/48/60 px (home) o 36/48 px (`size="md"`, Chi sono); `list` e
+ * Scala dei titoli: `landing` 36/48/60 px o 36/48 px (`size="md"`); `list` 36/48 px come la home;
  * `detail` 30/40 px; `plain` 30/36 px.
  */
 type Props = {
@@ -62,11 +63,43 @@ const hasDescription = Astro.slots.has("description");
   </section>
 )}
 
-{(variant === "list" || variant === "detail") && (
+{variant === "list" && (
   <header
-    class:list={["page-hero", variant === "detail" && "text-center", className]}
+    class:list={[
+      "grid grid-cols-1 items-center gap-10 pt-8 pb-8 sm:pt-14 sm:pb-10",
+      hasAside && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:gap-14",
+      className,
+    ]}
   >
-    <div class:list={["relative z-10", variant === "list" ? "max-w-2xl" : "mx-auto max-w-3xl"]}>
+    <div class="min-w-0">
+      <slot name="pill" />
+      {eyebrow && <p class="mb-3 text-sm font-semibold text-accent">{eyebrow}</p>}
+      <h1 class="max-w-2xl text-4xl font-bold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">
+        {transitionName ? (
+          <span transition:name={transitionName}>{title ?? <slot name="title" />}</span>
+        ) : (
+          title ?? <slot name="title" />
+        )}
+      </h1>
+      {hasDescription && (
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-foreground/80 sm:mt-5">
+          <slot name="description" />
+        </p>
+      )}
+      {hasStats && (
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-foreground/60">
+          <slot name="stats" />
+        </div>
+      )}
+      <slot />
+    </div>
+    {hasAside && <slot name="aside" />}
+  </header>
+)}
+
+{variant === "detail" && (
+  <header class:list={["page-hero text-center", className]}>
+    <div class="relative z-10 mx-auto max-w-3xl">
       {eyebrow && (
         <p class="mb-2 text-sm font-semibold text-accent">{eyebrow}</p>
       )}
@@ -78,7 +111,7 @@ const hasDescription = Astro.slots.has("description");
         )}
       </h1>
       {hasDescription && (
-        <p class:list={["text-sm sm:text-base text-foreground/65 leading-relaxed", variant === "list" ? "max-w-xl" : "mx-auto max-w-2xl"]}>
+        <p class="text-sm sm:text-base text-foreground/65 leading-relaxed mx-auto max-w-2xl">
           <slot name="description" />
         </p>
       )}

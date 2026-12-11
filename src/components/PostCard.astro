@@ -12,7 +12,7 @@ import "dayjs/locale/it";
 import ProjectIcon from "./ProjectIcon.astro";
 import { SITE } from "@/config";
 import { getEntryPath } from "@/utils/contentEntry";
-import { firstImageFromBody } from "@/utils/firstImage";
+import { postImage } from "@/utils/postImage";
 import { getReadingTime } from "@/utils/readingTime";
 import { postTopic } from "@/utils/postTopic";
 
@@ -31,9 +31,7 @@ type Props = {
 const { post, lang, app, featured = false, eager = false } = Astro.props;
 const { title, description, pubDatetime, tags } = post.data;
 const href = getEntryPath(post);
-const coverImage = "coverImage" in post.data ? post.data.coverImage : undefined;
-const ogImage = typeof post.data.ogImage === "string" ? post.data.ogImage : undefined;
-const image = coverImage?.src ?? ogImage ?? firstImageFromBody(post.body);
+const image = postImage(post);
 const topic = postTopic(tags, lang);
 const readingTime = post.body ? getReadingTime(post.body, lang) : null;
 const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYYY");

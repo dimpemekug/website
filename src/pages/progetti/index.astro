@@ -6,11 +6,20 @@ import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import ProjectsList from "@/components/ProjectsList.astro";
-import { sortProjects } from "@/utils/projectPlatforms";
+import HeroPill from "@/components/HeroPill.astro";
+import HeroIcons from "@/components/HeroIcons.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
+import { PINNED_PROJECT_IDS, getNewApp, isAvailable, sortAvailableFirst } from "@/utils/projectPlatforms";
 import { SITE } from "@/config";
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
 
-const projects = sortProjects(await getCollection("projects", ({ data }) => !data.draft));
+const projects = sortAvailableFirst(await getCollection("projects", ({ data }) => !data.draft));
+const newApp = getNewApp(projects);
+const availableCount = projects.filter(project => isAvailable(project.data)).length;
+const heroIcons = PINNED_PROJECT_IDS.slice(0, 8)
+  .map(id => projects.find(project => project.id === id))
+  .filter((project): project is (typeof projects)[number] => Boolean(project))
+  .map(project => ({ id: project.id, title: project.data.title, href: `/progetti/${project.id}/` }));
 
 const structuredData = [
   {
@@ -40,8 +49,15 @@ const structuredData = [
   <Header />
   <Breadcrumb />
   <main id="main-content" class="app-layout pb-16">
-    <PageHero variant="list" title="App">
-      <Fragment slot="description">App gratuite per Mac, iPhone, iPad e Android, senza pubblicità né acquisti in-app. Ognuna ha la sua guida e la sua privacy.</Fragment>
+    <PageHero variant="list" title={`${projects.length} app gratuite`}>
+      {newApp && (
+        <HeroPill slot="pill" href={`/progetti/${newApp.id}/`} label="Nuova" text={`${newApp.title}, ${newApp.subtitle}`} />
+      )}
+      <Fragment slot="description">Per Mac, iPhone, iPad, Android e Kindle, senza pubblicità né acquisti in-app. Ognuna ha la sua guida.</Fragment>
+      <SiteCounts slot="stats" lang="it" current="apps">
+        <span>{availableCount} disponibili · {projects.length - availableCount} in arrivo</span>
+      </SiteCounts>
+      <HeroIcons slot="aside" items={heroIcons} class="max-w-[26rem]" />
     </PageHero>
 
     {projects.length > 0 ? (

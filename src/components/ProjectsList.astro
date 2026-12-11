@@ -1,11 +1,22 @@
 ---
 /**
- * The app list page body, shared by /progetti/ and /en/projects/: platform filter and app cards.
- * Without JavaScript every app stays visible and the filter is hidden.
+ * The app list page body, shared by /progetti/ and /en/projects/: a filter bar that stays under the
+ * site header (search, platform, kind of app, only the apps available today), a line saying what is
+ * shown, and the app cards. The filters live in the address (?q=&platform=&type=&available=1).
+ * Platforms are buttons, the kind of app is a menu, so everything fits on one row on wide screens.
+ * Without JavaScript every app stays visible and the filter bar is hidden.
  */
 import type { CollectionEntry } from "astro:content";
 import ProjectCard from "./ProjectCard.astro";
-import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPlatforms";
+import {
+  APP_TYPE_LABELS,
+  APP_TYPE_ORDER,
+  PLATFORM_LABELS,
+  PLATFORM_ORDER,
+  getAppType,
+  getPlatforms,
+  isAvailable,
+} from "@/utils/projectPlatforms";
 
 type Props = {
   projects: (CollectionEntry<"projects"> | CollectionEntry<"projectsEn">)[];
@@ -13,94 +24,442 @@ type Props = {
 };
 
 const { projects, lang } = Astro.props;
-const base = lang === "en" ? "/en/projects/" : "/progetti/";
-const counts = new Map(
-  PLATFORM_ORDER.map(platform => [
-    platform,
-    projects.filter(project => getPlatforms(project.data.tags).includes(platform)).length,
-  ])
+const en = lang === "en";
+const base = en ? "/en/projects/" : "/progetti/";
+
+const platformCounts = new Map(
+  PLATFORM_ORDER.map(platform => [platform, projects.filter(p => getPlatforms(p.data.tags).includes(platform)).length])
 );
-const filters = PLATFORM_ORDER.filter(platform => (counts.get(platform) ?? 0) > 0);
-const allLabel = lang === "en" ? "All" : "Tutte";
-const filterLabel = lang === "en" ? "Filter by platform" : "Filtra per piattaforma";
+const platforms = PLATFORM_ORDER.filter(platform => (platformCounts.get(platform) ?? 0) > 0);
+
+// Kinds with a single app go under "Other", so the row stays short
+const rawTypeCounts = new Map(APP_TYPE_ORDER.map(type => [type, projects.filter(p => getAppType(p.data.applicationCategory) === type).length]));
+const types = APP_TYPE_ORDER.filter(type => type !== "other" && (rawTypeCounts.get(type) ?? 0) > 1);
+const typeOf = (category: string | undefined) => {
+  const type = getAppType(category);
+  return types.includes(type) ? type : "other";
+};
+const otherCount = projects.filter(p => typeOf(p.data.applicationCategory) === "other").length;
+const availableCount = projects.filter(p => isAvailable(p.data)).length;
+
+const text = en
+  ? {
+      search: "Find an app",
+      searchShort: "Search",
+      all: "All",
+      allTypes: "Kind: all",
+      platformGroup: "Platform",
+      typeGroup: "Kind of app",
+      available: "Available only",
+      clear: "Clear filters",
+      empty: "No app matches these filters.",
+    }
+  : {
+      search: "Cerca un'app",
+      searchShort: "Cerca",
+      all: "Tutte",
+      allTypes: "Tipo: tutti",
+      platformGroup: "Piattaforma",
+      typeGroup: "Tipo di app",
+      available: "Solo disponibili",
+      clear: "Togli i filtri",
+      empty: "Nessuna app con questi filtri.",
+    };
+
+// Words for the summary line, read by the script
+const summary = {
+  apps: en ? ["app", "apps"] : ["app", "app"],
+  for: en ? "for" : "per",
+  available: en ? "available" : "disponibili",
+  platforms: PLATFORM_LABELS[lang],
+  types: { ...APP_TYPE_LABELS[lang] },
+};
 ---
 
-<div data-project-filter class="mb-6 hidden flex-wrap gap-2" role="group" aria-label={filterLabel}>
-  <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
-    {allLabel} <span class="filter-count">{projects.length}</span>
-  </button>
-  {filters.map(platform => (
-    <button type="button" class="filter-chip" data-filter={platform} aria-pressed="false">
-      {PLATFORM_LABELS[lang][platform]} <span class="filter-count">{counts.get(platform)}</span>
-    </button>
-  ))}
+<div data-project-tools class="projects-bar hidden" data-summary={JSON.stringify(summary)}>
+  <div class="filters">
+    <div class="chip-row" role="group" aria-label={text.platformGroup}>
+      <button type="button" class="filter-chip" data-platform="all" aria-pressed="true">
+        {text.all} <span class="filter-count">{projects.length}</span>
+      </button>
+      {platforms.map(platform => (
+        <button type="button" class="filter-chip" data-platform={platform} aria-pressed="false">
+          {PLATFORM_LABELS[lang][platform]} <span class="filter-count">{platformCounts.get(platform)}</span>
+        </button>
+      ))}
+    </div>
+
+    <div class="controls">
+      <label class="type-select">
+        <span class="sr-only">{text.typeGroup}</span>
+        <select data-filter-type>
+          <option value="all">{text.allTypes}</option>
+          {types.map(type => (
+            <option value={type}>{APP_TYPE_LABELS[lang][type]} ({rawTypeCounts.get(type)})</option>
+          ))}
+          {otherCount > 0 && <option value="other">{APP_TYPE_LABELS[lang].other} ({otherCount})</option>}
+        </select>
+        <svg class="pointer-events-none size-3.5 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m6 9 6 6 6-6"></path>
+        </svg>
+      </label>
+
+      <button type="button" class="filter-chip" data-available aria-pressed="false">
+        <span class="check" aria-hidden="true"></span>
+        {text.available} <span class="filter-count">{availableCount}</span>
+      </button>
+
+      <label class="list-search">
+        <svg class="size-4 shrink-0 opacity-60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <span class="sr-only">{text.search}</span>
+        <input type="search" data-filter-search placeholder={text.searchShort} autocomplete="off" />
+      </label>
+    </div>
+  </div>
 </div>
+
+<p class="mt-1 mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-foreground/65" aria-live="polite">
+  <span data-filter-summary></span>
+  <button type="button" data-filter-clear hidden class="font-semibold text-accent hover:underline">{text.clear}</button>
+</p>
 
 <ul data-project-list class="grid gap-4 sm:grid-cols-2">
   {projects.map(project => (
-    <ProjectCard project={project} href={`${base}${project.id}/`} lang={lang} />
+    <ProjectCard project={project} href={`${base}${project.id}/`} lang={lang} typeOverride={typeOf(project.data.applicationCategory)} />
   ))}
 </ul>
+<p data-filter-empty hidden class="py-12 text-center text-foreground/65">{text.empty}</p>
 
 <style>
-  .filter-chip {
-    display: inline-flex;
-    align-items: center;
+  /* Stays under the site header from tablets up; on phones it would cover a quarter of the screen */
+  .projects-bar {
+    margin-inline: -0.5rem;
+    padding: 0 0.5rem 0.75rem;
+    background: var(--background);
+  }
+
+  @media (min-width: 640px) {
+    .projects-bar {
+      position: sticky;
+      top: var(--header-height, 4rem);
+      z-index: 30;
+      padding-top: 0.75rem;
+    }
+  }
+
+  .projects-bar.is-stuck {
+    border-bottom: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+  }
+
+  /* One row on phones, scrolled sideways like in an app */
+  .chip-row {
+    display: flex;
     gap: 0.375rem;
-    min-height: 2.25rem;
-    padding: 0.25rem 0.875rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+
+  .chip-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  @media (min-width: 640px) {
+    .chip-row {
+      flex-wrap: wrap;
+      overflow: visible;
+      margin-inline: 0;
+      padding-inline: 0;
+    }
+  }
+
+
+
+
+
+  .check {
+    width: 0.875rem;
+    height: 0.875rem;
+    border: 1.5px solid currentColor;
+    border-radius: 0.25rem;
+    opacity: 0.7;
+  }
+
+  [aria-pressed="true"] > .check {
+    background: currentColor;
+    box-shadow: inset 0 0 0 2px var(--foreground);
+    opacity: 1;
+  }
+
+  .list-search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.5rem;
+    padding: 0 0.875rem;
     border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
     border-radius: 999px;
+    background: var(--card);
+    color: var(--foreground);
+  }
+
+  .list-search:focus-within {
+    border-color: var(--accent);
+  }
+
+  .list-search input {
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    font-size: 0.875rem;
+    outline: none;
+  }
+
+  /* One row: platforms on the left, kind, "available only" and search on the right.
+     Narrower screens wrap the right-hand group under the platforms. */
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.625rem 0.75rem;
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-inline-start: auto;
+  }
+
+  .type-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .type-select select {
+    appearance: none;
+    width: 9.5rem;
+    text-overflow: ellipsis;
+    min-height: 2.5rem;
+    padding: 0.25rem 2rem 0.25rem 0.875rem;
+    border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    border-radius: 999px;
+    background: var(--card);
     font-size: 0.875rem;
     font-weight: 500;
     color: var(--foreground);
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
   }
 
-  .filter-chip:hover {
+  .type-select select:hover,
+  .type-select select:focus-visible {
     border-color: color-mix(in srgb, var(--accent) 50%, transparent);
   }
 
-  .filter-chip[aria-pressed="true"] {
+  .type-select select.is-set {
     background: var(--foreground);
     border-color: var(--foreground);
     color: var(--background);
   }
 
-  .filter-count {
-    font-size: 0.75rem;
-    opacity: 0.6;
+  .type-select svg {
+    position: absolute;
+    right: 0.75rem;
+  }
+
+  .type-select select.is-set + svg {
+    color: var(--background);
+  }
+
+  .list-search {
+    width: 11rem;
+  }
+
+  /* From laptops up everything stays on one row: the platforms scroll sideways when they don't
+     fit, with a fade on the side that has more, and the search gets narrower before anything wraps. */
+  @media (min-width: 1024px) {
+    .filters {
+      flex-wrap: nowrap;
+    }
+
+    .filters > .chip-row {
+      flex: 1 1 auto;
+      min-width: 0;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+    }
+
+    .filters > .chip-row.fade-end {
+      mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+    }
+
+    .filters > .chip-row.fade-start {
+      mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent);
+    }
+
+    .filters > .chip-row.fade-start.fade-end {
+      mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
+    }
+
+    .controls {
+      flex-shrink: 0;
+      flex-wrap: nowrap;
+    }
+
+    .list-search {
+      width: clamp(8.5rem, 16vw - 2rem, 11rem);
+    }
+  }
+
+  @media (max-width: 639px) {
+    .chip-row {
+      width: calc(100% + 2rem);
+    }
+
+    .controls {
+      width: 100%;
+      margin-inline-start: 0;
+    }
+
+    .list-search {
+      order: -1;
+      width: 100%;
+    }
   }
 </style>
 
 <script>
-  function initProjectFilter() {
-    const bar = document.querySelector<HTMLElement>("[data-project-filter]");
-    const list = document.querySelector<HTMLElement>("[data-project-list]");
-    if (!bar || !list) return;
-    bar.classList.remove("hidden");
-    bar.classList.add("flex");
+  type Summary = {
+    apps: [string, string];
+    for: string;
+    available: string;
+    platforms: Record<string, string>;
+    types: Record<string, string>;
+  };
 
-    const chips = [...bar.querySelectorAll<HTMLButtonElement>("[data-filter]")];
+  function initProjectFilter() {
+    const bar = document.querySelector<HTMLElement>("[data-project-tools]");
+    const list = document.querySelector<HTMLElement>("[data-project-list]");
+    const search = bar?.querySelector<HTMLInputElement>("[data-filter-search]");
+    const summaryEl = document.querySelector<HTMLElement>("[data-filter-summary]");
+    const clear = document.querySelector<HTMLButtonElement>("[data-filter-clear]");
+    const empty = document.querySelector<HTMLElement>("[data-filter-empty]");
+    const availableBtn = bar?.querySelector<HTMLButtonElement>("[data-available]");
+    if (!bar || !list || !search || !summaryEl || !clear || !empty || !availableBtn) return;
+    bar.classList.remove("hidden");
+
+    const words = JSON.parse(bar.dataset.summary ?? "{}") as Summary;
+    const platformChips = [...bar.querySelectorAll<HTMLButtonElement>("[data-platform]")];
+    const typeSelect = bar.querySelector<HTMLSelectElement>("[data-filter-type]");
+    if (!typeSelect) return;
+    const typeValues = [...typeSelect.options].map(option => option.value);
     const items = [...list.querySelectorAll<HTMLElement>("li[data-platforms]")];
 
-    const apply = (filter: string) => {
-      chips.forEach(chip => chip.setAttribute("aria-pressed", String(chip.dataset.filter === filter)));
+    // Sit right under the site header, and draw a line once the bar is stuck
+    const header = document.getElementById("main-header");
+    if (header) document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+    const sentinel = document.createElement("div");
+    bar.before(sentinel);
+    new IntersectionObserver(([entry]) => bar.classList.toggle("is-stuck", !entry.isIntersecting), {
+      rootMargin: `-${(header?.offsetHeight ?? 64) + 1}px 0px 0px 0px`,
+    }).observe(sentinel);
+
+    const params = new URL(window.location.href).searchParams;
+    const requestedPlatform = params.get("platform");
+    const requestedType = params.get("type");
+    const state = {
+      platform:
+        requestedPlatform && platformChips.some(chip => chip.dataset.platform === requestedPlatform) ? requestedPlatform : "all",
+      type: requestedType && typeValues.includes(requestedType) ? requestedType : "all",
+      available: params.get("available") === "1",
+      query: params.get("q") ?? "",
+    };
+    search.value = state.query;
+
+    const apply = () => {
+      const query = state.query.trim().toLowerCase();
+      // Fade the platform row on the side that is cut off
+    const platformRow = bar.querySelector<HTMLElement>(".filters > .chip-row");
+    const updateFade = () => {
+      if (!platformRow) return;
+      const max = platformRow.scrollWidth - platformRow.clientWidth;
+      platformRow.classList.toggle("fade-start", platformRow.scrollLeft > 2);
+      platformRow.classList.toggle("fade-end", max > 2 && platformRow.scrollLeft < max - 2);
+    };
+    platformRow?.addEventListener("scroll", updateFade, { passive: true });
+    new ResizeObserver(updateFade).observe(bar);
+
+    platformChips.forEach(chip => chip.setAttribute("aria-pressed", String(chip.dataset.platform === state.platform)));
+      typeSelect.value = state.type;
+      typeSelect.classList.toggle("is-set", state.type !== "all");
+      availableBtn.setAttribute("aria-pressed", String(state.available));
+
+      let shown = 0;
       items.forEach(item => {
-        const platforms = (item.dataset.platforms ?? "").split(" ");
-        item.hidden = filter !== "all" && !platforms.includes(filter);
+        const visible =
+          (state.platform === "all" || (item.dataset.platforms ?? "").split(" ").includes(state.platform)) &&
+          (state.type === "all" || item.dataset.type === state.type) &&
+          (!state.available || item.dataset.available === "true") &&
+          (!query || (item.dataset.search ?? "").includes(query));
+        item.hidden = !visible;
+        if (visible) shown++;
       });
+
+      // "4 app per Android" / "3 apps available for Mac · Media"
+      const filtered = state.platform !== "all" || state.type !== "all" || state.available || query;
+      const parts = [`${shown} ${words.apps[shown === 1 ? 0 : 1]}`];
+      if (state.available) parts.push(words.available);
+      const scope = [
+        state.platform !== "all" ? words.platforms[state.platform] : "",
+        state.type !== "all" ? words.types[state.type] : "",
+        query ? `«${state.query.trim()}»` : "",
+      ].filter(Boolean);
+      summaryEl.textContent = scope.length ? `${parts.join(" ")} ${words.for} ${scope.join(" · ")}` : parts.join(" ");
+      clear.hidden = !filtered;
+      empty.hidden = shown > 0;
+
       const url = new URL(window.location.href);
-      if (filter === "all") url.searchParams.delete("platform");
-      else url.searchParams.set("platform", filter);
+      const set = (key: string, value: string | null) =>
+        value ? url.searchParams.set(key, value) : url.searchParams.delete(key);
+      set("q", query ? state.query.trim() : null);
+      set("platform", state.platform !== "all" ? state.platform : null);
+      set("type", state.type !== "all" ? state.type : null);
+      set("available", state.available ? "1" : null);
       history.replaceState(history.state, "", url);
     };
 
-    chips.forEach(chip => chip.addEventListener("click", () => apply(chip.dataset.filter ?? "all")));
+    platformChips.forEach(chip =>
+      chip.addEventListener("click", () => {
+        state.platform = chip.dataset.platform ?? "all";
+        apply();
+        chip.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+      })
+    );
+    typeSelect.addEventListener("change", () => {
+      state.type = typeSelect.value;
+      apply();
+    });
+    availableBtn.addEventListener("click", () => {
+      state.available = !state.available;
+      apply();
+    });
+    search.addEventListener("input", () => {
+      state.query = search.value;
+      apply();
+    });
+    clear.addEventListener("click", () => {
+      Object.assign(state, { platform: "all", type: "all", available: false, query: "" });
+      search.value = "";
+      apply();
+    });
 
-    // A link like /progetti/?platform=mac opens the list already filtered
-    const requested = new URL(window.location.href).searchParams.get("platform");
-    if (requested && chips.some(chip => chip.dataset.filter === requested)) apply(requested);
+    apply();
   }
 
   document.addEventListener("astro:page-load", initProjectFilter);

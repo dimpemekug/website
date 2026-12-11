@@ -1,27 +1,34 @@
 ---
 /**
  * One app in the app list: icon, name, one-line subtitle and platforms. The whole card is the link;
- * `data-platforms` lets the platform filter of the list show or hide it.
+ * the data attributes let the filters of the list (platform, type, availability, search) show or hide it.
  */
 import type { CollectionEntry } from "astro:content";
 import ProjectIcon from "./ProjectIcon.astro";
 import { useTranslations } from "@/i18n/utils";
-import { PLATFORM_LABELS, getPlatforms, projectSubtitle } from "@/utils/projectPlatforms";
+import { PLATFORM_LABELS, getAppType, getPlatforms, isAvailable, projectSubtitle } from "@/utils/projectPlatforms";
 
 type Props = {
   project: CollectionEntry<"projects"> | CollectionEntry<"projectsEn">;
   href: string;
   lang?: "it" | "en";
+  /** Kind used by the list filter, when the list folds rare kinds into "other". */
+  typeOverride?: string;
 };
 
-const { project, href, lang = "it" } = Astro.props;
-const { title, seoTitle, description, tags, storeStatus } = project.data;
+const { project, href, lang = "it", typeOverride } = Astro.props;
+const { title, seoTitle, description, tags, storeStatus, applicationCategory } = project.data;
 const t = useTranslations(lang);
 const platforms = getPlatforms(tags);
 const subtitle = projectSubtitle(seoTitle, description);
 ---
 
-<li data-platforms={platforms.join(" ")}>
+<li
+  data-platforms={platforms.join(" ")}
+  data-type={typeOverride ?? getAppType(applicationCategory)}
+  data-available={String(isAvailable(project.data))}
+  data-search={`${title} ${subtitle} ${description}`.toLowerCase()}
+>
   <a
     href={href}
     class="group flex h-full min-w-0 items-start gap-4 rounded-2xl border border-border/30 bg-(--card) p-4 transition-colors duration-200 hover:border-accent/40"

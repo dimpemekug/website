@@ -1,0 +1,53 @@
+---
+/**
+ * The site's numbers as links, under every page title: "24 app · 22 guide · 91 articoli".
+ * The section you are in is bold and marked as the current page; anything passed in the slot
+ * (page number, apps still coming) follows after a thin separator.
+ */
+import { getCollection } from "astro:content";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { useTranslations } from "@/i18n/utils";
+
+type Props = { lang: "it" | "en"; current?: "apps" | "guides" | "posts" };
+const { lang, current } = Astro.props;
+const en = lang === "en";
+const t = useTranslations(lang);
+
+const [projects, docs, posts] = await Promise.all([
+  getCollection(en ? "projectsEn" : "projects", ({ data }) => !data.draft),
+  getCollection(en ? "docsEn" : "docs", ({ data }) => !data.draft),
+  getCollection(en ? "blogEn" : "blog"),
+]);
+
+const items = [
+  { key: "apps", href: en ? "/en/projects/" : "/progetti/", label: `${projects.length} ${t("home.count_apps")}` },
+  {
+    key: "guides",
+    href: en ? "/en/docs/" : "/docs/",
+    label: `${new Set(docs.map(doc => doc.data.project || doc.id.split("/")[0])).size} ${t("home.count_guides")}`,
+  },
+  { key: "posts", href: en ? "/en/posts/" : "/posts/", label: `${getSortedPosts(posts).length} ${t("home.count_posts")}` },
+];
+const hasExtra = Astro.slots.has("default");
+---
+
+<p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-foreground/60">
+  {items.map((item, index) => (
+    <>
+      {index > 0 && <span aria-hidden="true">·</span>}
+      <a
+        href={item.href}
+        aria-current={item.key === current ? "page" : undefined}
+        class:list={["hover:text-accent", item.key === current && "font-semibold text-foreground"]}
+      >
+        {item.label}
+      </a>
+    </>
+  ))}
+  {hasExtra && (
+    <>
+      <span class="mx-1 h-3.5 w-px bg-border" aria-hidden="true"></span>
+      <slot />
+    </>
+  )}
+</p>

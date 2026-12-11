@@ -5,7 +5,26 @@ import Footer from "@/components/Footer.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import DocsIndex from "@/components/DocsIndex.astro";
+import HeroPill from "@/components/HeroPill.astro";
+import HeroIcons from "@/components/HeroIcons.astro";
+import SiteCounts from "@/components/SiteCounts.astro";
+import { getCollection } from "astro:content";
+import { sortProjects } from "@/utils/projectPlatforms";
+import { latestGuideProject } from "@/utils/latestGuide";
 import { SITE } from "@/config";
+const [guideDocs, guideProjects] = await Promise.all([
+  getCollection("docsEn", ({ data }) => !data.draft),
+  getCollection("projectsEn", ({ data }) => !data.draft),
+]);
+const withGuide = new Set(guideDocs.map(doc => doc.data.project || doc.id.split("/")[0]));
+const guideApps = sortProjects(guideProjects.filter(project => withGuide.has(project.id) && project.id !== "manga-extensions"));
+const heroIcons = guideApps.slice(0, 8).map(project => ({
+  id: project.id,
+  title: project.data.title,
+  href: `/en/projects/${project.id}/docs/`,
+}));
+const updatedId = latestGuideProject("en");
+const updated = guideProjects.find(project => project.id === updatedId);
 ---
 
 <Layout
@@ -17,7 +36,14 @@ import { SITE } from "@/config";
 
   <main id="main-content" class="app-layout pb-20">
     <PageHero variant="list" title="App guides">
-      <Fragment slot="description">How to use the apps, step by step: installation, features and common questions.</Fragment>
+      {updated && (
+        <HeroPill slot="pill" href={`/en/projects/${updated.id}/docs/`} label="Updated" text={`${updated.data.title} guide`} />
+      )}
+      <Fragment slot="description">How to use each app, step by step: installation, features and common questions.</Fragment>
+      <SiteCounts slot="stats" lang="en" current="guides">
+        <span>{guideDocs.length} pages</span>
+      </SiteCounts>
+      <HeroIcons slot="aside" items={heroIcons} class="max-w-[26rem]" />
     </PageHero>
 
     <DocsIndex lang="en" />
