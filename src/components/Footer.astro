@@ -3,7 +3,8 @@ import type { HTMLAttributes } from "astro/types";
 import { getCollection } from "astro:content";
 import { SOCIALS } from "@/constants";
 import { SITE } from "@/config";
-import Logo from "./Logo.astro";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { getEntryPath } from "@/utils/contentEntry";
 import { getLangFromUrl, useTranslations, getAlternateUrl, localePath } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
 import { PLATFORM_LABELS, PLATFORM_ORDER, getPlatforms } from "@/utils/projectPlatforms";
@@ -24,13 +25,14 @@ const platformLinks = PLATFORM_ORDER
   }))
   .filter(link => link.count > 0);
 
-const exploreLinks = [
-  { href: localePath(lang, "/"), label: t("nav.home") },
-  { href: `${projectsBase}/`, label: t("nav.projects") },
-  { href: localePath(lang, "/docs/"), label: t("footer.docs") },
-  { href: localePath(lang, "/posts/"), label: t("nav.posts") },
-  { href: localePath(lang, "/about/"), label: t("nav.about") },
-];
+// The three latest articles, a place to keep reading from the bottom of any page
+const latestPosts = getSortedPosts(await getCollection(lang === "en" ? "blogEn" : "blog")).slice(0, 3);
+const postDate = new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "it-IT", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  timeZone: SITE.timezone,
+});
 
 // Archive, search, feed and privacy: a column on wider screens, one line of links on phones,
 // where the header menu has the main sections but not these
@@ -56,6 +58,11 @@ const socialLinks = SOCIALS.map(social => ({
 }));
 const mailLink = socialLinks.find(social => social.href.startsWith("mailto:"));
 const mailAddress = mailLink?.href.replace(/^mailto:/, "").split("?")[0];
+// Contacts as a list with icons: the address or the profile without its "https://"
+const contacts = socialLinks.map(social => ({
+  ...social,
+  text: social.href.startsWith("mailto:") ? mailAddress : social.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""),
+}));
 
 const alternateLang = lang === "it" ? "en" : "it";
 const alternateUrl =
@@ -73,66 +80,67 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
 ---
 
 <footer
-  class:list={["footer-wrapper", { "mt-auto": !noMarginTop }, className]}
+  class:list={["footer-wrapper overflow-hidden", { "mt-auto": !noMarginTop }, className]}
   role="contentinfo"
   {...attrs}
 >
   <div class="h-px w-full bg-border/30"></div>
 
-  <div class="app-layout py-10 sm:py-12">
-    <div class="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-[1.6fr_1fr_1fr_1fr] md:gap-10">
-      <!-- Brand column -->
-      <div class="col-span-2 flex flex-col gap-3 md:col-span-1">
-        <a
-          href={localePath(lang, "/")}
-          aria-label={t("footer.home_label")}
-          class="group footer-home-link relative flex w-fit items-center rounded-md"
-        >
-          <Logo class="text-xl sm:text-2xl" />
-          <span class="sr-only">{SITE.title}</span>
-        </a>
-        <p class="max-w-xs text-sm leading-relaxed text-foreground/70">
+  <div class="app-layout pt-12 sm:pt-16">
+    <div class="grid grid-cols-1 gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1.3fr_1fr_0.9fr]">
+      <!-- Invitation, then the ways to get in touch -->
+      <div class="flex flex-col gap-4">
+        <p class="max-w-sm text-2xl leading-snug font-bold tracking-tight text-foreground sm:text-[1.75rem]">
+          {t("footer.invite")}
+        </p>
+        <p class="max-w-sm text-sm leading-relaxed text-foreground/70">
           {t("footer.tagline").replace("{count}", String(projects.length))}
         </p>
         {mailLink && (
-          <p class="text-sm text-foreground/70">
-            {t("footer.write")}{" "}
-            <a href={mailLink.href} class="font-medium text-foreground transition-colors hover:text-accent">{mailAddress}</a>
-          </p>
+          <a href={mailLink.href} class="tap-area inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-accent hover:underline">
+            {t("footer.write_cta")} <span aria-hidden="true">→</span>
+          </a>
         )}
-        <ul class="mt-1 flex items-center gap-2" role="list">
-          {socialLinks.map(social => (
+        <ul class="mt-1 flex flex-col" role="list">
+          {contacts.map(contact => (
             <li>
               <a
-                href={social.href}
-                target={social.isExternal ? "_blank" : undefined}
-                rel={social.isExternal ? "noopener noreferrer" : undefined}
-                aria-label={social.label}
-                title={social.label}
-                class="footer-icon-btn group"
+                href={contact.href}
+                target={contact.isExternal ? "_blank" : undefined}
+                rel={contact.isExternal ? "noopener noreferrer" : undefined}
+                title={contact.label}
+                class="footer-link inline-flex min-h-11 items-center gap-2.5"
               >
-                <social.icon class="size-4.5 fill-transparent stroke-foreground/70 stroke-[1.5px] transition-colors duration-200 group-hover:stroke-accent" aria-hidden="true" />
+                <contact.icon class="size-4 shrink-0 fill-transparent stroke-current stroke-[1.75px]" aria-hidden="true" />
+                <span>{contact.text}</span>
               </a>
             </li>
           ))}
         </ul>
-
-        <!-- Phones: the pages the header menu does not have -->
-        <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm sm:hidden" role="list" aria-label={t("footer.resources")}>
-          {moreLinks.map(link => (
-            <li><a href={link.href} class="footer-link inline-flex min-h-11 items-center">{link.label}</a></li>
-          ))}
-        </ul>
       </div>
 
-      <!-- Link columns: from 640px; on phones the header menu and the line above cover them -->
-      <nav aria-labelledby="footer-explore-heading" class="hidden sm:block">
-        <p id="footer-explore-heading" class="footer-heading">{t("footer.explore")}</p>
-        <ul class="footer-list" role="list">
-          {exploreLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
-        </ul>
-      </nav>
+      <!-- The latest articles -->
+      {latestPosts.length > 0 && (
+        <nav aria-labelledby="footer-latest-heading">
+          <p id="footer-latest-heading" class="footer-heading">{t("footer.latest")}</p>
+          <ul class="flex flex-col gap-4" role="list">
+            {latestPosts.map(post => (
+              <li>
+                <a href={getEntryPath(post)} class="group block">
+                  <span class="block text-sm leading-snug font-medium text-foreground/85 transition-colors group-hover:text-accent">
+                    {post.data.title}
+                  </span>
+                  <time class="mt-1 block text-xs text-foreground/50" datetime={post.data.pubDatetime.toISOString()}>
+                    {postDate.format(post.data.pubDatetime)}
+                  </time>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
+      <!-- Apps by platform: from 640px; on phones the header menu has the app list -->
       <nav aria-labelledby="footer-apps-heading" class="hidden sm:block">
         <p id="footer-apps-heading" class="footer-heading">{t("footer.apps")}</p>
         <ul class="footer-list" role="list">
@@ -151,16 +159,20 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
         </ul>
       </nav>
 
-      <nav aria-labelledby="footer-more-heading" class="hidden sm:block">
+      <!-- Archive, search, feed, privacy: a column, or one line of links on phones -->
+      <nav aria-labelledby="footer-more-heading">
         <p id="footer-more-heading" class="footer-heading">{t("footer.resources")}</p>
-        <ul class="footer-list" role="list">
-          {moreLinks.map(link => <li><a href={link.href} class="footer-link">{link.label}</a></li>)}
+        <ul class="footer-list footer-list-more" role="list">
+          {moreLinks.map(link => (
+            <li><a href={link.href} class="footer-link">{link.label}</a></li>
+          ))}
         </ul>
       </nav>
     </div>
 
-    <!-- Bottom bar: the promise (to the privacy page), then copyright and language -->
-    <div class="mt-10 h-px w-full bg-border/30" aria-hidden="true"></div>
+    <!-- Bottom bar: the promise (to the privacy page), copyright, language. "Back to top" is the
+         floating button the layout already has. -->
+    <div class="mt-12 h-px w-full bg-border/30" aria-hidden="true"></div>
 
     <div class="mt-4 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
       <a href={privacyHref} class="inline-flex min-h-11 items-center gap-2 text-sm text-foreground/70 transition-colors hover:text-accent sm:order-2">
@@ -173,34 +185,49 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
       <!-- Phones: copyright and language on one row; wider: copyright left, language right -->
       <div class="flex w-full items-center justify-between gap-3 sm:contents">
         <p class="text-xs text-foreground/55 sm:order-1">&copy; {currentYear} {SITE.title}</p>
-        <a
-          href={alternateUrl}
-          data-lang-switch
-          hreflang={alternateLang}
-          lang={alternateLang}
-          class="filter-chip sm:order-3"
-          aria-label={t("footer.switch_lang")}
-        >
-          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
-          </svg>
-          {alternateLang === "en" ? "English" : "Italiano"}
-        </a>
+        <div class="flex items-center gap-2 sm:order-3">
+          <a
+            href={alternateUrl}
+            data-lang-switch
+            hreflang={alternateLang}
+            lang={alternateLang}
+            class="filter-chip"
+            aria-label={t("footer.switch_lang")}
+          >
+            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle><path d="M3.6 9h16.8M3.6 15h16.8M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
+            </svg>
+            {alternateLang === "en" ? "English" : "Italiano"}
+          </a>
+        </div>
       </div>
     </div>
+  </div>
+
+  <!-- The name across the whole width: decoration only (the header has the logo), so it is
+       hidden from screen readers and search. An SVG with textLength fills the width exactly. -->
+  <div class="app-layout mt-6 select-none sm:mt-8" aria-hidden="true" data-pagefind-ignore>
+    <svg class="footer-wordmark block w-full" viewBox="0 0 1000 196" preserveAspectRatio="xMidYMax meet" focusable="false">
+      <defs>
+        <linearGradient id="footer-wordmark-fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="currentColor" stop-opacity="0.14"></stop>
+          <stop offset="0.75" stop-color="currentColor" stop-opacity="0.05"></stop>
+          <stop offset="1" stop-color="currentColor" stop-opacity="0"></stop>
+        </linearGradient>
+      </defs>
+      <text x="0" y="150" textLength="1000" lengthAdjust="spacingAndGlyphs" fill="url(#footer-wordmark-fade)">{SITE.title.replace(/\..*$/, "")}</text>
+    </svg>
   </div>
 </footer>
 
 <style>
-  .footer-home-link {
-    outline-offset: 4px;
-  }
-
   .footer-heading {
-    margin-bottom: 0.75rem;
-    font-size: 0.875rem;
+    margin-bottom: 0.875rem;
+    font-size: 0.75rem;
     font-weight: 600;
-    color: var(--foreground);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--foreground) 55%, transparent);
     user-select: none;
   }
 
@@ -208,6 +235,21 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
     display: flex;
     flex-direction: column;
     gap: 0.5rem;
+  }
+
+  /* Phones: archive, search, feed and privacy on one line, each 44px tall */
+  @media (max-width: 639px) {
+    .footer-list-more {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 0 1rem;
+    }
+
+    .footer-list-more .footer-link {
+      display: inline-flex;
+      min-height: 2.75rem;
+      align-items: center;
+    }
   }
 
   .footer-link {
@@ -221,21 +263,10 @@ const { noMarginTop = false, class: className, lang: _lang, alternateHref: _alte
     color: var(--accent);
   }
 
-  /* Profile links: round like the chips, 44px for a finger */
-  .footer-icon-btn {
-    display: flex;
-    width: 2.75rem;
-    height: 2.75rem;
-    align-items: center;
-    justify-content: center;
-    border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--color-border) 60%, transparent);
-    background: var(--card);
-    transition: border-color 0.2s ease;
-  }
-
-  .footer-icon-btn:hover,
-  .footer-icon-btn:focus-visible {
-    border-color: color-mix(in srgb, var(--accent) 50%, transparent);
+  .footer-wordmark {
+    color: var(--foreground);
+    font-size: 190px;
+    font-weight: 800;
+    letter-spacing: -0.04em;
   }
 </style>
