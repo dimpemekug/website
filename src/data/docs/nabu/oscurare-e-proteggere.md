@@ -13,7 +13,7 @@ Un riquadro nero disegnato sopra un testo lo nasconde alla vista, ma il testo re
 ### Segnare cosa oscurare
 
 - **Strumento Oscura** (sezione **Oscura** della barra Marcatura sul Mac, pulsante **Oscura** su iPhone e iPad): trascina sulle aree da togliere; su iPhone e iPad un tocco su una parola la segna.
-- **Trova e oscura…**: cerca parole e frasi così come sono scritte, con **Maiuscole e minuscole** e **Solo parole intere**. In **Trova anche** puoi far cercare a Nabu **Indirizzi email**, **Numeri di telefono**, **IBAN** (con il controllo delle cifre) e **Codici fiscali**. **Segna da oscurare** segna i risultati. Le pagine senza testo (scansioni non riconosciute) non si possono cercare e vengono elencate.
+- **Trova e oscura…** (sul Mac nel menu **Strumenti**; su iPhone e iPad tieni premuta la lente nella barra in alto, o toccala con lo strumento Oscura acceso): cerca parole e frasi così come sono scritte, con **Maiuscole e minuscole** e **Solo parole intere**. In **Trova anche** puoi far cercare a Nabu **Indirizzi email**, **Numeri di telefono**, **IBAN** (con il controllo delle cifre) e **Codici fiscali**. **Segna da oscurare** segna i risultati. Le pagine senza testo (scansioni non riconosciute) non si possono cercare e vengono elencate.
 - **Oscura pagine** segna pagine intere, compresa la parte nascosta dal ritaglio; su iPhone e iPad scegli le pagine in **Pagine intere**.
 
 Le aree segnate non cambiano ancora il documento: puoi controllarle, spostarle o toglierle.
@@ -37,7 +37,7 @@ Anche prima di applicare, Esporta, Estrai pagine e le altre uscite producono una
 
 ## Togli informazioni nascoste
 
-Un PDF porta con sé più di quello che si vede. **Togli informazioni nascoste…** (sul Mac nel menu **Archivio**, su iPhone e iPad nel menu del titolo) elenca ciò che ha trovato e lo toglie:
+Un PDF porta con sé più di quello che si vede. **Togli informazioni nascoste…** (sul Mac nel menu **Archivio**, su iPhone e iPad in **Protezione** nel menu del titolo) elenca ciò che ha trovato e lo toglie:
 
 - **Proprietà del documento**: titolo, autore, oggetto, parole chiave, programma, date e metadati XMP;
 - **Commenti e segni**;
@@ -55,7 +55,7 @@ La stessa pulizia c'è come opzione in [Esporta](/progetti/nabu/docs/salvare-esp
 
 ## Password e permessi
 
-In **Password e permessi…**:
+In **Password e permessi…** (menu **Archivio** sul Mac, **Protezione** nel menu del titolo su iPhone e iPad):
 
 - **Richiedi una password per aprire il documento**, da scrivere due volte;
 - **Richiedi una password proprietario per cambiare i permessi**, con **Consenti la stampa**, **Consenti la copia di testo e immagini** e **Consenti modifiche e riorganizzazione delle pagine**. Commenti, compilazione dei moduli e accessibilità restano sempre permessi.

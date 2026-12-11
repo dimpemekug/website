@@ -21,7 +21,7 @@ In some cases the text can't be rewritten: text recognized on top of a scan, or 
 
 ## Find and Replace
 
-**Tools › Find and Replace…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; on iPhone and iPad from the search button) searches the whole document. Type in **Find** and **Replace With**; leaving the second field empty removes the text found. The options are **Match Case** and **Whole Words Only**. **Replace** changes one occurrence, **Replace All** all of them.
+**Tools › Find and Replace…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; on iPhone and iPad the magnifier in the top bar) searches the whole document. Type in **Find** and **Replace With**; leaving the second field empty removes the text found. The options are **Match Case** and **Whole Words Only**. **Replace** changes one occurrence, **Replace All** all of them.
 
 The new text takes the font, size, and color of the text it replaces, and the rest of the line moves to make room. The invisible text of recognized scans can be found but not replaced. With the document in **Read Only**, only searching is left.
 

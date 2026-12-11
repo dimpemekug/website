@@ -33,4 +33,4 @@ Per aggiungere pagine a un documento aperto vedi [Pagine e contenuti](/progetti/
 ## Passare a un altro dispositivo
 
 - **Handoff**: il documento che stai leggendo compare sull'altro dispositivo, alla stessa pagina e con lo stesso strumento. Funziona con i file in iCloud Drive, comprese le cartelle condivise; quando lo riprendi dall'altra parte, Nabu salva il documento.
-- **Invia con AirDrop…** (menu **Archivio** sul Mac, menu del titolo su iPhone e iPad) manda il file a un dispositivo vicino; serve per i file che non sono in iCloud. Prima salva le modifiche.
+- **Invia con AirDrop…** (menu **Archivio** sul Mac; su iPhone e iPad **AirDrop**, nella prima fila del menu del titolo) manda il file a un dispositivo vicino; serve per i file che non sono in iCloud. Prima salva le modifiche.

@@ -21,7 +21,7 @@ In alcuni casi il testo non si può riscrivere: un testo riconosciuto sopra una 
 
 ## Trova e sostituisci
 
-**Strumenti › Trova e sostituisci…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; su iPhone e iPad dal pulsante di ricerca) cerca in tutto il documento. Scrivi in **Trova** e **Sostituisci con**; lasciando vuoto il secondo campo il testo trovato viene tolto. Le opzioni sono **Maiuscole e minuscole** e **Solo parole intere**. **Sostituisci** cambia un'occorrenza, **Sostituisci tutto** tutte.
+**Strumenti › Trova e sostituisci…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; su iPhone e iPad la lente nella barra in alto) cerca in tutto il documento. Scrivi in **Trova** e **Sostituisci con**; lasciando vuoto il secondo campo il testo trovato viene tolto. Le opzioni sono **Maiuscole e minuscole** e **Solo parole intere**. **Sostituisci** cambia un'occorrenza, **Sostituisci tutto** tutte.
 
 Il testo nuovo prende carattere, corpo e colore di quello che sostituisce, e il resto della riga si sposta per fargli posto. Il testo invisibile delle scansioni riconosciute si trova ma non si sostituisce. Con il documento in **Sola lettura** resta solo la ricerca.
 

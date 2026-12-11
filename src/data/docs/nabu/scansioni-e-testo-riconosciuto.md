@@ -14,7 +14,7 @@ Per aggiungere pagine scansionate a un documento aperto usa **Pagine › + › S
 
 ## Riconosci testo
 
-Una scansione è fatta di immagini: senza testo non si cerca, non si copia e non si legge ad alta voce. **Riconosci testo** (menu **Strumenti** sul Mac, menu del titolo su iPhone e iPad) legge le pagine e mette sopra il testo riconosciuto, invisibile: l'aspetto della pagina non cambia.
+Una scansione è fatta di immagini: senza testo non si cerca, non si copia e non si legge ad alta voce. **Riconosci testo** (menu **Strumenti** sul Mac, **Strumenti** nel menu del titolo su iPhone e iPad) legge le pagine e mette sopra il testo riconosciuto, invisibile: l'aspetto della pagina non cambia.
 
 - Lavora solo sulle pagine che non hanno già testo; se tutte ce l'hanno compare **Niente da riconoscere**.
 - La lingua si riconosce da sola, senza sceglierla.
@@ -24,7 +24,7 @@ Lo stesso si fa all'esportazione con **Rendi ricercabile il testo scansionato (O
 
 ## Migliora scansione
 
-**Migliora scansione…** (menu **Pagine** sul Mac, menu del titolo su iPhone e iPad) sistema le pagine fotografate o scansionate male. Un'anteprima mostra **Prima** e **Dopo**.
+**Migliora scansione…** (menu **Pagine** sul Mac, **Strumenti** nel menu del titolo su iPhone e iPad) sistema le pagine fotografate o scansionate male. Un'anteprima mostra **Prima** e **Dopo**.
 
 | Opzione | All'inizio | Cosa fa |
 | :--- | :--- | :--- |

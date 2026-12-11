@@ -27,7 +27,7 @@ All'avvio si apre la finestra di benvenuto con i documenti recenti. I documenti 
 
 ## L'app su iPhone e iPad
 
-All'avvio c'è il browser dei documenti di sistema, con **Nuovo documento** e **Scansiona documenti**. Dentro un documento, i comandi stanno nel **menu del titolo** (tocca il nome del documento), nel menu **…** e nella barra in basso. Le differenze sono in [iPhone e iPad](/progetti/nabu/docs/iphone-e-ipad).
+All'avvio c'è il browser dei documenti di sistema, con **Nuovo documento** e **Scansiona documenti**. Dentro un documento, i comandi stanno nel **menu del titolo** (tocca il nome del documento), con i sottomenu **Strumenti**, **Pagine** e **Protezione**, nella barra in alto e nella barra in basso. Le differenze sono in [iPhone e iPad](/progetti/nabu/docs/iphone-e-ipad).
 
 ## I documenti restano tuoi
 

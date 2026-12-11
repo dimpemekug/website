@@ -55,6 +55,10 @@
     "mac/02-annotate": {
       "it": "Un rapporto con una frase evidenziata e una nota; l'elenco delle annotazioni mostra il commento con le risposte",
       "en": "A report with a highlighted sentence and a note; the annotation list shows the comment with its replies"
+    },
+    "ipad/03-fill-sign": {
+      "it": "Un modulo di richiesta d'affitto su iPad in orizzontale, con i campi compilati",
+      "en": "A rental application form on iPad in landscape, with its fields filled in"
     }
   }
 }

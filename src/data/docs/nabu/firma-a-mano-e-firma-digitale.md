@@ -10,7 +10,7 @@ Nabu ha due tipi di firma: quella **a mano**, un'immagine della tua firma messa 
 
 ## Firma a mano
 
-Sul Mac scegli **Strumenti › Firma…**; su iPhone e iPad tocca **Firma** nella barra in basso. Con **Nuova firma…** la crei in tre modi:
+Sul Mac scegli **Strumenti › Firma…**; su iPhone e iPad tocca **Firma** nella barra in basso (tenendolo premuto scegli **Firma a mano…**). Con **Nuova firma…** la crei in tre modi:
 
 - **Disegna**: con il trackpad o il mouse sul Mac, con il dito o Apple Pencil su iPhone e iPad;
 - **Scrivi**: scrivi il tuo nome e Nabu lo mostra in un carattere corsivo installato nel sistema;
@@ -22,7 +22,7 @@ Con **Sincronizza con iCloud** acceso (lo è all'inizio) le firme sono le stesse
 
 ## Firma digitale
 
-Scegli **Firma digitalmente…** (sul Mac nel menu **Archivio**, su iPhone e iPad nel menu del titolo del documento).
+Scegli **Firma digitalmente…** (sul Mac nel menu **Archivio**; su iPhone e iPad tieni premuto **Firma** nella barra in basso, oppure **Protezione** nel menu del titolo).
 
 1. **Certificato**: sul Mac scegli un'identità del portachiavi, oppure un **File del certificato (.p12)** con la sua **Password del certificato**. Su iPhone e iPad si usa il file .p12. Il file si legge solo per la firma e non viene salvato.
 2. **Motivo** e **Luogo**, facoltativi.

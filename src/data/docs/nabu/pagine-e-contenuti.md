@@ -8,14 +8,14 @@ section: "Modificare"
 
 ## Organizzare le pagine
 
-Sul Mac i comandi sono nel menu **Pagine** e nel menu contestuale delle miniature; su iPhone e iPad nel foglio **Pagine** (il pulsante con i quadratini in alto).
+Sul Mac i comandi sono nel menu **Pagine** e nel menu contestuale delle miniature; su iPhone e iPad nel foglio **Pagine** (il pulsante con i quadratini nella barra in alto) e nel sottomenu **Pagine** del menu del titolo.
 
 - **Ruota a sinistra** e **Ruota a destra** (<kbd>⌘</kbd> <kbd>L</kbd>, <kbd>⌘</kbd> <kbd>R</kbd>).
 - **Inserisci pagina vuota** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd>).
 - **Inserisci pagine da file…**: PDF e immagini, anche più file insieme, dopo la pagina corrente.
 - **Duplica pagine** ed **Elimina pagine** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd>, o <kbd>⌫</kbd> nelle miniature).
 - **Riordinare**: trascina le miniature. Su iPad, trascinando una miniatura in un'altra finestra di Nabu copi la pagina nell'altro documento.
-- **Ritaglia sulla selezione** (<kbd>⌘</kbd> <kbd>K</kbd>): traccia un'area con **Selezione rettangolare** e ritaglia la pagina su quella. Su iPhone e iPad **Ritaglia** è in fondo al menu **Annota**. Il ritaglio si può annullare.
+- **Ritaglia sulla selezione** (<kbd>⌘</kbd> <kbd>K</kbd>): traccia un'area con **Selezione rettangolare** e ritaglia la pagina su quella. Su iPhone e iPad scegli **Ritaglia pagina** (nel sottomenu **Pagine** del menu del titolo o nel menu di una miniatura) e trascina sulla parte da tenere. Il ritaglio si può annullare.
 
 Su iPhone e iPad, nel foglio **Pagine**, un tocco porta alla pagina; **Seleziona** permette di sceglierne più d'una; il pulsante **+** offre **Pagina vuota**, **Pagine da file…** e **Scansiona pagine…**, che aggiunge pagine dalla fotocamera.
 
@@ -45,11 +45,11 @@ Si sceglie anche da che numero partono le pagine, prefisso, primo numero e cifre
 
 **Filigrana…** scrive un testo su tutte le pagine, in **Diagonale** o **Orizzontale**, con la **Dimensione massima** (la scritta si rimpicciolisce per stare nella pagina), il **Colore** e l'**Opacità** (all'inizio rosso al 25%). Come l'intestazione, diventa parte della pagina e si toglie solo con Annulla. La filigrana è di solo testo.
 
-Su iPhone e iPad intestazione, filigrana ed etichette sono nel menu del titolo del documento.
+Su iPhone e iPad intestazione, filigrana ed etichette sono nel sottomenu **Pagine** del menu del titolo.
 
 ## Segnalibri, allegati e livelli
 
-Sul Mac stanno nella barra laterale; su iPhone e iPad nel foglio **Contenuti** (il pulsante con l'elenco in alto).
+Sul Mac stanno nella barra laterale; su iPhone e iPad nel foglio **Contenuti** (il pulsante con l'elenco: al centro della barra in alto su iPad, nel menu **…** su iPhone).
 
 - **Segnalibri**: **Aggiungi segnalibro** (<kbd>⌘</kbd> <kbd>D</kbd>) porta alla pagina corrente; poi **Rinomina…** o **Elimina**. L'[assistente](/progetti/nabu/docs/lettura-e-assistente) può suggerire nomi migliori.
 - **Allegati**: **Allega file…** o trascina i file nella barra laterale; ogni allegato si apre o si toglie, e sul Mac si salva con **Salva con nome…**. Sul Mac puoi anche trascinare un file in un punto della pagina per allegarlo lì.

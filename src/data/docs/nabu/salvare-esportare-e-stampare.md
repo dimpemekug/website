@@ -12,7 +12,7 @@ Nabu salva nel file che hai aperto. Con **Ottimizza per il web** acceso nelle [i
 
 ## Esporta
 
-**Esporta…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> sul Mac, menu del titolo su iPhone e iPad) scrive un file nuovo e lascia com'è l'originale. Prima scegli il **Formato**. In tutti i formati le aree segnate da oscurare escono già oscurate.
+**Esporta…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> sul Mac; su iPhone e iPad nella prima fila del menu del titolo) scrive un file nuovo e lascia com'è l'originale. Prima scegli il **Formato**. In tutti i formati le aree segnate da oscurare escono già oscurate.
 
 ### PDF
 

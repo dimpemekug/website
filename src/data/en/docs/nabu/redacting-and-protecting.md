@@ -13,7 +13,7 @@ A black box drawn over text hides it from view, but the text stays in the file a
 ### Marking what to redact
 
 - **Redact tool** (the **Redact** section of the Markup toolbar on the Mac, the **Redact** button on iPhone and iPad): drag over the areas to remove; on iPhone and iPad a tap on a word marks it.
-- **Find and Redact…**: looks for words and phrases as written, with **Match Case** and **Whole Words Only**. In **Also Find** Nabu can look for **Email addresses**, **Phone numbers**, **IBANs** (with the check digits verified), and **Italian tax codes**. **Mark for Redaction** marks the results. Pages without text (unrecognized scans) can't be searched and are listed.
+- **Find and Redact…** (the **Tools** menu on the Mac; on iPhone and iPad touch and hold the magnifier in the top bar, or tap it with the Redact tool on): looks for words and phrases as written, with **Match Case** and **Whole Words Only**. In **Also Find** Nabu can look for **Email addresses**, **Phone numbers**, **IBANs** (with the check digits verified), and **Italian tax codes**. **Mark for Redaction** marks the results. Pages without text (unrecognized scans) can't be searched and are listed.
 - **Redact Pages** marks whole pages, including the part hidden by cropping; on iPhone and iPad you pick the pages in **Whole Pages**.
 
 Marked areas don't change the document yet: you can check, move, or remove them.
@@ -37,7 +37,7 @@ Even before you apply, Export, Extract Pages, and the other outputs make an alre
 
 ## Remove Hidden Information
 
-A PDF carries more than what you see. **Remove Hidden Information…** (in the **File** menu on the Mac, in the title menu on iPhone and iPad) lists what it found and removes it:
+A PDF carries more than what you see. **Remove Hidden Information…** (in the **File** menu on the Mac, in **Protection** in the title menu on iPhone and iPad) lists what it found and removes it:
 
 - **Document Properties**: title, author, subject, keywords, application, dates, and XMP metadata;
 - **Comments and Markup**;
@@ -55,7 +55,7 @@ The same cleanup is an option in [Export](/en/projects/nabu/docs/saving-exportin
 
 ## Password and permissions
 
-In **Password and Permissions…**:
+In **Password and Permissions…** (the **File** menu on the Mac, **Protection** in the title menu on iPhone and iPad):
 
 - **Require a password to open the document**, typed twice;
 - **Require an owner password to change permissions**, with **Allow printing**, **Allow copying text and images**, and **Allow changes and page assembly**. Comments, form filling, and accessibility are always allowed.

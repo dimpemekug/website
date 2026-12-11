@@ -10,7 +10,7 @@ Nabu has two kinds of signature: a **handwritten** one, an image of your signatu
 
 ## Handwritten signature
 
-On the Mac choose **Tools › Sign…**; on iPhone and iPad tap **Sign** in the bottom bar. With **New Signature…** you create one in three ways:
+On the Mac choose **Tools › Sign…**; on iPhone and iPad tap **Sign** in the bottom bar (if you touch and hold it, choose **Handwritten Signature…**). With **New Signature…** you create one in three ways:
 
 - **Draw**: with the trackpad or mouse on the Mac, with your finger or Apple Pencil on iPhone and iPad;
 - **Type**: type your name and Nabu shows it in a script font installed on the system;
@@ -22,7 +22,7 @@ With **Sync with iCloud** on (it is at first) your signatures are the same on Ma
 
 ## Digital signature
 
-Choose **Sign Digitally…** (in the **File** menu on the Mac, in the document's title menu on iPhone and iPad).
+Choose **Sign Digitally…** (in the **File** menu on the Mac; on iPhone and iPad touch and hold **Sign** in the bottom bar, or use **Protection** in the title menu).
 
 1. **Certificate**: on the Mac pick an identity from the keychain, or a **Certificate File (.p12)** with its **Certificate Password**. On iPhone and iPad you use the .p12 file. The file is read only for the signature and isn't saved.
 2. **Reason** and **Location**, both optional.

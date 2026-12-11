@@ -8,17 +8,17 @@ section: "Leggere e confrontare"
 
 ## Vedere le pagine
 
-- **Disposizione pagine**: **Scorrimento continuo**, **Pagina singola**, **Due pagine continue** o **Due pagine** (menu **Vista** sul Mac, menu del titolo su iPhone e iPad).
+- **Disposizione pagine**: **Scorrimento continuo**, **Pagina singola**, **Due pagine continue** o **Due pagine** (menu **Vista** sul Mac; su iPhone e iPad la fila di icone **Disposizione pagine** nella sezione **Vista** del menu del titolo).
 - **Zoom** sul Mac: **Dimensioni reali** (<kbd>⌘</kbd> <kbd>0</kbd>), **Adatta alla larghezza** (<kbd>⌘</kbd> <kbd>9</kbd>), **Ingrandisci** e **Riduci**. Con la larghezza della pagina, la pagina segue la finestra quando la ridimensioni, finché non cambi lo zoom.
 - Nel tema scuro l'interfaccia è scura ma le pagine restano con i loro colori.
 
 ## Sola lettura
 
-**Sola lettura** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, menu del titolo su iPhone e iPad) blocca tutto ciò che cambierebbe il documento: utile per leggere senza paura di spostare qualcosa. Si accende da sola per i file firmati digitalmente, per quelli che non si possono modificare e per l'azione di Comandi Rapidi **Apri PDF in sola lettura**. Estrarre o esportare pagine resta possibile, perché crea un file nuovo.
+**Sola lettura** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) blocca tutto ciò che cambierebbe il documento: utile per leggere senza paura di spostare qualcosa. Si accende da sola per i file firmati digitalmente, per quelli che non si possono modificare e per l'azione di Comandi Rapidi **Apri PDF in sola lettura**. Estrarre o esportare pagine resta possibile, perché crea un file nuovo.
 
 ## Vista di lettura
 
-**Vista di lettura** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, menu del titolo su iPhone e iPad) mostra il testo in paragrafi, come una pagina web, con titoli, elenchi, tabelle e immagini al loro posto. Quando la chiudi torni alla pagina a cui eri arrivato.
+**Vista di lettura** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) mostra il testo in paragrafi, come una pagina web, con titoli, elenchi, tabelle e immagini al loro posto. Quando la chiudi torni alla pagina a cui eri arrivato.
 
 Nel menu **Testo e aspetto** scegli la dimensione del testo, la **Larghezza della colonna** (**Stretta**, **Media**, **Larga**, **Tutta la larghezza**) e l'**Aspetto** (**Automatico**, **Chiaro**, **Scuro**). Un documento senza testo invita a usare [Riconosci testo](/progetti/nabu/docs/scansioni-e-testo-riconosciuto).
 
@@ -32,7 +32,7 @@ Su iPhone e iPad la lettura continua anche a schermo spento o con un'altra app i
 
 ## Assistente
 
-L'assistente usa Apple Intelligence **sul dispositivo**: il testo del documento non esce dal Mac, dall'iPhone o dall'iPad. Sul Mac sta nella scheda **Assistente** dell'inspector (**Strumenti › Assistente › Mostra assistente**, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>A</kbd>); su iPhone e iPad si apre con **Assistente** nel menu del titolo.
+L'assistente usa Apple Intelligence **sul dispositivo**: il testo del documento non esce dal Mac, dall'iPhone o dall'iPad. Sul Mac sta nella scheda **Assistente** dell'inspector (**Strumenti › Assistente › Mostra assistente**, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>A</kbd>); su iPhone e iPad si apre con **Strumenti › Assistente** nel menu del titolo.
 
 - **Riassunto**: **Riassumi documento** e **Riassumi di nuovo**, con il pulsante per copiarlo. Nei documenti lunghi legge l'inizio di ogni pagina.
 - **Chiedi al documento**: fai una domanda; la risposta indica le pagine da cui viene, e un clic porta lì.

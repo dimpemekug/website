@@ -8,7 +8,7 @@ section: "Reading and Comparing"
 
 ## Starting a comparison
 
-Open the newer version and choose **Compare With…** (the **File** menu on the Mac, the title menu on iPhone and iPad), then pick the other file. The file you pick is the “before” version; the open document, including unsaved changes, is the “after” version. **Swap Versions** turns them around.
+Open the newer version and choose **Compare With…** (the **File** menu on the Mac, **Tools › Compare With…** in the title menu on iPhone and iPad), then pick the other file. The file you pick is the “before” version; the open document, including unsaved changes, is the “after” version. **Swap Versions** turns them around.
 
 On the Mac the comparison opens in a separate window; on iPhone and iPad full screen, and you close it with **Done**. Neither document is changed. A password-protected file can't be compared.
 

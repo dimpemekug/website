@@ -27,7 +27,7 @@ At launch the welcome window opens with your recent documents. Documents you ope
 
 ## The app on iPhone and iPad
 
-At launch you see the system document browser, with **New Document** and **Scan Documents**. Inside a document, commands are in the **title menu** (tap the document's name), the **…** menu, and the bottom bar. The differences are in [iPhone and iPad](/en/projects/nabu/docs/iphone-and-ipad).
+At launch you see the system document browser, with **New Document** and **Scan Documents**. Inside a document, commands are in the **title menu** (tap the document's name), with the **Tools**, **Pages**, and **Protection** submenus, in the top bar, and in the bottom bar. The differences are in [iPhone and iPad](/en/projects/nabu/docs/iphone-and-ipad).
 
 ## Your documents stay yours
 

@@ -8,14 +8,14 @@ section: "Editing"
 
 ## Organizing pages
 
-On the Mac the commands are in the **Pages** menu and the thumbnails' context menu; on iPhone and iPad in the **Pages** sheet (the button with the squares at the top).
+On the Mac the commands are in the **Pages** menu and the thumbnails' context menu; on iPhone and iPad in the **Pages** sheet (the button with the squares in the top bar) and the **Pages** submenu of the title menu.
 
 - **Rotate Left** and **Rotate Right** (<kbd>⌘</kbd> <kbd>L</kbd>, <kbd>⌘</kbd> <kbd>R</kbd>).
 - **Insert Blank Page** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd>).
 - **Insert Pages from File…**: PDFs and images, several files at once, after the current page.
 - **Duplicate Pages** and **Delete Pages** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>⌫</kbd>, or <kbd>⌫</kbd> in the thumbnails).
 - **Reordering**: drag the thumbnails. On iPad, dragging a thumbnail into another Nabu window copies the page into the other document.
-- **Crop to Selection** (<kbd>⌘</kbd> <kbd>K</kbd>): draw an area with **Rectangular Selection** and crop the page to it. On iPhone and iPad **Crop** is at the bottom of the **Annotate** menu. Cropping can be undone.
+- **Crop to Selection** (<kbd>⌘</kbd> <kbd>K</kbd>): draw an area with **Rectangular Selection** and crop the page to it. On iPhone and iPad choose **Crop Page** (in the **Pages** submenu of the title menu or a thumbnail's menu) and drag over the part to keep. Cropping can be undone.
 
 On iPhone and iPad, in the **Pages** sheet, a tap goes to the page; **Select** lets you pick several; the **+** button offers **Blank Page**, **Pages from Files…**, and **Scan Pages…**, which adds pages from the camera.
 
@@ -45,11 +45,11 @@ You also choose the number pages start from, the Bates prefix, first number, and
 
 **Watermark…** writes a text on every page, **Diagonal** or **Horizontal**, with a **Largest size** (the text shrinks to fit the page), a **Color**, and an **Opacity** (red at 25% to begin with). Like the header, it becomes part of the page and can only be removed with Undo. Watermarks are text only.
 
-On iPhone and iPad, header, watermark, and labels are in the document's title menu.
+On iPhone and iPad, header, watermark, and labels are in the **Pages** submenu of the title menu.
 
 ## Bookmarks, attachments, and layers
 
-On the Mac they're in the sidebar; on iPhone and iPad in the **Contents** sheet (the list button at the top).
+On the Mac they're in the sidebar; on iPhone and iPad in the **Contents** sheet (the list button: in the middle of the top bar on iPad, in the **…** menu on iPhone).
 
 - **Bookmarks**: **Add Bookmark** (<kbd>⌘</kbd> <kbd>D</kbd>) points to the current page; then **Rename…** or **Delete**. The [Assistant](/en/projects/nabu/docs/reading-and-assistant) can suggest better names.
 - **Attachments**: **Attach File…** or drag files into the sidebar; each attachment can be opened or removed, and on the Mac saved with **Save As…**. On the Mac you can also drag a file onto a spot on the page to attach it there.

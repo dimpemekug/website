@@ -14,7 +14,7 @@ To add scanned pages to an open document use **Pages › + › Scan Pages…**. 
 
 ## Recognize Text
 
-A scan is made of images: without text you can't search it, copy from it, or have it read aloud. **Recognize Text** (the **Tools** menu on the Mac, the title menu on iPhone and iPad) reads the pages and puts the recognized text on top, invisible: the page looks the same.
+A scan is made of images: without text you can't search it, copy from it, or have it read aloud. **Recognize Text** (the **Tools** menu on the Mac, **Tools** in the title menu on iPhone and iPad) reads the pages and puts the recognized text on top, invisible: the page looks the same.
 
 - It works only on pages that don't already have text; if they all do, you see **Nothing to recognize**.
 - The language is detected automatically, with nothing to choose.
@@ -24,7 +24,7 @@ You can do the same when exporting with **Make scanned text searchable (OCR)**.
 
 ## Improve Scan
 
-**Improve Scan…** (the **Pages** menu on the Mac, the title menu on iPhone and iPad) fixes badly photographed or scanned pages. A preview shows **Before** and **After**.
+**Improve Scan…** (the **Pages** menu on the Mac, **Tools** in the title menu on iPhone and iPad) fixes badly photographed or scanned pages. A preview shows **Before** and **After**.
 
 | Option | At first | What it does |
 | :--- | :--- | :--- |

@@ -11,9 +11,18 @@ Nabu per iPhone e iPad è la stessa app del Mac, con gli stessi documenti e quas
 ## Dove stanno i comandi
 
 - **Schermata iniziale**: il browser dei documenti di sistema, con **Nuovo documento** (**Nuovo PDF vuoto**, **Nuovo dagli appunti**, **Nuovo da file…**) e **Scansiona documenti**.
-- **Barra in alto**: **Pagine** (le miniature), **Contenuti** (segnalibri, annotazioni, allegati e livelli), la ricerca, Annulla e Ripeti.
-- **Menu del titolo** (tocca il nome del documento): vista di lettura, sola lettura, disposizione delle pagine, esportazione e stampa, confronto, assistente, riconoscimento del testo, Migliora scansione, intestazione e piè di pagina, filigrana, etichette, Prepara modulo, proprietà, password, informazioni nascoste, firma digitale, AirDrop, **Impostazioni…** e **Recenti**.
-- **Barra in basso**: **Annota**, **Modifica testo**, **Seleziona oggetti**, **Firma** e **Oscura**. Tocca **Annota** una volta per spegnere lo strumento attivo; tienilo premuto per sceglierne un altro.
+- **Barra in alto**: **Annulla**, **Ripristina** e **Pagine** (le miniature), sempre in vista; poi **Contenuti** (segnalibri, annotazioni, allegati e livelli) e la lente, al centro della barra su iPad e nel menu **…** su iPhone. Un tocco sulla lente apre **Trova e sostituisci**; tenendola premuta c'è anche **Trova e oscura**.
+- **Menu del titolo** (tocca il nome del documento), dall'alto:
+  - una fila con **Esporta…**, **Stampa…** e **AirDrop**;
+  - la sezione **Vista**: **Vista di lettura**, **Sola lettura** e la fila di icone **Disposizione pagine**;
+  - **Strumenti**: **Riconosci testo**, **Migliora scansione…**, **Trova collegamenti…**, **Confronta con…** e **Assistente**;
+  - **Pagine**: **Ritaglia pagina**, **Intestazione e piè di pagina…**, **Filigrana…** ed **Etichette delle pagine…**;
+  - **Protezione**: **Password e permessi…**, **Firma digitalmente…** e **Togli informazioni nascoste…**;
+  - **Proprietà…**;
+  - in fondo **Apri in una nuova finestra** (iPad), **Recenti** e **Impostazioni…**.
+
+  In **Sola lettura** le voci che cambierebbero il documento non compaiono.
+- **Barra in basso**: **Annota**, **Modifica testo**, **Seleziona oggetti**, **Firma** e **Oscura**. Il menu **Annota** è diviso in sezioni (**Segna il testo**, **Disegno e note**, **Inserisci**, **Strumenti**); in **Campi modulo** ci sono anche **Prepara modulo** e **Cancella contenuto del modulo**. Con uno strumento acceso, un tocco su **Annota** lo spegne e tenendolo premuto ne scegli un altro. Un tocco su **Firma** apre le firme a mano; tenendolo premuto c'è anche **Firma digitalmente…**.
 
 Su iPad puoi tenere più documenti in finestre diverse (**Apri in una nuova finestra**) e trascinare pagine da una finestra all'altra.
 

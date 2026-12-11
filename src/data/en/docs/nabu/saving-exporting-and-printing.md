@@ -12,7 +12,7 @@ Nabu saves to the file you opened. With **Optimize for web** turned on in [Setti
 
 ## Export
 
-**Export…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> on the Mac, the title menu on iPhone and iPad) writes a new file and leaves the original as it is. First choose the **Format**. In every format, areas marked for redaction come out already redacted.
+**Export…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> on the Mac; on iPhone and iPad in the first row of the title menu) writes a new file and leaves the original as it is. First choose the **Format**. In every format, areas marked for redaction come out already redacted.
 
 ### PDF
 

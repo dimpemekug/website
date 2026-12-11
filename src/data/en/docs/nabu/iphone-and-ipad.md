@@ -11,9 +11,18 @@ Nabu for iPhone and iPad is the same app as on the Mac, with the same documents 
 ## Where the commands are
 
 - **Start screen**: the system document browser, with **New Document** (**New Blank PDF**, **New from Clipboard**, **New from Files…**) and **Scan Documents**.
-- **Top bar**: **Pages** (the thumbnails), **Contents** (bookmarks, annotations, attachments, and layers), search, Undo, and Redo.
-- **Title menu** (tap the document's name): reading view, read only, page layout, export and print, comparison, Assistant, text recognition, Improve Scan, header and footer, watermark, page labels, Prepare Form, properties, password, hidden information, digital signature, AirDrop, **Settings…**, and **Recents**.
-- **Bottom bar**: **Annotate**, **Edit Text**, **Select Objects**, **Sign**, and **Redact**. Tap **Annotate** once to turn off the active tool; touch and hold it to choose another.
+- **Top bar**: **Undo**, **Redo**, and **Pages** (the thumbnails), always visible; then **Contents** (bookmarks, annotations, attachments, and layers) and the magnifier, in the middle of the bar on iPad and in the **…** menu on iPhone. A tap on the magnifier opens **Find and Replace**; touch and hold it for **Find and Redact** too.
+- **Title menu** (tap the document's name), from the top:
+  - a row with **Export…**, **Print…**, and **AirDrop**;
+  - the **View** section: **Reading View**, **Read Only**, and the **Page Layout** row of icons;
+  - **Tools**: **Recognize Text**, **Improve Scan…**, **Find Links…**, **Compare With…**, and **Assistant**;
+  - **Pages**: **Crop Page**, **Header and Footer…**, **Watermark…**, and **Page Labels…**;
+  - **Protection**: **Password and Permissions…**, **Sign Digitally…**, and **Remove Hidden Information…**;
+  - **Properties…**;
+  - at the bottom **Open in New Window** (iPad), **Recents**, and **Settings…**.
+
+  In **Read Only** the items that would change the document don't appear.
+- **Bottom bar**: **Annotate**, **Edit Text**, **Select Objects**, **Sign**, and **Redact**. The **Annotate** menu is divided into sections (**Mark Text**, **Drawing and Notes**, **Insert**, **Tools**); **Form Fields** also holds **Prepare Form** and **Clear Form**. With a tool on, a tap on **Annotate** turns it off and touching and holding it chooses another. A tap on **Sign** opens your handwritten signatures; touch and hold it for **Sign Digitally…** too.
 
 On iPad you can keep several documents in different windows (**Open in New Window**) and drag pages from one window to another.
 

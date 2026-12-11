@@ -36,7 +36,7 @@ Mac only:
 
 ## Prepare Form
 
-**Prepare Form** turns a “flat” form, made only to be printed, into one you can fill in. On the Mac it's in the **Form** section of the Markup toolbar; on iPhone and iPad in the document's title menu.
+**Prepare Form** turns a “flat” form, made only to be printed, into one you can fill in. On the Mac it's in the **Form** section of the Markup toolbar; on iPhone and iPad in **Annotate › Form Fields**, together with **Clear Form**.
 
 Nabu looks through every page for closed cells and boxes, lines to write on, rows of underscores (“Date ____”), dot leaders, and boxes drawn as a character (☐). In scans it looks for the lines in the image and, if the page has no text, recognizes it first.
 
@@ -46,6 +46,6 @@ At the end a bar says how many fields it added: **Remove All** takes them away, 
 
 ## Suggest Form Values
 
-On devices with Apple Intelligence the [Assistant](/en/projects/nabu/docs/reading-and-assistant) helps you fill in: on the Mac choose **Tools › Assistant › Suggest Form Values**, on iPhone and iPad open the Assistant from the title menu. In the **Fill In the Form** section type the information to use (name, address, dates, numbers…) and choose **Suggest Values**.
+On devices with Apple Intelligence the [Assistant](/en/projects/nabu/docs/reading-and-assistant) helps you fill in: on the Mac choose **Tools › Assistant › Suggest Form Values**, on iPhone and iPad open **Tools › Assistant** in the title menu. In the **Fill In the Form** section type the information to use (name, address, dates, numbers…) and choose **Suggest Values**.
 
 Each suggestion has a switch: keep the right ones and confirm with the button that fills in the chosen fields. Suggestions that are empty, equal to the current value, or not valid for the field (an option the dropdown doesn't have, a checkbox without a clear yes or no) are dropped. Everything happens on the device and what you type isn't saved.

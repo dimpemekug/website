@@ -36,7 +36,7 @@ Solo sul Mac:
 
 ## Prepara modulo
 
-**Prepara modulo** trasforma un modulo «piatto», fatto solo per essere stampato, in uno compilabile. Sul Mac sta nella sezione **Modulo** della barra Marcatura; su iPhone e iPad nel menu del titolo del documento.
+**Prepara modulo** trasforma un modulo «piatto», fatto solo per essere stampato, in uno compilabile. Sul Mac sta nella sezione **Modulo** della barra Marcatura; su iPhone e iPad in **Annota › Campi modulo**, insieme a **Cancella contenuto del modulo**.
 
 Nabu esamina tutte le pagine e cerca celle e riquadri chiusi, righe su cui scrivere, righe di trattini bassi («Data ____»), puntini da riempire e caselle disegnate come carattere (☐). Nelle scansioni cerca le linee nell'immagine e, se la pagina non ha testo, lo riconosce prima.
 
@@ -46,6 +46,6 @@ Alla fine una barra dice quanti campi ha aggiunto: **Togli tutti** li toglie, **
 
 ## Suggerisci valori del modulo
 
-Sui dispositivi con Apple Intelligence l'[assistente](/progetti/nabu/docs/lettura-e-assistente) aiuta a compilare: sul Mac scegli **Strumenti › Assistente › Suggerisci valori del modulo**, su iPhone e iPad apri l'assistente dal menu del titolo. Nella sezione **Compila il modulo** scrivi i dati da usare (nome, indirizzo, date, numeri…) e scegli **Suggerisci valori**.
+Sui dispositivi con Apple Intelligence l'[assistente](/progetti/nabu/docs/lettura-e-assistente) aiuta a compilare: sul Mac scegli **Strumenti › Assistente › Suggerisci valori del modulo**, su iPhone e iPad apri **Strumenti › Assistente** nel menu del titolo. Nella sezione **Compila il modulo** scrivi i dati da usare (nome, indirizzo, date, numeri…) e scegli **Suggerisci valori**.
 
 Ogni proposta ha un interruttore: tieni quelle giuste e confermale con il pulsante che compila i campi scelti. Le proposte vuote, uguali al valore attuale o non valide per il campo (un'opzione che il menu non ha, una casella senza un sì o un no chiaro) vengono scartate. Tutto avviene sul dispositivo e i dati che scrivi non vengono salvati.

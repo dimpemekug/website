@@ -8,7 +8,7 @@ section: "Leggere e confrontare"
 
 ## Avviare il confronto
 
-Apri la versione più recente e scegli **Confronta con…** (menu **Archivio** sul Mac, menu del titolo su iPhone e iPad), poi scegli l'altro file. Il file scelto è la versione «prima»; il documento aperto, comprese le modifiche non salvate, è la versione «dopo». **Scambia versioni** le inverte.
+Apri la versione più recente e scegli **Confronta con…** (menu **Archivio** sul Mac, **Strumenti › Confronta con…** nel menu del titolo su iPhone e iPad), poi scegli l'altro file. Il file scelto è la versione «prima»; il documento aperto, comprese le modifiche non salvate, è la versione «dopo». **Scambia versioni** le inverte.
 
 Sul Mac il confronto si apre in una finestra a parte; su iPhone e iPad a tutto schermo, e si chiude con **Fine**. I due documenti non vengono modificati. Un file protetto da password non si può confrontare.
 
