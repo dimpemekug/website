@@ -7,7 +7,7 @@ description: "PDF editor for Mac, iPhone, and iPad that truly changes the text o
 pubDatetime: 2026-12-10T00:00:00+01:00
 draft: false
 tags: ["macOS", "iOS", "PDF", "productivity", "privacy"]
-storeStatus: "coming-soon"
+appStore: "https://apps.apple.com/app/nabu/id6845997821"
 privacyDataTypes: "the PDFs and images you open, edit, and save, scans taken with the camera, voice notes recorded on pages, drawn signatures, the author name of your annotations, tool styles, and the app's preferences"
 privacyStorageNote: "Documents stay where you keep them (on your device, in iCloud Drive, or in the service you chose in the Finder or the Files app) and no data reaches the developer. Signatures, author name, and styles move between your devices through iCloud; the network is used only for long-term digital signatures, if you turn them on."
 privacyUpdatedAt: "December 10, 2026"
