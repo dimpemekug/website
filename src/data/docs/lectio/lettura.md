@@ -1,6 +1,6 @@
 ---
 title: "Lettura"
-description: "Leggere con Lectio: formati, testo, indice, segnalibri, note e link, evidenziazioni in My Clippings.txt, barra di stato, tempo rimanente e modalità notte."
+description: "Leggere con Lectio: formati, testo, indice, segnalibri, note e link, evidenziazioni nel file dei ritagli, barra di stato, tempo rimanente e modalità notte."
 project: "lectio"
 order: 4
 section: "Funzionalità"
@@ -63,7 +63,9 @@ Dopo ogni cambio Lectio impagina di nuovo il libro e torna allo stesso punto.
 
 - **Indice**: le voci sono rientrate secondo il livello; il centro va alla voce scelta.
 - **Vai a %**: va alla percentuale scelta del libro.
-- **Segnalibri**: il centro su un segnalibro porta a quella pagina.
+- **Segnalibri**: il centro su un segnalibro porta a quella pagina. Come sul Kindle, ogni segnalibro finisce anche nel file dei ritagli («Il tuo segnalibro al 34%», in inglese «Your Bookmark at 34%»); toglierlo non cancella la sua voce.
+
+I segnalibri messi con il software Amazon, che stanno nel file dei ritagli come «Segnalibro Pos. 3120», si possono portare in Lectio dal computer con lo script `scripts/kindle_bookmarks.py` del repository: legge il testo a quella posizione nel MOBI del libro, cerca le stesse parole nel suo EPUB e aggiunge lì un segnalibro («Kindle, pos. 3120»). Senza `--write` mostra solo cosa farebbe; rilanciato, non aggiunge niente due volte.
 
 ## Note e link
 
@@ -78,9 +80,9 @@ Dopo aver seguito un link, **Indietro** riporta alla pagina da cui eri partito i
 1. sinistra e destra (o i tasti pagina) passano da una parola all'altra, su e giù cambiano riga; **OK** sulla prima parola;
 2. poi muoviti fino all'ultima parola e premi **OK** per evidenziare.
 
-Il passo resta sulla pagina con uno sfondo grigio chiaro, e si ritrova anche dopo un cambio di carattere o di margini. Viene aggiunto anche in fondo a **`documents/My Clippings.txt`**, nello stesso formato del Kindle (titolo e autore, percentuale e data, il testo), così puoi leggerlo dal computer. Fino a 64 evidenziazioni per libro.
+Il passo resta sulla pagina con uno sfondo grigio chiaro, e si ritrova anche dopo un cambio di carattere o di margini. Viene aggiunto anche in fondo al file dei ritagli, nello stesso formato del Kindle (titolo e autore, percentuale e data, il testo), così puoi leggerlo dal computer. Con Lectio in italiano il file è **`documents/I miei ritagli.txt`**, quello che usa un Kindle italiano, scritto allo stesso modo («La tua evidenziazione al 34% | Aggiunto il …»), così i nuovi passi si uniscono a quelli fatti prima di Lectio; in inglese è **`documents/My Clippings.txt`**. Fino a 64 evidenziazioni per libro.
 
-**Menu › Evidenziazioni** elenca i passi con la loro percentuale: per ognuno puoi scegliere **Vai lì** oppure **Togli l'evidenziazione**. Come sul Kindle, togliere un'evidenziazione non la cancella da `My Clippings.txt`.
+**Menu › Evidenziazioni** elenca i passi con la loro percentuale: per ognuno puoi scegliere **Vai lì** oppure **Togli l'evidenziazione**. Come sul Kindle, togliere un'evidenziazione non la cancella dal file dei ritagli.
 
 ## Barra di stato
 

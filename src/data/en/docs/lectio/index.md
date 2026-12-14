@@ -17,15 +17,16 @@ The code is on [GitHub](https://github.com/dimpemekug/Lectio), under the **GPL-2
 ## What it does
 
 - **Home**: the cover of the book you are reading, with the author and the share read; below it, Continue reading, Library, Folders, Wi-Fi transfer, Games, and Settings.
+- **Three themes** for everything around the books: **Codex** (the default), **Classic**, and **Tactical**. See [Settings, USB, and games](/en/projects/lectio/docs/settings-usb-and-games/#themes).
 - **Library**: Recent, Title, and Author tabs, as a list or as covers. See [Library and folders](/en/projects/lectio/docs/library-and-folders/).
 - **Reading** EPUB, MOBI, FB2, TXT, and PDF, with contents, bookmarks, notes and links, highlights, a status bar, and night mode. See [Reading](/en/projects/lectio/docs/reading/).
-- **Settings**, sleep screen, USB drive, and games (Sudoku, Checkers, Chess). See [Settings, USB, and games](/en/projects/lectio/docs/settings-usb-and-games/).
+- **Settings** in four tabs, the clock set from the network, sleep screen, USB drive, and games (Sudoku, Checkers, Chess). See [Settings, USB, and games](/en/projects/lectio/docs/settings-usb-and-games/).
 - **Wi-Fi transfer**: send, download, and delete books from a browser on your network, after typing the PIN the Kindle shows. See [Wi-Fi transfer](/en/projects/lectio/docs/wi-fi-transfer/).
 - Interface in **English** and **Italian**.
 
 ## What it does not do
 
-- No Amazon **store**, **Whispersync**, or syncing with Amazon. **Wi-Fi** is on only while the Wi-Fi transfer screen is open, for the books' web page on your network; Lectio connects to no service on the internet.
+- No Amazon **store**, **Whispersync**, or syncing with Amazon. **Wi-Fi** is on only while the Wi-Fi transfer screen is open, for the books' web page on your network, and for a few seconds at start, at most once a week, to ask an NTP server for the time (turn it off in Settings › System › **Time from the network**). Lectio connects to no other service on the internet.
 - No Kindle-format books (**AZW**, **KFX**) and no **DRM**-protected books. DRM-free EPUB, MOBI, FB2, TXT, and PDF work.
 - No touch: you use it with the physical keys only.
 - No ready-made images to download: everyone builds their own from their Kindle's backup. See [Installation and going back to Amazon's software](/en/projects/lectio/docs/installation/).
@@ -48,9 +49,10 @@ Lectio mounts the system read-only and keeps everything on the Kindle's USB driv
 | Folder or file | Contents |
 |---|---|
 | `.lectio/` | reading positions, bookmarks, highlights, finished books, settings, language, reading speed, page counts, the library index, covers, saved games, and the log `log.txt` |
-| `.lectio/wifi.txt` | the Wi-Fi network's name and its password, in plain text; next to it, the Wi-Fi logs (`wifi-log.txt`, without the password) |
+| `.lectio/wifi.txt` | the Wi-Fi network's name and its password, in plain text; next to it, the Wi-Fi logs (`wifi-log.txt`, without the password, and `wifi-time-log.txt` for the time from the network) |
+| `.lectio/clock`, `.lectio/timezone` | the last known time and the time zone |
 | `books/` | the folder where books sent over Wi-Fi arrive |
-| `documents/My Clippings.txt` | highlighted passages, in the Kindle's format |
+| `documents/My Clippings.txt` | highlights and bookmarks with Lectio in English, in the Kindle's format; in Italian `documents/I miei ritagli.txt` |
 | `screenshots/` | screenshots taken from the book menu |
 | `lectio-flash/` | the install files, the restore images, and the log `flash.log` |
 

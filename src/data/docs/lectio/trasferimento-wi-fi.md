@@ -62,6 +62,8 @@ Da lì la pagina permette di:
 
 Intanto il Kindle mostra l'ultima cosa successa («Ricevo: …», «Ricevuto: …», «Eliminato: …»), quanti libri sono arrivati e quanti sono stati eliminati, e lo spazio libero. La pagina usa la stessa lingua del Kindle.
 
+Aprendo la pagina, il browser manda anche la sua ora e il suo fuso orario: Lectio ci regola l'orologio del Kindle (vedi [Orologio](/progetti/lectio/docs/impostazioni-usb-e-giochi/#orologio)).
+
 Quando esci, se sono arrivati o spariti dei libri, Lectio aggiorna la libreria e prepara le copertine nuove.
 
 ## PIN e sicurezza
@@ -88,6 +90,6 @@ Anche **Menu** («Reti») spegne il Wi-Fi prima di cercare di nuovo le reti.
 - Funzionano le reti aperte e quelle con password **WPA o WPA2**. Non funzionano le reti **WEP**, quelle **aziendali** (802.1x) e quelle solo WPA3.
 - Il Kindle 4 vede solo le reti a 2,4 GHz.
 - Il trasferimento Wi-Fi è stato provato sul Kindle 4, l'unico su cui Lectio è stato installato.
-- Il Wi-Fi serve solo a scambiare libri: gli aggiornamenti di Lectio si installano dal disco USB, come in [Installazione e ritorno al software Amazon](/progetti/lectio/docs/installazione/).
+- Oltre a scambiare libri, la rete salvata qui serve solo all'[ora dalla rete](/progetti/lectio/docs/impostazioni-usb-e-giochi/#orologio) all'avvio, che si spegne in Impostazioni › Sistema. Gli aggiornamenti di Lectio si installano dal disco USB, come in [Installazione e ritorno al software Amazon](/progetti/lectio/docs/installazione/).
 
 I tasti di queste schermate sono riassunti in [Tasti](/progetti/lectio/docs/tasti/).

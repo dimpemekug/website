@@ -1,6 +1,6 @@
 ---
 title: "Reading"
-description: "Reading with Lectio: formats, text, contents, bookmarks, notes and links, highlights in My Clippings.txt, status bar, time left, and night mode."
+description: "Reading with Lectio: formats, text, contents, bookmarks, notes and links, highlights in the clippings file, status bar, time left, and night mode."
 project: "lectio"
 order: 4
 section: "Features"
@@ -63,7 +63,9 @@ After every change Lectio lays the book out again and returns to the same place.
 
 - **Contents**: entries are indented by level; centre goes to the chosen entry.
 - **Go to %**: goes to the chosen percentage of the book.
-- **Bookmarks**: centre on a bookmark takes you to that page.
+- **Bookmarks**: centre on a bookmark takes you to that page. As on a Kindle, each bookmark also goes into the clippings file ("Your Bookmark at 34%", in Italian "Il tuo segnalibro al 34%"); removing it leaves its entry.
+
+Bookmarks made with Amazon's software, which sit in the clippings file as "Your Bookmark on Location 3120" (on an Italian Kindle "Segnalibro Pos. 3120"), can be brought into Lectio from a computer with the repository's `scripts/kindle_bookmarks.py`: it reads the text at that location in the book's MOBI, finds the same words in its EPUB, and adds a bookmark there ("Kindle, pos. 3120"). Without `--write` it only shows what it would do; run again, it adds nothing twice.
 
 ## Notes and links
 
@@ -78,9 +80,9 @@ After following a link, **Back** takes you to the page you came from instead of 
 1. left and right (or the page keys) move from word to word, up and down change line; press **OK** on the first word;
 2. then move to the last word and press **OK** to highlight.
 
-The passage stays on the page with a light gray background, and is found again even after a change of font or margins. It is also added to the end of **`documents/My Clippings.txt`**, in the Kindle's own format (title and author, percentage and date, the text), so you can read it from your computer. Up to 64 highlights per book.
+The passage stays on the page with a light gray background, and is found again even after a change of font or margins. It is also added to the end of the clippings file, in the Kindle's own format (title and author, percentage and date, the text), so you can read it from your computer. With Lectio in English the file is **`documents/My Clippings.txt`**; in Italian it is **`documents/I miei ritagli.txt`**, the file an Italian Kindle keeps, written the same way ("La tua evidenziazione al 34% | Aggiunto il …"), so new passages join the ones made before Lectio. Up to 64 highlights per book.
 
-**Menu › Highlights** lists the passages with their percentage: for each one you can choose **Go to** or **Remove highlight**. As on a Kindle, removing a highlight does not delete it from `My Clippings.txt`.
+**Menu › Highlights** lists the passages with their percentage: for each one you can choose **Go to** or **Remove highlight**. As on a Kindle, removing a highlight does not delete it from the clippings file.
 
 ## Status bar
 

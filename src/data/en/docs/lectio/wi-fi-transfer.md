@@ -62,6 +62,8 @@ From there the page lets you:
 
 Meanwhile the Kindle shows the last thing that happened ("Receiving: …", "Received: …", "Deleted: …"), how many books arrived and how many were deleted, and the free space. The page uses the same language as the Kindle.
 
+When the page opens, the browser also sends its time and time zone: Lectio sets the Kindle's clock from them (see [Clock](/en/projects/lectio/docs/settings-usb-and-games/#clock)).
+
 When you leave, if books arrived or went, Lectio updates the library and prepares the new covers.
 
 ## PIN and security
@@ -88,6 +90,6 @@ Wi-Fi goes off, and the driver is unloaded, when:
 - Open networks and networks with a **WPA or WPA2** password work. **WEP**, **company** (802.1x), and WPA3-only networks do not.
 - The Kindle 4 sees only 2.4 GHz networks.
 - Wi-Fi transfer has been tested on the Kindle 4, the only one Lectio has been installed on.
-- Wi-Fi is only for exchanging books: Lectio updates are installed from the USB drive, as in [Installation and going back to Amazon's software](/en/projects/lectio/docs/installation/).
+- Besides exchanging books, the network saved here is used only for the [time from the network](/en/projects/lectio/docs/settings-usb-and-games/#clock) at start, which you can turn off in Settings › System. Lectio updates are installed from the USB drive, as in [Installation and going back to Amazon's software](/en/projects/lectio/docs/installation/).
 
 The keys of these screens are summed up in [Keys](/en/projects/lectio/docs/keys/).

@@ -45,8 +45,8 @@ At the bottom of the main screens, four labels remind you what Back, the centre,
 
 | Key | Action |
 |---|---|
-| Up / down | previous / next entry |
-| Left / right, page forward / back | next / previous page |
+| Up / down | previous / next entry in the tab |
+| Left / right, page back / forward | previous / next tab (Text, Reader, Display, System) |
 | Centre | enters the folder, opens the book, or shows a file's information |
 | Menu | options: of the book, of the file (Information, Delete), or of the folder (Delete folder) |
 | Back | parent folder; from the top, Home |

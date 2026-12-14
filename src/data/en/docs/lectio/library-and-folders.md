@@ -22,7 +22,7 @@ For EPUB the cover is the one declared in the book's metadata, so a book that op
 
 ## Home
 
-Home shows at the top the title of the book you are reading and the battery level. Below it is the book's cover, large, with the author, the share read, and a progress bar. Then the menu:
+Home shows the book you are reading: the cover, the title, the author, the share read, and a progress bar. How they are laid out depends on the [theme](/en/projects/lectio/docs/settings-usb-and-games/#themes): a title page with the day in Codex, a gray card in Classic, the cover across the full width with the day and how many books there are, begun and finished in Tactical. Then the menu:
 
 - **Continue reading** (only once you have opened a book)
 - **Library**

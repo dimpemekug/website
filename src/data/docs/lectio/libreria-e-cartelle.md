@@ -22,7 +22,7 @@ Per gli EPUB la copertina è quella dichiarata nei metadati del libro, così un 
 
 ## Home
 
-La Home mostra in alto il titolo del libro che stai leggendo e il livello della batteria. Sotto c'è la sua copertina in grande, con l'autore, la percentuale letta e una barra di avanzamento. Poi il menu:
+La Home mostra il libro che stai leggendo: la copertina, il titolo, l'autore, la percentuale letta e una barra di avanzamento. Come li dispone dipende dal [tema](/progetti/lectio/docs/impostazioni-usb-e-giochi/#temi): nel tema Codex è un frontespizio con il giorno, nel Classico una scheda grigia, nel Tattico la copertina su tutta la larghezza con il giorno e il numero di libri, in lettura e finiti. Poi il menu:
 
 - **Continua a leggere** (solo se hai già aperto un libro)
 - **Libreria**

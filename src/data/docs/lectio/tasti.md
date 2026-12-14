@@ -88,8 +88,8 @@ In fondo alle schermate principali quattro etichette ricordano cosa fanno, nell'
 
 | Tasto | Azione |
 |---|---|
-| Su / giù | voce precedente / successiva |
-| Sinistra / destra, pagina avanti / indietro | pagina successiva / precedente |
+| Su / giù | voce precedente / successiva nella scheda |
+| Sinistra / destra, pagina indietro / avanti | scheda precedente / successiva (Testo, Lettura, Schermo, Sistema) |
 | Centro | cambia il valore |
 | Indietro, Home | Home |
 
