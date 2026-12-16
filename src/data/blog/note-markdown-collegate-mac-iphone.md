@@ -7,7 +7,7 @@ pubDatetime: 2026-11-13T09:00:00Z
 related:
   - local-first-app-offline-sincronizzazione-2026
   - equazioni-latex-word-mac-iphone
-  - memoria-assistenti-ai-2026
+  - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - charta
 tags:

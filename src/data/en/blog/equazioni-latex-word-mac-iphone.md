@@ -7,7 +7,7 @@ pubDatetime: 2026-11-27T08:00:00Z
 related:
   - note-markdown-collegate-mac-iphone
   - local-first-app-offline-sincronizzazione-2026
-  - convertire-heic-jpeg-mac-iphone
+  - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - documenta
 tags:
