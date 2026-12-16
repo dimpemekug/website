@@ -1,0 +1,82 @@
+---
+/**
+ * Row of links to the article categories (topics), with the number of articles in each.
+ * `current` marks the category of the page it sits on.
+ */
+import { postsByTopic } from "@/utils/categoryPages";
+import { categoriesPath, topicPath, type Topic } from "@/utils/postTopic";
+
+type Props = { lang: "it" | "en"; current?: Topic; class?: string };
+
+const { lang, current, class: className } = Astro.props;
+const groups = await postsByTopic(lang);
+---
+
+<nav class:list={["category-nav", className]} aria-label={lang === "en" ? "Categories" : "Categorie"}>
+  <ul>
+    <li>
+      <a href={categoriesPath(lang)} class="category-chip category-chip-all">
+        {lang === "en" ? "All categories" : "Tutte le categorie"}
+      </a>
+    </li>
+    {groups.map(({ topic, posts }) => (
+      <li>
+        <a
+          href={topicPath(topic, lang)}
+          class:list={["category-chip", { "is-current": topic === current }]}
+          aria-current={topic === current ? "page" : undefined}
+        >
+          {topic[lang]}
+          <span class="category-chip-count">{posts.length}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .category-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .category-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: 1px solid color-mix(in srgb, var(--border) 40%, transparent);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: color-mix(in srgb, var(--foreground) 80%, transparent);
+    transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .category-chip:hover,
+  .category-chip:focus-visible {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+    color: var(--accent);
+  }
+
+  .category-chip.is-current {
+    border-color: transparent;
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+
+  .category-chip-all {
+    font-weight: 600;
+  }
+
+  .category-chip-count {
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: color-mix(in srgb, var(--foreground) 50%, transparent);
+  }
+
+  .category-chip.is-current .category-chip-count {
+    color: color-mix(in srgb, var(--accent) 75%, transparent);
+  }
+</style>

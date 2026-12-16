@@ -34,7 +34,9 @@ const currentPath =
 const sectionRoot = currentPath.replace(/^\/en/, "").split("/").filter(Boolean)[0] ?? "";
 
 const isActive = (section: string) =>
-  sectionRoot === section || (section === "projects" && sectionRoot === "progetti");
+  sectionRoot === section ||
+  (section === "projects" && sectionRoot === "progetti") ||
+  (section === "posts" && (sectionRoot === "categorie" || sectionRoot === "categories"));
 
 // Localized nav paths
 const navHome     = lang === "en" ? "/en/"          : "/";

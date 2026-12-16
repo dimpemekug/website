@@ -10,7 +10,7 @@ import ProjectIcon from "@/components/ProjectIcon.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import HeroPill from "@/components/HeroPill.astro";
-import { postTopic } from "@/utils/postTopic";
+import { postTopicLink } from "@/utils/postTopic";
 import { firstImageFromBody } from "@/utils/firstImage";
 import { lowerFirst, projectSubtitle } from "@/utils/projectPlatforms";
 import dayjs from "dayjs";
@@ -104,7 +104,8 @@ const zone = timezone || SITE.timezone;
 // "11 dicembre 2026" / "December 11, 2026"
 const longDate = (date: Date) => dayjs(date).tz(zone).locale(lang).format(lang === "en" ? "MMMM D, YYYY" : "D MMMM YYYY");
 const isUpdated = Boolean(modDatetime && dayjs(modDatetime).isAfter(dayjs(pubDatetime), "day"));
-const topic = postTopic(tags, lang);
+const topicLink = postTopicLink(tags, lang);
+const topic = topicLink?.label;
 const postsHref = lang === "en" ? "/en/posts/" : "/posts/";
 
 // The pill: the app the article is about, else its topic
@@ -118,7 +119,7 @@ const pill = aboutApp
       text: `${aboutApp.data.title}, ${lowerFirst(projectSubtitle(aboutApp.data.seoTitle, aboutApp.data.description))}`,
     }
   : topic
-    ? { label: topic }
+    ? { label: topic, href: topicLink?.href }
     : null;
 
 // Cover beside the title from 1024px up: the first picture of the article, when it opens the
@@ -146,7 +147,8 @@ const nextPost =
   <Breadcrumb
     items={[
       { label: t("posts.title"), href: postsHref },
-      { label: topic ?? title, href: null },
+      ...(topicLink ? [{ label: topicLink.label, href: topicLink.href }] : []),
+      { label: title, href: null },
     ]}
   />
   <main

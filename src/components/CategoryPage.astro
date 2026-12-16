@@ -1,0 +1,107 @@
+---
+/**
+ * One page of a category (topic): /categorie/<slug>/ and /en/categories/<slug>/. The first page is
+ * indexed and has its own title, description and CollectionPage; the next ones are noindex, like
+ * the article list after page 1.
+ */
+import type { Page } from "astro";
+import type { CollectionEntry } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import PageHero from "@/components/PageHero.astro";
+import PostsList from "@/components/PostsList.astro";
+import PostsViewToggle from "@/components/PostsViewToggle.astro";
+import Pagination from "@/components/Pagination.astro";
+import CategoryNav from "@/components/CategoryNav.astro";
+import { SITE } from "@/config";
+import { getEntryPath } from "@/utils/contentEntry";
+import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
+import { withTrailingSlash } from "@/utils/rehypeTrailingSlash";
+import { topicPath, type Topic } from "@/utils/postTopic";
+
+type Article = CollectionEntry<"blog"> | CollectionEntry<"blogEn">;
+type Props = { lang: "it" | "en"; topic: Topic; total: number; page: Page<Article> };
+
+const { lang, topic, total, page } = Astro.props;
+const en = lang === "en";
+const label = topic[lang];
+const href = topicPath(topic, lang);
+const postsHref = en ? "/en/posts/" : "/posts/";
+const postsLabel = en ? "Posts" : "Articoli";
+
+const pageSuffix = page.currentPage > 1
+  ? en ? ` (page ${page.currentPage} of ${page.lastPage})` : ` (pagina ${page.currentPage} di ${page.lastPage})`
+  : "";
+const metaTitle = `${label}: ${en ? "articles" : "articoli"}${pageSuffix} | ${SITE.title}`;
+const metaDesc = topic.description[lang] + (page.currentPage > 1 ? (en ? ` Page ${page.currentPage}.` : ` Pagina ${page.currentPage}.`) : "");
+
+const prevURL = page.url.prev ? new URL(withTrailingSlash(page.url.prev), SITE.website).toString() : undefined;
+const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.website).toString() : undefined;
+
+const structuredData = page.currentPage > 1 ? null : [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: label,
+    description: topic.description[lang],
+    url: new URL(href, SITE.website).href,
+    inLanguage: en ? "en-US" : "it-IT",
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: page.data.map((post, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: post.data.title,
+        url: new URL(getEntryPath(post), SITE.website).href,
+      })),
+    },
+  },
+  breadcrumbStructuredData([
+    { name: "Home", href: en ? "/en/" : "/" },
+    { name: postsLabel, href: postsHref },
+    { name: label },
+  ]),
+];
+---
+
+<Layout
+  title={metaTitle}
+  description={metaDesc}
+  prev={prevURL}
+  next={nextURL}
+  noindex={page.currentPage > 1}
+  structuredData={structuredData}
+>
+  <Header />
+  <Breadcrumb items={[{ label: postsLabel, href: postsHref }, { label, href: null }]} />
+  <main id="main-content" class="app-layout pb-12">
+    <PageHero variant="list" title={label}>
+      <Fragment slot="description">{topic.description[lang]}</Fragment>
+      <Fragment slot="stats">
+        <span>{total} {en ? (total === 1 ? "article" : "articles") : (total === 1 ? "articolo" : "articoli")}</span>
+        {page.lastPage > 1 && (
+          <span>{en ? `page ${page.currentPage} of ${page.lastPage}` : `pagina ${page.currentPage} di ${page.lastPage}`}</span>
+        )}
+      </Fragment>
+    </PageHero>
+
+    <div class="category-toolbar mb-8">
+      <CategoryNav lang={lang} current={topic} class="min-w-0 flex-1" />
+      <PostsViewToggle lang={lang} />
+    </div>
+
+    <PostsList posts={page.data} lang={lang} />
+    <Pagination {page} />
+  </main>
+  <Footer noMarginTop={page.lastPage > 1} />
+</Layout>
+
+<style>
+  .category-toolbar {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+</style>

@@ -13,6 +13,7 @@ import SiteCounts from "@/components/SiteCounts.astro";
 import { getEntryPath } from "@/utils/contentEntry";
 import PostsViewToggle from "@/components/PostsViewToggle.astro";
 import Pagination from "@/components/Pagination.astro";
+import CategoryNav from "@/components/CategoryNav.astro";
 import "@pagefind/default-ui/css/ui.css";
 import getSortedPosts from "@/utils/getSortedPosts";
 import { SITE } from "@/config";
@@ -64,6 +65,8 @@ const latestPost = getSortedPosts(await getCollection("blog", ({ data }) => !dat
       </SiteCounts>
       <HeroCovers slot="aside" lang="it" />
     </PageHero>
+
+    <CategoryNav lang="it" class="mb-6" />
 
     <!-- Search and view switch on one row -->
     <div class="posts-toolbar mb-8">

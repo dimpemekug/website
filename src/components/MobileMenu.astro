@@ -22,7 +22,9 @@ const alternateUrl =
 
 const sectionRoot = currentPath.replace(/^\/en/, "").split("/").filter(Boolean)[0] ?? "";
 const isActive = (section: string) =>
-  sectionRoot === section || (section === "projects" && sectionRoot === "progetti");
+  sectionRoot === section ||
+  (section === "projects" && sectionRoot === "progetti") ||
+  (section === "posts" && (sectionRoot === "categorie" || sectionRoot === "categories"));
 
 const navHome      = lang === "en" ? "/en/"          : "/";
 const navPosts     = lang === "en" ? "/en/posts/"    : "/posts/";

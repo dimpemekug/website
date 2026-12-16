@@ -1,0 +1,11 @@
+---
+import type { GetStaticPaths } from "astro";
+import CategoryPage from "@/components/CategoryPage.astro";
+import { categoryStaticPaths } from "@/utils/categoryPages";
+
+export const getStaticPaths = (({ paginate }) => categoryStaticPaths("en", paginate)) satisfies GetStaticPaths;
+
+const { page, topic, total } = Astro.props;
+---
+
+<CategoryPage lang="en" topic={topic} total={total} page={page} />

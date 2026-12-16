@@ -1,6 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
+import { TOPICS, categoriesPath, topicPath } from "./postTopic";
 
 // Plain Node module (no astro:* imports) so it also runs inside astro.config.mjs,
 // where the sitemap needs the same IT/EN pairs and dates as the pages.
@@ -120,6 +121,19 @@ export function pageIndex(): PageIndex {
       alternates.set(path, pair);
       alternates.set(en, pair);
     }
+  }
+
+  // Article categories: /categorie/<slug>/ ↔ /en/categories/<slug>/, list pages included
+  // (a pair for a page that isn't built is never looked up)
+  const categoryPairs: Pair[] = [{ it: categoriesPath("it"), en: categoriesPath("en") }];
+  for (const topic of TOPICS) {
+    const base = { it: topicPath(topic, "it"), en: topicPath(topic, "en") };
+    categoryPairs.push(base);
+    for (let n = 2; n <= 20; n++) categoryPairs.push({ it: `${base.it}${n}/`, en: `${base.en}${n}/` });
+  }
+  for (const pair of categoryPairs) {
+    alternates.set(pair.it, pair);
+    alternates.set(pair.en, pair);
   }
 
   // Top-level Markdown pages (privacy)

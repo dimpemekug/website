@@ -3,6 +3,8 @@
  * One article in the article lists. The same markup serves both views: the list it sits in
  * (`[data-posts-view="grid"]` or `"list"`) decides whether it is a card with the photo on top or
  * a compact row with a thumbnail. `featured` makes it a 2×2 tile in the wide grid (first article).
+ * The title link stretches over the whole card (`::after`), so the topic pill can be a link of its
+ * own to the category page without nesting one link in another.
  */
 import type { CollectionEntry } from "astro:content";
 import dayjs from "dayjs";
@@ -14,7 +16,7 @@ import { SITE } from "@/config";
 import { getEntryPath } from "@/utils/contentEntry";
 import { postImage } from "@/utils/postImage";
 import { getReadingTime } from "@/utils/readingTime";
-import { postTopic } from "@/utils/postTopic";
+import { postTopicLink } from "@/utils/postTopic";
 
 dayjs.extend(utc);
 dayjs.extend(timezone);
@@ -32,13 +34,15 @@ const { post, lang, app, featured = false, eager = false } = Astro.props;
 const { title, description, pubDatetime, tags } = post.data;
 const href = getEntryPath(post);
 const image = postImage(post);
-const topic = postTopic(tags, lang);
+const topicLink = postTopicLink(tags, lang);
+const topic = topicLink?.label;
+const topicHref = topicLink?.href;
 const readingTime = post.body ? getReadingTime(post.body, lang) : null;
 const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYYY");
 ---
 
 <li class:list={["post-card", { "is-featured": featured }]}>
-  <a href={href} class="post-card-link group">
+  <div class="post-card-link group">
     <span class="post-card-media" aria-hidden="true">
       {image ? (
         <img
@@ -55,11 +59,11 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
       )}
     </span>
     <span class="post-card-body">
-      {topic && <span class="post-card-topic">{topic}</span>}
-      <span class="post-card-title">{title}</span>
+      {topic && <a href={topicHref} class="post-card-topic">{topic}</a>}
+      <a href={href} class="post-card-title">{title}</a>
       <span class="post-card-desc">{description}</span>
       <span class="post-card-meta">
-        {topic && <span class="post-card-topic post-card-topic-inline">{topic}</span>}
+        {topic && <a href={topicHref} class="post-card-topic post-card-topic-inline">{topic}</a>}
         <time datetime={pubDatetime.toISOString()}>{date}</time>
         {readingTime && <span aria-hidden="true">·</span>}
         {readingTime && <span>{readingTime}</span>}
@@ -71,11 +75,12 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
         )}
       </span>
     </span>
-  </a>
+  </div>
 </li>
 
 <style>
   .post-card-link {
+    position: relative;
     display: flex;
     height: 100%;
     color: inherit;
@@ -120,6 +125,8 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
   }
 
   .post-card-topic {
+    position: relative;
+    z-index: 1;
     align-self: flex-start;
     border-radius: 999px;
     padding: 0.05rem 0.55rem;
@@ -127,6 +134,32 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     font-weight: 600;
     color: var(--accent);
     background: color-mix(in srgb, var(--accent) 10%, transparent);
+    transition: background-color 0.2s ease;
+  }
+
+  .post-card-topic:hover,
+  .post-card-topic:focus-visible {
+    background: color-mix(in srgb, var(--accent) 20%, transparent);
+  }
+
+  /* The title link covers the whole card: photo, description and meta open the article too */
+  .post-card-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .post-card-title:focus-visible {
+    outline: none;
+  }
+
+  .post-card-title:focus-visible::after {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+
+  :global([data-posts-view="grid"]) .post-card-title::after {
+    border-radius: 1rem;
   }
 
   .post-card-title {

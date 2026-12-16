@@ -1,0 +1,182 @@
+---
+/** Index of the article categories: /categorie/ and /en/categories/. */
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Breadcrumb from "@/components/Breadcrumb.astro";
+import PageHero from "@/components/PageHero.astro";
+import { SITE } from "@/config";
+import { getEntryPath } from "@/utils/contentEntry";
+import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
+import { postsByTopic } from "@/utils/categoryPages";
+import { categoriesPath, topicPath } from "@/utils/postTopic";
+
+type Props = { lang: "it" | "en" };
+
+const { lang } = Astro.props;
+const en = lang === "en";
+const groups = await postsByTopic(lang);
+const total = groups.reduce((sum, group) => sum + group.posts.length, 0);
+const postsHref = en ? "/en/posts/" : "/posts/";
+const postsLabel = en ? "Posts" : "Articoli";
+const title = en ? "Categories" : "Categorie";
+const description = en
+  ? "Articles grouped by topic: AI, security, privacy, networking, devices, the smart home and more, to find everything written on a subject."
+  : "Gli articoli divisi per argomento: AI, sicurezza, privacy, reti, dispositivi, casa intelligente e altro, per trovare tutto quello che è uscito su un tema.";
+
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: title,
+    description,
+    url: new URL(categoriesPath(lang), SITE.website).href,
+    inLanguage: en ? "en-US" : "it-IT",
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: groups.map(({ topic }, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: topic[lang],
+        url: new URL(topicPath(topic, lang), SITE.website).href,
+      })),
+    },
+  },
+  breadcrumbStructuredData([
+    { name: "Home", href: en ? "/en/" : "/" },
+    { name: postsLabel, href: postsHref },
+    { name: title },
+  ]),
+];
+---
+
+<Layout title={`${en ? "Article categories" : "Categorie degli articoli"} | ${SITE.title}`} description={description} structuredData={structuredData}>
+  <Header />
+  <Breadcrumb items={[{ label: postsLabel, href: postsHref }, { label: title, href: null }]} />
+  <main id="main-content" class="app-layout pb-16">
+    <PageHero variant="list" title={title}>
+      <Fragment slot="description">{description}</Fragment>
+      <Fragment slot="stats">
+        <span>{groups.length} {en ? "categories" : "categorie"} · {total} {en ? "articles" : "articoli"}</span>
+      </Fragment>
+    </PageHero>
+
+    <ul class="categories-grid">
+      {groups.map(({ topic, posts }) => (
+        <li class="category-card">
+          <a href={topicPath(topic, lang)} class="category-card-link">
+            <span class="category-card-head">
+              <span class="category-card-title">{topic[lang]}</span>
+              <span class="category-card-count">
+                {posts.length} {en ? (posts.length === 1 ? "article" : "articles") : (posts.length === 1 ? "articolo" : "articoli")}
+              </span>
+            </span>
+            <span class="category-card-desc">{topic.description[lang]}</span>
+          </a>
+          <ul class="category-card-latest" aria-label={en ? "Latest articles" : "Ultimi articoli"}>
+            {posts.slice(0, 2).map(post => (
+              <li><a href={getEntryPath(post)}>{post.data.title}</a></li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .categories-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .categories-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .category-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    border: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+    border-radius: 1rem;
+    padding: 1.125rem 1.25rem 1.25rem;
+    background: var(--card);
+    transition: border-color 0.2s ease;
+  }
+
+  .category-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  }
+
+  .category-card-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    color: inherit;
+  }
+
+  .category-card-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .category-card-title {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--foreground);
+    transition: color 0.2s ease;
+  }
+
+  .category-card-link:hover .category-card-title {
+    color: var(--accent);
+  }
+
+  .category-card-count {
+    flex-shrink: 0;
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: color-mix(in srgb, var(--foreground) 55%, transparent);
+  }
+
+  .category-card-desc {
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: color-mix(in srgb, var(--foreground) 65%, transparent);
+  }
+
+  .category-card-latest {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-top: auto;
+    border-top: 1px solid color-mix(in srgb, var(--border) 25%, transparent);
+    padding-top: 0.75rem;
+    font-size: 0.8125rem;
+  }
+
+  .category-card-latest a {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    color: color-mix(in srgb, var(--foreground) 75%, transparent);
+  }
+
+  .category-card-latest a:hover {
+    color: var(--accent);
+  }
+</style>
