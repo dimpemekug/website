@@ -2,7 +2,7 @@
 title: "Cartelle e note collegate"
 description: "Aprire una cartella come progetto in Charta: albero delle note, collegamenti [[nota]] e in entrata, grafo, Vai alla nota, trova e sostituisci, immagini."
 project: "charta"
-order: 5
+order: 7
 section: "Cartelle"
 ---
 
@@ -17,7 +17,7 @@ A sinistra c'è la barra delle cartelle con tre sezioni:
 
 - **Recenti**: le ultime cinque note aperte, di tutti i progetti, con il nome del progetto sotto e l'icona nel colore del progetto. Su iPhone se ne vedono tre, con **Mostra tutte** e **Mostra meno**;
 - **Progetti**: i progetti fissati e recenti, ciascuno un ramo da aprire. Il progetto della finestra mostra il suo albero; una nota di un altro progetto lo apre nella stessa finestra (o porta davanti la finestra che lo ha già aperto);
-- **Tag**: i tag delle note del progetto, con i tag annidati (vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate)).
+- **Tag**: i tag delle note del progetto, con i tag annidati; un tag può filtrare l'albero e mostrare solo le sue note (vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate)).
 
 Se una cartella è stata spostata o non è più raggiungibile, la finestra lo dice e offre **Apri un altro progetto**.
 
@@ -40,6 +40,8 @@ Con **Impostazioni › Generali › Ricarica senza chiedere i file cambiati da a
 Scrivi `[[` e il nome di una nota: Charta propone le note della cartella mentre scrivi (sul Mac in un elenco sotto il cursore, su iPhone e iPad nella barra sopra la tastiera). Dopo `[[Nota#` propone i titoli di quella nota. Le forme `[[Nota#Titolo]]` e `[[Nota|testo]]` sono spiegate in [Markdown supportato](/progetti/charta/docs/markdown-supportato).
 
 Un clic su un collegamento, nel WYSIWYG o nell'anteprima, apre la nota; se la nota non esiste ancora, Charta la crea accanto a quella aperta, con il nome come titolo.
+
+Con un `!` davanti, `![[nota]]` mostra la nota (o, con `![[nota#titolo]]`, una sua sezione) dentro quella che scrivi: vedi le note incorporate in [Markdown supportato](/progetti/charta/docs/markdown-supportato).
 
 Fermando il puntatore su un collegamento (su iPhone e iPad tenendolo premuto) vedi l'inizio della nota senza aprirla. Per i collegamenti che non portano a nessuna nota c'è **Collegamenti rotti e note orfane…**: vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate).
 
@@ -92,3 +94,5 @@ Dal menu contestuale di un progetto nella barra (o da **Modifica elenco dei prog
 La nota iniziale si sceglie dal menu contestuale di una nota con **Apri con il progetto**: è la nota che si apre per prima quando apri il progetto, e segue la nota se la rinomini.
 
 I progetti fissati restano nell'elenco anche se la cartella non è raggiungibile; quelli recenti escono dall'elenco. Nell'elenco da modificare i fissati si riordinano trascinandoli. Le finestre dei documenti aperti da soli hanno un pulsante **Progetti** con i progetti e le note recenti.
+
+Le proprietà del front matter di tutte le note si confrontano nella **Tabella delle proprietà** (vedi [Proprietà e tabella delle proprietà](/progetti/charta/docs/proprieta-e-tabella-delle-proprieta)). Widget, Comandi rapidi, Spotlight, Condividi › Charta e Handoff lavorano sulle note dei progetti: vedi [Widget, Comandi rapidi e condivisione](/progetti/charta/docs/widget-comandi-rapidi-e-condivisione).

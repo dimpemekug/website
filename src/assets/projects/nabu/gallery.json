@@ -59,6 +59,18 @@
     "ipad/03-fill-sign": {
       "it": "Un modulo di richiesta d'affitto su iPad in orizzontale, con i campi compilati",
       "en": "A rental application form on iPad in landscape, with its fields filled in"
+    },
+    "iphone/02-annotate": {
+      "it": "Un rapporto su iPhone con una frase evidenziata e una nota a margine, con in basso Annota, Modifica testo, Seleziona oggetti, Firma e Oscura",
+      "en": "A report on iPhone with a highlighted sentence and a margin note, with Annotate, Edit Text, Select Objects, Sign and Redact at the bottom"
+    },
+    "mac/04-redact": {
+      "it": "Una scheda del personale con numero di previdenza, telefono ed email coperti da oscurare, con Trova e oscura…, Oscura pagine e il pulsante Applica",
+      "en": "An employee record with the social security number, phone and email marked for redaction, with Find and Redact…, Redact Pages and the Apply button"
+    },
+    "ipad/04-redact": {
+      "it": "Una scheda del personale su iPad con numero di previdenza, telefono ed email coperti da oscurare, con il pulsante Applica",
+      "en": "An employee record on iPad with the social security number, phone and email marked for redaction, with the Apply button"
     }
   }
 }

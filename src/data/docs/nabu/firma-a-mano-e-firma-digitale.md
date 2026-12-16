@@ -2,7 +2,7 @@
 title: "Firma a mano e firma digitale"
 description: "Come creare e mettere la tua firma a mano con Nabu, firmare un PDF con un certificato in PAdES, anche a lungo termine, e controllare le firme ricevute."
 project: "nabu"
-order: 7
+order: 8
 section: "Moduli e firme"
 ---
 

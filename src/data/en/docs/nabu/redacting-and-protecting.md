@@ -2,7 +2,7 @@
 title: "Redacting and protecting"
 description: "How Nabu redacts PDF text and areas for good, finds email addresses, phone numbers, IBANs, and tax codes, removes hidden information, and sets passwords."
 project: "nabu"
-order: 8
+order: 9
 section: "Privacy and Security"
 ---
 

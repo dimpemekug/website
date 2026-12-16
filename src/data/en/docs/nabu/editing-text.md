@@ -1,8 +1,8 @@
 ---
 title: "Editing text"
-description: "How Nabu truly changes the text on PDF pages: Edit Text, fonts, find and replace, Select Objects, images, links, and Find Links."
+description: "How Nabu truly changes the text on PDF pages: Edit Text, find and replace, spelling check, translation, objects, images, and links."
 project: "nabu"
-order: 3
+order: 4
 section: "Editing"
 ---
 
@@ -24,6 +24,22 @@ In some cases the text can't be rewritten: text recognized on top of a scan, or 
 **Tools › Find and Replace…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; on iPhone and iPad the magnifier in the top bar) searches the whole document. Type in **Find** and **Replace With**; leaving the second field empty removes the text found. The options are **Match Case** and **Whole Words Only**. **Replace** changes one occurrence, **Replace All** all of them.
 
 The new text takes the font, size, and color of the text it replaces, and the rest of the line moves to make room. The invisible text of recognized scans can be found but not replaced. With the document in **Read Only**, only searching is left.
+
+## Spelling check
+
+**Tools › Check Spelling…** (on iPhone and iPad in the title menu, **Tools** section) looks for misspelled words across the whole document, in the chosen **Language**. On the Mac it opens in a panel over the window, on iPhone and iPad in a sheet.
+
+Each word appears once, with how many times and on which pages it's found. For a word:
+
+- **Show** goes to the word on the page; pressed again, it moves to the next occurrence;
+- in **Correction** type the right word or pick one of the suggestions; **Correct All** changes it across the whole document, and a single Undo takes it back;
+- **Ignore** leaves it as it is; from the same menu, **Add to Dictionary** makes it accepted in other documents too.
+
+If nothing is found, you see “No Spelling Mistakes”. In **Read Only** the check stays, without corrections. On the Mac misspelled words are also underlined while you type in Edit Text and in text boxes.
+
+## Translating the selected text
+
+Select some text and choose **Translate**: on the Mac in the context menu, on iPhone and iPad in the menu that appears above the selection. The system does the translation on the device. To translate the whole document there's the [reading view](/en/projects/nabu/docs/reading-and-assistant).
 
 ## Select Objects
 

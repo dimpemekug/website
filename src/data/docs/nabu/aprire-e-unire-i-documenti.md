@@ -10,6 +10,7 @@ section: "Iniziare"
 
 - **Mac**: **Archivio › Apri…** (<kbd>⌘</kbd> <kbd>O</kbd>), un doppio clic sul file se Nabu è l'app predefinita per i PDF, oppure la finestra di benvenuto. **Apri in una nuova scheda…** (<kbd>⌘</kbd> <kbd>T</kbd>) mette i file scelti in schede della finestra in primo piano.
 - **iPhone e iPad**: scegli il file nel browser dei documenti della schermata iniziale, oppure da **Recenti** nel menu del titolo (gli ultimi dieci). Su iPad ogni documento recente si può aprire anche in una nuova finestra.
+- **Widget**: il widget **Documenti recenti** mostra gli ultimi PDF aperti con la miniatura della prima pagina; un tocco o un clic lo apre in Nabu. Vedi [Comandi Rapidi, Siri e widget](/progetti/nabu/docs/comandi-rapidi-e-siri).
 
 Un PDF protetto chiede la password. Un PDF cifrato per certificati si apre con la chiave del portachiavi o di un file del certificato. Un file firmato digitalmente si apre in **Sola lettura**.
 
@@ -23,8 +24,9 @@ All'inizio i documenti si aprono in schede della stessa finestra; nelle [imposta
 
 ## Creare un documento
 
-- **Nuovo da file…** unisce più PDF e immagini in un documento nuovo, in ordine di nome. Ogni file diventa un segnalibro che porta alla sua prima pagina; le foto diventano pagine grandi come un A4, orientate come la foto. I file protetti da password o illeggibili vengono saltati, con un avviso. Sul Mac è nel menu **Archivio** e nella finestra di benvenuto, su iPhone e iPad sotto **Nuovo documento**.
-- Su iPhone e iPad, **Nuovo documento** offre anche **Nuovo PDF vuoto** e **Nuovo dagli appunti**.
+- **Nuovo da file…** unisce più PDF e immagini in un documento nuovo. Prima di unirli mostra l'elenco dei file, da mettere in ordine e ruotare, e le scelte per le immagini (formato pagina, margini, qualità…): vedi [Immagini in PDF](/progetti/nabu/docs/immagini-in-pdf). Ogni PDF diventa un segnalibro che porta alla sua prima pagina. I file protetti da password o illeggibili vengono saltati, con un avviso. Sul Mac è nel menu **Archivio** e nella finestra di benvenuto, su iPhone e iPad sotto **Nuovo documento**.
+- **Nuovo dagli appunti** fa un documento da PDF, immagini o file copiati: sul Mac in **Archivio** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>), su iPhone e iPad sotto **Nuovo documento**, insieme a **Nuovo PDF vuoto**.
+- Sul Mac, immagini e cartelle trascinate su Nabu nel Dock o mandate con **Servizi › Crea PDF con Nabu** nel Finder diventano un PDF; i PDF trascinati sul Dock si aprono e basta.
 - **Scansiona documenti** (iPhone e iPad) crea un PDF dalla fotocamera: vedi [Scansioni e testo riconosciuto](/progetti/nabu/docs/scansioni-e-testo-riconosciuto).
 - Sul Mac, il comando di sistema **Importa da iPhone o iPad** inserisce dopo la pagina corrente una scansione o le foto fatte con il dispositivo vicino (Camera Continuity).
 

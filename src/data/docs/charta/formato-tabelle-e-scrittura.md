@@ -66,6 +66,8 @@ Sul Mac i comandi sono in **Formato › Tabella**, nel menu della barra di stato
 
 Il testo copiato da una pagina web o da un documento con formattazione (titoli, grassetto, link, elenchi, tabelle) diventa Markdown quando lo incolli. Il testo che viene da un editor di codice resta testo semplice, e nei blocchi di codice si incolla sempre il testo così com'è. Sul Mac **Composizione › Incolla e adatta stile** incolla sempre il testo semplice.
 
+Con **Testo incollato attenuato** il testo incollato si vede più chiaro di quello scritto: vedi [Controllo dello stile e testo incollato](/progetti/charta/docs/controllo-dello-stile-e-testo-incollato).
+
 Le immagini incollate o trascinate nel testo si salvano come file accanto alla nota: vedi [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
 
 ## Obiettivo di parole

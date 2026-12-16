@@ -2,7 +2,7 @@
 title: "iPhone and iPad"
 description: "How Nabu is laid out on iPhone and iPad, where the commands are, what's only on the Mac and only on iOS, with a comparison table of the two versions."
 project: "nabu"
-order: 13
+order: 16
 section: "Devices"
 ---
 
@@ -10,13 +10,13 @@ Nabu for iPhone and iPad is the same app as on the Mac, with the same documents 
 
 ## Where the commands are
 
-- **Start screen**: the system document browser, with **New Document** (**New Blank PDF**, **New from Clipboard**, **New from Files…**) and **Scan Documents**.
+- **Start screen**: the system document browser, with **New Document** (**New Blank PDF**, **New from Clipboard**, **New from Files…**) and **Scan Documents**. On iPad, photos dragged here become a PDF (see [Images to PDF](/en/projects/nabu/docs/images-to-pdf)).
 - **Top bar**: **Undo**, **Redo**, and **Pages** (the thumbnails), always visible; then **Contents** (bookmarks, annotations, attachments, and layers) and the magnifier, in the middle of the bar on iPad and in the **…** menu on iPhone. A tap on the magnifier opens **Find and Replace**; touch and hold it for **Find and Redact** too.
 - **Title menu** (tap the document's name), from the top:
   - a row with **Export…**, **Print…**, and **AirDrop**;
-  - the **View** section: **Reading View**, **Read Only**, and the **Page Layout** row of icons;
-  - **Tools**: **Recognize Text**, **Improve Scan…**, **Find Links…**, **Compare With…**, and **Assistant**;
-  - **Pages**: **Crop Page**, **Header and Footer…**, **Watermark…**, and **Page Labels…**;
+  - the **View** section: **Reading View**, **Play Presentation**, **Read Only**, the **Page Layout** row of icons, and **Dark Pages**;
+  - **Tools**: **Recognize Text**, **Improve Scan…**, **Find Links…**, **Bookmarks from Headings…**, form data (**Export Form Data…**, **Import Form Data…**, **Fill In from Spreadsheet…**, if the document has fields), **Compare With…**, **Check Spelling…**, **Split Document…**, and **Assistant**;
+  - **Pages**: **Crop Page**, **Trim Margins…**, **Same Page Size…**, **Header and Footer…**, **Watermark…**, and **Page Labels…**;
   - **Protection**: **Password and Permissions…**, **Sign Digitally…**, and **Remove Hidden Information…**;
   - **Properties…**;
   - at the bottom **Open in New Window** (iPad), **Recents**, and **Settings…**.
@@ -44,18 +44,23 @@ On iPad you can keep several documents in different windows (**Open in New Windo
 | Read Aloud with the screen off | — | Yes |
 | Creation and modification dates in Properties | No | Yes |
 | Settings | Full, in Nabu › Settings | Reduced, from the gear in the documents screen or the title menu |
-| Keyboard shortcuts | Yes | No |
+| Keyboard shortcuts | Yes | Only in presentations |
+| [Batch Processing](/en/projects/nabu/docs/batch-processing) | Yes | No (use Shortcuts and the Nabu action) |
+| Images dragged in to make a PDF | Onto the icon in the Dock | Onto the start screen (iPad) |
+| Second display in a [presentation](/en/projects/nabu/docs/presentations) | Another monitor | An external display, by cable or AirPlay |
+| Control Center control | **New PDF from Clipboard** | **Scan Document** |
 
-Everything else (text editing, annotations and comments, forms and Prepare Form, handwritten and digital signatures, redaction, comparison, OCR, Improve Scan, export, print layout, Assistant, Shortcuts, Handoff) is on every device.
+Everything else (text editing, annotations and comments, forms and Prepare Form, handwritten and digital signatures, redaction, comparison, OCR, Improve Scan, Dark Pages, translation, export, print layout, Assistant, Shortcuts, widgets, Handoff) is on every device.
 
 ## The Nabu action
 
 On iPhone and iPad, when you choose one or more PDFs or images in the Share menu or the Files app, the Nabu action appears. It works without opening the app:
 
-- **Combine into One PDF**;
+- **Combine into One PDF**, with the same choices as [Images to PDF](/en/projects/nabu/docs/images-to-pdf) (page size, margins, images per page, quality…);
 - **Reduce File Size**;
 - **Recognize Text**;
 - **Add Watermark** (“DRAFT” at first, diagonal);
+- **Split into Several Files**, every few pages, at bookmarks, or by file size (see [Pages and content](/en/projects/nabu/docs/pages-and-content));
 - **Export Pages as Images** (PNG, at 72, 150, or 300 dpi).
 
 The originals don't change: you save the result with **Save to Files…**, and **Do Something Else** goes back to the actions.

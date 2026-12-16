@@ -2,7 +2,7 @@
 title: "Salvare, esportare e stampare"
 description: "I formati di esportazione di Nabu: PDF ridotto, per il web, PDF/A e accessibile, immagini, Word, Markdown, HTML, Excel e CSV, e la stampa a libretto."
 project: "nabu"
-order: 12
+order: 14
 section: "Salvare"
 ---
 
@@ -51,6 +51,12 @@ Sul Mac puoi esportare anche una sola tabella: fai clic con il tasto destro sopr
 ### Riepilogo delle annotazioni
 
 Vedi [Annotazioni e commenti](/progetti/nabu/docs/annotazioni-e-commenti).
+
+### Altri file nuovi
+
+- Per dividere il documento in più PDF c'è **Dividi documento…** (vedi [Pagine e contenuti](/progetti/nabu/docs/pagine-e-contenuti)).
+- Il rapporto di un confronto si esporta in PDF o CSV (vedi [Confrontare due versioni](/progetti/nabu/docs/confrontare-due-versioni)).
+- Per ridurre, salvare in PDF/A o proteggere tanti PDF insieme, sul Mac c'è l'[elaborazione in serie](/progetti/nabu/docs/elaborazione-in-serie).
 
 ## Stampare
 

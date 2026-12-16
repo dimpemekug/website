@@ -2,8 +2,9 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Nabu Privacy Policy"
 description: "Privacy policy for Nabu, the PDF editor for Mac, iPhone and iPad: no data collected, documents stay on your device, network only for long-term signing."
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-15
 ---
+
 Nabu is a PDF editor for Mac, iPhone and iPad. It doesn't collect personal data and doesn't send
 any to the developer.
 
@@ -51,6 +52,8 @@ goes for Handoff and AirDrop, system services run by Apple.
   values) and image descriptions use Apple Intelligence **on your device**: the document's text
   doesn't leave it.
 - **Read Aloud** uses the system voices, on your device.
+- **Translation** (of selected text and in Reading View) uses Apple's translation service on your device: the text
+  doesn't leave it. The first time, the system may download the language packs from Apple.
 
 ## Certificates and signatures
 
@@ -64,8 +67,10 @@ goes for Handoff and AirDrop, system services run by Apple.
 
 - **Preferences** (zoom, page layout, sidebar, Read Aloud voice, author name and the like) in the
   app's settings.
-- **Recent documents** (iPhone and iPad): a list of references to the files, in the app's
-  settings; on the Mac the system keeps them (File menu).
+- **Recent documents**: a list of references to the files, in the app's settings.
+- **Widgets**: to show your recent documents, the app puts the name, folder and a thumbnail of
+  the first page of each one in a space shared by the app and its widgets, on your device. They
+  appear on the Home Screen, the Lock Screen or the Mac desktop only if you add the widget.
 - **Page thumbnails**: a temporary cache in the app's folder.
 
 None of this data is read by the developer or sent anywhere else.

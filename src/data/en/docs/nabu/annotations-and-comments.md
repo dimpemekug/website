@@ -2,7 +2,7 @@
 title: "Annotations and comments"
 description: "Nabu's annotation tools: text markup, shapes, notes, stamps, measurements, voice notes, and Apple Pencil, with comments, replies, status, and a summary."
 project: "nabu"
-order: 5
+order: 6
 section: "Annotating"
 ---
 
@@ -21,6 +21,7 @@ On the Mac they're in the **Comment** section of the Markup toolbar and in **Too
 | Measurements | **Distance**, **Perimeter**, **Area** |
 
 - **Text markup**: with text selected it's marked right away; otherwise choose the tool and drag across the text.
+- **Shapes from the pen**: with **Draw**, if you hold the mouse or your finger still for half a second at the end of a stroke, the drawing becomes a clean shape: a line, an arrow, a rectangle, an oval, or a polygon, with the same color and width.
 - **Polygon**, **Connected Lines**, **Perimeter**, and **Area** are drawn point by point: <kbd>↩</kbd> on the Mac, or **Done** on iPhone and iPad, closes the path; on iPhone and iPad **Remove Last Point** takes back the last tap.
 - After you add a shape or a note you go back to selection; the pen, text markup, and measurements stay active so you can use them again.
 - **Style**: color, line width, and text size can be changed for each annotation, in the Markup toolbar on the Mac or with the **Style** button on iPhone and iPad. The starting values are in [Settings](/en/projects/nabu/docs/settings).

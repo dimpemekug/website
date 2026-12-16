@@ -44,7 +44,7 @@ Il selettore della vista ha tre scelte: **WYSIWYG**, **Editor di codice** e **Co
 
 ## Struttura dei titoli e collegamenti in entrata
 
-La barra laterale a destra ha due schede: **Struttura**, con i titoli del documento (quello al cursore è evidenziato, un clic ci porta), e **Collegamenti**, con le note che citano quella aperta (solo nelle cartelle). Sul Mac: **Vista › Mostra struttura** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd>) e **Vista › Collegamenti in entrata** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd>). Su iPad la barra è affiancata, su iPhone si apre in un foglio.
+La barra laterale a destra ha tre schede: **Struttura**, con i titoli del documento (quello al cursore è evidenziato, un clic ci porta), **Proprietà**, con le voci del front matter in campi da compilare (vedi [Proprietà e tabella delle proprietà](/progetti/charta/docs/proprieta-e-tabella-delle-proprieta)), e **Collegamenti**, con le note che citano quella aperta (solo nelle cartelle). Sul Mac: **Vista › Mostra struttura** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd>), **Vista › Mostra proprietà** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>) e **Vista › Collegamenti in entrata** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd>). Su iPad la barra è affiancata, su iPhone si apre in un foglio.
 
 ## Barra di stato
 

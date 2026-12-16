@@ -2,7 +2,7 @@
 title: "iPhone e iPad"
 description: "Charta su iPhone e iPad: schermata iniziale, barra sopra la tastiera, menu della barra, tastiera esterna e differenze dalla versione per Mac."
 project: "charta"
-order: 9
+order: 14
 section: "iPhone e iPad"
 ---
 
@@ -25,13 +25,13 @@ A destra del titolo, nello stesso ordine del Mac:
 - **Formato**: stili, titoli, elenchi, inserimenti e, con il cursore in una tabella, i comandi delle tabelle;
 - su iPad, il **selettore della vista**: **WYSIWYG**, **Editor di codice**, **Codice e anteprima** (se non l'hai spostato nella barra di stato);
 - su iPad, **Struttura**; nelle cartelle, **Collegamenti in entrata**;
-- **Altro** (…): **Comandi…**, **Solo anteprima**, **Scorrimento sincronizzato** (nell'editor di codice), **Versioni della nota…** (nelle cartelle), **Salva come modello…**, il sottomenu **Esporta** (**HTML…**, **PDF…**, **Word (DOCX)…**, **EPUB…**), **Stampa…** e, nei documenti, **Impostazioni**. Su iPhone, dove c'è meno posto, in cima al menu c'è anche il selettore della vista, come una fila di tre icone, e sotto **Struttura**.
+- **Altro** (…): **Proprietà**, **Presenta**, **Comandi…**, **Solo anteprima**, **Scorrimento sincronizzato** (nell'editor di codice), **Versioni della nota…** (nelle cartelle), **Salva come modello…**, il sottomenu **Esporta** (**HTML…**, **PDF…**, **Word (DOCX)…**, **EPUB…**), **Stampa…** e, nei documenti, **Impostazioni**. Su iPhone, dove c'è meno posto, in cima al menu c'è anche il selettore della vista, come una fila di tre icone, e sotto **Struttura**.
 
-Nelle cartelle il menu **Altro** (…) della barra laterale ha **Nota del giorno** (con **Giorno prima** e **Giorno dopo** quando è aperta una nota del giorno), **Nuova nota da modello**, **Versioni della nota…**, **Grafo delle note**, **Collegamenti rotti e note orfane**, **Nuova cartella**, **Ordina per** e **Impostazioni**. **Nuova nota** sta in alto su iPad e in basso accanto alla ricerca su iPhone. Scorrendo una nota verso sinistra compaiono **Rinomina** ed **Elimina**, verso destra **Apri con il progetto**.
+Nelle cartelle il menu **Altro** (…) della barra laterale ha **Nota del giorno** (con **Giorno prima** e **Giorno dopo** quando è aperta una nota del giorno), **Nuova nota da modello**, **Versioni della nota…**, **Grafo delle note**, **Collegamenti rotti e note orfane**, **Tabella delle proprietà**, **Nuova cartella**, **Ordina per** e **Impostazioni**. **Nuova nota** sta in alto su iPad e in basso accanto alla ricerca su iPhone. Scorrendo una nota verso sinistra compaiono **Rinomina** ed **Elimina**, verso destra **Apri con il progetto**.
 
 Tenendo premuto un collegamento `[[nota]]` o un richiamo di nota a piè di pagina compare la sua anteprima. Su iPhone, dove non c'è il margine, la freccia per ripiegare una sezione sta dopo il titolo dove c'è il cursore (vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate)).
 
-Su iPhone l'anteprima sta sotto il testo e la struttura e i collegamenti in entrata si aprono in un foglio; su iPad l'anteprima sta accanto e la barra laterale resta affiancata al testo.
+Su iPhone l'anteprima sta sotto il testo e struttura, proprietà e collegamenti in entrata si aprono in un foglio, con le tre schede in alto; su iPad l'anteprima sta accanto e la barra laterale resta affiancata al testo.
 
 ## Barra sopra la tastiera
 
@@ -50,12 +50,9 @@ Il menu che compare toccando o selezionando il testo ha prima i comandi di Chart
 
 ## Con una tastiera esterna
 
-- <kbd>⌘</kbd> <kbd>B</kbd>, <kbd>⌘</kbd> <kbd>I</kbd>, <kbd>⌘</kbd> <kbd>K</kbd>: grassetto, corsivo, link;
-- <kbd>⌘</kbd> <kbd>E</kbd>: WYSIWYG o editor di codice;
-- Tab e <kbd>⇧</kbd> Tab: cella dopo e prima nelle tabelle, rientro negli elenchi;
-- nelle cartelle <kbd>⌘</kbd> <kbd>T</kbd> per **Vai alla nota**, <kbd>⌘</kbd> <kbd>D</kbd> per la **Nota del giorno** e <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> per i collegamenti in entrata.
+Da Charta 1.3 valgono quasi tutte le scorciatoie del Mac: formato, titoli, elenchi, inserimenti, **Formatta tabella**, WYSIWYG o codice, anteprima, struttura e proprietà, controllo dello stile, sezioni, presentazione, **Stampa…**, **Copia come testo formattato** e il riquadro dei comandi; nelle cartelle anche **Vai alla nota** (<kbd>⌘</kbd> <kbd>T</kbd>), **Nota del giorno** (<kbd>⌘</kbd> <kbd>D</kbd>) e i collegamenti in entrata (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd>). Restano solo sul Mac quelle delle finestre e dei menu del Mac (nuova nota, grafo, modelli, apri cartella, benvenuto), la dimensione del testo e lo spostamento di righe e colonne delle tabelle. L'elenco completo è in [Scorciatoie da tastiera](/progetti/charta/docs/scorciatoie).
 
-Tieni premuto <kbd>⌘</kbd> su iPad per vedere l'elenco.
+Tab e <kbd>⇧</kbd> Tab passano alla cella dopo e prima nelle tabelle e cambiano il rientro negli elenchi. Tieni premuto <kbd>⌘</kbd> su iPad per vedere l'elenco, o apri **Impostazioni › Comandi di Charta**.
 
 ## Cosa c'è solo sul Mac
 
@@ -67,6 +64,8 @@ Tieni premuto <kbd>⌘</kbd> su iPad per vedere l'elenco.
 | Menu Formato e Inserisci con scorciatoie | Sì | Menu Formato della barra e barra sopra la tastiera |
 | Modalità Focus e Macchina da scrivere | Sì | No |
 | Documenti in schede | Sì | No |
+| Guida Comandi di Charta | Aiuto › Comandi di Charta (⌘?) | Impostazioni e riquadro dei comandi |
+| Tabella delle proprietà | Tabella | Elenco |
 | Ingrandisci e riduci testo da tastiera | Sì | Dimensione nelle Impostazioni |
 | Evidenzia la riga corrente (opzione) | Sì | Sempre attiva |
 | Copia collegamento [[…]] e Mostra nel Finder | Sì | No |

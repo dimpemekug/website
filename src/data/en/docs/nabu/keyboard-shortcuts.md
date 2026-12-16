@@ -1,12 +1,12 @@
 ---
 title: "Keyboard shortcuts"
-description: "Nabu's keyboard shortcuts on the Mac: documents and tabs, view and sidebar, pages, Markup toolbar tools, and annotations on the page."
+description: "Nabu's keyboard shortcuts on the Mac: documents and tabs, view and sidebar, pages, tools, annotations on the page, and presentation keys."
 project: "nabu"
-order: 16
+order: 19
 section: "Reference"
 ---
 
-These shortcuts work in the Mac app; the tool shortcuts also appear in the **Markup** toolbar's tooltips.
+These shortcuts work in the Mac app; the tool shortcuts also appear in the **Markup** toolbar's tooltips. **Help › Nabu Commands** (<kbd>⌘</kbd> <kbd>?</kbd>) shows them all in a window, together with trackpad and drag gestures.
 
 ## Documents and tabs
 
@@ -14,6 +14,7 @@ These shortcuts work in the Mac app; the tool shortcuts also appear in the **Mar
 | :--- | :--- |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Open… |
 | <kbd>⌘</kbd> <kbd>T</kbd> | Open in New Tab… |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | New from Clipboard |
 | <kbd>⌘</kbd> <kbd>1</kbd> … <kbd>⌘</kbd> <kbd>8</kbd> | Go to the tab with that number (with at least two tabs) |
 | <kbd>⌘</kbd> <kbd>9</kbd> | Go to the last tab (with at least two tabs; otherwise Zoom to Width) |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>W</kbd> | Closes the window with all its tabs; if several documents have changes, one alert lists them |
@@ -42,6 +43,7 @@ These shortcuts work in the Mac app; the tool shortcuts also appear in the **Mar
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>6</kbd> | Sidebar: Search Results |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> | Read Only |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>R</kbd> | Reading View |
+| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> | Play Presentation |
 | <kbd>⌘</kbd> <kbd>0</kbd> | Actual Size |
 | <kbd>⌘</kbd> <kbd>9</kbd> | Zoom to Width |
 | <kbd>⌘</kbd> <kbd>+</kbd> | Zoom In |
@@ -111,3 +113,19 @@ Tool shortcuts use <kbd>⌃</kbd> <kbd>⌘</kbd>. Highlight, Underline, and Stri
 | :--- | :--- |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↑</kbd> | Previous Change |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> | Next Change |
+
+## Presentation
+
+During a [presentation](/en/projects/nabu/docs/presentations), also with a keyboard connected to the iPad:
+
+| Keys | Action |
+| :--- | :--- |
+| <kbd>→</kbd> <kbd>↓</kbd> <kbd>Space</kbd> <kbd>↩</kbd> <kbd>N</kbd> <kbd>⇟</kbd> (Page Down) | Next page |
+| <kbd>←</kbd> <kbd>↑</kbd> <kbd>⌫</kbd> <kbd>⇞</kbd> (Page Up) | Previous page |
+| <kbd>↖</kbd> (Home) and <kbd>↘</kbd> (End) | First and last page |
+| <kbd>B</kbd> or <kbd>.</kbd> | Black screen |
+| <kbd>W</kbd> or <kbd>,</kbd> | White screen |
+| <kbd>L</kbd> | Laser pointer |
+| <kbd>P</kbd> or <kbd>D</kbd> | Pen |
+| <kbd>C</kbd> or <kbd>E</kbd> | Clears the pen marks |
+| <kbd>Esc</kbd> | Ends the presentation |

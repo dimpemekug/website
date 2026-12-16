@@ -55,6 +55,8 @@ Il riferimento segue il suo bersaglio: se la figura 2 diventa la 3, il testo cam
 
 **Inserisci › Segnalibro…** dà un nome al testo selezionato o alla parola del cursore. Un link `#nome` (**Inserisci › Link…**, <kbd>⌘</kbd> <kbd>K</kbd>) porta al segnalibro. I segnalibri si conservano in DOCX e ODT; nell'EPUB i link tra capitoli funzionano.
 
+Le citazioni e la bibliografia da un file BibTeX hanno una pagina loro: [Citazioni e bibliografia](/progetti/documenta/docs/citazioni-e-bibliografia).
+
 ## Note
 
 - **Nota a piè di pagina** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>) e **Nota di chiusura** dal menu Inserisci.

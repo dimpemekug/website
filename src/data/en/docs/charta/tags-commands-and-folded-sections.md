@@ -1,12 +1,12 @@
 ---
 title: "Tags, commands and folded sections"
-description: "Charta's #name tags, the command palette, foldable sections and link previews, on Mac, iPhone and iPad."
+description: "#name tags and filtering a project by tag, the command palette, the Charta Commands guide, foldable sections and link previews in Charta."
 project: "charta"
-order: 6
+order: 8
 section: "Folders"
 ---
 
-Four tools for finding your way in long or numerous notes, added in Charta 1.1.
+Tools for finding your way in long or numerous notes: tags, commands, folded sections and link previews, added in Charta 1.1, plus the tag filter and the commands guide from 1.3.
 
 ## Tags
 
@@ -26,6 +26,10 @@ To check before winter. #idea #project/charta
 
 In folders, the sidebar has a **Tags** section: one branch per tag, with nested tags inside and the notes that have them. **Search Notes for #…** searches every note for the tag. In the text, <kbd>⌘</kbd>-click on a tag or **Notes Tagged #…** in the right-click menu run the same search.
 
+### Filtering a project by tag
+
+The context menu of a tag in the **Tags** section has **Show Only Notes with #…**: the project tree then shows only the notes with that tag or one of its nested tags, and "Only #…" appears above the tree. The ✕ next to it, or **Show All Notes** in the same menu, removes the filter. Charta remembers the filter for each project.
+
 ## Command palette
 
 **View › Commands…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>; on iPhone and iPad in the **More** menu, and <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> with a keyboard) opens a field where you type part of a command's name:
@@ -35,6 +39,12 @@ In folders, the sidebar has a **Tags** section: one branch per tag, with nested 
 - in folders, notes and tags too.
 
 With no text, recently used commands come first. Commands can also be found with words other than their name, for example "h1" for **Heading 1** or "bold" for **Bold**.
+
+On iPad with a keyboard, the Mac shortcuts run the matching palette command, so nearly all of them work (see [Keyboard shortcuts](/en/projects/charta/docs/keyboard-shortcuts)).
+
+## Charta Commands
+
+The **Charta Commands** guide lists every shortcut and gesture, grouped into **File**, **View**, **Format**, **Insert**, **Writing**, **Tables**, **Sections** and **Presentation**, including what isn't in the menus: completions after `[[`, `#` and `[@`, table and list keys, gestures. On the Mac it opens from **Help › Charta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>), in a window; on iPhone and iPad from **Settings** and the command palette, and on iPad it shows the shortcuts that work with a keyboard. Shortcuts come from the same list the menus use, so the guide always matches the app.
 
 ## Folded sections
 

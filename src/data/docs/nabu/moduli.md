@@ -1,8 +1,8 @@
 ---
 title: "Compilare e preparare i moduli"
-description: "Come compilare i moduli PDF con Nabu, con calcoli e formati, come aggiungere i campi a mano o con Prepara modulo e come farsi suggerire i valori."
+description: "Come compilare i moduli PDF con Nabu, aggiungere i campi a mano o con Prepara modulo, esportare e importare i dati e compilarli da un foglio di calcolo."
 project: "nabu"
-order: 6
+order: 7
 section: "Moduli e firme"
 ---
 
@@ -43,6 +43,22 @@ Nabu esamina tutte le pagine e cerca celle e riquadri chiusi, righe su cui scriv
 Crea campi di testo su una riga o su più righe, caselle, campi data (quando l'etichetta parla di una data, nel formato della tua lingua) e file di caselle per codici come il codice fiscale o il CAP. Il nome di ogni campo viene dall'etichetta vicina. Dove c'è già un campo non ne aggiunge un altro.
 
 Alla fine una barra dice quanti campi ha aggiunto: **Togli tutti** li toglie, **Fine** li tiene. Basta un solo Annulla per tornare indietro. Se la pagina non ha nulla che somigli a un campo compare **Nessun campo trovato**.
+
+## Esportare e importare i dati
+
+I valori di un modulo si salvano in un file a parte e si rimettono in un altro modulo uguale. Sul Mac i comandi sono in **Strumenti › Campi modulo**, su iPhone e iPad nella sezione **Strumenti** del menu del titolo; compaiono quando il documento ha dei campi.
+
+- **Esporta dati del modulo…** salva i valori in **FDF** o **XFDF**, che aprono anche altre app per PDF, in **CSV**, per Numbers ed Excel, o in **JSON**. Sul Mac il formato si sceglie con l'estensione del file, su iPhone e iPad con **Formato**.
+- **Importa dati del modulo…** legge uno di questi file e mette i valori nei campi con lo stesso nome; un messaggio dice quanti campi ha compilato e quali campi del file non ci sono in questo modulo. Un solo Annulla torna indietro.
+
+## Compilare da un foglio di calcolo
+
+**Compila da foglio di calcolo…** fa una copia compilata del modulo per ogni riga di un file CSV (Numbers ed Excel lo esportano), con i titoli nella prima riga.
+
+1. Scegli il file. In **Colonne e campi** ogni campo del modulo ha la sua colonna: quelle con un titolo simile al nome del campo sono già abbinate, le altre si scelgono o restano su **Non usare**.
+2. In **Nomi dei file** scegli **Numerati** o una colonna che dia il nome a ogni copia.
+3. Con **Appiattisci i campi** i valori diventano parte delle pagine e non si cambiano più.
+4. **Compila…**: sul Mac scegli la cartella dei moduli compilati, i file con un nome già presente non vengono sovrascritti; su iPhone e iPad si salvano insieme in una cartella nuova.
 
 ## Suggerisci valori del modulo
 

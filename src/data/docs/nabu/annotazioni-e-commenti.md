@@ -2,7 +2,7 @@
 title: "Annotazioni e commenti"
 description: "Gli strumenti di annotazione di Nabu: segni sul testo, forme, note, timbri, misure, note vocali e Apple Pencil, con commenti, risposte, stati e riepilogo."
 project: "nabu"
-order: 5
+order: 6
 section: "Annotare"
 ---
 
@@ -21,6 +21,7 @@ Sul Mac sono nella sezione **Commento** della barra Marcatura e nel menu **Strum
 | Misure | **Distanza**, **Perimetro**, **Area** |
 
 - **Segni sul testo**: con del testo selezionato lo segnano subito; altrimenti scegli lo strumento e passi sul testo.
+- **Forme dalla penna**: con **Disegna**, se a fine tratto tieni fermo il mouse o il dito per mezzo secondo, il disegno diventa una forma pulita: una linea, una freccia, un rettangolo, un ovale o un poligono, con lo stesso colore e spessore.
 - **Poligono**, **Linee collegate**, **Perimetro** e **Area** si tracciano punto per punto: <kbd>↩</kbd> sul Mac, o **Fine** su iPhone e iPad, chiude il tracciato; su iPhone e iPad **Togli l'ultimo punto** toglie l'ultimo clic.
 - Dopo aver inserito una forma o una nota si torna alla selezione; penna, segni sul testo e misure restano attivi per usarli più volte.
 - **Stile**: colore, spessore e dimensione del testo si cambiano per ogni annotazione, nella barra Marcatura sul Mac o con il pulsante **Stile** su iPhone e iPad. I valori di partenza sono nelle [impostazioni](/progetti/nabu/docs/impostazioni).

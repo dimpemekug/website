@@ -1,8 +1,8 @@
 ---
 title: "Lettura e assistente"
-description: "Vista di lettura, lettura ad alta voce, sola lettura e modi di vedere le pagine in Nabu, e l'assistente con Apple Intelligence che riassume e risponde."
+description: "Vista di lettura, traduzione, lettura ad alta voce, pagine scure e sola lettura in Nabu, e l'assistente con Apple Intelligence che riassume e risponde."
 project: "nabu"
-order: 11
+order: 12
 section: "Leggere e confrontare"
 ---
 
@@ -10,7 +10,7 @@ section: "Leggere e confrontare"
 
 - **Disposizione pagine**: **Scorrimento continuo**, **Pagina singola**, **Due pagine continue** o **Due pagine** (menu **Vista** sul Mac; su iPhone e iPad la fila di icone **Disposizione pagine** nella sezione **Vista** del menu del titolo).
 - **Zoom** sul Mac: **Dimensioni reali** (<kbd>⌘</kbd> <kbd>0</kbd>), **Adatta alla larghezza** (<kbd>⌘</kbd> <kbd>9</kbd>), **Ingrandisci** e **Riduci**. Con la larghezza della pagina, la pagina segue la finestra quando la ridimensioni, finché non cambi lo zoom.
-- Nel tema scuro l'interfaccia è scura ma le pagine restano con i loro colori.
+- **Pagine scure** (menu **Vista** sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) mostra le pagine chiaro su scuro, comode di sera: **Mai**, **Come il sistema** (segue l'aspetto scuro del dispositivo) o **Sempre**. I colori tengono la loro tinta, le foto restano come sono e il file non cambia. Sul Mac la stessa scelta è anche in **Impostazioni › Generali**. Con **Mai**, nel tema scuro l'interfaccia è scura ma le pagine restano con i loro colori.
 
 ## Sola lettura
 
@@ -21,6 +21,10 @@ section: "Leggere e confrontare"
 **Vista di lettura** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) mostra il testo in paragrafi, come una pagina web, con titoli, elenchi, tabelle e immagini al loro posto. Quando la chiudi torni alla pagina a cui eri arrivato.
 
 Nel menu **Testo e aspetto** scegli la dimensione del testo, la **Larghezza della colonna** (**Stretta**, **Media**, **Larga**, **Tutta la larghezza**) e l'**Aspetto** (**Automatico**, **Chiaro**, **Scuro**). Un documento senza testo invita a usare [Riconosci testo](/progetti/nabu/docs/scansioni-e-testo-riconosciuto).
+
+### Tradurre il documento
+
+Nello stesso menu, la sezione **Traduzione** traduce tutto il testo della vista di lettura: **Originale** lo lascia com'è, **Originale e traduzione** mette la traduzione sotto ogni paragrafo, **Solo traduzione** mostra soltanto quella. In **Traduci in** scegli la lingua; all'inizio è la tua, «(la mia lingua)». La traduzione avviene sul dispositivo: la prima volta il sistema può chiedere di scaricare la lingua. Se il documento è già in quella lingua, Nabu lo dice. Per tradurre solo qualche riga c'è **Traduci** sul testo selezionato (vedi [Modificare il testo](/progetti/nabu/docs/modificare-il-testo)).
 
 ## Leggi ad alta voce
 

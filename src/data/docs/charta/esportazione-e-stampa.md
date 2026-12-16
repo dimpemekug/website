@@ -2,7 +2,7 @@
 title: "Esportazione e stampa"
 description: "Esportare un documento di Charta in HTML, PDF, Word (DOCX) ed EPUB e stamparlo, su Mac, iPhone e iPad."
 project: "charta"
-order: 8
+order: 12
 section: "Condividere"
 ---
 
@@ -58,6 +58,10 @@ author: Mario Rossi
 lang: it
 ---
 ```
+
+## Citazioni e note incorporate
+
+Con una bibliografia nel front matter, le citazioni `[@chiave]` diventano autore e anno e in fondo compare l'elenco delle fonti, in HTML, PDF, stampa, Word ed EPUB (vedi [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia)). Le note incorporate con `![[nota]]` entrano con il loro testo in HTML, PDF e stampa; in Word ed EPUB resta il nome della nota.
 
 ## Formule, diagrammi e immagini nei file esportati
 

@@ -2,14 +2,15 @@
 title: "Tables"
 description: "Tables in Documenta: inserting, rows and columns, merged cells, borders and shading, ready-made styles, repeated header, sorting and formulas like =SUM(ABOVE)."
 project: "documenta"
-order: 6
+order: 7
 section: "Tables and Objects"
 ---
 
 ## Inserting a table
 
 - **Insert › Table…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd>) or the table button in the toolbar: rows and columns are picked on a grid.
-- **Insert › Convert to Table** turns the selected text into a table, with the automatic separator or one you choose. **Format › Table › Convert to Text** does the reverse.
+- **Insert › Convert to Table** turns the selected text into a table, with the automatic separator or one you choose. **Format › Table › Convert to Text** does the reverse. On iPhone and iPad, **Convert to Table** is in the **+ › Table** menu and **Convert to Text** in the table menu.
+- **Data from a spreadsheet**: rows copied from Excel, Numbers or Google Sheets paste as a table, on the Mac as on iPhone and iPad. This works for tab-separated text on at least two rows, with the same number of columns in each; inside a table the text is pasted. One **Undo** removes the whole table.
 
 With the cursor in a table, the **Format › Table** menu and the **Table** tab of the inspector appear.
 

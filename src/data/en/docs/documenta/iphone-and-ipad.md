@@ -2,7 +2,7 @@
 title: "iPhone and iPad"
 description: "Documenta on iPhone and iPad: start screen and templates, the + and … menus, the keyboard bar, the Format sheet, three-column iPad and Mac differences."
 project: "documenta"
-order: 11
+order: 14
 section: "iPhone and iPad"
 ---
 
@@ -15,37 +15,40 @@ When the app opens you see the **New Document** button, the row of **Templates**
 - **New Document** creates a blank document in the new-documents folder and opens it.
 - In the browser, the **Create Document** tile creates a blank document in the folder you're looking at and opens it.
 - Tapping a template creates a new document from it. The start screen has no Blank template, which on the Mac appears in the welcome window: the two commands above already make a blank document.
-- Touching and holding a template shows its first page large, with **Create**. Personal templates also have **Rename…** and **Delete Template**: deleting a template removes its file, not the documents already created from it.
+- Touching and holding a template shows its first page large, with **Create**. Personal templates also have **Use for New Documents**, **Rename…** and **Delete Template**: deleting a template removes its file, not the documents already created from it.
 
 New documents go in the **Documenta** folder in iCloud Drive or on the device, as Word, OpenDocument or RTF, as you choose in **Settings › New Documents**. Those in the Documenta folder in iCloud Drive show up on the Mac; with **Handoff** a document in iCloud Drive open on one device can be picked up on the other. Saving is automatic.
 
 ## Personal templates
 
-**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder and appear on the start screen after the nine ready-made templates, with a preview of their first page. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
+**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder (DOCX files or Word templates, `.dotx`, which you can copy there from the Files app) and appear on the start screen after the nine ready-made templates, with a preview of their first page. With **Use for New Documents**, in the menu that opens when you touch and hold the template, **New Document** and **Create Document** start from that template instead of a blank document; a checkmark shows it in the row of templates. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
 
 ## The top bar
 
 To the right of the title are **Undo**, **Redo** (on iPad), the **+** menu for inserting, the **Format** button (on iPhone) or **Inspector** (on iPad), and the **…** menu.
 
-The **+** menu has table, image, text box, shape, footnote, comment and equation at the top, and four submenus below:
+The **+** menu has table (with ready-made sizes and **Convert to Table**), image, text box, shape, footnote, comment and equation at the top, and four submenus below:
 
 - **Objects**: WordArt, Image on Page…, Drawing…, Text from Image…, Scan Document…;
 - **Breaks**: page, column, line and section breaks (on a new page or on the same page);
-- **Notes and References**: endnote, link, bookmarks, caption, cross-reference, table of figures and table of contents;
-- **Fields and Date**: page number, page count, today's date that updates, date and time.
+- **Notes and References**: endnote, link, bookmarks, caption, cross-reference, **Citation…** and **Bibliography** (see [Citations and bibliography](/en/projects/documenta/docs/citations-and-bibliography)), table of figures and table of contents;
+- **Fields and Date**: page number, page count, today's date that updates, date and time, **Form Field**.
 
 The **…** menu is split into sections:
 
 - document: **Share** (Print… and Export As), **Save as Template…**, **Compare with an Earlier Version…**; on iPhone also **Redo** and **Rename…**, which on iPad are in the title menu;
 - search: **Find**, **More Searches** (Find and Replace, Advanced Find) and **Go to Page…**;
-- **Review**: **Track Changes**, **Comments** and, when there are tracked changes or open comments, the commands to step through them, accept or reject them all, and **Resolve and Go to Next**;
-- **View**: **Pageless**, **Focus Mode**, page appearance and **Read Aloud**;
-- **Settings**.
+- **Review**: **Track Changes**, **Comments**, **Check Document…** and, when there are tracked changes or open comments, the commands to step through them, accept or reject them all, and **Resolve and Go to Next**;
+- **View**: **Pageless**, **Focus Mode**, **Typewriter Scrolling**, **Text Analysis**, page appearance (Automatic, Light, Sepia, Gray or Dark) and **Read Aloud**;
+- **Settings** and, on iPad, **Documenta Commands**, the guide to keys and gestures.
+
+A protected Word document has a lock in the top bar, with the protection and **Remove Protection…**: see [Protection and form fields](/en/projects/documenta/docs/protection-and-form-fields).
 
 ## Writing on iPhone
 
 - On iPhone the text starts **pageless**, as wide as the screen; the **Pageless** item in the … menu switches to real pages, which you zoom with your fingers. Paper, margins and columns stay in the file even without pages.
 - The **bar above the keyboard** scrolls sideways and has the **+** menu, the table menu (with the cursor in a table), paragraph style, bold, italic, lists and indents, alignment and underline. **Undo** and the button to hide the keyboard always stay visible on the right.
+- The **text menu** (the one with Copy and Paste) also has **Paste as Changes** when text is selected, **Fill In Field** on a form field and, with text analysis on, the reason for a writing-aid mark. The system also puts Apple Intelligence **Writing Tools** there, and they work on the page as on the Mac.
 
 ## The Format sheet
 
@@ -62,7 +65,7 @@ In headers and footers the page number and total are written as `{page}` and `{p
 ## iPad like a computer
 
 - Three columns: the **outline** of headings on the left, the pages in the middle, the **inspector** on the right. A chapter collapses and expands from the outline's context menu.
-- With a keyboard, the **menu bar** has the Insert and Format menus, the review commands in the Edit menu, Print and Export As in the File menu, and in the View menu **Go to Page…**, **Collapse All Headings** and **Expand All Headings**, **Go Back** and **Go Forward**, Pageless and Focus Mode. The same shortcuts as on the Mac work; see [Keyboard shortcuts](/en/projects/documenta/docs/keyboard-shortcuts).
+- With a keyboard, the **menu bar** has the Insert and Format menus, the review commands in the Edit menu, Print and Export As in the File menu, in the View menu **Go to Page…**, **Collapse All Headings** and **Expand All Headings**, **Go Back** and **Go Forward**, Pageless, Typewriter Scrolling, Text Analysis, Focus Mode and page appearance, and in the Help menu **Documenta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>). The same shortcuts as on the Mac work; see [Keyboard shortcuts](/en/projects/documenta/docs/keyboard-shortcuts).
 - On iPad you can open several Documenta windows.
 
 ## Scan, draw, handwrite
@@ -88,23 +91,27 @@ Text recognition happens on the device; photos are picked with the system picker
 - **Spelling**: spell checking, language, checking each text in its own language and personal dictionary;
 - **Substitutions**: replacements as you type, the same as on the Mac;
 - **New Documents**: where to save them, format, paper, orientation, margins, page number and font;
-- **Page and Units**: page appearance (light, dark or automatic, the default) and unit of measurement;
+- **Page and Units**: page appearance (Automatic, the default, Light, Sepia, Gray or Dark), **Cursor Color** (Accent Color, the default, or Like the Text) and unit of measurement;
 - **Reading**: reading speed, word goal, and voice and speed for reading aloud;
-- at the bottom, the author name for comments and tracked changes and **Restore Default Settings**.
+- at the bottom, the author name for comments and tracked changes, **Restore Default Settings** and **Acknowledgements**, with the Mermaid license.
 
 ## Differences from the Mac
 
 | Feature | Mac | iPhone and iPad |
 |---|---|---|
 | Opens and saves DOCX, ODT, RTF, Markdown, plain text | ✓ | ✓ |
-| `.doc` files | opens and saves | opens in a new Word document |
+| `.doc` files, password-protected DOCX, `.dotx` templates | ✓ | ✓ |
 | Headers and footers, page borders, watermarks, line numbers, hyphenation | ✓ | ✓ |
 | Equations, WordArt, table formulas | ✓ | ✓ |
 | Personal templates | documents you choose, wherever you like | files in the Templates folder |
 | Focus Mode, dark page, word goal | ✓ | ✓ |
 | Resolved comments, compare with an earlier version, clean copy | ✓ | ✓ |
+| Check Document, text analysis, citations, Paste as Changes | ✓ | ✓ |
+| Word protection and form fields | ✓ | ✓ |
 | Collapsed headings, Go Back and Forward | ✓ | iPad |
 | Ruler, copy and paste style, style editing, image reduction | ✓ | — |
 | Scanning sheets, text from image, hand drawings | — | ✓ |
 | Menu bar and shortcuts | ✓ | iPad with keyboard |
+| Commands… (search for menu commands) | ✓ | — |
+| Documenta Commands guide | ✓ | iPad |
 | iCloud Drive and Handoff | ✓ | ✓ |

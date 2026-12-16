@@ -2,7 +2,7 @@
 title: "Modelli, nota del giorno e versioni"
 description: "I modelli di Charta nel benvenuto e nelle cartelle, la nota del giorno, la cronologia delle versioni delle note e l'anteprima Quick Look dei file Markdown."
 project: "charta"
-order: 7
+order: 10
 section: "Modelli e versioni"
 ---
 

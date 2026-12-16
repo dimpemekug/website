@@ -2,13 +2,15 @@
 title: "Keyboard shortcuts"
 description: "Every keyboard shortcut in Documenta for Mac: file, edit, format, insert, objects and view."
 project: "documenta"
-order: 12
+order: 15
 section: "Reference"
 ---
 
 The standard macOS shortcuts work as well: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>F</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> and so on.
 
-On iPad with a keyboard, the same shortcuts work for styles, alignment, indents, lists, superscript and subscript, comments, tracked changes, Advanced Find, printing, Go to Page, Go Back and Forward, the inspector and Focus Mode.
+On iPad with a keyboard, the same shortcuts work for styles, bold, italic and underline, alignment, indents, lists, superscript and subscript, comments, tracked changes, Advanced Find, printing, Go to Page, Go Back and Forward, the inspector, Focus Mode and Documenta Commands.
+
+The same table is in the app: **Help › Documenta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>) shows keys and gestures grouped by section, taken from the menus; on iPad it also opens from the “…” menu. On the Mac, **Edit › Commands…** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>P</kbd>) finds any menu item by name, even from just the start of its words, and shows its shortcut.
 
 ## File and edit
 
@@ -17,6 +19,8 @@ On iPad with a keyboard, the same shortcuts work for styles, alignment, indents,
 | New from Template… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> |
 | Page Setup… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Print… | <kbd>⌘</kbd> <kbd>P</kbd> |
+| Commands… | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
+| Paste as Changes | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd> |
 | Find and Replace… | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> |
 | Look Up in Dictionary | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd> |
 | Track Changes | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> |
@@ -65,10 +69,13 @@ The nine styles, in order: Title, Subtitle, Heading 1–6, Body.
 | Show Ruler | <kbd>⌘</kbd> <kbd>R</kbd> |
 | Show Inspector | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd> |
 | Focus Mode | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> |
+| Typewriter Scrolling | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd> |
 | Pageless | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
+| Documenta Commands (Help menu) | <kbd>⌘</kbd> <kbd>?</kbd> |
 
 ## In the text and on objects
 
 - <kbd>Tab</kbd> and <kbd>⇧</kbd> <kbd>Tab</kbd> at the start of a list item change its level.
+- <kbd>Return</kbd> at the end of a heading continues with a Body paragraph.
 - Double-click in the top or bottom margin: edit the header and footer; <kbd>Return</kbd> or <kbd>Esc</kbd> to close.
 - <kbd>⇧</kbd>- or <kbd>⌘</kbd>-click: adds an object to the selection; the arrow keys move the selected objects.

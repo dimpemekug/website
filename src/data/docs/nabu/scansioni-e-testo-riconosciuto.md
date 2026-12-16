@@ -2,13 +2,15 @@
 title: "Scansioni e testo riconosciuto"
 description: "Come scansionare documenti con iPhone e iPad in Nabu, riconoscere il testo (OCR) per cercarlo e copiarlo, e migliorare le scansioni storte o ingrigite."
 project: "nabu"
-order: 9
+order: 10
 section: "Scansioni"
 ---
 
 ## Scansionare documenti (iPhone e iPad)
 
 Nella schermata iniziale tocca **Scansiona documenti**. La fotocamera di sistema trova i bordi del foglio e lo raddrizza; puoi fare più pagine di fila. Ogni foto diventa una pagina A4, il testo viene riconosciuto subito e Nabu crea il PDF nella cartella mostrata dal browser, poi lo apre.
+
+Per scansionare senza cercare l'app, aggiungi il controllo **Scansiona documento** al Centro di Controllo, alla schermata di blocco o al tasto Azione: apre Nabu direttamente sulla fotocamera.
 
 Per aggiungere pagine scansionate a un documento aperto usa **Pagine › + › Scansiona pagine…**. Sul Mac il comando di sistema **Importa da iPhone o iPad** fa lo stesso con il dispositivo vicino.
 

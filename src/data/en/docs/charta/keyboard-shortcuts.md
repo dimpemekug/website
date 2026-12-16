@@ -1,12 +1,14 @@
 ---
 title: "Keyboard shortcuts"
-description: "All of Charta's keyboard shortcuts for Mac, by menu, and the ones that work on iPad with a keyboard."
+description: "All of Charta's keyboard shortcuts for Mac, by menu, the presentation keys and the ones that work on iPad with a keyboard."
 project: "charta"
-order: 11
+order: 16
 section: "Reference"
 ---
 
-The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>F</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> and so on. On iPad with a keyboard, the ones listed at the end work.
+The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>F</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> and so on. On iPad with a keyboard nearly all of them work: see the end.
+
+The same list, with gestures, is in the app: **Help › Charta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>) on the Mac, **Settings › Charta Commands** on iPhone and iPad.
 
 ## File
 
@@ -66,12 +68,16 @@ The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</k
 | Show · Hide Side-by-Side Preview | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Preview Only | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Show · Hide Outline | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd> |
+| Show · Hide Properties | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd> |
 | Backlinks | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> |
 | Commands… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Fold Section · Expand Section | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd> · <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd> |
 | Fold All Sections · Expand All Sections | <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd> · <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd> |
 | Focus Mode | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> |
 | Typewriter Mode | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>T</kbd> |
+| Style Check | <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Y</kbd> |
+| Present | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> |
+| Present from This Slide | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> |
 | Bigger Text · Smaller Text | <kbd>⌘</kbd> <kbd>+</kbd> · <kbd>⌘</kbd> <kbd>-</kbd> |
 | Actual Size | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>0</kbd> |
 
@@ -81,20 +87,32 @@ The standard macOS shortcuts also work: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</k
 |---|---|
 | Welcome to Charta | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd> |
 
+## Help
+
+| Command | Shortcut |
+|---|---|
+| Charta Commands | <kbd>⌘</kbd> <kbd>?</kbd> |
+
 ## In the text
 
 | Key | Effect |
 |---|---|
 | Return | in a list or a quote, continues the mark; on an empty item, leaves the list; in a table, moves to the row below |
 | Tab · <kbd>⇧</kbd> Tab | in tables, next and previous cell; in lists, indentation |
+| <kbd>→</kbd> at the end of a folded heading | skips the section |
+| <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> | Paste and Match Style: always plain text |
+
+## Presentation
+
+| Key | Effect |
+|---|---|
+| <kbd>→</kbd> <kbd>↓</kbd> <kbd>↩</kbd> <kbd>Space</kbd> | next slide |
+| <kbd>←</kbd> <kbd>↑</kbd> <kbd>⌫</kbd> | previous slide |
+| <kbd>↖</kbd> · <kbd>↘</kbd> | first and last slide |
+| <kbd>⎋</kbd> | ends the presentation |
 
 ## iPad with a keyboard
 
-| Command | Shortcut |
-|---|---|
-| Bold · Italic · Link | <kbd>⌘</kbd> <kbd>B</kbd> · <kbd>⌘</kbd> <kbd>I</kbd> · <kbd>⌘</kbd> <kbd>K</kbd> |
-| WYSIWYG or Code | <kbd>⌘</kbd> <kbd>E</kbd> |
-| Commands… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
-| Go to Note (in folders) | <kbd>⌘</kbd> <kbd>T</kbd> |
-| Daily Note (in folders) | <kbd>⌘</kbd> <kbd>D</kbd> |
-| Backlinks (in folders) | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> |
+Since Charta 1.3, iPad with a keyboard has the same shortcuts as the Mac for **Format**, **Insert**, **Format Table**, **Edit › Copy as Rich Text**, **Print…**, the view commands (**Commands…**, WYSIWYG or code, preview, outline, properties, **Style Check**), sections and presentations, plus, in folders, <kbd>⌘</kbd> <kbd>T</kbd> (**Go to Note**), <kbd>⌘</kbd> <kbd>D</kbd> (**Daily Note**) and <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> (**Backlinks**). A shortcut runs the same command as the command palette, where it's shown next to the name.
+
+Not on iPad: **New Note in Folder**, **Note Graph**, **New from Template…**, **Open Folder…**, **Welcome to Charta**, **Charta Commands**, **Bigger Text**, **Smaller Text**, **Actual Size** and moving table rows and columns. Hold <kbd>⌘</kbd> to see the list for the app in front.

@@ -29,12 +29,19 @@ In folders, notes save themselves shortly after each change. On the Mac, the sav
 - [WYSIWYG and code editor](/en/projects/charta/docs/wysiwyg-and-code-editor): the two modes, the preview, the heading outline and the status bar
 - [Supported Markdown](/en/projects/charta/docs/supported-markdown): tables, math, diagrams, footnotes, front matter and the other extensions
 - [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing): menus, right-click, lists, tables, paste, word goal, Focus and Typewriter Mode
+- [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography): `[@key]` citations from a BibTeX or CSL JSON file
+- [Style check and pasted text](/en/projects/charta/docs/style-check-and-pasted-text): filler words, clichés and repetitions, dimmed pasted text, Writing Tools
 - [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes): projects, links, graph, search and images
-- [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections): tags, command palette, foldable sections, link previews, broken links and orphan notes
+- [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections): tags and filtering a project by tag, command palette and the Charta Commands guide, foldable sections, link previews, broken links and orphan notes
+- [Properties and the properties table](/en/projects/charta/docs/properties-and-properties-table): front matter as fields and the properties of every note
 - [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions): ready-made and personal templates, folder templates, the daily note, note versions and Quick Look
+- [Presentations](/en/projects/charta/docs/presentations): your document as full-screen slides
 - [Export and print](/en/projects/charta/docs/export-and-print): HTML, PDF, Word and EPUB, custom CSS, copy as rich text
+- [Widgets, Shortcuts and sharing](/en/projects/charta/docs/widgets-shortcuts-and-sharing): widgets, Shortcuts and Siri, Spotlight, Share › Charta and Handoff
 - [iPhone and iPad](/en/projects/charta/docs/iphone-and-ipad): the bar above the keyboard and the differences from the Mac
 - [Settings](/en/projects/charta/docs/settings) and [Keyboard shortcuts](/en/projects/charta/docs/keyboard-shortcuts)
+
+Every shortcut and gesture is also in the app, in the **Charta Commands** guide: on the Mac in **Help › Charta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>), on iPhone and iPad in **Settings** and in the command palette.
 
 ## Requirements
 

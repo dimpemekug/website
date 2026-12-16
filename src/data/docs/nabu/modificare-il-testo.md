@@ -1,8 +1,8 @@
 ---
 title: "Modificare il testo"
-description: "Come Nabu cambia davvero il testo delle pagine PDF: Modifica testo, caratteri, trova e sostituisci, Seleziona oggetti, immagini, link e Trova collegamenti."
+description: "Come Nabu cambia davvero il testo delle pagine PDF: Modifica testo, trova e sostituisci, controllo ortografico, traduzione, oggetti, immagini e link."
 project: "nabu"
-order: 3
+order: 4
 section: "Modificare"
 ---
 
@@ -24,6 +24,22 @@ In alcuni casi il testo non si può riscrivere: un testo riconosciuto sopra una 
 **Strumenti › Trova e sostituisci…** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>; su iPhone e iPad la lente nella barra in alto) cerca in tutto il documento. Scrivi in **Trova** e **Sostituisci con**; lasciando vuoto il secondo campo il testo trovato viene tolto. Le opzioni sono **Maiuscole e minuscole** e **Solo parole intere**. **Sostituisci** cambia un'occorrenza, **Sostituisci tutto** tutte.
 
 Il testo nuovo prende carattere, corpo e colore di quello che sostituisce, e il resto della riga si sposta per fargli posto. Il testo invisibile delle scansioni riconosciute si trova ma non si sostituisce. Con il documento in **Sola lettura** resta solo la ricerca.
+
+## Controllo ortografico
+
+**Strumenti › Controlla ortografia…** (su iPhone e iPad nel menu del titolo, sezione **Strumenti**) cerca le parole sbagliate in tutto il documento, nella **Lingua** scelta. Sul Mac si apre in un pannello sopra la finestra, su iPhone e iPad in un foglio.
+
+Ogni parola compare una volta, con quante volte e in quali pagine si trova. Per una parola:
+
+- **Mostra** porta alla parola nella pagina; premuto di nuovo, passa alla volta successiva;
+- in **Correzione** scrivi la parola giusta o scegli una delle proposte; **Correggi ovunque** la cambia in tutto il documento, e un solo Annulla torna indietro;
+- **Ignora** la lascia com'è; dallo stesso menu, **Aggiungi al dizionario** la fa accettare anche negli altri documenti.
+
+Se non trova niente, compare «Nessun errore di ortografia». In **Sola lettura** il controllo resta, senza correzioni. Sul Mac le parole sbagliate sono sottolineate anche mentre scrivi in Modifica testo e nei riquadri di testo.
+
+## Tradurre il testo scelto
+
+Seleziona del testo e scegli **Traduci**: sul Mac nel menu contestuale, su iPhone e iPad nel menu che compare sopra la selezione. La traduzione la fa il sistema sul dispositivo. Per tradurre tutto il documento c'è la [vista di lettura](/progetti/nabu/docs/lettura-e-assistente).
 
 ## Seleziona oggetti
 

@@ -2,7 +2,7 @@
 title: "Objects on the page"
 description: "Text boxes, WordArt, shapes and images on the page in Documenta: text wrapping, rotation, order, alignment, groups and image editing."
 project: "documenta"
-order: 7
+order: 8
 section: "Tables and Objects"
 ---
 
@@ -41,12 +41,14 @@ In the inspector, on the object's tab: fill with color, opacity and gradient, bo
 
 ## WordArt
 
-The **Curved Text** section chooses the curve: Stretched, Arch Up, Arch Down, Circle, Wave and Inflate. You type right on the curve. Letter outline and shadow are set in **Effects**, in the Font section. WordArt from Word files, including old Word 97-2007 ones, and LibreOffice Fontwork open as curved boxes.
+In the **Curved Text** section, **Text Shape** chooses Straight or one of Word's 40 WordArt shapes, from Stretched, Arch Up, Circle, Wave and Inflate to Can Down. You type right on the curve. Letter outline and shadow are set in **Effects**, in the Font section. WordArt from Word files, including old Word 97-2007 ones, and LibreOffice Fontwork open as curved boxes.
 
 ## Images
 
 - **Crop** and rotation really change the image (a PNG stays PNG); you can add a border and a shadow.
 - **Replace Image…** puts another image in place of the selected one.
 - **File › Reduce Image Size…** slims the file: see [Formats and compatibility](/en/projects/documenta/docs/formats-and-compatibility).
+
+In rotated boxes and shapes the text is typed rotated with the object; in shapes it sits in the middle, vertically.
 
 In RTF and DOC, text boxes, shapes, images on the page, groups and WordArt stay Word shapes, including those written by Word. In plain text, text boxes become text and shapes are lost. SmartArt in Word files opens as groups of shapes with their text.

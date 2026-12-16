@@ -55,6 +55,8 @@ The reference follows its target: if Figure 2 becomes Figure 3, the text changes
 
 **Insert › Bookmark…** names the selected text or the word at the cursor. A `#name` link (**Insert › Link…**, <kbd>⌘</kbd> <kbd>K</kbd>) leads to the bookmark. Bookmarks are kept in DOCX and ODT; in EPUB, links between chapters work.
 
+Citations and a bibliography from a BibTeX file have a page of their own: [Citations and bibliography](/en/projects/documenta/docs/citations-and-bibliography).
+
 ## Notes
 
 - **Footnote** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>) and **Endnote** from the Insert menu.

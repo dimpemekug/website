@@ -2,11 +2,11 @@
 title: "Impostazioni"
 description: "Tutte le impostazioni di Charta su Mac, iPhone e iPad, con i valori predefiniti."
 project: "charta"
-order: 10
+order: 15
 section: "Riferimento"
 ---
 
-Sul Mac: **Charta › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), con le schede **Generali**, **Editor**, **Anteprima** ed **Esportazione**. Su iPhone e iPad: **Impostazioni** nel menu **Altro** (…) della barra di un documento o della barra laterale di una cartella, in un'unica pagina. Le impostazioni valgono per tutti i documenti; quelle di un singolo progetto sono in [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
+Sul Mac: **Charta › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), con le schede **Generali**, **Editor**, **Anteprima** ed **Esportazione**. Su iPhone e iPad: **Impostazioni** nel menu **Altro** (…) della barra di un documento o della barra laterale di una cartella, in un'unica pagina, che in fondo ha anche la guida **Comandi di Charta**. Le impostazioni valgono per tutti i documenti; quelle di un singolo progetto sono in [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
 
 ## Generali
 
@@ -31,6 +31,14 @@ La lingua nuova vale dal prossimo avvio: sul Mac c'è **Riavvia ora**, su iPhone
 | Elimina tutte le versioni… | cancella le copie, non le note; non si annulla | |
 
 Dettagli in [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
+
+### Spotlight
+
+| Impostazione | Valori | Predefinito |
+|---|---|---|
+| Note dei progetti in Spotlight | le note dei progetti si trovano con la ricerca del sistema; spenta, l'indice si svuota | attiva |
+
+Dettagli in [Widget, Comandi rapidi e condivisione](/progetti/charta/docs/widget-comandi-rapidi-e-condivisione).
 
 ## WYSIWYG
 
@@ -61,6 +69,16 @@ Sul Mac <kbd>⌘</kbd> <kbd>+</kbd> e <kbd>⌘</kbd> <kbd>-</kbd> cambiano insie
 | Controllo ortografico | | attivo |
 | Virgolette e trattini tipografici | il sistema sostituisce virgolette e trattini dritti con quelli tipografici mentre scrivi | spenta |
 | Cartella delle immagini | cartella accanto alla nota per le immagini incollate o trascinate; vuota: accanto alla nota | `assets` |
+
+## Stile
+
+| Impostazione | Valori | Predefinito |
+|---|---|---|
+| Controllo dello stile | punti sotto riempitivi, frasi fatte, ridondanze e parole ripetute | spenta |
+| Parole ignorate | le parole ignorate con il tasto destro; **Segna di nuovo** le rimette | |
+| Testo incollato attenuato | il testo incollato si vede più chiaro di quello scritto | spenta |
+
+Sul Mac queste opzioni sono nella scheda **Editor**. Dettagli in [Controllo dello stile e testo incollato](/progetti/charta/docs/controllo-dello-stile-e-testo-incollato).
 
 ## Anteprima
 
@@ -95,4 +113,4 @@ Le licenze di KaTeX e Mermaid, le librerie incluse per formule e diagrammi, con 
 
 ## Cosa resta sul dispositivo
 
-Le impostazioni, le impostazioni dei progetti, i progetti fissati e recenti, le note e i documenti recenti e l'elenco dei tuoi modelli restano nelle preferenze dell'app sul dispositivo; le copie delle versioni delle note stanno nello spazio dell'app. Niente di questo passa da un dispositivo all'altro. L'[informativa sulla privacy](/progetti/charta/privacy/) spiega cosa tratta l'app.
+Le impostazioni, le impostazioni dei progetti, i progetti fissati e recenti, le note e i documenti recenti e l'elenco dei tuoi modelli restano nelle preferenze dell'app sul dispositivo; le copie delle versioni delle note e i tratti di testo incollato stanno nello spazio dell'app. Niente di questo passa da un dispositivo all'altro. L'[informativa sulla privacy](/progetti/charta/privacy/) spiega cosa tratta l'app.

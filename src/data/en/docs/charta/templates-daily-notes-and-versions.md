@@ -2,7 +2,7 @@
 title: "Templates, daily notes and versions"
 description: "Charta's templates in the welcome screen and in folders, the daily note, note version history and the Quick Look preview of Markdown files."
 project: "charta"
-order: 7
+order: 10
 section: "Templates and versions"
 ---
 

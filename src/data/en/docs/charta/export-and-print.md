@@ -2,7 +2,7 @@
 title: "Export and print"
 description: "Exporting a Charta document to HTML, PDF, Word (DOCX) and EPUB and printing it, on Mac, iPhone and iPad."
 project: "charta"
-order: 8
+order: 12
 section: "Sharing"
 ---
 
@@ -58,6 +58,10 @@ author: Jane Smith
 lang: en
 ---
 ```
+
+## Citations and embedded notes
+
+With a bibliography in the front matter, `[@key]` citations become author and year and the list of sources appears at the end, in HTML, PDF, printouts, Word and EPUB (see [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography)). Notes embedded with `![[note]]` are included with their text in HTML, PDF and printouts; in Word and EPUB the note's name stays.
 
 ## Math, diagrams and images in exported files
 

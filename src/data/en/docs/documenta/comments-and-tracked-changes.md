@@ -1,8 +1,8 @@
 ---
 title: "Comments and tracked changes"
-description: "Comments and tracked changes in Documenta: comments to resolve, the comments list, changes to accept or reject, comparing versions and a clean copy."
+description: "Comments and tracked changes in Documenta: comments to resolve, changes to accept or reject, Paste as Changes, comparing versions and a clean copy."
 project: "documenta"
-order: 9
+order: 10
 section: "Review"
 ---
 
@@ -27,7 +27,7 @@ When there are open comments, the status bar shows how many, with a menu holding
 
 **View › Show Comments** opens the sidebar on the **Comments** tab, next to **Outline**. The list is filtered into **Open** and **Resolved**; each entry has author, date, commented text, the comment and the number of replies. A click takes you to the text, a double-click opens the comment, and the context menu resolves, reopens or deletes it.
 
-Comments are kept in DOCX and ODT, resolved ones too, and read from those written in Word and LibreOffice. The comment's plain text is kept, not its formatting, and so are the replies. In RTF, comments become Word annotations, with their replies; in DOC and plain text they are lost.
+Comments are kept in DOCX and ODT, resolved ones too, and read from those written in Word and LibreOffice. Character formatting (bold, italic, colors…) is kept, in RTF too, and so are the replies. In RTF and DOC, comments become Word annotations; in DOC, resolved ones come back open. In plain text they are lost.
 
 ## Tracking changes
 
@@ -56,9 +56,18 @@ Each command undoes in a single step.
 ## Compatibility
 
 - In **DOCX**, tracked changes are read and written like Word's.
-- In **ODT**, a formatting change saved by LibreOffice can only be accepted, because ODF doesn't save the previous formatting (Documenta adds it to its own files). Paragraph changes saved in ODT reopen in Documenta, while LibreOffice shows them as formatting changes; a deletion across several paragraphs becomes a single paragraph.
-- In **RTF**, insertions and deletions stay tracked changes, including those written by Word; formatting changes are saved accepted.
-- In DOC, plain text and exports, the text is kept with all changes accepted.
+- In **ODT**, a formatting change saved by LibreOffice can only be accepted, because ODF doesn't save the previous formatting (Documenta adds it to its own files). Paragraph changes saved in ODT reopen in Documenta, while LibreOffice shows them as formatting changes; a deletion across several paragraphs keeps the style of each paragraph.
+- In **RTF**, all tracked changes are kept, including those written by Word, with the previous formatting in formatting changes.
+- In **DOC**, insertions, deletions and formatting and paragraph changes are kept; the latter can only be accepted, because a `.doc` doesn't save the previous formatting. Added or removed table rows become inserted or deleted text.
+- In plain text and exports, the text is kept with all changes accepted.
+
+In a protected Word document, tracking can be enforced or changes locked: see [Protection and form fields](/en/projects/documenta/docs/protection-and-form-fields).
+
+## Paste as Changes
+
+Use it to bring back into the document text rewritten elsewhere, by a colleague, by Writing Tools or in another app. Select the original text, copy the new version and choose **Edit › Paste as Changes** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd>); on iPhone and iPad the item is in the menu that appears on the selected text.
+
+Documenta compares the two versions word by word, like **Compare with an Earlier Version…**, and changes only the words that differ, as tracked changes to accept or reject one by one. Images, fields and notes in the selection stay in place. Change tracking goes back to how it was and a single **Undo** removes everything.
 
 ## Comparing with an earlier version
 

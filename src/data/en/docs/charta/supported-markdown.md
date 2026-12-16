@@ -1,6 +1,6 @@
 ---
 title: "Supported Markdown"
-description: "The syntax Charta understands: CommonMark and GitHub, LaTeX math, Mermaid diagrams, links between notes, callouts, front matter and table of contents."
+description: "The syntax Charta understands: CommonMark and GitHub, LaTeX math, Mermaid diagrams, linked and embedded notes, citations, front matter and table of contents."
 project: "charta"
 order: 3
 section: "Writing"
@@ -24,6 +24,7 @@ Charta reads CommonMark and GitHub's extensions (GFM), plus a few extensions com
 | Quote | `> text` |
 | Divider | `---` |
 | Tag | `#idea`, `#project/charta` (see [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections)) |
+| Source citation | `[@smith2020, p. 12]` (see [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography)) |
 
 ## Tables
 
@@ -73,6 +74,19 @@ Mermaid is bundled in the app and works without a network. In the dark theme, di
 
 In folders: `[[Note name]]` links another note in the folder, without the extension. Point to a heading with `[[Note#Heading]]` and show different text with `[[Note|text]]`, or both: `[[Note#Heading|text]]`. See [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
 
+## Embedded notes
+
+A `!` in front of the link shows the note inside the document, instead of just a link:
+
+- `![[Battery]]`: the whole note, without its front matter;
+- `![[Battery#Autonomy]]`: just that section.
+
+The link must stand alone in its paragraph. In WYSIWYG the note appears in a box with its title; the preview, HTML and PDF export, printouts and [presentations](/en/projects/charta/docs/presentations) include it too (in Word and EPUB the note's name stays). The text is read from the note each time, so it follows its changes; the file keeps the link, which another editor shows as such. An embedded note can embed others, up to three levels, so two notes that embed each other don't go on forever.
+
+In folders the note is found as for links; in a document opened on its own, next to the file. Embedded notes count as links: they appear in backlinks and update when you rename the note.
+
+With an image name (png, jpg, gif, webp, heic, svg…) `![[photo.png]]` shows the image, and `![[photo.png|300]]` shows it 300 wide.
+
 ## Footnotes
 
 ```markdown
@@ -94,7 +108,12 @@ GitHub quotes with a type: `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNI
 
 ## Front matter
 
-A YAML block at the start of the file, between two `---` lines. Charta shows it in gray and leaves it as it is. It reads a few keys: the word goal (`goal:`, also `obiettivo:` or `word-goal:`) and, for Word and EPUB export, `title`, `author` and `lang` (see [Export and print](/en/projects/charta/docs/export-and-print)).
+A YAML block at the start of the file, between two `---` lines. Charta shows it in gray and leaves it as it is; in the sidebar's **Properties** tab its entries become fields to fill in (see [Properties and the properties table](/en/projects/charta/docs/properties-and-properties-table)). Charta reads a few keys:
+
+- the word goal: `goal:`, also `obiettivo:` or `word-goal:`;
+- `tags:`, the note's tags;
+- `bibliography:` and `reference-section-title:`, for [citations](/en/projects/charta/docs/citations-and-bibliography);
+- `lang:`, the language of the [style check](/en/projects/charta/docs/style-check-and-pasted-text) and, with `title` and `author`, of Word and EPUB export (see [Export and print](/en/projects/charta/docs/export-and-print)).
 
 ```markdown
 ---

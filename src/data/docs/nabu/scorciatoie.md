@@ -1,12 +1,12 @@
 ---
 title: "Scorciatoie da tastiera"
-description: "Le scorciatoie da tastiera di Nabu sul Mac: documenti e schede, vista e barra laterale, pagine, strumenti della barra Marcatura e annotazioni."
+description: "Le scorciatoie da tastiera di Nabu sul Mac: documenti e schede, vista e barra laterale, pagine, strumenti, annotazioni e tasti della presentazione."
 project: "nabu"
-order: 16
+order: 19
 section: "Riferimento"
 ---
 
-Le scorciatoie valgono nell'app per Mac; quelle degli strumenti compaiono anche nei suggerimenti della barra **Marcatura**.
+Le scorciatoie valgono nell'app per Mac; quelle degli strumenti compaiono anche nei suggerimenti della barra **Marcatura**. **Aiuto › Comandi di Nabu** (<kbd>⌘</kbd> <kbd>?</kbd>) le mostra tutte in una finestra, insieme ai gesti del trackpad e del trascinamento.
 
 ## Documenti e schede
 
@@ -14,6 +14,7 @@ Le scorciatoie valgono nell'app per Mac; quelle degli strumenti compaiono anche 
 | :--- | :--- |
 | <kbd>⌘</kbd> <kbd>O</kbd> | Apri… |
 | <kbd>⌘</kbd> <kbd>T</kbd> | Apri in una nuova scheda… |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | Nuovo dagli appunti |
 | <kbd>⌘</kbd> <kbd>1</kbd> … <kbd>⌘</kbd> <kbd>8</kbd> | Passa alla scheda con quel numero (con almeno due schede) |
 | <kbd>⌘</kbd> <kbd>9</kbd> | Passa all'ultima scheda (con almeno due schede; altrimenti Adatta alla larghezza) |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>W</kbd> | Chiude la finestra con tutte le schede; se più documenti hanno modifiche, un solo avviso li elenca |
@@ -42,6 +43,7 @@ Le scorciatoie valgono nell'app per Mac; quelle degli strumenti compaiono anche 
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>6</kbd> | Barra laterale: Risultati della ricerca |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> | Sola lettura |
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>R</kbd> | Vista di lettura |
+| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↩</kbd> | Avvia presentazione |
 | <kbd>⌘</kbd> <kbd>0</kbd> | Dimensioni reali |
 | <kbd>⌘</kbd> <kbd>9</kbd> | Adatta alla larghezza |
 | <kbd>⌘</kbd> <kbd>+</kbd> | Ingrandisci |
@@ -111,3 +113,19 @@ Le scorciatoie degli strumenti usano <kbd>⌃</kbd> <kbd>⌘</kbd>. Evidenzia, S
 | :--- | :--- |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↑</kbd> | Differenza precedente |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> | Differenza successiva |
+
+## Presentazione
+
+Durante la [presentazione](/progetti/nabu/docs/presentazione), anche con una tastiera collegata all'iPad:
+
+| Tasti | Azione |
+| :--- | :--- |
+| <kbd>→</kbd> <kbd>↓</kbd> <kbd>Spazio</kbd> <kbd>↩</kbd> <kbd>N</kbd> <kbd>⇟</kbd> (Pag giù) | Pagina successiva |
+| <kbd>←</kbd> <kbd>↑</kbd> <kbd>⌫</kbd> <kbd>⇞</kbd> (Pag su) | Pagina precedente |
+| <kbd>↖</kbd> (Home) e <kbd>↘</kbd> (Fine) | Prima e ultima pagina |
+| <kbd>B</kbd> o <kbd>.</kbd> | Schermo nero |
+| <kbd>W</kbd> o <kbd>,</kbd> | Schermo bianco |
+| <kbd>L</kbd> | Puntatore laser |
+| <kbd>P</kbd> o <kbd>D</kbd> | Penna |
+| <kbd>C</kbd> o <kbd>E</kbd> | Cancella i segni della penna |
+| <kbd>Esc</kbd> | Chiude la presentazione |

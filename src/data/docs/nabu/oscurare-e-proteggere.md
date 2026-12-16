@@ -2,7 +2,7 @@
 title: "Oscurare e proteggere"
 description: "Come Nabu oscura per sempre testo e aree di un PDF, cerca email, telefoni, IBAN e codici fiscali, toglie le informazioni nascoste e mette le password."
 project: "nabu"
-order: 8
+order: 9
 section: "Privacy e sicurezza"
 ---
 

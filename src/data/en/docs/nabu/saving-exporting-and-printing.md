@@ -2,7 +2,7 @@
 title: "Saving, exporting, and printing"
 description: "Nabu's export formats: reduced, web-optimized, PDF/A, and accessible PDFs, images, Word, Markdown, HTML, Excel, and CSV, plus booklet printing."
 project: "nabu"
-order: 12
+order: 14
 section: "Saving"
 ---
 
@@ -51,6 +51,12 @@ On the Mac you can also export a single table: right-click it and choose **Expor
 ### Annotation summary
 
 See [Annotations and comments](/en/projects/nabu/docs/annotations-and-comments).
+
+### Other new files
+
+- To split the document into several PDFs there's **Split Document…** (see [Pages and content](/en/projects/nabu/docs/pages-and-content)).
+- A comparison report can be exported as PDF or CSV (see [Comparing two versions](/en/projects/nabu/docs/comparing-two-versions)).
+- To reduce, save as PDF/A, or protect many PDFs at once, the Mac has [Batch Processing](/en/projects/nabu/docs/batch-processing).
 
 ## Printing
 

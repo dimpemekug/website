@@ -2,13 +2,15 @@
 title: "Scans and recognized text"
 description: "How to scan documents with iPhone and iPad in Nabu, recognize text (OCR) so you can search and copy it, and improve crooked or grayish scans."
 project: "nabu"
-order: 9
+order: 10
 section: "Scans"
 ---
 
 ## Scanning documents (iPhone and iPad)
 
 On the start screen tap **Scan Documents**. The system camera finds the edges of the sheet and straightens it; you can take several pages in a row. Each photo becomes an A4 page, the text is recognized right away, and Nabu creates the PDF in the folder shown by the browser, then opens it.
+
+To scan without looking for the app, add the **Scan Document** control to Control Center, the Lock Screen, or the Action button: it opens Nabu straight on the camera.
 
 To add scanned pages to an open document use **Pages › + › Scan Pages…**. On the Mac the system command **Import from iPhone or iPad** does the same with the nearby device.
 

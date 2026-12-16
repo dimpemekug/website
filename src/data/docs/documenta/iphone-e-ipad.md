@@ -2,7 +2,7 @@
 title: "iPhone e iPad"
 description: "Documenta su iPhone e iPad: schermata iniziale e modelli, menu + e «…», barra sopra la tastiera, foglio Formato, iPad a tre colonne e differenze dal Mac."
 project: "documenta"
-order: 11
+order: 14
 section: "iPhone e iPad"
 ---
 
@@ -15,37 +15,40 @@ All'apertura compaiono il pulsante **Nuovo documento**, la fila dei **Modelli** 
 - **Nuovo documento** crea un documento vuoto nella cartella dei documenti nuovi e lo apre.
 - Nel browser, la casella **Crea documento** crea un documento vuoto nella cartella che stai guardando e lo apre.
 - Un tocco su un modello crea un documento nuovo da quel modello. Tra i modelli della schermata iniziale non c'è Vuoto, che sul Mac compare nella finestra di benvenuto: il documento vuoto lo fanno già i due comandi qui sopra.
-- Tenendo premuto un modello si vede la sua prima pagina in grande, con **Crea**. I modelli personali hanno anche **Rinomina…** ed **Elimina modello**: eliminare un modello cancella il suo file, non i documenti già creati da lui.
+- Tenendo premuto un modello si vede la sua prima pagina in grande, con **Crea**. I modelli personali hanno anche **Usa per i documenti nuovi**, **Rinomina…** ed **Elimina modello**: eliminare un modello cancella il suo file, non i documenti già creati da lui.
 
 I documenti nuovi vanno nella cartella **Documenta** di iCloud Drive o sul dispositivo, in Word, OpenDocument o RTF, come scegli in **Impostazioni › Documenti nuovi**. Quelli nella cartella Documenta di iCloud Drive si ritrovano sul Mac; con **Handoff** un documento in iCloud Drive aperto su un dispositivo si riprende sull'altro. Il salvataggio è automatico.
 
 ## Modelli personali
 
-**Salva come modello…** (nel menu «…» su iPhone, nel menu del titolo su iPad) salva il documento aperto come modello. I modelli personali sono file nella cartella **Modelli** dentro la cartella dei documenti nuovi e compaiono nella schermata iniziale dopo i nove modelli pronti, con l'anteprima della loro prima pagina. Sul Mac invece un modello personale è un documento che scegli tu, dove vuoi: vedi [Modelli, salvataggio e impostazioni](/progetti/documenta/docs/modelli-esportazione-e-impostazioni).
+**Salva come modello…** (nel menu «…» su iPhone, nel menu del titolo su iPad) salva il documento aperto come modello. I modelli personali sono file nella cartella **Modelli** dentro la cartella dei documenti nuovi (DOCX o modelli di Word `.dotx`, che puoi copiarci dall'app File) e compaiono nella schermata iniziale dopo i nove modelli pronti, con l'anteprima della loro prima pagina. Con **Usa per i documenti nuovi**, nel menu che si apre tenendo premuto il modello, **Nuovo documento** e **Crea documento** partono da quel modello invece che dal documento vuoto; un segno di spunta lo indica nella fila dei modelli. Sul Mac invece un modello personale è un documento che scegli tu, dove vuoi: vedi [Modelli, salvataggio e impostazioni](/progetti/documenta/docs/modelli-esportazione-e-impostazioni).
 
 ## La barra in alto
 
 A destra del titolo ci sono **Annulla**, **Ripeti** (su iPad), il menu **+** per inserire, il pulsante **Formato** (su iPhone) o **Inspector** (su iPad) e il menu **«…»**.
 
-Il menu **+** ha in cima tabella, immagine, casella di testo, forma, nota a piè di pagina, commento ed equazione, e sotto quattro sottomenu:
+Il menu **+** ha in cima tabella (con le misure pronte e **Converti in tabella**), immagine, casella di testo, forma, nota a piè di pagina, commento ed equazione, e sotto quattro sottomenu:
 
 - **Oggetti**: WordArt, Immagine sulla pagina…, Disegno…, Testo da immagine…, Scansiona documento…;
 - **Interruzioni**: di pagina, di colonna, di riga e di sezione (su una pagina nuova o nella stessa pagina);
-- **Note e riferimenti**: nota di chiusura, link, segnalibri, didascalia, riferimento incrociato, indice delle figure e sommario;
-- **Campi e data**: numero di pagina, numero di pagine, data di oggi che si aggiorna, data e ora.
+- **Note e riferimenti**: nota di chiusura, link, segnalibri, didascalia, riferimento incrociato, **Citazione…** e **Bibliografia** (vedi [Citazioni e bibliografia](/progetti/documenta/docs/citazioni-e-bibliografia)), indice delle figure e sommario;
+- **Campi e data**: numero di pagina, numero di pagine, data di oggi che si aggiorna, data e ora, **Campo modulo**.
 
 Il menu **«…»** è diviso in sezioni:
 
 - documento: **Condividi** (Stampa… ed Esporta come), **Salva come modello…**, **Confronta con una versione precedente…**; su iPhone anche **Ripeti** e **Rinomina…**, che su iPad sono nel menu del titolo;
 - ricerca: **Trova**, **Altre ricerche** (Trova e sostituisci, Trova avanzato) e **Vai alla pagina…**;
-- **Revisione**: **Registra le modifiche**, **Commenti** e, quando ci sono revisioni o commenti aperti, i comandi per scorrerli, accettarli o rifiutarli tutti e **Risolvi e passa al successivo**;
-- **Vista**: **Senza pagina**, **Modalità Focus**, aspetto della pagina e **Leggi ad alta voce**;
-- **Impostazioni**.
+- **Revisione**: **Registra le modifiche**, **Commenti**, **Controlla documento…** e, quando ci sono revisioni o commenti aperti, i comandi per scorrerli, accettarli o rifiutarli tutti e **Risolvi e passa al successivo**;
+- **Vista**: **Senza pagina**, **Modalità Focus**, **Macchina da scrivere**, **Analisi del testo**, aspetto della pagina (Automatico, Chiaro, Seppia, Grigio o Scuro) e **Leggi ad alta voce**;
+- **Impostazioni** e, sull'iPad, **Comandi di Documenta**, la guida a tasti e gesti.
+
+Un documento di Word protetto ha un lucchetto nella barra in alto, con la protezione e **Rimuovi protezione…**: vedi [Protezione e campi modulo](/progetti/documenta/docs/protezione-e-campi-modulo).
 
 ## Scrivere su iPhone
 
 - Su iPhone il testo parte **senza pagina**, largo quanto lo schermo; la voce **Senza pagina** del menu «…» passa alle pagine vere, che si ingrandiscono con le dita. Carta, margini e colonne restano nel file anche senza pagina.
 - La **barra sopra la tastiera** scorre di lato e ha il menu **+**, il menu della tabella (con il cursore in una tabella), lo stile di paragrafo, grassetto, corsivo, elenchi e rientri, allineamento e sottolineato. **Annulla** e il pulsante per nascondere la tastiera restano sempre visibili a destra.
+- Il **menu sul testo** (quello di Copia e Incolla) ha anche **Incolla come modifiche** quando c'è del testo selezionato, **Compila campo** su un campo modulo e, con l'analisi del testo accesa, il motivo di un segno degli aiuti alla scrittura. Lì il sistema mette anche gli **Strumenti di scrittura** di Apple Intelligence, che lavorano sulla pagina come sul Mac.
 
 ## Il foglio Formato
 
@@ -62,7 +65,7 @@ Nell'intestazione e nel piè di pagina il numero di pagina e il totale si scrivo
 ## iPad come un computer
 
 - Tre colonne: la **struttura** dei titoli a sinistra, le pagine al centro, l'**inspector** a destra. Nel menu contestuale della struttura un capitolo si comprime e si espande.
-- Con una tastiera, la **barra dei menu** ha i menu Inserisci e Formato, i comandi di revisione nel menu Modifica, Stampa ed Esporta come nel menu Archivio, e nel menu Vista **Vai alla pagina…**, **Comprimi tutti i titoli** ed **Espandi tutti i titoli**, **Vai indietro** e **Vai avanti**, Senza pagina e Modalità Focus. Valgono le stesse scorciatoie del Mac; vedi [Scorciatoie da tastiera](/progetti/documenta/docs/scorciatoie).
+- Con una tastiera, la **barra dei menu** ha i menu Inserisci e Formato, i comandi di revisione nel menu Modifica, Stampa ed Esporta come nel menu Archivio, nel menu Vista **Vai alla pagina…**, **Comprimi tutti i titoli** ed **Espandi tutti i titoli**, **Vai indietro** e **Vai avanti**, Senza pagina, Macchina da scrivere, Analisi del testo, Modalità Focus e aspetto della pagina, e nel menu Aiuto **Comandi di Documenta** (<kbd>⌘</kbd> <kbd>?</kbd>). Valgono le stesse scorciatoie del Mac; vedi [Scorciatoie da tastiera](/progetti/documenta/docs/scorciatoie).
 - Su iPad si aprono più finestre di Documenta.
 
 ## Scansiona, disegna, scrivi a mano
@@ -88,23 +91,27 @@ Il riconoscimento del testo avviene sul dispositivo; le foto si scelgono con il 
 - **Correttore**: controllo dell'ortografia, lingua, controllo di ogni testo nella sua lingua e dizionario personale;
 - **Sostituzioni**: le sostituzioni mentre scrivi, le stesse del Mac;
 - **Documenti nuovi**: dove salvarli, formato, foglio, orientamento, margini, numero di pagina e carattere;
-- **Pagina e misure**: aspetto della pagina (chiaro, scuro o automatico, la scelta iniziale) e unità di misura;
+- **Pagina e misure**: aspetto della pagina (Automatico, la scelta iniziale, Chiaro, Seppia, Grigio o Scuro), **Colore del cursore** (Colore d'accento, la scelta iniziale, o Come il testo) e unità di misura;
 - **Lettura**: velocità di lettura, obiettivo di parole e voce e velocità della lettura ad alta voce;
-- in fondo il nome dell'autore di commenti e revisioni e **Ripristina impostazioni predefinite**.
+- in fondo il nome dell'autore di commenti e revisioni, **Ripristina impostazioni predefinite** e **Riconoscimenti**, con la licenza di Mermaid.
 
 ## Differenze dal Mac
 
 | Funzione | Mac | iPhone e iPad |
 |---|---|---|
 | Apre e salva DOCX, ODT, RTF, Markdown, testo semplice | ✓ | ✓ |
-| File `.doc` | apre e salva | apre in un documento Word nuovo |
+| File `.doc`, DOCX protetti da password, modelli `.dotx` | ✓ | ✓ |
 | Intestazioni e piè di pagina, bordo pagina, filigrana, numeri di riga, sillabazione | ✓ | ✓ |
 | Equazioni, WordArt, formule nelle tabelle | ✓ | ✓ |
 | Modelli personali | documenti scelti da te, dove vuoi | file nella cartella Modelli |
 | Modalità Focus, pagina scura, obiettivo di parole | ✓ | ✓ |
 | Commenti risolti, confronto con una versione precedente, copia pulita | ✓ | ✓ |
+| Controlla documento, analisi del testo, citazioni, Incolla come modifiche | ✓ | ✓ |
+| Protezione di Word e campi modulo | ✓ | ✓ |
 | Titoli compressi, Vai indietro e avanti | ✓ | iPad |
 | Righello, copia e incolla stile, modifica degli stili, riduzione delle immagini | ✓ | — |
 | Scansione dei fogli, testo da immagine, disegni a mano | — | ✓ |
 | Barra dei menu e scorciatoie | ✓ | iPad con tastiera |
+| Comandi… (ricerca dei comandi dei menu) | ✓ | — |
+| Guida Comandi di Documenta | ✓ | iPad |
 | iCloud Drive e Handoff | ✓ | ✓ |

@@ -44,7 +44,7 @@ The view switcher has three choices: **WYSIWYG**, **Code Editor** and **Code and
 
 ## Heading outline and backlinks
 
-The sidebar on the right has two tabs: **Outline**, with the document's headings (the one at the cursor is highlighted; click to jump to it), and **Backlinks**, with the notes that link to the open one (folders only). On the Mac: **View › Show Outline** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd>) and **View › Backlinks** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd>). On iPad the sidebar sits alongside the text; on iPhone it opens in a sheet.
+The sidebar on the right has three tabs: **Outline**, with the document's headings (the one at the cursor is highlighted; click to jump to it), **Properties**, with the front matter entries as fields to fill in (see [Properties and the properties table](/en/projects/charta/docs/properties-and-properties-table)), and **Backlinks**, with the notes that link to the open one (folders only). On the Mac: **View › Show Outline** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd>), **View › Show Properties** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>) and **View › Backlinks** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd>). On iPad the sidebar sits alongside the text; on iPhone it opens in a sheet.
 
 ## Status bar
 

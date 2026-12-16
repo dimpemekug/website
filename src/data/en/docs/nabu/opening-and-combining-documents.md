@@ -10,6 +10,7 @@ section: "Getting Started"
 
 - **Mac**: **File › Open…** (<kbd>⌘</kbd> <kbd>O</kbd>), a double-click on the file if Nabu is your default PDF app, or the welcome window. **Open in New Tab…** (<kbd>⌘</kbd> <kbd>T</kbd>) puts the chosen files in tabs of the front window.
 - **iPhone and iPad**: pick the file in the document browser on the start screen, or from **Recents** in the title menu (the last ten). On iPad each recent document can also open in a new window.
+- **Widget**: the **Recent Documents** widget shows the PDFs you opened last, with a thumbnail of the first page; a tap or a click opens one in Nabu. See [Shortcuts, Siri, and widgets](/en/projects/nabu/docs/shortcuts-and-siri).
 
 A protected PDF asks for its password. A PDF encrypted for certificates opens with the key in your keychain or in a certificate file. A digitally signed file opens in **Read Only**.
 
@@ -23,8 +24,9 @@ At first documents open in tabs of the same window; in [Settings](/en/projects/n
 
 ## Creating a document
 
-- **New from Files…** combines several PDFs and images into a new document, in name order. Each file becomes a bookmark to its first page; photos become A4-sized pages, oriented like the photo. Password-protected or unreadable files are skipped, with a notice. On the Mac it's in the **File** menu and the welcome window, on iPhone and iPad under **New Document**.
-- On iPhone and iPad, **New Document** also offers **New Blank PDF** and **New from Clipboard**.
+- **New from Files…** combines several PDFs and images into a new document. Before combining them it shows the list of files, to put in order and rotate, and the choices for images (page size, margins, quality…): see [Images to PDF](/en/projects/nabu/docs/images-to-pdf). Each PDF becomes a bookmark to its first page. Password-protected or unreadable files are skipped, with a notice. On the Mac it's in the **File** menu and the welcome window, on iPhone and iPad under **New Document**.
+- **New from Clipboard** makes a document from copied PDFs, images, or files: on the Mac in **File** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>), on iPhone and iPad under **New Document**, together with **New Blank PDF**.
+- On the Mac, images and folders dragged onto Nabu in the Dock or sent with **Services › Create PDF with Nabu** in the Finder become a PDF; PDFs dragged onto the Dock simply open.
 - **Scan Documents** (iPhone and iPad) creates a PDF from the camera: see [Scans and recognized text](/en/projects/nabu/docs/scans-and-recognized-text).
 - On the Mac, the system command **Import from iPhone or iPad** inserts after the current page a scan or photos taken with the nearby device (Continuity Camera).
 

@@ -2,8 +2,9 @@
 layout: ../../../layouts/LegalLayout.astro
 title: "Privacy di Nabu"
 description: "Privacy di Nabu, editor PDF per Mac, iPhone e iPad: nessun dato raccolto, documenti sul dispositivo, rete solo per la firma a lungo termine."
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-15
 ---
+
 Nabu è un editor di PDF per Mac, iPhone e iPad. Non raccoglie dati personali e non li invia allo
 sviluppatore.
 
@@ -52,6 +53,8 @@ sviluppatore non li vede. Lo stesso vale per Handoff e AirDrop, servizi di siste
   descrizioni delle immagini usano Apple Intelligence **sul dispositivo**: il testo del documento
   non ne esce.
 - La **lettura ad alta voce** usa le voci del sistema, sul dispositivo.
+- La **traduzione** (del testo selezionato e nella vista di lettura) usa il servizio di traduzione di Apple sul dispositivo:
+  il testo non ne esce. La prima volta il sistema può scaricare da Apple i pacchetti della lingua.
 
 ## Certificati e firme
 
@@ -65,8 +68,11 @@ sviluppatore non li vede. Lo stesso vale per Handoff e AirDrop, servizi di siste
 
 - **Preferenze** (zoom, disposizione delle pagine, barra laterale, voce della lettura, nome
   dell'autore e simili) nelle impostazioni dell'app.
-- **Documenti recenti** (iPhone e iPad): un elenco con i riferimenti ai file, nelle impostazioni
-  dell'app; sul Mac li gestisce il sistema (menu Archivio).
+- **Documenti recenti**: un elenco con i riferimenti ai file, nelle impostazioni dell'app.
+- **Widget**: per mostrare i documenti recenti, l'app mette nome, cartella e una miniatura della
+  prima pagina di ciascuno in uno spazio condiviso tra l'app e i suoi widget, sul dispositivo. Si
+  vedono nella schermata Home, nella schermata di blocco e sulla scrivania del Mac solo se aggiungi
+  il widget.
 - **Miniature delle pagine**: una cache temporanea nella cartella dell'app.
 
 Nessuno di questi dati viene letto dallo sviluppatore né inviato altrove.

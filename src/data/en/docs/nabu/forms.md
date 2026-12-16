@@ -1,8 +1,8 @@
 ---
 title: "Filling in and preparing forms"
-description: "How to fill in PDF forms with Nabu, with calculations and formats, how to add fields by hand or with Prepare Form, and how to get suggested values."
+description: "How to fill in PDF forms with Nabu, add fields by hand or with Prepare Form, export and import form data, and fill in forms from a spreadsheet."
 project: "nabu"
-order: 6
+order: 7
 section: "Forms and Signatures"
 ---
 
@@ -43,6 +43,22 @@ Nabu looks through every page for closed cells and boxes, lines to write on, row
 It creates single-line and multi-line text fields, checkboxes, date fields (when the label mentions a date, in your language's format), and rows of boxes for codes such as tax codes or ZIP codes. Each field's name comes from the label next to it. Where there's already a field it doesn't add another.
 
 At the end a bar says how many fields it added: **Remove All** takes them away, **Done** keeps them. One Undo goes back. If the page has nothing that looks like a field, you see **No fields found**.
+
+## Exporting and importing data
+
+A form's values can be saved to a separate file and put back into another copy of the same form. On the Mac the commands are in **Tools › Form Fields**, on iPhone and iPad in the **Tools** section of the title menu; they appear when the document has fields.
+
+- **Export Form Data…** saves the values as **FDF** or **XFDF**, which other PDF apps open too, as **CSV**, for Numbers and Excel, or as **JSON**. On the Mac you pick the format with the file extension, on iPhone and iPad with **Format**.
+- **Import Form Data…** reads one of these files and puts the values into the fields with the same name; a message says how many fields it filled in and which fields of the file aren't in this form. A single Undo goes back.
+
+## Filling in from a spreadsheet
+
+**Fill In from Spreadsheet…** makes a filled copy of the form for each row of a CSV file (Numbers and Excel export it), with the titles in the first row.
+
+1. Choose the file. In **Columns and Fields** each form field has its column: those with a title like the field's name are already matched, the others you pick or leave on **Don't Use**.
+2. In **File names** choose **Numbered** or a column that names each copy.
+3. With **Flatten the fields** the values become part of the pages and can't be changed anymore.
+4. **Fill In…**: on the Mac choose the folder for the filled forms, and files with a name already there aren't overwritten; on iPhone and iPad they're saved together in a new folder.
 
 ## Suggest Form Values
 

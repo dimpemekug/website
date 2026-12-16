@@ -2,15 +2,17 @@
 layout: ../../../layouts/LegalLayout.astro
 title: "Privacy di Documenta"
 description: "Privacy di Documenta per Mac, iPhone e iPad: nessun dato raccolto, fotocamera e foto solo su tua scelta, documenti sul dispositivo o su iCloud Drive."
-lastUpdated: 2026-11-27
+lastUpdated: 2026-12-15
 ---
+
 Documenta è un'app per Mac, iPhone e iPad che non raccoglie, non memorizza e non trasmette alcun
 dato personale.
 
 ## Nessuna raccolta di dati
 
-- L'app non si collega a server, né nostri né di terzi. Sul Mac la sandbox di macOS le impedisce
-  qualsiasi connessione a Internet.
+- L'app non si collega a server, né nostri né di terzi. I diagrammi Mermaid dei documenti
+  Markdown si disegnano sul dispositivo, con una pagina web interna all'app che non scarica nulla
+  (sul Mac il permesso di connessione in uscita della sandbox serve solo al motore web di sistema).
 - Non ci sono account, registrazioni, servizi di analisi, pubblicità o SDK di terze parti.
 - I documenti che apri, modifichi e salvi restano sul tuo dispositivo, nella cartella Documenta del
   tuo iCloud Drive o nel servizio cloud che hai scelto tu. iCloud Drive e Handoff sono servizi di

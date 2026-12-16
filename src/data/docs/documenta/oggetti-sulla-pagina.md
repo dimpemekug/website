@@ -2,7 +2,7 @@
 title: "Oggetti sulla pagina"
 description: "Caselle di testo, WordArt, forme e immagini sulla pagina in Documenta: testo attorno, rotazione, ordine, allineamento, gruppi e modifica delle immagini."
 project: "documenta"
-order: 7
+order: 8
 section: "Tabelle e oggetti"
 ---
 
@@ -41,12 +41,14 @@ Nell'inspector, scheda dell'oggetto: riempimento con colore, opacità e sfumatur
 
 ## WordArt
 
-La sezione **Testo curvo** sceglie la curva: Stirato, Arco in su, Arco in giù, Cerchio, Onda e Gonfio. Il testo si scrive direttamente sulla curva. Contorno e ombra delle lettere si scelgono in **Effetti**, nella sezione Font. I WordArt dei file Word, anche quelli vecchi di Word 97-2007, e il Fontwork di LibreOffice si aprono come caselle curve.
+Nella sezione **Testo curvo**, **Forma del testo** sceglie Dritto o una delle 40 forme del WordArt di Word, da Stirato, Arco in su, Cerchio, Onda e Gonfio fino a Lattina in giù. Il testo si scrive direttamente sulla curva. Contorno e ombra delle lettere si scelgono in **Effetti**, nella sezione Font. I WordArt dei file Word, anche quelli vecchi di Word 97-2007, e il Fontwork di LibreOffice si aprono come caselle curve.
 
 ## Immagini
 
 - **Ritaglio** e rotazione cambiano davvero l'immagine (un PNG resta PNG); si aggiungono bordo e ombra.
 - **Sostituisci immagine…** mette un'altra immagine al posto di quella selezionata.
 - **Archivio › Riduci dimensione delle immagini…** alleggerisce il file: vedi [Formati e compatibilità](/progetti/documenta/docs/formati-e-compatibilita).
+
+Nelle caselle e nelle forme ruotate il testo si scrive girato con l'oggetto; nelle forme sta al centro, in verticale.
 
 In RTF e DOC caselle di testo, forme, immagini sulla pagina, gruppi e WordArt restano forme di Word, anche quelli scritti da Word. Nel testo semplice le caselle di testo diventano testo e le forme si perdono. Gli SmartArt dei file Word si aprono come gruppi di forme con il loro testo.

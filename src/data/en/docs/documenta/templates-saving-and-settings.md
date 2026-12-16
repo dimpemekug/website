@@ -2,7 +2,7 @@
 title: "Templates, saving and settings"
 description: "Documenta's welcome window and templates, your own templates, autosave, spell checking and every tab of the Settings window."
 project: "documenta"
-order: 10
+order: 13
 section: "Reference"
 ---
 
@@ -27,9 +27,11 @@ The ten ready-made templates:
 
 ## Your own templates
 
-**File › Save as Template…** saves the open document as a template, with its text, styles and page setup, in a DOCX file in the folder you choose. **Add Template…** (in **File › New from My Template** and in **Settings › Templates**) uses a Word document you already have as a template, leaving it where it is: Documenta only remembers where it is. Your templates appear in the welcome window and in **File › New from My Template**. In **Settings › Templates** you create a document from a template (**Create Document**), find it in Finder (**Show in Finder**) or remove it with **Remove from List**, which doesn't delete the file; documents already created from a template don't change.
+**File › Save as Template…** saves the open document as a template, with its text, styles and page setup, in a DOCX file in the folder you choose. **Add Template…** (in **File › New from My Template**; in **Settings › Templates** it's **Add…**) uses a Word document (`.docx`) or Word template (`.dotx`) you already have as a template, leaving it where it is: Documenta only remembers where it is. Your templates appear in the welcome window and in **File › New from My Template**. In **Settings › Templates** you create a document from a template (**Create Document**), find it in Finder (**Show in Finder**) or remove it with **Remove from List**, which doesn't delete the file; documents already created from a template don't change.
 
-On iPhone and iPad, the start screen shows the ready-made templates except Blank (a blank document comes from **New Document**); personal templates are files in the Templates folder and are managed from the start screen: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
+**Use for New Documents** (in the template's context menu or next to the buttons, in **Settings › Templates**) makes every **File › New** (<kbd>⌘</kbd> <kbd>N</kbd>) start from that template, with its text, styles, page setup and headers; in the list the template is labeled “New documents”. Clearing the choice, or losing the file, brings back the blank document.
+
+On iPhone and iPad, the start screen shows the ready-made templates except Blank (a blank document comes from **New Document**); personal templates are files in the Templates folder, `.dotx` too, and are managed from the start screen, where one can be chosen for new documents: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
 
 ## Saving
 
@@ -44,7 +46,7 @@ On iPhone and iPad, the start screen shows the ready-made templates except Blank
 - **Check each text in its own language**: text you gave a language (Format › Language) is checked with its own dictionary.
 - **Personal Dictionary**: words you add (right-click › **Add to Personal Dictionary**) are never marked as errors, in any language. The list can be imported and exported.
 - **Substitutions**: smart quotes and dashes, links detected while typing, and **Custom Replacements**: a word or symbol becomes the text you choose when you type a space or punctuation mark after it. <kbd>⌘</kbd> <kbd>Z</kbd> brings back what you typed.
-- **Find and Replace…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): match case, whole words, regular expression, in selection only; formatting can be found and replaced too (paragraph style, bold, italic, underline, highlight). With no text to find, only the formatting is searched. For a quick search there is the find bar on <kbd>⌘</kbd> <kbd>F</kbd>.
+- **Find and Replace…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): match case, whole words, regular expression, in selection only; formatting can be found and replaced too (paragraph style, bold, italic, underline, highlight). With no text to find, only the formatting is searched. **Select All** selects every match at once, to format, copy or delete them in one go. For a quick search there is the find bar on <kbd>⌘</kbd> <kbd>F</kbd>.
 - **Edit › Read Aloud** reads from the selection, or from the cursor to the end, with the system voice for the text's language, or with the voice and speed chosen in **Settings › Writing**; the word being read is highlighted. Typing stops the reading.
 - **Edit › Look Up in Dictionary** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd>).
 
@@ -53,9 +55,9 @@ On iPhone and iPad, the start screen shows the ready-made templates except Blank
 **Documenta › Settings** (<kbd>⌘</kbd> <kbd>,</kbd>):
 
 - **General**: app language, what to do at launch (welcome window, blank document or nothing), default zoom, Documenta as the default app for documents, restoring the defaults.
-- **Appearance**: look of windows and bars (automatic, light, dark), page appearance, Pageless, page layout, inspector layout (Cards, Tabs, Sections, Icons) and panels for new windows.
+- **Appearance**: look of windows and bars (automatic, light, dark), page appearance (Automatic, Light, Sepia, Gray or Dark), **Cursor Color** (Like the Text, black or white on a dark page, or the macOS Accent Color), Pageless, page layout, inspector layout (Cards, Tabs, Sections, Icons) and panels for new windows.
 - **Writing**: spelling and grammar, personal dictionary, substitutions, pasting with the document's style, Markdown-style formatting as you type, word count, reading speed, and the voice and speed for read aloud.
 - **Text and Fonts**: font, size, line spacing and paragraph spacing of new blank documents; page number in the footer of new documents.
 - **Page**: paper, orientation and margins (Normal, Narrow, Wide or Custom) for new documents, layout and column guides, unit of measure (centimeters, inches or points).
 - **File**: default format for new documents, autosave, warning about missing fonts.
-- **Templates**: your own templates.
+- **Templates**: your own templates and the one for new documents.

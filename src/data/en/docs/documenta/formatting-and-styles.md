@@ -17,6 +17,8 @@ A style's look can be changed for each document:
 
 When a style changes, paragraphs only change where they matched the old style: a word in italics stays in italics.
 
+**Next style**: <kbd>Return</kbd> at the end of a Title, Subtitle, Heading or Caption starts a paragraph in the Body style, as in Word and Pages. In the middle of a paragraph both parts keep the same style; after Body and Quote the style stays the same.
+
 ## Character styles
 
 **Format › Character Style**: Emphasis, Strong, Code and Short Quote, or No Character Style. They are kept in Word and ODT files.

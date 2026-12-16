@@ -1,8 +1,8 @@
 ---
 title: "Commenti e revisioni"
-description: "Commenti e revisioni in Documenta: commenti da risolvere, elenco dei commenti, modifiche da accettare o rifiutare, confronto tra versioni e copia pulita."
+description: "Commenti e revisioni in Documenta: commenti da risolvere, modifiche da accettare o rifiutare, Incolla come modifiche, confronto tra versioni e copia pulita."
 project: "documenta"
-order: 9
+order: 10
 section: "Revisione"
 ---
 
@@ -27,7 +27,7 @@ Quando ci sono commenti aperti, la barra di stato ne mostra il numero, con un me
 
 **Vista › Mostra commenti** apre la barra laterale sulla scheda **Commenti**, accanto a **Struttura**. L'elenco si filtra in **Aperti** e **Risolti**; ogni voce ha autore, data, testo commentato, commento e numero di risposte. Un clic porta al testo, un doppio clic apre il commento, il menu contestuale lo risolve, lo riapre o lo elimina.
 
-I commenti si conservano in DOCX e ODT, anche risolti, e si leggono da quelli scritti in Word e LibreOffice. Si conservano il testo semplice del commento, non la sua formattazione, e le risposte. In RTF i commenti diventano annotazioni di Word, con le risposte; in DOC e testo semplice si perdono.
+I commenti si conservano in DOCX e ODT, anche risolti, e si leggono da quelli scritti in Word e LibreOffice. Si conservano la formattazione del carattere (grassetto, corsivo, colori…), anche in RTF, e le risposte. In RTF e DOC i commenti diventano annotazioni di Word; nel DOC quelli risolti tornano aperti. Nel testo semplice si perdono.
 
 ## Registrare le modifiche
 
@@ -56,9 +56,18 @@ Ogni comando si annulla in un solo passo.
 ## Compatibilità
 
 - In **DOCX** le revisioni si leggono e si scrivono come quelle di Word.
-- In **ODT**, un cambio di formattazione salvato da LibreOffice si può solo accettare, perché ODF non salva la formattazione di prima (Documenta la aggiunge ai suoi file). I cambi di paragrafo salvati in ODT si riaprono in Documenta, mentre LibreOffice li mostra come cambi di formattazione; una cancellazione su più paragrafi diventa un paragrafo solo.
-- In **RTF** inserimenti e cancellazioni restano revisioni, anche quelle scritte da Word; i cambi di formattazione si salvano accettati.
-- In DOC, testo semplice e nelle esportazioni resta il testo con tutte le revisioni accettate.
+- In **ODT**, un cambio di formattazione salvato da LibreOffice si può solo accettare, perché ODF non salva la formattazione di prima (Documenta la aggiunge ai suoi file). I cambi di paragrafo salvati in ODT si riaprono in Documenta, mentre LibreOffice li mostra come cambi di formattazione; una cancellazione su più paragrafi tiene lo stile di ogni paragrafo.
+- In **RTF** restano tutte le revisioni, anche quelle scritte da Word, con la formattazione di prima nei cambi di formattazione.
+- In **DOC** restano inserimenti, cancellazioni e cambi di formattazione e di paragrafo; questi ultimi si possono solo accettare, perché il `.doc` non salva la formattazione di prima. Le righe di tabella aggiunte o tolte diventano testo inserito o cancellato.
+- Nel testo semplice e nelle esportazioni resta il testo con tutte le revisioni accettate.
+
+In un documento di Word protetto la registrazione può essere obbligata o le revisioni bloccate: vedi [Protezione e campi modulo](/progetti/documenta/docs/protezione-e-campi-modulo).
+
+## Incolla come modifiche
+
+Serve a riportare nel documento un testo riscritto altrove, da un collega, dagli Strumenti di scrittura o da un'altra app. Seleziona il testo di partenza, copia la versione nuova e scegli **Modifica › Incolla come modifiche** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd>); su iPhone e iPad la voce è nel menu che compare sul testo selezionato.
+
+Documenta confronta le due versioni parola per parola, come **Confronta con una versione precedente…**, e cambia solo le parole diverse, come revisioni da accettare o rifiutare una per una. Immagini, campi e note della selezione restano al loro posto. La registrazione delle modifiche torna com'era prima e un solo **Annulla** toglie tutto.
 
 ## Confrontare con una versione precedente
 

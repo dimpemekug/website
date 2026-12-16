@@ -2,7 +2,7 @@
 title: "Folders and linked notes"
 description: "Opening a folder as a project, the note tree, [[note]] links, backlinks, the graph, Go to Note, find and replace, images and project settings."
 project: "charta"
-order: 5
+order: 7
 section: "Folders"
 ---
 
@@ -17,7 +17,7 @@ On the left there's the folder sidebar with three sections:
 
 - **Recent**: the last five notes you opened, from every project, with the project name below and the icon in the project's color. On iPhone three are shown, with **Show All** and **Show Less**;
 - **Projects**: pinned and recent projects, each a branch you can expand. The window's project shows its tree; a note from another project opens that project in the same window (or brings forward the window that already has it);
-- **Tags**: the tags of the project's notes, with nested tags (see [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections)).
+- **Tags**: the tags of the project's notes, with nested tags; a tag can filter the tree to show only its notes (see [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections)).
 
 If a folder was moved or can no longer be reached, the window says so and offers **Open Another Project**.
 
@@ -40,6 +40,8 @@ With **Settings › General › Reload Files Changed by Other Apps Without Askin
 Type `[[` and a note's name: Charta suggests the folder's notes as you type (on the Mac in a list under the cursor, on iPhone and iPad in the bar above the keyboard). After `[[Note#` it suggests that note's headings. The `[[Note#Heading]]` and `[[Note|text]]` forms are explained in [Supported Markdown](/en/projects/charta/docs/supported-markdown).
 
 Clicking a link, in WYSIWYG or in the preview, opens the note; if the note doesn't exist yet, Charta creates it next to the open one, with the name as its title.
+
+With a `!` in front, `![[note]]` shows the note (or, with `![[note#heading]]`, one of its sections) inside the one you're writing: see embedded notes in [Supported Markdown](/en/projects/charta/docs/supported-markdown).
 
 Rest the pointer on a link (on iPhone and iPad, press and hold it) to see the beginning of the note without opening it. For links that lead to no note there's **Broken Links and Orphan Notes…**: see [Tags, commands and folded sections](/en/projects/charta/docs/tags-commands-and-folded-sections).
 
@@ -92,3 +94,5 @@ From a project's context menu in the sidebar (or from **Edit Project List…** i
 The start note is chosen from a note's context menu with **Open with Project**: it's the note that opens first when you open the project, and it follows the note if you rename it.
 
 Pinned projects stay in the list even when the folder can't be reached; recent ones drop out. In the list editor, drag pinned projects to reorder them. Windows of documents opened on their own have a **Projects** button with projects and recent notes.
+
+Compare the front matter properties of every note in the **Properties Table** (see [Properties and the properties table](/en/projects/charta/docs/properties-and-properties-table)). Widgets, Shortcuts, Spotlight, Share › Charta and Handoff work on project notes: see [Widgets, Shortcuts and sharing](/en/projects/charta/docs/widgets-shortcuts-and-sharing).

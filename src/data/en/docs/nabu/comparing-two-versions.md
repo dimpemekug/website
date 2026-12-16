@@ -1,8 +1,8 @@
 ---
 title: "Comparing two versions"
-description: "How Nabu compares two versions of the same PDF, as text or by overlaying the pages, with the list of changes and alignment of scanned pages."
+description: "How Nabu compares two versions of the same PDF, as text or by overlaying the pages, with the list of changes and a report as PDF or CSV."
 project: "nabu"
-order: 10
+order: 11
 section: "Reading and Comparing"
 ---
 
@@ -34,3 +34,10 @@ It's the right mode for contracts and text documents.
 - **Previous Change** and **Next Change** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↑</kbd> and <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> on the Mac).
 - **Changes** shows or hides the side list; clicking an item takes you there.
 - On iPhone you see one version at a time: the **Version** picker switches between before and after.
+
+## Exporting the report
+
+Once the comparison is done, **Export Report** saves the text changes to send to whoever has to approve them:
+
+- **PDF with Highlighted Pages…**: a summary with the two versions and how many changes there are, the list of changes (removed text in red, added text in green), and then the affected pages of both versions, with the changes highlighted as in the comparison;
+- **CSV Spreadsheet…**: one row per change, with the columns **#**, **Type** (**Added**, **Removed**, or **Changed**), **Page Before**, **Page After**, **Removed Text**, and **Added Text**, to open in Numbers or Excel.

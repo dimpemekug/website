@@ -17,6 +17,8 @@ L'aspetto di uno stile si cambia per ogni documento:
 
 Cambiando uno stile, nei paragrafi cambia solo quello che coincideva con lo stile di prima: una parola in corsivo resta in corsivo.
 
+**Stile seguente**: <kbd>Invio</kbd> alla fine di un Titolo, di un Sottotitolo, di un'Intestazione o di una Didascalia comincia un paragrafo in stile Corpo, come in Word e Pages. Nel mezzo del paragrafo le due parti restano dello stesso stile; dopo Corpo e Citazione lo stile resta quello.
+
 ## Stili di carattere
 
 **Formato › Stile carattere**: Enfasi, Forte, Codice e Citazione breve, o Nessuno stile di carattere. Si conservano nei file Word e ODT.

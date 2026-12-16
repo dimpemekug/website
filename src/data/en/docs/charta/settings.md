@@ -2,11 +2,11 @@
 title: "Settings"
 description: "All of Charta's settings on Mac, iPhone and iPad, with their defaults."
 project: "charta"
-order: 10
+order: 15
 section: "Reference"
 ---
 
-On the Mac: **Charta › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), with the **General**, **Editor**, **Preview** and **Export** tabs. On iPhone and iPad: **Settings** in the **More** (…) menu of a document's toolbar or of a folder's sidebar, on a single page. Settings apply to every document; those of a single project are covered in [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
+On the Mac: **Charta › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), with the **General**, **Editor**, **Preview** and **Export** tabs. On iPhone and iPad: **Settings** in the **More** (…) menu of a document's toolbar or of a folder's sidebar, on a single page, which also has the **Charta Commands** guide at the bottom. Settings apply to every document; those of a single project are covered in [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
 
 ## General
 
@@ -31,6 +31,14 @@ A new language takes effect at the next launch: on the Mac there's **Restart Now
 | Delete All Versions… | deletes the copies, not the notes; can't be undone | |
 
 Details in [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
+
+### Spotlight
+
+| Setting | Values | Default |
+|---|---|---|
+| Project Notes in Spotlight | project notes can be found with system search; off, the index is cleared | on |
+
+Details in [Widgets, Shortcuts and sharing](/en/projects/charta/docs/widgets-shortcuts-and-sharing).
 
 ## WYSIWYG
 
@@ -61,6 +69,16 @@ On the Mac, <kbd>⌘</kbd> <kbd>+</kbd> and <kbd>⌘</kbd> <kbd>-</kbd> change b
 | Spell Checking | | on |
 | Smart Quotes and Dashes | the system replaces straight quotes and dashes with typographic ones as you type | off |
 | Image folder | folder next to the note for pasted or dropped images; empty: next to the note | `assets` |
+
+## Style
+
+| Setting | Values | Default |
+|---|---|---|
+| Style Check | dots under filler words, clichés, redundancies and repeated words | off |
+| Ignored Words | words ignored from the right-click menu; **Flag Again** puts them back | |
+| Dim Pasted Text | pasted text looks lighter than what you typed | off |
+
+On the Mac these options are in the **Editor** tab. Details in [Style check and pasted text](/en/projects/charta/docs/style-check-and-pasted-text).
 
 ## Preview
 
@@ -95,4 +113,4 @@ The licenses of KaTeX and Mermaid, the libraries bundled for math and diagrams, 
 
 ## What stays on your device
 
-Settings, project settings, pinned and recent projects, recent notes and documents and the list of your templates stay in the app's preferences on your device; copies of note versions are kept in the app's own space. None of this syncs between devices. The [privacy policy](/en/projects/charta/privacy/) explains what the app handles.
+Settings, project settings, pinned and recent projects, recent notes and documents and the list of your templates stay in the app's preferences on your device; copies of note versions and the pasted parts of your text are kept in the app's own space. None of this syncs between devices. The [privacy policy](/en/projects/charta/privacy/) explains what the app handles.

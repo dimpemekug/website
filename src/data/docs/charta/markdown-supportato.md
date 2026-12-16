@@ -1,6 +1,6 @@
 ---
 title: "Markdown supportato"
-description: "La sintassi che Charta riconosce: CommonMark e GitHub, formule LaTeX, diagrammi Mermaid, collegamenti tra note, citazioni speciali, front matter e sommario."
+description: "La sintassi che Charta riconosce: CommonMark e GitHub, formule LaTeX, diagrammi Mermaid, note collegate e incorporate, citazioni, front matter e sommario."
 project: "charta"
 order: 3
 section: "Scrittura"
@@ -24,6 +24,7 @@ Charta legge CommonMark e le estensioni di GitHub (GFM), più alcune estensioni 
 | Citazione | `> testo` |
 | Separatore | `---` |
 | Tag | `#idea`, `#progetto/charta` (vedi [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate)) |
+| Citazione di una fonte | `[@rossi2020, p. 12]` (vedi [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia)) |
 
 ## Tabelle
 
@@ -73,6 +74,19 @@ Mermaid è incluso nell'app e funziona senza rete. Nel tema scuro i diagrammi si
 
 Nelle cartelle: `[[Nome della nota]]` collega un'altra nota della cartella, senza estensione. Si può puntare a un titolo con `[[Nota#Titolo]]` e mostrare un altro testo con `[[Nota|testo]]`, anche insieme: `[[Nota#Titolo|testo]]`. Vedi [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
 
+## Note incorporate
+
+Un `!` davanti al collegamento mostra la nota dentro il documento, invece del solo link:
+
+- `![[Batteria]]`: tutta la nota, senza il front matter;
+- `![[Batteria#Autonomia]]`: solo quella sezione.
+
+Il collegamento deve stare da solo nel suo paragrafo. Nel WYSIWYG la nota compare in un riquadro con il suo titolo; anche l'anteprima, l'esportazione in HTML e PDF, la stampa e le [presentazioni](/progetti/charta/docs/presentazioni) la includono (in Word ed EPUB resta il nome della nota). Il testo si legge dalla nota ogni volta, quindi segue le sue modifiche; nel file resta il collegamento, che un altro editor mostra come tale. Una nota incorporata può incorporarne altre, fino a tre livelli, così due note che si incorporano a vicenda non vanno avanti all'infinito.
+
+Nelle cartelle la nota si cerca come per i collegamenti; in un documento aperto da solo, accanto al file. Le note incorporate contano come collegamenti: compaiono nei collegamenti in entrata e si aggiornano quando rinomini la nota.
+
+Con il nome di un'immagine (png, jpg, gif, webp, heic, svg…) `![[foto.png]]` mostra l'immagine, e `![[foto.png|300]]` la mostra con una larghezza di 300.
+
 ## Note a piè di pagina
 
 ```markdown
@@ -94,7 +108,12 @@ Le citazioni di GitHub con un tipo: `> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `
 
 ## Front matter
 
-Un blocco YAML all'inizio del file, tra due righe `---`. Charta lo mostra in grigio e lo lascia com'è. Legge alcune chiavi: l'obiettivo di parole (`goal:`, anche `obiettivo:` o `word-goal:`) e, per l'esportazione in Word ed EPUB, `title`, `author` e `lang` (vedi [Esportazione e stampa](/progetti/charta/docs/esportazione-e-stampa)).
+Un blocco YAML all'inizio del file, tra due righe `---`. Charta lo mostra in grigio e lo lascia com'è; nella scheda **Proprietà** della barra laterale le sue voci diventano campi da compilare (vedi [Proprietà e tabella delle proprietà](/progetti/charta/docs/proprieta-e-tabella-delle-proprieta)). Charta legge alcune chiavi:
+
+- l'obiettivo di parole: `goal:`, anche `obiettivo:` o `word-goal:`;
+- `tags:`, i tag della nota;
+- `bibliography:` e `reference-section-title:`, per le [citazioni](/progetti/charta/docs/citazioni-e-bibliografia);
+- `lang:`, la lingua del [controllo dello stile](/progetti/charta/docs/controllo-dello-stile-e-testo-incollato) e, con `title` e `author`, dell'esportazione in Word ed EPUB (vedi [Esportazione e stampa](/progetti/charta/docs/esportazione-e-stampa)).
 
 ```markdown
 ---

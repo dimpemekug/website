@@ -23,6 +23,8 @@ Turn them on with **Format › Page › Header** and **Footer**, or with the che
 
 - You type them **right on the page**: double-click in the top or bottom margin. <kbd>Return</kbd>, <kbd>Esc</kbd> or a click elsewhere closes the field; the change applies to every page.
 - Page number and total are written as `{page}` and `{pages}` (with the Italian interface `{pagina}` and `{pagine}`, which also work in English): for example `Page {page} of {pages}`.
+- `{chapter}` (with the Italian interface `{capitolo}`) shows the **chapter title**: the first Heading 1 on the page or, if there isn't one, the last one before it; `{file}` shows the **file name**, without the extension. In Word files they become STYLEREF and FILENAME fields, in ODT the chapter and file name fields.
+- With a single full-width field, the inspector's **Insert Page Number** menu (the # icon) adds Page Number, Page Count, Page N of M, Chapter Title and File Name; on iPhone and iPad the same menu is on the Header and Footer page of the Page tab.
 - **Different first page** and **Different even pages** give the first page and the even pages a header and footer of their own.
 - The distance from the edge of the sheet is set in the Page tab; if you don't choose one, the header sits halfway into the margin.
 

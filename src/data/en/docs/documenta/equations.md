@@ -2,7 +2,7 @@
 title: "Equations"
 description: "Equations in Documenta: type them in LaTeX with a live preview and templates, inline or on their own line, and how they're saved in Word, ODT, Markdown and web."
 project: "documenta"
-order: 8
+order: 9
 section: "Tables and Objects"
 ---
 
@@ -37,7 +37,8 @@ Greek letters and symbols, fractions (`\frac`, `\dfrac`, `\binom`), roots (`\sqr
 | Markdown | LaTeX between `$` (inline) or `$$` (on its own line) |
 | Web page and EPUB | MathML |
 | PDF and print | drawn as on the page |
-| RTF and DOC | image |
+| RTF | Word equation, with a fallback image for apps without equations |
+| DOC | image |
 | Plain text | LaTeX between `$` signs |
 
 Equations in Word and LibreOffice files open as equations you can edit.

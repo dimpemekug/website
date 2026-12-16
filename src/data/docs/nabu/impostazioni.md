@@ -1,18 +1,19 @@
 ---
 title: "Impostazioni"
-description: "Tutte le impostazioni di Nabu sul Mac e su iPhone e iPad: aspetto, schede, iCloud, lingua, apertura dei documenti, stili delle annotazioni ed esportazione."
+description: "Tutte le impostazioni di Nabu sul Mac e su iPhone e iPad: aspetto, pagine scure, iCloud, lingua, apertura, immagini in PDF, annotazioni ed esportazione."
 project: "nabu"
-order: 15
+order: 18
 section: "Riferimento"
 ---
 
-Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in quattro schede. Su iPhone e iPad una parte sta in **Impostazioni**, che si aprono dall'ingranaggio nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. **Ripristina impostazioni predefinite…** riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
+Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in cinque schede: **Generali**, **Apertura**, **Immagini**, **Annotazioni** ed **Esportazione**. Su iPhone e iPad una parte sta in **Impostazioni**, che si aprono dall'ingranaggio nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. **Ripristina impostazioni predefinite…** riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
 
 ## Generali (Mac)
 
 | Impostazione | All'inizio | Note |
 | :--- | :--- | :--- |
-| **Aspetto** | Automatico | Automatico, Chiaro o Scuro; le pagine tengono i loro colori |
+| **Aspetto** | Automatico | Automatico, Chiaro o Scuro; le pagine mantengono i loro colori, se non accendi Pagine scure |
+| **Pagine scure** | Mai | **Mai**, **Come il sistema** o **Sempre**: le pagine chiaro su scuro, come in **Vista › Pagine scure** (vedi [Lettura e assistente](/progetti/nabu/docs/lettura-e-assistente)) |
 | **Finestra di benvenuto all'avvio** | Sì | Con i documenti recenti; si apre anche dal Dock se non ci sono finestre |
 | **Apri i documenti** | In schede | **In schede**, **In finestre separate** o **Come in Impostazioni di Sistema** |
 | **Sincronizza con iCloud** | Sì | Firme, nome dell'autore e stili degli strumenti uguali su Mac, iPhone e iPad |
@@ -30,6 +31,16 @@ Valgono per i documenti che apri da quel momento.
 | **Mostra la barra laterale** | Sì |
 | **La barra laterale mostra** | Miniature (o Indice, Annotazioni); un PDF senza indice mostra le miniature |
 | **Mostra la barra Marcatura** | No; compare comunque quando scegli uno strumento |
+
+## Immagini (Mac)
+
+La sezione **Immagini in PDF** decide cosa succede alle immagini e alle cartelle trascinate su Nabu nel Dock, mandate con **Servizi › Crea PDF con Nabu** nel Finder o scelte con **Nuovo da file…** e **Nuovo dagli appunti** (vedi [Immagini in PDF](/progetti/nabu/docs/immagini-in-pdf)).
+
+| Impostazione | All'inizio | Note |
+| :--- | :--- | :--- |
+| **Mostra prima le scelte** | Sì | Ogni volta si scelgono l'ordine, la pagina e dove vanno le pagine |
+| Formato pagina, margini, immagini per pagina, qualità, pulizia, testo, segnalibri | Come nel pannello | Le stesse scelte del pannello **Crea PDF dalle immagini** |
+| **Salva accanto alle immagini** | No | Il pannello di salvataggio si apre nella cartella delle immagini; altrimenti il PDF si apre senza nome |
 
 ## Annotazioni
 

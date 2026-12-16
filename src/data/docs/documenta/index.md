@@ -17,7 +17,7 @@ Questa guida descrive l'app per Mac; cosa cambia su iPhone e iPad è in [iPhone 
 ## Principi
 
 1. **Il file resta nel suo formato.** DOCX e ODT hanno un lettore e uno scrittore propri: non passano dagli importatori di macOS, che perdono immagini, link e tabelle. Un documento aperto si salva nello stesso formato. Cosa si conserva formato per formato è in [Formati e compatibilità](/progetti/documenta/docs/formati-e-compatibilita).
-2. **Niente server.** L'app non si collega a server, né propri né di terzi: niente account, analytics o SDK di terze parti. Sul Mac la sandbox non le permette di collegarsi a Internet. I documenti restano sul dispositivo, nella cartella Documenta del tuo iCloud Drive o nel servizio cloud che scegli tu.
+2. **Niente server.** L'app non si collega a server, né propri né di terzi: niente account, analytics o SDK di terze parti. Sul Mac la sandbox ha il solo permesso di connessione in uscita, che chiede WebKit per disegnare i diagrammi Mermaid dei Markdown: il disegno avviene nell'app, senza rete. I documenti restano sul dispositivo, nella cartella Documenta del tuo iCloud Drive o nel servizio cloud che scegli tu.
 3. **Sempre annullabile.** Annulla e ripristina non hanno limiti; anche le operazioni su tabelle, oggetti e capitoli si annullano in un solo passo.
 
 ## La finestra del documento
@@ -38,8 +38,10 @@ Dal menu **Vista**:
 - **Zoom** dal 25% al 400%: Ingrandisci (<kbd>⌘</kbd> <kbd>></kbd>), Riduci (<kbd>⌘</kbd> <kbd><</kbd>), Dimensione reale (<kbd>⌘</kbd> <kbd>0</kbd>) e Adatta alla larghezza.
 - **Disposizione delle pagine**: pagina singola, due pagine affiancate o automatico, che le affianca quando la finestra è abbastanza larga.
 - **Senza pagina** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd>): un foglio continuo. Stampa e PDF restano divisi in pagine.
-- **Aspetto della pagina**: chiaro, scuro o automatico. La pagina scura vale solo sullo schermo: stampa e file restano in nero su bianco.
+- **Aspetto della pagina**: Automatico, Chiaro, Seppia, Grigio o Scuro. I fogli Seppia e Grigio e la pagina scura valgono solo sullo schermo: stampa e file restano in nero su bianco.
 - **Modalità Focus** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): i pannelli si nascondono e il testo fuori dal paragrafo del cursore si schiarisce, note e immagini comprese.
+- **Macchina da scrivere** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd>): mentre scrivi o muovi il cursore con la tastiera, la riga del cursore resta a metà della finestra.
+- **Analisi del testo**: Nessuna, **Sintassi** o **Aiuti alla scrittura**; vedi [Controllo e analisi del testo](/progetti/documenta/docs/controllo-e-analisi-del-testo).
 - **Mostra righello** (<kbd>⌘</kbd> <kbd>R</kbd>) e **Mostra conteggio parole**.
 
 ## Prossimi passi
@@ -48,8 +50,11 @@ Dal menu **Vista**:
 - [Pagine, intestazioni e sezioni](/progetti/documenta/docs/pagine-intestazioni-e-sezioni): carta, margini, colonne, piè di pagina.
 - [Formattazione e stili](/progetti/documenta/docs/formattazione-e-stili): carattere, paragrafo, elenchi, stili.
 - [Documenti lunghi](/progetti/documenta/docs/documenti-lunghi): titoli numerati, sommario, didascalie, note.
+- [Citazioni e bibliografia](/progetti/documenta/docs/citazioni-e-bibliografia): fonti da un file BibTeX.
 - [Tabelle](/progetti/documenta/docs/tabelle), [Oggetti sulla pagina](/progetti/documenta/docs/oggetti-sulla-pagina) ed [Equazioni](/progetti/documenta/docs/equazioni).
 - [Commenti e revisioni](/progetti/documenta/docs/commenti-e-revisioni): commenti risolti, confronto tra versioni, copia pulita.
+- [Controllo e analisi del testo](/progetti/documenta/docs/controllo-e-analisi-del-testo): Controlla documento, Sintassi, aiuti alla scrittura.
+- [Protezione e campi modulo](/progetti/documenta/docs/protezione-e-campi-modulo): documenti protetti e moduli di Word.
 - [Modelli, salvataggio e impostazioni](/progetti/documenta/docs/modelli-esportazione-e-impostazioni).
 - [iPhone e iPad](/progetti/documenta/docs/iphone-e-ipad): l'app per iPhone e iPad e le differenze dal Mac.
 - [Scorciatoie da tastiera](/progetti/documenta/docs/scorciatoie).

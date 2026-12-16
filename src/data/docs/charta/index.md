@@ -29,12 +29,19 @@ Nelle cartelle le note si salvano da sole poco dopo ogni modifica. Sul Mac, sott
 - [WYSIWYG ed editor di codice](/progetti/charta/docs/wysiwyg-ed-editor-di-codice): i due modi, l'anteprima, la struttura dei titoli e la barra di stato
 - [Markdown supportato](/progetti/charta/docs/markdown-supportato): tabelle, formule, diagrammi, note, front matter e le altre estensioni
 - [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura): menu, tasto destro, elenchi, tabelle, incolla, obiettivo di parole, Focus e Macchina da scrivere
+- [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia): citazioni `[@chiave]` da un file BibTeX o CSL JSON
+- [Controllo dello stile e testo incollato](/progetti/charta/docs/controllo-dello-stile-e-testo-incollato): riempitivi, frasi fatte e ripetizioni, testo incollato attenuato, Strumenti di scrittura
 - [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate): progetti, collegamenti, grafo, ricerca e immagini
-- [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate): tag, riquadro dei comandi, sezioni ripiegabili, anteprima dei collegamenti, collegamenti rotti e note orfane
+- [Tag, comandi e sezioni ripiegate](/progetti/charta/docs/tag-comandi-e-sezioni-ripiegate): tag e progetto filtrato per tag, riquadro dei comandi e guida «Comandi di Charta», sezioni ripiegabili, anteprima dei collegamenti, collegamenti rotti e note orfane
+- [Proprietà e tabella delle proprietà](/progetti/charta/docs/proprieta-e-tabella-delle-proprieta): il front matter in campi e le proprietà di tutte le note
 - [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni): modelli pronti e tuoi, modelli della cartella, nota del giorno, versioni delle note e Quick Look
+- [Presentazioni](/progetti/charta/docs/presentazioni): il documento come diapositive a schermo intero
 - [Esportazione e stampa](/progetti/charta/docs/esportazione-e-stampa): HTML, PDF, Word ed EPUB, CSS personalizzato, copia come testo formattato
+- [Widget, Comandi rapidi e condivisione](/progetti/charta/docs/widget-comandi-rapidi-e-condivisione): widget, Comandi rapidi e Siri, Spotlight, Condividi › Charta e Handoff
 - [iPhone e iPad](/progetti/charta/docs/iphone-e-ipad): la barra sopra la tastiera e le differenze dal Mac
 - [Impostazioni](/progetti/charta/docs/impostazioni) e [Scorciatoie da tastiera](/progetti/charta/docs/scorciatoie)
+
+Tutte le scorciatoie e i gesti sono anche nell'app, nella guida **Comandi di Charta**: sul Mac in **Aiuto › Comandi di Charta** (<kbd>⌘</kbd> <kbd>?</kbd>), su iPhone e iPad nelle **Impostazioni** e nel riquadro dei comandi.
 
 ## Requisiti
 

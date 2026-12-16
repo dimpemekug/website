@@ -1,18 +1,19 @@
 ---
 title: "Settings"
-description: "All of Nabu's settings on the Mac and on iPhone and iPad: appearance, tabs, iCloud, language, opening documents, annotation styles, and export."
+description: "All of Nabu's settings on the Mac and on iPhone and iPad: appearance, Dark Pages, iCloud, language, opening, images to PDF, annotations, and export."
 project: "nabu"
-order: 15
+order: 18
 section: "Reference"
 ---
 
-On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in four tabs. On iPhone and iPad some of them are in **Settings**, which open from the gear in the documents screen or from **Settings…** in a document's title menu. **Restore Default Settings…** puts everything back to its initial value except the language; documents and signatures don't change.
+On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in five tabs: **General**, **Opening**, **Images**, **Annotations**, and **Export**. On iPhone and iPad some of them are in **Settings**, which open from the gear in the documents screen or from **Settings…** in a document's title menu. **Restore Default Settings…** puts everything back to its initial value except the language; documents and signatures don't change.
 
 ## General (Mac)
 
 | Setting | At first | Notes |
 | :--- | :--- | :--- |
-| **Appearance** | Automatic | Automatic, Light, or Dark; pages keep their own colors |
+| **Appearance** | Automatic | Automatic, Light, or Dark; pages keep their own colors, unless you turn on Dark Pages |
+| **Dark Pages** | Off | **Off**, **Match System**, or **Always**: pages light on dark, as in **View › Dark Pages** (see [Reading and Assistant](/en/projects/nabu/docs/reading-and-assistant)) |
 | **Welcome window at launch** | On | With your recent documents; it also opens from the Dock when no window is open |
 | **Open documents** | In tabs | **In tabs**, **In separate windows**, or **As in System Settings** |
 | **Sync with iCloud** | On | Signatures, author name, and tool styles the same on Mac, iPhone, and iPad |
@@ -30,6 +31,16 @@ These apply to documents you open from then on.
 | **Show the sidebar** | On |
 | **Sidebar shows** | Thumbnails (or Table of Contents, Annotations); a PDF without a table of contents shows the thumbnails |
 | **Show the Markup toolbar** | Off; it appears anyway when you choose a tool |
+
+## Images (Mac)
+
+The **Images to PDF** section decides what happens to images and folders dragged onto Nabu in the Dock, sent with **Services › Create PDF with Nabu** in the Finder, or chosen with **New from Files…** and **New from Clipboard** (see [Images to PDF](/en/projects/nabu/docs/images-to-pdf)).
+
+| Setting | At first | Notes |
+| :--- | :--- | :--- |
+| **Show options first** | On | Each time you choose the order, the page, and where the pages go |
+| Page size, margins, images per page, quality, cleanup, text, bookmarks | As in the panel | The same choices as the **Create PDF from Images** panel |
+| **Save next to the images** | Off | The Save dialog opens in the images' folder; otherwise the PDF opens untitled |
 
 ## Annotations
 

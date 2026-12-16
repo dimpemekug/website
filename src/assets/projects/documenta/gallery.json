@@ -29,12 +29,8 @@
       "en": "Margin comments and tracked changes from two authors, with change tracking on in the status bar"
     },
     "08-writing": {
-      "it": "La scheda Documento con leggibilità e parole più usate, e l'obiettivo di parole nella barra di stato",
-      "en": "The Document tab with readability and most frequent words, and the word goal in the status bar"
-    },
-    "09-templates": {
-      "it": "La finestra di benvenuto con i dieci modelli pronti",
-      "en": "The welcome window with the ten ready-made templates"
+      "it": "La vista Sintassi colora nomi, verbi e aggettivi e segna le parole ripetute; a destra la scheda Documento con leggibilità e parole più usate, in basso l'obiettivo di parole",
+      "en": "The Syntax view colors nouns, verbs and adjectives and marks repeated words; on the right the Document tab with readability and most frequent words, at the bottom the word goal"
     },
     "10-focus": {
       "it": "Modalità Focus con tema scuro e pagina scura: resta in evidenza solo il paragrafo che stai scrivendo",
@@ -69,16 +65,12 @@
       "en": "A programme on iPhone with a page border and tabs, and the Page tab"
     },
     "08-review": {
-      "it": "Commenti e revisioni su iPhone, con il riquadro dei commenti diviso in aperti e risolti",
-      "en": "Comments and tracked changes on iPhone, with the comments panel split into open and resolved"
+      "it": "Commenti su iPhone: il riquadro diviso in aperti e risolti, con autore, testo commentato e le frecce per passare da un commento all'altro",
+      "en": "Comments on iPhone: the panel split into open and resolved, with author, commented text and arrows to move from one comment to the next"
     },
     "08-templates": {
-      "it": "La schermata iniziale su iPad: Nuovo documento, i dieci modelli e sotto i documenti con l'anteprima della prima pagina",
-      "en": "The start screen on iPad: New Document, the ten templates and, below, the documents with a preview of their first page"
-    },
-    "iphone/09-dark": {
-      "it": "Il saggio su iPhone in modalità scura, con il foglio Formato sulla scheda Documento: parole, tempo di lettura e leggibilità",
-      "en": "The essay on iPhone in dark mode, with the Format sheet on the Document tab: words, reading time and readability"
+      "it": "La schermata iniziale su iPad: Nuovo documento, i nove modelli e sotto i documenti con l'anteprima della prima pagina",
+      "en": "The start screen on iPad: New Document, the nine templates and, below, the documents with a preview of their first page"
     },
     "ipad/01-pages": {
       "it": "Su iPad la struttura a sinistra, le pagine al centro e l'inspector Stile a destra",
@@ -108,13 +100,25 @@
       "it": "Commenti e revisioni su iPad, con il riquadro dei commenti",
       "en": "Comments and tracked changes on iPad, with the comments panel"
     },
-    "ipad/09-dark": {
-      "it": "Il saggio su iPad in modalità scura, con la pagina che resta chiara e l'inspector Stile",
-      "en": "The essay on iPad in dark mode, with the page staying light and the Style inspector"
+    "09-analysis": {
+      "it": "Gli aiuti alla scrittura su iPhone: riempitivi, ridondanze, frasi fatte, parole difficili e frasi lunghe segnati con colori diversi",
+      "en": "Writing aids on iPhone: filler words, redundancies, clichés, complex words and long sentences marked in different colors"
     },
-    "09-dark": {
-      "it": "Il saggio in modalità scura, con la pagina scura",
-      "en": "The essay in dark mode, with the dark page"
+    "09-markdown": {
+      "it": "Un file Markdown sul Mac con un diagramma di flusso e un grafico a torta di Mermaid disegnati sulla pagina, e la struttura dei titoli",
+      "en": "A Markdown file on the Mac with a Mermaid flowchart and pie chart drawn on the page, and the outline of headings"
+    },
+    "ipad/09-analysis": {
+      "it": "Gli aiuti alla scrittura su iPad, con la struttura e la scheda Documento: parole, leggibilità, parole per frase e frase più lunga",
+      "en": "Writing aids on iPad, with the outline and the Document tab: words, readability, words per sentence and longest sentence"
+    },
+    "iphone/10-dark": {
+      "it": "Il saggio su iPhone in modalità scura, con la pagina che resta chiara e il foglio Formato sulla scheda Documento: parole, tempo di lettura e leggibilità",
+      "en": "The essay on iPhone in dark mode, with the page staying light and the Format sheet on the Document tab: words, reading time and readability"
+    },
+    "ipad/10-dark": {
+      "it": "Il saggio su iPad in modalità scura, con la pagina che resta chiara, la struttura e l'inspector Stile",
+      "en": "The essay on iPad in dark mode, with the page staying light, the outline and the Style inspector"
     }
   }
 }

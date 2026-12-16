@@ -2,7 +2,7 @@
 title: "Equazioni"
 description: "Equazioni in Documenta: scriverle in LaTeX con anteprima e modelli, nel testo o su una riga da sola, e come si salvano in Word, ODT, Markdown e web."
 project: "documenta"
-order: 8
+order: 9
 section: "Tabelle e oggetti"
 ---
 
@@ -37,7 +37,8 @@ Lettere greche e simboli, frazioni (`\frac`, `\dfrac`, `\binom`), radici (`\sqrt
 | Markdown | LaTeX tra `$` (nel testo) o `$$` (su una riga da sola) |
 | Pagina web ed EPUB | MathML |
 | PDF e stampa | disegnata come sulla pagina |
-| RTF e DOC | immagine |
+| RTF | equazione di Word, con un'immagine di riserva per i programmi che non hanno le formule |
+| DOC | immagine |
 | Testo semplice | LaTeX tra `$` |
 
 Le equazioni dei file di Word e di LibreOffice si aprono come equazioni da modificare.

@@ -2,15 +2,17 @@
 layout: ../../../../layouts/LegalLayout.astro
 title: "Documenta Privacy Policy"
 description: "Documenta privacy policy for Mac, iPhone and iPad: no data collected, camera and photos only when you choose, files on device or in iCloud Drive."
-lastUpdated: 2026-11-27
+lastUpdated: 2026-12-15
 ---
+
 Documenta is an app for Mac, iPhone and iPad that does not collect, store or transmit any personal
 data.
 
 ## No data collection
 
-- The app does not connect to any server, ours or anyone else's. On the Mac, the macOS sandbox
-  prevents any Internet connection.
+- The app does not connect to any server, ours or anyone else's. Mermaid diagrams in Markdown
+  documents are drawn on the device, by a web page built into the app that downloads nothing (on
+  the Mac, the sandbox's outgoing-connection permission is only there for the system web engine).
 - There are no accounts, sign-ups, analytics, advertising or third-party SDKs.
 - The documents you open, edit and save stay on your device, in the Documenta folder of your
   iCloud Drive, or in the cloud service you chose yourself. iCloud Drive and Handoff are system

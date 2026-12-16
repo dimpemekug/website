@@ -66,6 +66,8 @@ On the Mac the commands are in **Format › Table**, in the status bar menu and 
 
 Text copied from a web page or from a formatted document (headings, bold, links, lists, tables) becomes Markdown when you paste it. Text coming from a code editor stays plain text, and inside code blocks the text is always pasted as it is. On the Mac, **Edit › Paste and Match Style** always pastes plain text.
 
+With **Dim Pasted Text**, pasted text looks lighter than what you typed: see [Style check and pasted text](/en/projects/charta/docs/style-check-and-pasted-text).
+
 Images pasted or dropped into the text are saved as files next to the note: see [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
 
 ## Word goal

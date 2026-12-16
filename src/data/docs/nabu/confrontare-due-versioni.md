@@ -1,8 +1,8 @@
 ---
 title: "Confrontare due versioni"
-description: "Come Nabu confronta due versioni dello stesso PDF, nel testo o sovrapponendo le pagine, con l'elenco delle modifiche e l'allineamento delle scansioni."
+description: "Come Nabu confronta due versioni dello stesso PDF, nel testo o sovrapponendo le pagine, con l'elenco delle modifiche e un rapporto in PDF o CSV."
 project: "nabu"
-order: 10
+order: 11
 section: "Leggere e confrontare"
 ---
 
@@ -34,3 +34,10 @@ La modalità **Grafica** sovrappone le pagine con lo stesso numero: il nero è c
 - **Differenza precedente** e **Differenza successiva** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↑</kbd> e <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> sul Mac).
 - **Differenze** mostra o nasconde l'elenco laterale; un clic su una voce porta lì.
 - Su iPhone si vede una versione alla volta: il selettore **Versione** passa da prima a dopo.
+
+## Esportare il rapporto
+
+Finito il confronto, **Esporta rapporto** salva le differenze del testo da mandare a chi deve approvarle:
+
+- **PDF con le pagine evidenziate…**: un riepilogo con le due versioni e quante differenze ci sono, l'elenco delle differenze (testo tolto in rosso, aggiunto in verde) e poi le pagine toccate delle due versioni, con le modifiche evidenziate come nel confronto;
+- **Foglio di calcolo CSV…**: una riga per differenza, con le colonne **#**, **Tipo** (**Aggiunta**, **Tolta** o **Cambiata**), **Pagina prima**, **Pagina dopo**, **Testo tolto** e **Testo aggiunto**, da aprire in Numbers o Excel.

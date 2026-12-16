@@ -2,7 +2,7 @@
 title: "Modelli, salvataggio e impostazioni"
 description: "Finestra di benvenuto e modelli di Documenta, modelli personali, salvataggio automatico, controllo ortografico e tutte le schede delle Impostazioni."
 project: "documenta"
-order: 10
+order: 13
 section: "Riferimento"
 ---
 
@@ -27,9 +27,11 @@ I dieci modelli pronti:
 
 ## Modelli personali
 
-**Archivio › Salva come modello…** salva il documento aperto come modello, con testo, stili e impostazioni della pagina, in un file DOCX nella cartella che scegli tu. **Aggiungi modello…** (in **Archivio › Nuovo da modello personale** e in **Impostazioni › Modelli**) usa come modello un documento Word che hai già, lasciandolo dov'è: Documenta ricorda solo dove si trova. I modelli personali compaiono nella finestra di benvenuto e in **Archivio › Nuovo da modello personale**. In **Impostazioni › Modelli** si crea un documento da un modello (**Crea documento**), lo si trova nel Finder (**Mostra nel Finder**) o lo si toglie con **Rimuovi dall'elenco**, che non cancella il file; i documenti già creati da un modello non cambiano.
+**Archivio › Salva come modello…** salva il documento aperto come modello, con testo, stili e impostazioni della pagina, in un file DOCX nella cartella che scegli tu. **Aggiungi modello…** (in **Archivio › Nuovo da modello personale**; in **Impostazioni › Modelli** è **Aggiungi…**) usa come modello un documento Word (`.docx`) o un modello di Word (`.dotx`) che hai già, lasciandolo dov'è: Documenta ricorda solo dove si trova. I modelli personali compaiono nella finestra di benvenuto e in **Archivio › Nuovo da modello personale**. In **Impostazioni › Modelli** si crea un documento da un modello (**Crea documento**), lo si trova nel Finder (**Mostra nel Finder**) o lo si toglie con **Rimuovi dall'elenco**, che non cancella il file; i documenti già creati da un modello non cambiano.
 
-Su iPhone e iPad la schermata iniziale mostra i modelli pronti tranne Vuoto (il documento vuoto si crea con **Nuovo documento**); i modelli personali sono file nella cartella Modelli e si gestiscono dalla schermata iniziale: vedi [iPhone e iPad](/progetti/documenta/docs/iphone-e-ipad).
+**Usa per i documenti nuovi** (nel menu contestuale del modello o accanto ai pulsanti, in **Impostazioni › Modelli**) fa partire da quel modello ogni **Archivio › Nuovo** (<kbd>⌘</kbd> <kbd>N</kbd>), con testo, stili, pagina e intestazioni; nell'elenco il modello porta la scritta «Documenti nuovi». Togliendo la scelta, o se il file sparisce, si torna al documento vuoto.
+
+Su iPhone e iPad la schermata iniziale mostra i modelli pronti tranne Vuoto (il documento vuoto si crea con **Nuovo documento**); i modelli personali sono file nella cartella Modelli, anche `.dotx`, e si gestiscono dalla schermata iniziale, dove uno si può scegliere per i documenti nuovi: vedi [iPhone e iPad](/progetti/documenta/docs/iphone-e-ipad).
 
 ## Salvataggio
 
@@ -44,7 +46,7 @@ Su iPhone e iPad la schermata iniziale mostra i modelli pronti tranne Vuoto (il 
 - **Controlla ogni testo nella sua lingua**: il testo a cui hai dato una lingua (Formato › Lingua) si controlla con il suo dizionario.
 - **Dizionario personale**: le parole aggiunte (clic con il tasto destro › **Aggiungi al dizionario personale**) non sono mai segnate come errori, in nessuna lingua. L'elenco si importa e si esporta.
 - **Sostituzioni**: virgolette e trattini tipografici, link riconosciuti mentre scrivi, e **sostituzioni personali**: una parola o un simbolo diventa il testo scelto quando scrivi uno spazio o un segno di punteggiatura dopo. <kbd>⌘</kbd> <kbd>Z</kbd> rimette quello che hai scritto.
-- **Trova e sostituisci…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): distingui maiuscole e minuscole, parole intere, espressione regolare, solo nella selezione; si cerca e si sostituisce anche la formattazione (stile di paragrafo, grassetto, corsivo, sottolineato, evidenziato). Senza testo da cercare si cerca solo il formato. Per una ricerca veloce c'è la barra di ricerca di <kbd>⌘</kbd> <kbd>F</kbd>.
+- **Trova e sostituisci…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): distingui maiuscole e minuscole, parole intere, espressione regolare, solo nella selezione; si cerca e si sostituisce anche la formattazione (stile di paragrafo, grassetto, corsivo, sottolineato, evidenziato). Senza testo da cercare si cerca solo il formato. **Seleziona tutte** sceglie tutte le corrispondenze insieme, da formattare, copiare o cancellare in una volta. Per una ricerca veloce c'è la barra di ricerca di <kbd>⌘</kbd> <kbd>F</kbd>.
 - **Modifica › Leggi ad alta voce** legge dalla selezione, o dal cursore alla fine, con la voce di sistema della lingua del testo, o con la voce e la velocità scelte in **Impostazioni › Scrittura**; la parola letta si evidenzia. Scrivere ferma la lettura.
 - **Modifica › Cerca nel dizionario** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd>).
 
@@ -53,9 +55,9 @@ Su iPhone e iPad la schermata iniziale mostra i modelli pronti tranne Vuoto (il 
 **Documenta › Impostazioni** (<kbd>⌘</kbd> <kbd>,</kbd>):
 
 - **Generali**: lingua dell'app, cosa fare all'avvio (finestra di benvenuto, documento vuoto o niente), zoom predefinito, Documenta come app predefinita per i documenti, ripristino delle impostazioni iniziali.
-- **Aspetto**: aspetto di finestre e barre (automatico, chiaro, scuro), aspetto della pagina, Senza pagina, layout di pagina, disposizione dell'inspector (Riquadri, Schede, Sezioni, Icone) e pannelli delle finestre nuove.
+- **Aspetto**: aspetto di finestre e barre (automatico, chiaro, scuro), aspetto della pagina (Automatico, Chiaro, Seppia, Grigio o Scuro), **Colore del cursore** (Come il testo, nero o bianco sulla pagina scura, o Colore d'accento di macOS), Senza pagina, layout di pagina, disposizione dell'inspector (Riquadri, Schede, Sezioni, Icone) e pannelli delle finestre nuove.
 - **Scrittura**: ortografia e grammatica, dizionario personale, sostituzioni, incolla con lo stile del documento, formattazione automatica come in Markdown, conteggio delle parole, velocità di lettura, voce e velocità della lettura ad alta voce.
 - **Testo e caratteri**: carattere, dimensione, interlinea e spaziatura dei documenti vuoti nuovi; numero di pagina nel piè di pagina dei documenti nuovi.
 - **Pagina**: carta, orientamento e margini (Normali, Stretti, Ampi o Personalizzati) dei documenti nuovi, guide di layout e delle colonne, unità di misura (centimetri, pollici o punti).
 - **File**: formato predefinito dei documenti nuovi, salvataggio automatico, avviso dei font non installati.
-- **Modelli**: i modelli personali.
+- **Modelli**: i modelli personali e quello per i documenti nuovi.

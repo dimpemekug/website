@@ -1,8 +1,8 @@
 ---
 title: "Pages and content"
-description: "How to rotate, insert, duplicate, crop, and extract pages in Nabu, and how to manage page labels, headers, watermarks, bookmarks, attachments, and layers."
+description: "How to rotate, crop, trim, extract, and split pages in Nabu, and how to manage page labels, headers, watermarks, bookmarks, and attachments."
 project: "nabu"
-order: 4
+order: 5
 section: "Editing"
 ---
 
@@ -19,9 +19,28 @@ On the Mac the commands are in the **Pages** menu and the thumbnails' context me
 
 On iPhone and iPad, in the **Pages** sheet, a tap goes to the page; **Select** lets you pick several; the **+** button offers **Blank Page**, **Pages from Files…**, and **Scan Pages…**, which adds pages from the camera.
 
+## Trim Margins and Same Page Size
+
+**Pages › Trim Margins…** and **Pages › Same Page Size…** (on iPhone and iPad in the **Pages** submenu of the title menu) open the same panel; the **Action** at the top switches between them.
+
+- **Trim Margins**: the visible area of each page tightens around the content, leaving the chosen **Margin** (**No Margin**, **Narrow Margin**, **Medium Margin**, **Wide Margin**). Nothing is erased: Undo brings the old margins back.
+- **Same Page Size**: every page takes the same **Size** (**A4**, **US Letter**, **US Legal**, **A5**, **A3**), each in its own orientation. Larger pages are scaled down, smaller ones stay as they are and are centered, unless you turn on **Enlarge Smaller Pages**. Text, links, and comments stay in place.
+
+On the Mac the **Pages** field limits the command to some pages (empty means all). Confirm with **Apply**.
+
 ## Extracting pages
 
 **Extract Pages…** copies the chosen pages into a new PDF and leaves the original as it is. On the Mac you type the range in **Pages**, for example `1-3, 5, 8-` (page labels work too); on iPhone and iPad you pick the pages in the **Pages** sheet. Areas marked for redaction come out already redacted.
+
+## Splitting the document
+
+**Split Document…** turns one PDF into several files, without changing the original. On the Mac it's in the **File** and **Pages** menus, on iPhone and iPad in the **Tools** section of the title menu. The document needs at least two pages. How to split:
+
+- **Every Few Pages**: one file every **Pages per file** (10 at first);
+- **At Bookmarks**: one file for each top-level bookmark, named after it;
+- **By File Size**: files no bigger than the **Maximum size** in MB (10 at first); a page that alone goes over the limit gets a file of its own.
+
+**Split…** saves the files with the document's name and a number, like “Contract – 1.pdf”. On the Mac they go into the folder you choose, on iPhone and iPad they're saved together in a folder. Each file keeps its bookmarks, and areas marked for redaction come out already redacted.
 
 ## Page labels
 
@@ -52,5 +71,6 @@ On iPhone and iPad, header, watermark, and labels are in the **Pages** submenu o
 On the Mac they're in the sidebar; on iPhone and iPad in the **Contents** sheet (the list button: in the middle of the top bar on iPad, in the **…** menu on iPhone).
 
 - **Bookmarks**: **Add Bookmark** (<kbd>⌘</kbd> <kbd>D</kbd>) points to the current page; then **Rename…** or **Delete**. The [Assistant](/en/projects/nabu/docs/reading-and-assistant) can suggest better names.
+- **Bookmarks from Headings…** (on the Mac in the **Go** menu and the sidebar, on iPhone and iPad in the **Contents** sheet and the **Tools** section of the title menu) makes bookmarks from the document's headings: those tagged as headings in an accessible PDF or, if there are none, the lines written larger than the text. Choose the **Levels** (**Main Headings Only** or **Down to Level** 2, 3…), turn off the headings you don't need, and decide whether to **Replace Existing Bookmarks**; then **Create Bookmarks**. A scan needs **Recognize Text** first.
 - **Attachments**: **Attach File…** or drag files into the sidebar; each attachment can be opened or removed, and on the Mac saved with **Save As…**. On the Mac you can also drag a file onto a spot on the page to attach it there.
 - **Layers**: if the document has any, you show or hide them. The choice applies to viewing, printing, and exporting.

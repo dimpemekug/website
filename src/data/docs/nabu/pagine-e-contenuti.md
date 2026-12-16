@@ -1,8 +1,8 @@
 ---
 title: "Pagine e contenuti"
-description: "Come ruotare, inserire, duplicare, ritagliare ed estrarre pagine in Nabu, e come gestire etichette, intestazioni, filigrane, segnalibri, allegati e livelli."
+description: "Come ruotare, ritagliare, rifilare, estrarre e dividere le pagine in Nabu, e come gestire etichette, intestazioni, filigrane, segnalibri e allegati."
 project: "nabu"
-order: 4
+order: 5
 section: "Modificare"
 ---
 
@@ -19,9 +19,28 @@ Sul Mac i comandi sono nel menu **Pagine** e nel menu contestuale delle miniatur
 
 Su iPhone e iPad, nel foglio **Pagine**, un tocco porta alla pagina; **Seleziona** permette di sceglierne più d'una; il pulsante **+** offre **Pagina vuota**, **Pagine da file…** e **Scansiona pagine…**, che aggiunge pagine dalla fotocamera.
 
+## Rifila margini e Uniforma formato
+
+**Pagine › Rifila margini…** e **Pagine › Uniforma formato…** (su iPhone e iPad nel sottomenu **Pagine** del menu del titolo) aprono lo stesso pannello; l'**Azione** in alto passa dall'uno all'altro.
+
+- **Rifila margini**: l'area visibile di ogni pagina si stringe intorno al contenuto, lasciando il **Margine** scelto (**Nessun margine**, **Margine stretto**, **Margine medio**, **Margine ampio**). Non si cancella niente: Annulla riporta i margini di prima.
+- **Uniforma formato**: tutte le pagine prendono le stesse **Dimensioni** (**A4**, **Letter (USA)**, **US Legal**, **A5**, **A3**), ognuna nel suo verso. Le pagine più grandi vengono rimpicciolite, quelle più piccole restano come sono e vengono centrate, a meno di accendere **Ingrandisci le pagine più piccole**. Testo, link e commenti restano al loro posto.
+
+Sul Mac il campo **Pagine** limita il comando ad alcune pagine (vuoto vale per tutte). Conferma con **Applica**.
+
 ## Estrarre pagine
 
 **Estrai pagine…** copia le pagine scelte in un PDF nuovo e lascia com'è l'originale. Sul Mac scrivi l'intervallo in **Pagine**, per esempio `1-3, 5, 8-` (valgono anche le etichette delle pagine); su iPhone e iPad scegli le pagine nel foglio **Pagine**. Le aree segnate da oscurare escono già oscurate.
+
+## Dividere il documento
+
+**Dividi documento…** fa di un PDF più file, senza cambiare l'originale. Sul Mac è nei menu **Archivio** e **Pagine**, su iPhone e iPad nella sezione **Strumenti** del menu del titolo. Serve un documento di almeno due pagine. Come dividere:
+
+- **Ogni tot pagine**: un file ogni **Pagine per file** (all'inizio 10);
+- **Ai segnalibri**: un file per ogni segnalibro principale, con il nome del segnalibro;
+- **Per dimensione del file**: file non più grandi della **Dimensione massima** in MB (all'inizio 10); una pagina che da sola supera il limite finisce in un file suo.
+
+**Dividi…** salva i file con il nome del documento e un numero, come «Contratto – 1.pdf». Sul Mac vanno nella cartella che scegli, su iPhone e iPad si salvano insieme in una cartella. Ogni file tiene i suoi segnalibri e le aree segnate da oscurare escono già oscurate.
 
 ## Etichette delle pagine
 
@@ -52,5 +71,6 @@ Su iPhone e iPad intestazione, filigrana ed etichette sono nel sottomenu **Pagin
 Sul Mac stanno nella barra laterale; su iPhone e iPad nel foglio **Contenuti** (il pulsante con l'elenco: al centro della barra in alto su iPad, nel menu **…** su iPhone).
 
 - **Segnalibri**: **Aggiungi segnalibro** (<kbd>⌘</kbd> <kbd>D</kbd>) porta alla pagina corrente; poi **Rinomina…** o **Elimina**. L'[assistente](/progetti/nabu/docs/lettura-e-assistente) può suggerire nomi migliori.
+- **Segnalibri dai titoli…** (sul Mac nel menu **Vai** e nella barra laterale, su iPhone e iPad nel foglio **Contenuti** e nella sezione **Strumenti** del menu del titolo) crea i segnalibri dai titoli del documento: quelli marcati come titoli in un PDF accessibile o, se mancano, le righe scritte più grandi del testo. Scegli i **Livelli** (**Solo i titoli principali** o **Fino al livello** 2, 3…), togli dall'elenco i titoli che non servono e decidi se **Sostituisci i segnalibri esistenti**; poi **Crea segnalibri**. Una scansione vuole prima **Riconosci testo**.
 - **Allegati**: **Allega file…** o trascina i file nella barra laterale; ogni allegato si apre o si toglie, e sul Mac si salva con **Salva con nome…**. Sul Mac puoi anche trascinare un file in un punto della pagina per allegarlo lì.
 - **Livelli**: se il documento ne ha, li mostri o li nascondi. La scelta vale per la vista, la stampa e l'esportazione.
