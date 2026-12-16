@@ -15,7 +15,7 @@ tags:
   - productivity
   - macos
   - mobile
-draft: true
+draft: false
 ---
 
 A thesis with eighty sources, a paper for a journal, a report citing regulations and studies: citations typed by hand hold up until something changes. Your supervisor asks for a different style, a source has to go, a year was wrong, and the bibliography at the end no longer matches the text. The answer is to keep your sources in a reference manager and bring them into the document from a file. The most widely used format for that is BibTeX, and both Markdown tools and some word processors can read it.

@@ -15,7 +15,7 @@ tags:
   - productivity
   - macos
   - mobile
-draft: true
+draft: false
 ---
 
 Una tesi con ottanta fonti, un articolo da mandare a una rivista, una relazione che cita norme e studi: le citazioni scritte a mano reggono finché non cambia qualcosa. Il relatore chiede un altro stile, una fonte va tolta, un anno era sbagliato, e la bibliografia in fondo non corrisponde più al testo. La soluzione è tenere le fonti in un gestore di riferimenti e farle arrivare nel documento da un file. Il formato più diffuso per farlo è BibTeX, e lo leggono sia gli strumenti per il Markdown sia alcuni elaboratori di testi.
