@@ -15,11 +15,12 @@ Il nome, lo stato del filtro e il **menu della modalità**, con le quattro modal
 ## Scheda Stato
 
 1. **Avvisi in attesa**: se un avviso è finito dietro altre finestre, **Mostra** lo riporta davanti.
-2. **Protezione**: l'interruttore del filtro, la modalità e l'insieme attivo, i contatori delle connessioni consentite e bloccate.
+2. **Protezione**: l'interruttore del filtro, la modalità e l'insieme attivo, i contatori delle connessioni consentite e bloccate; il suggerimento dice da quando contano («Conteggio da: …»).
 3. **Blocca tutto**: l'interruttore e il menu **Blocca tutto per un po'** (15 min, 30 min, 1 ora, 2 ore). Durante un blocco a tempo compaiono l'ora di fine e **Termina ora**. Spegnendo l'interruttore torna la modalità di prima, oppure Chiedi.
-4. **Apprendimento**, se è in corso, con **Ferma e rivedi…**.
-5. **Rete**: velocità in **Ingresso** e in **Uscita**, il grafico dell'ultimo minuto e il traffico **Da quando il Mac è acceso**.
-6. **Dati scambiati**: le tre app che ne scambiano di più.
+4. **Bloccate di recente**: le ultime app bloccate, con la destinazione e **Consenti**, che crea una regola per quell'app e quella destinazione.
+5. **Apprendimento**, se è in corso, con **Ferma e rivedi…**.
+6. **Rete**: velocità di scaricamento e di invio, il grafico dell'ultimo minuto e il traffico **Da quando il Mac è acceso**.
+7. **Dati scambiati**: le tre app che ne scambiano di più.
 
 ## Scheda Attività
 

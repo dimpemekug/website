@@ -8,9 +8,11 @@ section: "Servers"
 
 ## The server list
 
-Each row shows the icon in the server's (or the protocol's) color, the name, the protocol with a lock if the connection is encrypted, the address and the last connection. A green dot marks connected servers, with the **Disconnect** button next to them; a lock marks locked servers.
+At the top, under **Recent**, is the last folder opened on each server, most recent first: cards to swipe through on iPhone (up to 6), rows in the iPad and Mac sidebar (up to 3). A tap opens the server in that folder.
 
-- **Groups**: servers with no group come first, then one section per group, in alphabetical order. You choose the group in the server form, under **Organize**.
+Each server row shows the icon in the server's (or the protocol's) color, the name, the address and, below, the protocol with a lock if the connection is encrypted and the last connection. A green dot with **Connected** marks connected servers, with the **Disconnect** button next to them; a lock marks locked servers.
+
+- **Groups**: servers with no group come first (under **Servers**, when Recent is shown), then one section per group, in alphabetical order. You choose the group in the server form, under **Organize**.
 - **Sort Servers**, in the **More** menu (the three dots): **Manual** (initial), **Name** or **Recently Used**. With **Manual** you drag servers around, within their section.
 - **A server's menu**: **Edit…**, **Duplicate** (creates "name copy" with the same credentials), **Disconnect** and **Delete…**. On iPhone and iPad you can also swipe the row for **Delete** and **Edit**.
 

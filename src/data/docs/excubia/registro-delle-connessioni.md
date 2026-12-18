@@ -14,7 +14,7 @@ La pagina **Connessioni** mostra ogni connessione controllata dal filtro, dalla 
 - **Elenco** o **Per app**: l'ultima scelta si ricorda.
 - **Ricerca**: per app, host o indirizzo.
 
-Nell'elenco ogni riga mostra l'app, il motivo, destinazione e porta con il protocollo, l'esito e l'ora. Le connessioni in entrata hanno un'icona. Sono mostrate le ultime 400: per quelle più vecchie, cerca.
+Nell'elenco ogni riga mostra l'app, il motivo, destinazione e porta con il protocollo, l'esito e da quanto tempo è avvenuta («5 min fa», «ieri, …»), con l'ora esatta nel suggerimento. Le connessioni in entrata hanno un'icona. Sono mostrate le ultime 400: per quelle più vecchie, cerca.
 
 Nella vista **Per app** ogni riga dice quante destinazioni ha raggiunto l'app, quando l'ultima volta, i dati ricevuti e inviati e quante connessioni sono state consentite e bloccate. Aprendo una riga si vedono le destinazioni.
 
@@ -34,18 +34,20 @@ Nella vista **Per app** ogni riga dice quante destinazioni ha raggiunto l'app, q
 | **App non aperta** | Excubia era chiusa e la connessione è passata senza avviso |
 | **Excubia** | connessioni di Excubia stessa |
 
-## Regole dal registro
+## Dettagli e regole dal registro
+
+Un clic su una connessione apre a destra il pannello dei dettagli. Sotto **Crea una regola** ci sono **Consenti l'host** e **Blocca l'host** per l'app e quella destinazione, **Tutta l'app: consenti** e **Tutta l'app: blocca**, più **Copia l'host**, **Mostra nel Finder** e, per una connessione fermata da una lista, **Non bloccare … in nessuna app**.
 
 Con il clic destro su una connessione: **Consenti sempre …** o **Blocca sempre …** per l'app, **Consenti a … di raggiungere …** o **Impedisci a … di raggiungere …** per l'app e quella destinazione, **Copia l'host** e **Mostra nel Finder**. Le regole create qui sono permanenti; nel profilo Standard valgono per tutta l'app.
 
 ## Conservazione
 
-All'inizio il registro sta solo in memoria: il filtro tiene le ultime 1000 connessioni e si cancella al riavvio. In **Impostazioni › Avvisi**, **Conserva il registro** può salvarlo sul Mac per **1 giorno**, **7 giorni** o **30 giorni**; le connessioni più vecchie si cancellano da sole. Scegliendo di nuovo **Fino al riavvio** il registro salvato si cancella. Quando il registro è conservato, il menu **Periodo** mostra **Recenti**, **Ultime 24 ore**, **Ultimi 7 giorni** o **Ultimi 30 giorni**.
+All'inizio il registro sta solo in memoria: il filtro tiene le ultime 1000 connessioni e si cancella al riavvio. In **Impostazioni › Dati**, **Conserva il registro** può salvarlo sul Mac per **1 giorno**, **7 giorni** o **30 giorni**; le connessioni più vecchie si cancellano da sole. Scegliendo di nuovo **Fino al riavvio** il registro salvato si cancella. Quando il registro è conservato, il menu **Periodo** mostra **Recenti**, **Ultime 24 ore**, **Ultimi 7 giorni** o **Ultimi 30 giorni**.
 
 ## Esportare e svuotare
 
 - **Esporta…** salva in CSV (`Excubia Connections.csv`) tutte le connessioni del periodo che passano il filtro e la ricerca, non solo quelle mostrate. Colonne: `date, app, path, pid, direction, protocol, host, address, port, action, reason, blocklist_entry, team_id, signing_id`.
-- **Svuota registro** cancella il registro, anche quello salvato, e azzera contatori e dati scambiati.
+- **Svuota registro…** cancella, dopo una conferma, il registro, anche quello salvato, e azzera contatori e dati scambiati.
 
 ## Dati scambiati
 

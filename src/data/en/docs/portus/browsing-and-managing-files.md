@@ -1,6 +1,6 @@
 ---
 title: "Browsing and managing files"
-description: "Browsing a server in Portus: sorting, hidden files, thumbnails, preview, search, renaming, moving, copying between servers, permissions and deleting."
+description: "Browsing a server in Portus: list or grid, sorting, hidden files, preview, search, renaming, moving, copying between servers, permissions and deleting."
 project: "portus"
 order: 3
 section: "Files"
@@ -11,16 +11,21 @@ Open a server from the list: Portus connects and shows the starting folder, or t
 ## Moving between folders
 
 - **On the Mac** there's a path bar at the bottom, as in the Finder: click a level to go back to it. On the right, the number of items or of selected ones. The **Go** menu has **Back** (<kbd>⌘</kbd> <kbd>[</kbd>), **Enclosing Folder** (<kbd>⌘</kbd> <kbd>↑</kbd>) and **Open** (<kbd>⌘</kbd> <kbd>↓</kbd>).
-- **On iPhone and iPad** the title menu lists the parent folders, plus **Copy Path** and **Disconnect**.
+- **On iPhone and iPad** a breadcrumb path sits above the files: tap a folder to go back up to it. The title menu lists the parent folders, plus **Copy Path** and **Disconnect**; on iPhone it also has the favorite and recent folders.
+
+## List or grid
+
+In **View Options › View As** choose **List** or **Grid**. The grid shows files as tiles with large thumbnails, fitted to the window's width; the choice is kept between launches. On iPhone and iPad the list comes back while you select items.
 
 ## Columns and sorting
 
-The columns are **Name**, **Date Modified**, **Size** and **Permissions**, shown according to the available space; permissions appear only if the server provides them (not with WebDAV and S3). On wide screens, clicking a column header sorts by it, and clicking again reverses the order.
+In the list, the columns are **Name**, **Date Modified**, **Size** and **Permissions**, shown according to the available space; permissions appear only if the server provides them (not with WebDAV and S3). On wide screens, clicking a column header sorts by it, and clicking again reverses the order.
 
 The **View Options** menu has:
 
 - **Sort By**: **Name**, **Date Modified**, **Size** or **Kind**; **Order** **Ascending** or **Descending**. Folders always come first.
-- **Show Hidden Files**: files whose names start with a dot, such as `.htaccess`.
+- **Show Hidden and System Files**: files whose names start with a dot, such as `.htaccess`, and the ones Windows, NAS devices and Office leave in folders: `Thumbs.db`, `desktop.ini`, `$RECYCLE.BIN`, `@eaDir`, `#recycle`, `lost+found`, `Icon` and Office's `~$…` lock files.
+- **Show Preview** (on iPad and Mac, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>; on the Mac also in the **View** menu): the preview pane, described below.
 - **Refresh** (<kbd>⌘</kbd> <kbd>R</kbd>); on iPhone and iPad also by pulling the list down.
 - **Select** (on iPhone and iPad): the bottom bar shows **Download**, **Move To…** and **Delete…** for the chosen items.
 
@@ -28,6 +33,7 @@ The **View Options** menu has:
 
 - Image **thumbnails** (JPEG, PNG, HEIC, GIF, TIFF, WebP, BMP) up to 12 MB come from the server one at a time and stay in a cache on the device. Turn them off with **Show Thumbnails** in settings.
 - **Quick Look** downloads the file to a temporary folder and opens it; on the Mac the Space bar does it too. Files over 200 MB go to the download queue instead.
+- The **preview pane**, on iPad and Mac, is a panel to the right of the files with the thumbnail, name and details of the chosen item, plus the **Quick Look** (**Open** for a folder) and **Download** buttons.
 
 ## An item's menu
 
@@ -67,6 +73,8 @@ Downloaded files go to the Mac's **Downloads** folder; on iPhone and iPad to the
 
 **Delete…** asks for confirmation: items disappear **from the server right away**, with no trash, and folders are deleted with everything inside them.
 
+A large folder is deleted several files at a time, and its row shows first how many items were found, then how many have been deleted. If the server refuses or slows down, Portus retries on its own and the row says so. The ✕ button in the row, or **Stop Deleting** in the item's menu, stops it: the folder keeps whatever hasn't been deleted yet.
+
 ## Permissions
 
 **Permissions…** shows a grid of **Owner**, **Group** and **Others** against **Read**, **Write** and **Execute**, plus the **Numeric** value (such as `755`) and the **Symbolic** one. **Apply** writes them to the server. With FTP it uses the `SITE CHMOD` command; with SFTP it runs `chmod` on the server, so it doesn't work on servers that accept SFTP but not commands. WebDAV and S3 have no permissions.
@@ -82,4 +90,4 @@ Search ignores case and accents; `*` and `?` work as wildcards. Hidden files sho
 
 ## Favorite and recent folders
 
-The bookmark button has **Add This Folder to Favorites** (<kbd>⌘</kbd> <kbd>D</kbd> on the Mac) and the server's **Favorite Folders** and **Recent Folders**. Favorites also appear under the server in the server list (see [Organizing and importing servers](/en/projects/portus/docs/organizing-and-importing-servers)).
+The bookmark button (on iPhone the same items are in the title menu) has **Add This Folder to Favorites** (<kbd>⌘</kbd> <kbd>D</kbd> on the Mac) and the server's **Favorite Folders** and **Recent Folders**. Favorites also appear under the server in the server list (see [Organizing and importing servers](/en/projects/portus/docs/organizing-and-importing-servers)).

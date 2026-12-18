@@ -1,6 +1,6 @@
 ---
 title: "Sfogliare e gestire i file"
-description: "Sfogliare un server in Portus: ordine, file nascosti, miniature, anteprima, ricerca, rinominare, spostare, copiare tra server, permessi ed eliminare."
+description: "Sfogliare un server in Portus: elenco o griglia, ordine, file nascosti, anteprima, ricerca, rinominare, spostare, copiare tra server, permessi ed eliminare."
 project: "portus"
 order: 3
 section: "File"
@@ -11,16 +11,21 @@ Apri un server dall'elenco: Portus si collega e mostra la cartella iniziale, o l
 ## Muoversi tra le cartelle
 
 - **Sul Mac** in basso c'è la barra del percorso, come nel Finder: un clic su un livello torna lì. A destra il numero di elementi o di quelli selezionati. Il menu **Vai** ha **Indietro** (<kbd>⌘</kbd> <kbd>[</kbd>), **Cartella superiore** (<kbd>⌘</kbd> <kbd>↑</kbd>) e **Apri** (<kbd>⌘</kbd> <kbd>↓</kbd>).
-- **Su iPhone e iPad** il menu del titolo elenca le cartelle superiori, più **Copia percorso** e **Disconnetti**.
+- **Su iPhone e iPad** sopra i file c'è il percorso a briciole: un tocco su una cartella risale lì. Il menu del titolo elenca le cartelle superiori, più **Copia percorso** e **Disconnetti**; sull'iPhone ha anche le cartelle preferite e recenti.
+
+## Elenco o griglia
+
+In **Opzioni vista › Vista** scegli **Elenco** o **Griglia**. La griglia mostra i file come riquadri con miniature grandi, adattati alla larghezza della finestra; la scelta resta tra un avvio e l'altro. Su iPhone e iPad, mentre selezioni gli elementi, torna l'elenco.
 
 ## Colonne e ordine
 
-Le colonne sono **Nome**, **Data di modifica**, **Dimensione** e **Permessi**, mostrate secondo lo spazio disponibile; i permessi compaiono solo se il server li fornisce (non con WebDAV e S3). Sugli schermi larghi un clic sull'intestazione ordina, un altro clic inverte l'ordine.
+Nell'elenco le colonne sono **Nome**, **Data di modifica**, **Dimensione** e **Permessi**, mostrate secondo lo spazio disponibile; i permessi compaiono solo se il server li fornisce (non con WebDAV e S3). Sugli schermi larghi un clic sull'intestazione ordina, un altro clic inverte l'ordine.
 
 Il menu **Opzioni vista** ha:
 
 - **Ordina per**: **Nome**, **Data di modifica**, **Dimensione** o **Tipo**; **Ordine** **Crescente** o **Decrescente**. Le cartelle stanno sempre in cima.
-- **Mostra file nascosti**: i file il cui nome comincia con un punto, come `.htaccess`.
+- **Mostra file nascosti e di sistema**: i file il cui nome comincia con un punto, come `.htaccess`, e quelli che Windows, i NAS e Office lasciano nelle cartelle: `Thumbs.db`, `desktop.ini`, `$RECYCLE.BIN`, `@eaDir`, `#recycle`, `lost+found`, `Icon` e i file di blocco `~$…` di Office.
+- **Mostra anteprima** (su iPad e Mac, <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>; sul Mac anche nel menu **Vista**): il pannello di anteprima, descritto sotto.
 - **Aggiorna** (<kbd>⌘</kbd> <kbd>R</kbd>); su iPhone e iPad anche trascinando l'elenco verso il basso.
 - **Seleziona** (su iPhone e iPad): nella barra in basso compaiono **Scarica**, **Sposta in…** ed **Elimina…** per gli elementi scelti.
 
@@ -28,6 +33,7 @@ Il menu **Opzioni vista** ha:
 
 - Le **miniature** delle immagini (JPEG, PNG, HEIC, GIF, TIFF, WebP, BMP) fino a 12 MB arrivano dal server una alla volta e restano in una cache sul dispositivo. Si spengono con **Mostra miniature** nelle impostazioni.
 - **Anteprima** scarica il file in una cartella temporanea e lo apre con Quick Look; sul Mac c'è anche la barra spaziatrice. I file oltre 200 MB vanno invece nella coda degli scaricamenti.
+- Il **pannello di anteprima**, su iPad e Mac, è un riquadro a destra dei file con la miniatura, il nome e le informazioni dell'elemento scelto, più i pulsanti **Anteprima** (**Apri** per una cartella) e **Scarica**.
 
 ## Il menu di un elemento
 
@@ -67,6 +73,8 @@ I file scaricati finiscono nella cartella **Download** del Mac; su iPhone e iPad
 
 **Elimina…** chiede conferma: gli elementi spariscono **subito dal server**, senza cestino, e le cartelle si eliminano con tutto quello che contengono.
 
+Una cartella grande si elimina più file alla volta, e la sua riga mostra prima quanti elementi ha trovato, poi quanti ne ha eliminati. Se il server rifiuta o rallenta, Portus riprova da solo e la riga lo dice. Il pulsante ✕ nella riga, o **Ferma l'eliminazione** nel menu dell'elemento, interrompe: la cartella resta con quello che non è ancora stato eliminato.
+
 ## Permessi
 
 **Permessi…** mostra una griglia con **Proprietario**, **Gruppo** e **Altri** e le colonne **Lettura**, **Scrittura** ed **Esecuzione**, più il valore **Numerico** (come `755`) e quello **Simbolico**. **Applica** li scrive sul server. Con FTP usa il comando `SITE CHMOD`; con SFTP esegue `chmod` sul server, quindi non funziona sui server che accettano solo SFTP e non i comandi. WebDAV e S3 non hanno permessi.
@@ -82,4 +90,4 @@ La ricerca non distingue maiuscole e accenti; `*` e `?` funzionano come caratter
 
 ## Cartelle preferite e recenti
 
-Il pulsante a segnalibro ha **Aggiungi questa cartella alle preferite** (<kbd>⌘</kbd> <kbd>D</kbd> sul Mac) e gli elenchi delle **Cartelle preferite** e **Cartelle recenti** del server. Le preferite compaiono anche sotto il server nell'elenco dei server (vedi [Organizzare e importare i server](/progetti/portus/docs/organizzare-e-importare-i-server)).
+Il pulsante a segnalibro (sull'iPhone le stesse voci sono nel menu del titolo) ha **Aggiungi questa cartella alle preferite** (<kbd>⌘</kbd> <kbd>D</kbd> sul Mac) e gli elenchi delle **Cartelle preferite** e **Cartelle recenti** del server. Le preferite compaiono anche sotto il server nell'elenco dei server (vedi [Organizzare e importare i server](/progetti/portus/docs/organizzare-e-importare-i-server)).

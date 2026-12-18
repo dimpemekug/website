@@ -8,9 +8,11 @@ section: "Server"
 
 ## L'elenco dei server
 
-Ogni riga mostra l'icona nel colore del server (o del protocollo), il nome, il protocollo con un lucchetto se la connessione è cifrata, l'indirizzo e l'ultima connessione. Un punto verde indica i server collegati, con il pulsante **Disconnetti** accanto; un lucchetto i server bloccati.
+In cima, in **Recenti**, c'è l'ultima cartella aperta di ogni server, dalla più recente: schede da scorrere sull'iPhone (fino a 6), righe nella barra laterale di iPad e Mac (fino a 3). Un tocco apre il server in quella cartella.
 
-- **Gruppi**: i server senza gruppo stanno in cima, poi un gruppo per sezione, in ordine alfabetico. Il gruppo si sceglie nel modulo del server, sotto **Organizza**.
+Ogni riga di server mostra l'icona nel colore del server (o del protocollo), il nome, l'indirizzo e, sotto, il protocollo con un lucchetto se la connessione è cifrata e l'ultima connessione. Un punto verde con **Connesso** indica i server collegati, con il pulsante **Disconnetti** accanto; un lucchetto i server bloccati.
+
+- **Gruppi**: i server senza gruppo stanno in cima (sotto **Server**, quando ci sono i Recenti), poi un gruppo per sezione, in ordine alfabetico. Il gruppo si sceglie nel modulo del server, sotto **Organizza**.
 - **Ordina server**, nel menu **Altro** (i tre puntini): **Manuale** (iniziale), **Nome** o **Usati di recente**. Con **Manuale** si trascinano i server, dentro la loro sezione.
 - **Menu di un server**: **Modifica…**, **Duplica** (crea «nome copia» con le stesse credenziali), **Disconnetti** ed **Elimina…**. Su iPhone e iPad si scorre anche sulla riga per **Elimina** e **Modifica**.
 

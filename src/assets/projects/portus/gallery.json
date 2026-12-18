@@ -1,12 +1,16 @@
 {
   "captions": {
     "01-servers": {
-      "it": "L'elenco dei server in gruppi Casa e Lavoro, con colori, protocollo e cartelle preferite sotto i server",
-      "en": "The server list in Home and Work groups, with colors, protocol and favorite folders under the servers"
+      "it": "L'elenco dei server con i Recenti in cima e i gruppi Casa e Lavoro, con colori, protocollo e cartelle preferite sotto i server",
+      "en": "The server list with Recent at the top and the Home and Work groups, with colors, protocol and favorite folders under the servers"
+    },
+    "mac/01-servers": {
+      "it": "La barra laterale con i Recenti e i server nei gruppi Casa e Lavoro, accanto ai file di un sito su SFTP",
+      "en": "The sidebar with Recent and the servers in the Home and Work groups, next to the files of a website over SFTP"
     },
     "02-browse": {
-      "it": "Una cartella di immagini su un server SFTP, con le miniature caricate dal server",
-      "en": "A folder of images on an SFTP server, with thumbnails loaded from the server"
+      "it": "Una cartella di immagini su un server SFTP, con le miniature caricate dal server e il percorso della cartella",
+      "en": "A folder of images on an SFTP server, with thumbnails loaded from the server and the folder's path"
     },
     "03-transfers": {
       "it": "La coda dei trasferimenti con file in attesa, in corso e completati",

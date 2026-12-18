@@ -17,7 +17,7 @@ La **modalità** decide cosa succede alle connessioni senza regola; il **profilo
 | **Blocca in silenzio** | blocca le connessioni senza regola; le regole che consentono restano valide |
 | **Blocca tutto** | scollega il Mac da internet: ogni connessione è bloccata, regole comprese |
 
-La modalità si sceglie nella **Panoramica**, in **Impostazioni › Protezione**, dal menu della modalità nel pannello della barra dei menu e con i [Comandi rapidi](/progetti/excubia/docs/comandi-rapidi-full-immersion-e-widget). In **Blocca tutto** lo scudo nella barra dei menu appare barrato.
+La modalità si sceglie nella **Panoramica**, in **Impostazioni › Protezione**, dal menu **Protezione** della barra dei menu del Mac, dal menu della modalità nel pannello di Excubia e con i [Comandi rapidi](/progetti/excubia/docs/comandi-rapidi-full-immersion-e-widget). In **Blocca tutto** lo scudo nella barra dei menu appare barrato.
 
 ## Blocco a tempo
 
@@ -25,7 +25,7 @@ Nel pannello della barra dei menu, accanto a **Blocca tutto**, il menu **Blocca 
 
 ## I profili
 
-Il profilo si sceglie in **Impostazioni › Profilo**.
+Il profilo si sceglie in **Impostazioni › Protezione › Profilo**.
 
 - **Standard** (predefinito): chiede solo per le app di terze parti, una volta per app. macOS, il software Apple e le app del Mac App Store si connettono senza chiedere. Una regola su un'app vale anche per i suoi processi di supporto; le connessioni in entrata non si controllano.
 - **Esperto**: avvisi per host e per processo di supporto, e in **Impostazioni › Protezione** cinque interruttori:

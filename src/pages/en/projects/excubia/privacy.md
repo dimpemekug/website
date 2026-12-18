@@ -49,8 +49,14 @@ transmit the content of any connection** (pages, messages, files or other traffi
   yourself as a CSV file; Excubia never sends it anywhere.
   The same goes for the data each app exchanges: Excubia counts bytes only and never reads
   the content of connections.
+- The same container, on the Mac, also holds: the apps seen during learning mode, with at
+  most 20 destinations each, until you review or discard them; how many times each rule
+  applied and when; the latest 20 copies of your rules.
 - App preferences (appearance, language, open page, notifications) are saved in the app's
-  local preferences.
+  local preferences, together with the permission to read again the blocklist files you
+  imported.
+- The widget summary (status, mode, counters, names and bytes of the apps using the most
+  data) is saved in the preferences shared by the app and the widget, on the Mac.
 
 The developer does not collect, receive, sell or share any of this data.
 

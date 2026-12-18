@@ -21,7 +21,7 @@ On iPhone and iPad the language follows the device; **Language** opens the Setti
 
 | Setting | Initially | Notes |
 | :--- | :--- | :--- |
-| **Show Hidden Files** | Off | Files that start with a dot, such as `.htaccess` |
+| **Show Hidden and System Files** | Off | Files that start with a dot, such as `.htaccess`, and system files from Windows, NAS devices and Office, such as `Thumbs.db` and `@eaDir` |
 | **Show Thumbnails** | On | Images up to 12 MB, downloaded in the background |
 | **Reopen the Last Folder** | On | A server reopens where you left it |
 | **Sort By** | Name | Name, Date Modified, Size, Kind |
@@ -60,4 +60,4 @@ The list of accepted fingerprints, with **Forget** and **Forget All…** (the **
 
 ## Restoring the defaults
 
-**Restore Default Settings…** (in **General** on the Mac, at the bottom of the page on iPhone and iPad) brings every setting above back to its initial value, including the app lock (which turns off), iCloud sync (which turns back on) and the order of the server list. It doesn't touch the language, servers, passwords or trusted servers.
+**Restore Default Settings…** (in **General** on the Mac, at the bottom of the page on iPhone and iPad) brings every setting above back to its initial value, including the order of the server list. It doesn't touch the app lock and its grace period, iCloud sync, the Finder and Files app settings, the language, servers, passwords or trusted servers.

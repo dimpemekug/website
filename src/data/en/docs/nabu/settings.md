@@ -6,7 +6,7 @@ order: 18
 section: "Reference"
 ---
 
-On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in five tabs: **General**, **Opening**, **Images**, **Annotations**, and **Export**. On iPhone and iPad some of them are in **Settings**, which open from the gear in the documents screen or from **Settings…** in a document's title menu. **Restore Default Settings…** puts everything back to its initial value except the language; documents and signatures don't change.
+On the Mac the settings are in **Nabu › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>), in five tabs: **General**, **Opening**, **Images**, **Annotations**, and **Export**. On iPhone and iPad some of them are in **Settings**, which open from **Settings…** in a document's title menu or, with a keyboard, with <kbd>⌘</kbd> <kbd>,</kbd> (on iPad also from the **Nabu** menu in the menu bar). **Restore Default Settings…** puts everything back to its initial value except the language; documents and signatures don't change.
 
 ## General (Mac)
 
@@ -70,7 +70,7 @@ The values **Export** starts with; you can change them each time.
 
 ## iPhone and iPad
 
-**Settings** open from the gear at the top of the documents screen or from **Settings…** in a document's title menu. From the top, they contain:
+**Settings** open from **Settings…** in a document's title menu or, with a keyboard, with <kbd>⌘</kbd> <kbd>,</kbd>. From the top, they contain:
 
 - **Sync with iCloud**;
 - **Author**: **Add my name to annotations** and the name;

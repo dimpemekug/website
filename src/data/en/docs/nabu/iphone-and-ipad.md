@@ -43,7 +43,7 @@ On iPad you can keep several documents in different windows (**Open in New Windo
 | Export a table from the context menu | Yes | No (use Export › Tables) |
 | Read Aloud with the screen off | — | Yes |
 | Creation and modification dates in Properties | No | Yes |
-| Settings | Full, in Nabu › Settings | Reduced, from the gear in the documents screen or the title menu |
+| Settings | Full, in Nabu › Settings | Reduced, from a document's title menu or with <kbd>⌘</kbd> <kbd>,</kbd> |
 | Keyboard shortcuts | Yes | Only in presentations |
 | [Batch Processing](/en/projects/nabu/docs/batch-processing) | Yes | No (use Shortcuts and the Nabu action) |
 | Images dragged in to make a PDF | Onto the icon in the Dock | Onto the start screen (iPad) |

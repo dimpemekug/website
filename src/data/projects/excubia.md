@@ -29,10 +29,10 @@ Excubia è un firewall per le app del Mac: vede ogni nuova connessione prima che
 - **Apprendimento**: per qualche giorno le app si collegano senza avvisi, poi rivedi una regola per ciascuna in un colpo solo
 - **Liste di blocco**: pubblicità, tracciamento e malware fermati in tutte le app con file hosts, elenchi di domini o regole AdBlock semplici, aggiornati ogni giorno; il registro dice quale lista ha bloccato e un clic sblocca il dominio
 - **DNS cifrato**: le app che usano un proprio DNS su HTTPS o TLS si possono riportare al DNS di sistema, così le liste funzionano
-- **Registro delle connessioni**: per elenco o per app, con il motivo di ogni decisione; in memoria o conservato fino a 30 giorni, con esportazione in CSV
+- **Registro delle connessioni**: per elenco o per app, con il motivo di ogni decisione e un pannello di dettagli da cui creare una regola; in memoria o conservato fino a 30 giorni, con esportazione in CSV
 - **Dati scambiati**: ricevuti e inviati da ogni app, con le più pesanti nella panoramica
-- **Copie delle regole**: copie automatiche da ripristinare, esportazione e importazione in JSON, uso di ogni regola e proposta di togliere quelle ferme da 90 giorni
-- **Barra dei menu**: stato, modalità, blocco a tempo, attività, velocità di rete e dati scambiati; al posto dell'icona, se vuoi, la velocità in cifre o come grafico
+- **Copie delle regole**: Annulla dopo ogni eliminazione, copie automatiche da ripristinare, esportazione e importazione in JSON, uso di ogni regola e proposta di togliere quelle ferme da 90 giorni
+- **Barra dei menu**: stato, modalità, blocco a tempo, connessioni bloccate di recente da consentire con un clic, attività, velocità di rete e dati scambiati; al posto dell'icona, se vuoi, la velocità in cifre o come grafico
 - **Mac sveglio**: dal pannello tieni acceso il Mac da 15 minuti a 8 ore o senza limite, con o senza schermo; a batteria si ferma sotto il 20%
 - **Comandi rapidi, Siri e Focus**: cambia modalità, blocca tutto per un po' o attiva un insieme di regole; ogni Focus può avere la sua modalità
 - **Widget e notifiche**: stato, blocchi e app più pesanti sulla scrivania; notifiche facoltative per le connessioni bloccate

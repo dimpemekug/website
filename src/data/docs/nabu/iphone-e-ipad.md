@@ -43,7 +43,7 @@ Su iPad puoi tenere più documenti in finestre diverse (**Apri in una nuova fine
 | Esporta una tabella dal menu contestuale | Sì | No (con Esporta › Tabelle) |
 | Lettura ad alta voce a schermo spento | — | Sì |
 | Date di creazione e modifica in Proprietà | No | Sì |
-| Impostazioni | Complete, in Nabu › Impostazioni | Ridotte, dall'ingranaggio della schermata dei documenti o dal menu del titolo |
+| Impostazioni | Complete, in Nabu › Impostazioni | Ridotte, dal menu del titolo di un documento o con <kbd>⌘</kbd> <kbd>,</kbd> |
 | Scorciatoie da tastiera | Sì | Solo nella presentazione |
 | [Elaborazione in serie](/progetti/nabu/docs/elaborazione-in-serie) | Sì | No (si usano Comandi Rapidi e l'azione di Nabu) |
 | Immagini trascinate per fare un PDF | Sull'icona nel Dock | Sulla schermata iniziale (iPad) |

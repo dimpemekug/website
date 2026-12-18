@@ -6,7 +6,7 @@ order: 18
 section: "Riferimento"
 ---
 
-Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in cinque schede: **Generali**, **Apertura**, **Immagini**, **Annotazioni** ed **Esportazione**. Su iPhone e iPad una parte sta in **Impostazioni**, che si aprono dall'ingranaggio nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. **Ripristina impostazioni predefinite…** riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
+Sul Mac le impostazioni sono in **Nabu › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>), in cinque schede: **Generali**, **Apertura**, **Immagini**, **Annotazioni** ed **Esportazione**. Su iPhone e iPad una parte sta in **Impostazioni**, che si aprono da **Impostazioni…** nel menu del titolo di un documento o, con una tastiera, con <kbd>⌘</kbd> <kbd>,</kbd> (sull'iPad anche dal menu **Nabu** della barra dei menu). **Ripristina impostazioni predefinite…** riporta tutto ai valori iniziali tranne la lingua; documenti e firme non cambiano.
 
 ## Generali (Mac)
 
@@ -70,7 +70,7 @@ I valori con cui parte **Esporta**; si possono cambiare ogni volta.
 
 ## iPhone e iPad
 
-Le **Impostazioni** si aprono dall'ingranaggio in alto nella schermata dei documenti o da **Impostazioni…** nel menu del titolo di un documento. Contengono, dall'alto:
+Le **Impostazioni** si aprono da **Impostazioni…** nel menu del titolo di un documento o, con una tastiera, con <kbd>⌘</kbd> <kbd>,</kbd>. Contengono, dall'alto:
 
 - **Sincronizza con iCloud**;
 - **Autore**: **Aggiungi il mio nome alle annotazioni** e il nome;

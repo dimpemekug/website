@@ -6,11 +6,13 @@ order: 5
 section: "Rules"
 ---
 
-A rule says whether an app may reach a destination. It comes from an alert, from a connection's menu in the log, or from **New rule** on the **Rules** page.
+A rule says whether an app may reach a destination. It comes from an alert, from a connection in the log, or from **New rule** (<kbd>⌘</kbd> <kbd>N</kbd>).
 
 ## The Rules page
 
-Rules are grouped by app, in alphabetical order. At the top you can filter them (**All**, **Allow**, **Block**, **Temporary**) and search by app or host. Each row has the **Enabled** switch, **Edit** and the trash button; the group menu has **Show in Finder** and **Delete these rules**.
+Rules are in a single list: first those for **Any process**, then one group per app in alphabetical order, with the app's name as a heading that stays in view while you scroll. At the top you can filter them (**All**, **Allow**, **Block**, **Temporary**) and search by app or host. Each rule has the **Enabled** switch; the group's **⋯** menu has **Show in Finder** and **Delete these rules**.
+
+A click selects a rule and <kbd>⌘</kbd>-click adds more: <kbd>↩</kbd> opens the editor, <kbd>⌫</kbd> deletes the selected ones. After a deletion, **Rule deleted** appears at the bottom of the window with **Undo**; <kbd>⌘</kbd> <kbd>Z</kbd> also brings the rules back.
 
 ## What a rule can say
 

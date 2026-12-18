@@ -21,7 +21,7 @@ Su iPhone e iPad la lingua segue quella del dispositivo; **Lingua** apre l'app I
 
 | Impostazione | All'inizio | Note |
 | :--- | :--- | :--- |
-| **Mostra file nascosti** | Spenta | I file che cominciano con un punto, come `.htaccess` |
+| **Mostra file nascosti e di sistema** | Spenta | I file che cominciano con un punto, come `.htaccess`, e quelli di sistema di Windows, dei NAS e di Office, come `Thumbs.db` e `@eaDir` |
 | **Mostra miniature** | Accesa | Immagini fino a 12 MB, scaricate in background |
 | **Riapri l'ultima cartella** | Accesa | Un server si riapre dove l'avevi lasciato |
 | **Ordina per** | Nome | Nome, Data di modifica, Dimensione, Tipo |
@@ -60,4 +60,4 @@ L'elenco delle impronte accettate, con **Dimentica** e **Dimentica tutti…** (s
 
 ## Ripristinare le impostazioni
 
-**Ripristina impostazioni predefinite…** (in **Generali** sul Mac, in fondo alla pagina su iPhone e iPad) riporta ai valori iniziali tutte le impostazioni qui sopra, compresi il blocco dell'app (che si spegne), la sincronizzazione con iCloud (che si riaccende) e l'ordine dell'elenco dei server. Non tocca la lingua, i server, le password e i server fidati.
+**Ripristina impostazioni predefinite…** (in **Generali** sul Mac, in fondo alla pagina su iPhone e iPad) riporta ai valori iniziali tutte le impostazioni qui sopra, compreso l'ordine dell'elenco dei server. Non tocca il blocco dell'app e il suo tempo di grazia, la sincronizzazione con iCloud, le impostazioni del Finder e dell'app File, la lingua, i server, le password e i server fidati.

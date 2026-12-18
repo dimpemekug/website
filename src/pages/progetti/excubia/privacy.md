@@ -50,8 +50,14 @@ trasmette il contenuto delle connessioni** (pagine, messaggi, file o altro traff
   esportarlo tu in un file CSV; Excubia non lo invia a nessuno.
   Lo stesso vale per i dati scambiati da ogni app: Excubia conta solo i byte, non legge i
   contenuti delle connessioni.
+- Nello stesso contenitore, sul Mac, stanno anche: le app viste durante la modalità
+  apprendimento, con al massimo 20 destinazioni ciascuna, finché non le rivedi o le scarti;
+  quante volte è scattata ogni regola e quando; le ultime 20 copie delle regole.
 - Le preferenze dell'app (aspetto, lingua, pagina aperta, notifiche) sono salvate nelle
-  preferenze locali dell'app.
+  preferenze locali dell'app, insieme al permesso di rileggere i file delle liste di blocco
+  che hai importato.
+- Il riassunto per il widget (stato, modalità, contatori, nomi e byte delle app che usano
+  più dati) è salvato nelle preferenze condivise tra l'app e il widget, sul Mac.
 
 Lo sviluppatore non raccoglie, non riceve, non vende e non condivide nessuno di questi dati.
 

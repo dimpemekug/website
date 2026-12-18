@@ -15,11 +15,12 @@ The name, the filter state and the **mode menu**, with the four modes and, if yo
 ## Status tab
 
 1. **Alerts waiting**: if an alert ended up behind other windows, **Show** brings it back to the front.
-2. **Protection**: the filter switch, the mode and active rule set, and the counters of allowed and blocked connections.
+2. **Protection**: the filter switch, the mode and active rule set, and the counters of allowed and blocked connections; the tooltip says when counting started ("Counting since …").
 3. **Block everything**: the switch and the **Block everything for a while** menu (15 min, 30 min, 1 hour, 2 hours). During timed blocking, the end time and **End now** appear. Turning the switch off restores the previous mode, or Ask.
-4. **Learning**, if it's running, with **Stop and review…**.
-5. **Network**: **Download** and **Upload** speed, a graph of the last minute and the traffic **Since this Mac started**.
-6. **Data usage**: the three apps that use the most.
+4. **Recently blocked**: the latest apps blocked, with the destination and **Allow**, which creates a rule for that app and that destination.
+5. **Learning**, if it's running, with **Stop and review…**.
+6. **Network**: **Download** and **Upload** speed, a graph of the last minute and the traffic **Since this Mac started**.
+7. **Data usage**: the three apps that use the most.
 
 ## Activity tab
 

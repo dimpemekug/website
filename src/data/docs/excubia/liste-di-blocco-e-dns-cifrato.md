@@ -16,14 +16,16 @@ Nella pagina **Liste di blocco** premi **Aggiungi lista**. Il foglio **Aggiungi 
   - **StevenBlack Unified**: pubblicità e malware, unendo diverse fonti note;
   - **HaGeZi Multi Normal**: pubblicità, tracciamento, metriche e malware, con pochi falsi positivi;
   - **Peter Lowe's Ad Servers**: una lista piccola e prudente di server pubblicitari e di tracciamento.
-- **Da un indirizzo**: un indirizzo `http` o `https`.
+- **Da un indirizzo**: un indirizzo `https`; <kbd>↩</kbd> lo aggiunge.
 - **Importa file…**: un file sul Mac.
 
 Sono supportati i file hosts, gli elenchi di domini e le regole AdBlock semplici (`||example.com^`). Le righe AdBlock con un percorso o con opzioni si scartano, come i commenti, i nomi locali e gli indirizzi IP. Una lista può avere al massimo 2.000.000 di domini.
 
 ## Aggiornamento
 
-Le liste da un indirizzo si scaricano di nuovo una volta al giorno, mentre Excubia è aperta. **Aggiorna** lo fa subito; per una lista importata da file, rilegge il file dal suo percorso. Ogni lista ha un interruttore per spegnerla senza toglierla e mostra quanti domini contiene e quando è stata aggiornata.
+Le liste da un indirizzo si scaricano di nuovo una volta al giorno, mentre Excubia è aperta. **Aggiorna tutte**, nella barra, le riscarica subito; **Aggiorna**, accanto a una lista, aggiorna solo quella e, per una lista importata da file, rilegge il file dal suo percorso. Ogni lista ha un interruttore per spegnerla senza toglierla e mostra la sorgente in breve, quanti domini contiene e quando è stata aggiornata. Il cestino, o <kbd>⌫</kbd> sulla lista scelta, la elimina.
+
+In cima alla pagina un riepilogo conta le **Liste attive**, i **Domini bloccati** e le connessioni **Bloccate oggi**.
 
 ## Sbloccare un dominio
 
@@ -33,4 +35,4 @@ Se un sito smette di funzionare, guarda nelle **Connessioni**: una connessione b
 
 Alcune app risolvono i nomi con un proprio DNS cifrato (DNS su HTTPS o su TLS) invece del DNS di sistema. In quel caso Excubia può non vedere i nomi host che raggiungono, e le liste di blocco funzionano meno. Il registro segna queste connessioni con **DNS cifrato**: le riconosce dalla porta 853 o dai resolver noti sulla porta 443 (Google, Cloudflare, Quad9, OpenDNS, NextDNS, AdGuard, Mullvad e altri).
 
-L'opzione **Blocca il DNS cifrato delle app**, in **Impostazioni › Avvisi**, le blocca, così le app tornano al DNS di sistema. All'inizio è spenta. Non tocca macOS e il software Apple, e un'app con una regola che consente il suo DNS lo tiene.
+L'opzione **Blocca il DNS cifrato delle app**, in **Impostazioni › Protezione**, le blocca, così le app tornano al DNS di sistema. All'inizio è spenta. Non tocca macOS e il software Apple, e un'app con una regola che consente il suo DNS lo tiene.

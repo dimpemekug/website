@@ -16,12 +16,12 @@ Excubia è un firewall per le app del Mac. Per ogni nuova connessione vede quale
 
 ## La finestra
 
-La barra laterale ha due sezioni:
+In cima alla barra laterale c'è lo stato della protezione, con la modalità e l'insieme di regole attivo. Sotto, due sezioni:
 
-- **Firewall**: **Panoramica** (stato, contatori, dati scambiati, modalità), **Connessioni** (il registro), **Regole** (con il numero di regole accanto) e **Liste di blocco** (con il numero di liste attive).
-- **App**: **Guida**, **Impostazioni** e **Informazioni**.
+- **Firewall**: **Panoramica** (stato, modalità, attività delle ultime 24 ore, dati scambiati), **Connessioni** (il registro, con il numero delle connessioni bloccate oggi), **Regole** (con il numero di regole) e **Liste di blocco** (con il numero di liste attive).
+- **App**: **Guida**.
 
-La pagina aperta si ricorda tra un avvio e l'altro.
+In fondo, **Impostazioni** apre la finestra delle impostazioni, come <kbd>⌘</kbd> <kbd>,</kbd>. Il menu **Vai** porta alle pagine con <kbd>⌘</kbd> <kbd>1</kbd>–<kbd>5</kbd> e il menu **Protezione** accende o spegne il filtro e cambia modalità. La pagina aperta si ricorda tra un avvio e l'altro.
 
 ## Al primo avvio
 

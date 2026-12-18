@@ -6,11 +6,11 @@ order: 3
 section: "Funzionalità"
 ---
 
-In modalità **Chiedi**, quando un'app senza regola prova a collegarsi, Excubia ferma la connessione e mostra un avviso in primo piano, con un piccolo suono. Gli avvisi arrivano uno alla volta.
+In modalità **Chiedi**, quando un'app senza regola prova a collegarsi, Excubia ferma la connessione e mostra un avviso in primo piano, con un piccolo suono. Gli avvisi arrivano uno alla volta. L'avviso non prende la tastiera: un tasto premuto mentre scrivi in un'altra app non lo decide, e i pulsanti rispondono solo dopo un attimo.
 
 ## Cosa mostra
 
-- **L'app**, con la sua icona; per un processo di supporto, anche l'app a cui appartiene («tramite …»).
+- **L'app** e la destinazione, collegate da una linea animata; per un processo di supporto, anche l'app a cui appartiene («tramite …»).
 - **La destinazione**: «vuole connettersi a» seguito dal nome host, oppure, per una connessione in entrata, «vuole accettare una connessione da». Il tag **In entrata** segnala queste ultime.
 - **Destinazione**: nome host e indirizzo.
 - **Porta** (o **Porta locale** in entrata), con il protocollo TCP, UDP o IP.
@@ -21,7 +21,7 @@ In modalità **Chiedi**, quando un'app senza regola prova a collegarsi, Excubia 
 
 **Blocca** (<kbd>⌘</kbd> <kbd>B</kbd>) e **Consenti** (<kbd>⌘</kbd> <kbd>A</kbd>) creano la regola. Cosa copre dipende dal profilo:
 
-- **Standard**: la scelta vale per tutta l'app, da ora in poi. Con **Opzioni…** puoi cambiarla per quell'avviso.
+- **Standard**: la scelta vale per tutta l'app, da ora in poi. La freccia accanto a **Blocca** e a **Consenti** sceglie al volo la durata; **Opzioni…** mostra i menu **Vale per** e **Durata** per quell'avviso.
 - **Esperto**: i menu sono sempre visibili e ricordano l'ultima scelta.
 
 | Menu | Valori |

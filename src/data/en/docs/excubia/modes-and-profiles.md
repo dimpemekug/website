@@ -17,7 +17,7 @@ The **mode** decides what happens to connections without a rule; the **profile**
 | **Block silently** | blocks connections without a rule; allow rules still apply |
 | **Block everything** | cuts your Mac off the internet: every connection is blocked, rules included |
 
-You choose the mode in the **Overview**, in **Settings › Protection**, from the mode menu in the menu bar panel and with [Shortcuts](/en/projects/excubia/docs/shortcuts-focus-and-widget). In **Block everything** the shield in the menu bar is crossed out.
+You choose the mode in the **Overview**, in **Settings › Protection**, from the **Protection** menu in the Mac's menu bar, from the mode menu in Excubia's panel and with [Shortcuts](/en/projects/excubia/docs/shortcuts-focus-and-widget). In **Block everything** the shield in the menu bar is crossed out.
 
 ## Timed blocking
 
@@ -25,7 +25,7 @@ In the menu bar panel, next to **Block everything**, the **Block everything for 
 
 ## Profiles
 
-You choose the profile in **Settings › Profile**.
+You choose the profile in **Settings › Protection › Profile**.
 
 - **Standard** (default): asks only about third-party apps, once per app. macOS, Apple software and Mac App Store apps connect without asking. A rule on an app also covers its helper processes; incoming connections aren't checked.
 - **Expert**: alerts per host and per helper process, and five switches in **Settings › Protection**:

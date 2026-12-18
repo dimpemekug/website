@@ -16,8 +16,8 @@ Portus is the client for your servers on iPhone, iPad and Mac. It connects to FT
 
 ## The window
 
-- **On the left**, the server list, divided into groups, with favorite folders under each server.
-- **In the middle**, the open server, with its folders and files.
+- **On the left**, the **Recent** folders and the server list, divided into groups, with favorite folders under each server.
+- **In the middle**, the open server, with its folders and files as a list or a grid; on iPad and Mac a preview pane can open on the right.
 - **On the right**, **Transfers**: on the Mac you show and hide them with **View › Show Transfers** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd>), on iPad with the **Transfers** button in the toolbar; on iPhone they open in a sheet.
 
 On iPhone the server list and the open server take turns on the full screen. **Settings** are behind the gear button at the top left on iPhone and iPad, and in **Portus › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>) on the Mac.

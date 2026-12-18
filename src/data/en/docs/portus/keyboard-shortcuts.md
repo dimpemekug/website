@@ -14,9 +14,10 @@ section: "Reference"
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | New Folder | File |
 | <kbd>⌘</kbd> <kbd>U</kbd> | Upload Files… | File |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | Upload Folder… | File |
-| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> | Download | File |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>D</kbd> | Download | File |
 | <kbd>⌘</kbd> <kbd>E</kbd> | Disconnect | File |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Show or hide transfers | View |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> | Show or hide the preview | View |
 | <kbd>⌘</kbd> <kbd>[</kbd> | Back | Go |
 | <kbd>⌘</kbd> <kbd>↑</kbd> | Enclosing Folder | Go |
 | <kbd>⌘</kbd> <kbd>↓</kbd> | Open | Go |
@@ -35,6 +36,8 @@ In the file list:
 In a server's form, <kbd>esc</kbd> cancels and <kbd>↩</kbd> saves.
 
 ## iPad and iPhone with a keyboard
+
+On iPad the menu bar has the same commands as the Mac in the File, View and Go menus, with the same shortcuts; with a keyboard attached they work on iPhone too. In addition:
 
 | Keys | Action |
 | :--- | :--- |

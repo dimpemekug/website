@@ -29,10 +29,10 @@ Excubia is an app firewall for your Mac: it sees every new connection before it 
 - **Learning**: for a few days apps connect without alerts, then you review one rule per app in one go
 - **Blocklists**: ads, tracking and malware stopped in every app with hosts files, domain lists or simple AdBlock rules, updated daily; the log shows which list blocked a connection and one click unblocks the domain
 - **Encrypted DNS**: apps that use their own DNS over HTTPS or TLS can be sent back to the system DNS, so blocklists work
-- **Connection log**: as a list or by app, with the reason for every decision; in memory or kept for up to 30 days, with CSV export
+- **Connection log**: as a list or by app, with the reason for every decision and a details panel to create a rule from; in memory or kept for up to 30 days, with CSV export
 - **Data usage**: received and sent by each app, with the heaviest ones in the overview
-- **Rule backups**: automatic backups you can restore, JSON export and import, usage counts for every rule and a suggestion to remove those unused for 90 days
-- **Menu bar**: status, mode, timed blocking, activity, network speed and data usage; optionally, the speed as numbers or a graph instead of the icon
+- **Rule backups**: Undo after every deletion, automatic backups you can restore, JSON export and import, usage counts for every rule and a suggestion to remove those unused for 90 days
+- **Menu bar**: status, mode, timed blocking, recently blocked connections to allow with one click, activity, network speed and data usage; optionally, the speed as numbers or a graph instead of the icon
 - **Keep Awake**: from the panel, keep your Mac awake from 15 minutes to 8 hours or with no limit, with or without the display; on battery it stops below 20%
 - **Shortcuts, Siri and Focus**: change mode, block everything for a while or activate a rule set; each Focus can have its own mode
 - **Widget and notifications**: status, blocks and top apps on your desktop; optional notifications for blocked connections

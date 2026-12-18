@@ -14,9 +14,10 @@ section: "Riferimento"
 | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd> | Nuova cartella | Archivio |
 | <kbd>⌘</kbd> <kbd>U</kbd> | Carica file… | Archivio |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>U</kbd> | Carica cartella… | Archivio |
-| <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>D</kbd> | Scarica | Archivio |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>D</kbd> | Scarica | Archivio |
 | <kbd>⌘</kbd> <kbd>E</kbd> | Disconnetti | Archivio |
 | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd> | Mostra o nascondi i trasferimenti | Vista |
+| <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> | Mostra o nascondi l'anteprima | Vista |
 | <kbd>⌘</kbd> <kbd>[</kbd> | Indietro | Vai |
 | <kbd>⌘</kbd> <kbd>↑</kbd> | Cartella superiore | Vai |
 | <kbd>⌘</kbd> <kbd>↓</kbd> | Apri | Vai |
@@ -35,6 +36,8 @@ Nell'elenco dei file:
 Nel modulo di un server <kbd>esc</kbd> annulla e <kbd>↩</kbd> salva.
 
 ## iPad e iPhone con una tastiera
+
+Sull'iPad la barra dei menu ha gli stessi comandi del Mac nei menu Archivio, Vista e Vai, con le stesse scorciatoie; con una tastiera collegata valgono anche sull'iPhone. In più:
 
 | Tasti | Azione |
 | :--- | :--- |

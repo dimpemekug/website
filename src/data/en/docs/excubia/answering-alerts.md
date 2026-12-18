@@ -6,11 +6,11 @@ order: 3
 section: "Features"
 ---
 
-In **Ask** mode, when an app without a rule tries to connect, Excubia holds the connection and shows an alert in front of everything, with a short sound. Alerts come one at a time.
+In **Ask** mode, when an app without a rule tries to connect, Excubia holds the connection and shows an alert in front of everything, with a short sound. Alerts come one at a time. The alert doesn't take the keyboard: a key pressed while you type in another app doesn't answer it, and the buttons respond only after a moment.
 
 ## What it shows
 
-- **The app**, with its icon; for a helper process, also the app it belongs to ("via …").
+- **The app** and the destination, joined by an animated line; for a helper process, also the app it belongs to ("via …").
 - **The destination**: "wants to connect to" followed by the host name or, for an incoming connection, "wants to accept a connection from". The **Incoming** tag marks the latter.
 - **Destination**: host name and address.
 - **Port** (or **Local port** for incoming), with the protocol: TCP, UDP or IP.
@@ -21,7 +21,7 @@ In **Ask** mode, when an app without a rule tries to connect, Excubia holds the 
 
 **Block** (<kbd>⌘</kbd> <kbd>B</kbd>) and **Allow** (<kbd>⌘</kbd> <kbd>A</kbd>) create the rule. What it covers depends on the profile:
 
-- **Standard**: your choice applies to the whole app, from now on. **Options…** lets you change it for that alert.
+- **Standard**: your choice applies to the whole app, from now on. The arrow next to **Block** and **Allow** picks the duration on the spot; **Options…** shows the **Apply to** and **Duration** menus for that alert.
 - **Expert**: the menus are always visible and remember your last choice.
 
 | Menu | Values |

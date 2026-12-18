@@ -16,12 +16,12 @@ Excubia is an app firewall for your Mac. For every new connection it sees which 
 
 ## The window
 
-The sidebar has two sections:
+At the top of the sidebar is the protection status, with the mode and the active rule set. Below it, two sections:
 
-- **Firewall**: **Overview** (status, counters, data usage, mode), **Connections** (the log), **Rules** (with the number of rules next to it) and **Blocklists** (with the number of active lists).
-- **App**: **Guide**, **Settings** and **About**.
+- **Firewall**: **Overview** (status, mode, the last 24 hours of activity, data usage), **Connections** (the log, with the number of connections blocked today), **Rules** (with the number of rules) and **Blocklists** (with the number of active lists).
+- **App**: **Guide**.
 
-The open page is remembered between launches.
+At the bottom, **Settings** opens the settings window, like <kbd>⌘</kbd> <kbd>,</kbd>. The **Go** menu reaches the pages with <kbd>⌘</kbd> <kbd>1</kbd>–<kbd>5</kbd>, and the **Protection** menu turns the filter on or off and changes the mode. The open page is remembered between launches.
 
 ## At first launch
 

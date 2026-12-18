@@ -16,8 +16,8 @@ Portus è il client per i tuoi server su iPhone, iPad e Mac. Si collega a server
 
 ## Com'è fatta la finestra
 
-- **A sinistra** l'elenco dei server, divisi per gruppi, con le cartelle preferite sotto ogni server.
-- **Al centro** il server aperto, con le cartelle e i file.
+- **A sinistra** le cartelle **Recenti** e l'elenco dei server, divisi per gruppi, con le cartelle preferite sotto ogni server.
+- **Al centro** il server aperto, con le cartelle e i file in elenco o in griglia; su iPad e Mac a destra si può aprire il pannello di anteprima.
 - **A destra** i **Trasferimenti**: sul Mac si mostrano e nascondono con **Vista › Mostra trasferimenti** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd>), su iPad con il pulsante **Trasferimenti** della barra; su iPhone si aprono in un foglio.
 
 Su iPhone l'elenco dei server e il server aperto si alternano a tutto schermo. Le **Impostazioni** stanno nel pulsante con l'ingranaggio in alto a sinistra su iPhone e iPad, e nel menu **Portus › Impostazioni…** (<kbd>⌘</kbd> <kbd>,</kbd>) sul Mac.

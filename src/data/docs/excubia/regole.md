@@ -6,11 +6,13 @@ order: 5
 section: "Regole"
 ---
 
-Una regola dice se un'app può raggiungere una destinazione. Nasce da un avviso, dal menu di una connessione nel registro o da **Nuova regola** nella pagina **Regole**.
+Una regola dice se un'app può raggiungere una destinazione. Nasce da un avviso, da una connessione nel registro o da **Nuova regola** (<kbd>⌘</kbd> <kbd>N</kbd>).
 
 ## La pagina Regole
 
-Le regole sono raggruppate per app, in ordine alfabetico. In alto si filtrano (**Tutte**, **Consenti**, **Blocca**, **Temporanee**) e si cercano per app o host. Ogni riga ha l'interruttore **Attiva**, **Modifica** e il cestino; il menu del gruppo ha **Mostra nel Finder** ed **Elimina queste regole**.
+Le regole stanno in un solo elenco: prima quelle di **Qualsiasi processo**, poi un gruppo per app in ordine alfabetico, con il nome dell'app come intestazione che resta in vista mentre scorri. In alto si filtrano (**Tutte**, **Consenti**, **Blocca**, **Temporanee**) e si cercano per app o host. Ogni regola ha l'interruttore **Attiva**; il menu **⋯** del gruppo ha **Mostra nel Finder** ed **Elimina queste regole**.
+
+Un clic sceglie una regola e <kbd>⌘</kbd>-clic ne aggiunge altre: <kbd>↩</kbd> apre la modifica, <kbd>⌫</kbd> elimina quelle scelte. Dopo un'eliminazione, in fondo alla finestra compare **Regola eliminata** con **Annulla**; anche <kbd>⌘</kbd> <kbd>Z</kbd> riporta indietro le regole.
 
 ## Cosa può dire una regola
 

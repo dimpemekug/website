@@ -23,10 +23,10 @@ Portus è il client per i tuoi server su iPhone, iPad e Mac: FTP, FTPS, SFTP, We
 - **Protocolli**: FTP, FTPS con TLS esplicito o implicito, SFTP con password o chiave privata, WebDAV in HTTP e HTTPS (Nextcloud, NAS), Amazon S3 e servizi compatibili come MinIO, Cloudflare R2, Backblaze B2 e Wasabi
 - **Jump server SFTP** per raggiungere i server che non sono su Internet
 - **Impronte da confermare** per certificati e chiavi SSH, così sai sempre con quale server parli
-- **File e cartelle**: sfoglia, rinomina, sposta, elimina e crea cartelle, con le miniature delle immagini prese dal server
+- **File e cartelle**: sfoglia in elenco o in griglia con le miniature delle immagini prese dal server, rinomina, sposta, elimina e crea cartelle; su iPad e Mac un pannello di anteprima con le informazioni del file scelto
 - **Modifica dei file di testo** direttamente sul server; sul Mac anche con l'editor che preferisci, e Portus ricarica il file a ogni salvataggio
 - **Copia tra server**: file e cartelle da un server a un altro
-- **Cartelle preferite** sotto ogni server, cartelle recenti e ultima cartella aperta
+- **Cartelle preferite** sotto ogni server, **Recenti** in cima all'elenco per riaprire un server dove l'avevi lasciato
 - **Trasferimenti**: coda con ripresa dopo un'interruzione, in background su iPhone e iPad con l'avanzamento nel sistema, scelta tra sostituire, tenere entrambi o saltare, limite di velocità, verifica dei file arrivati (anche con SHA-256 se il server lo permette) e notifica alla fine
 - **Sincronizzazione**: una cartella del dispositivo uguale a una del server, o il contrario, con l'anteprima di file nuovi, cambiati ed eliminati prima di partire
 - **Organizzazione**: gruppi e colori per i server, ordine a mano, per nome o per uso
