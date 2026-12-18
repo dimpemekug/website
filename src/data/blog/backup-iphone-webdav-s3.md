@@ -6,7 +6,7 @@ pubDatetime: 2026-12-13T08:00:00Z
 related:
   - ftp-ftps-sftp-differenze
   - local-first-app-offline-sincronizzazione-2026
-  - sovranita-digitale-cloud-europeo-2026
+  - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - portus
 tags:

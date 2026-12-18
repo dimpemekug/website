@@ -6,7 +6,7 @@ pubDatetime: 2026-12-03T08:00:00Z
 related:
   - smartphone-riparabilita-ecodesign-2026
   - windows-10-fine-aggiornamenti-estesi-2026
-  - macos-27-golden-gate-fine-intel-2026
+  - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - lectio
 tags:
