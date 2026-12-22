@@ -1,0 +1,44 @@
+{
+  "captions": {
+    "01-updates": {
+      "it": "La pagina Aggiornamenti con sette app da aggiornare da Homebrew, Sparkle e App Store, e a destra le fonti e i controlli automatici",
+      "en": "The Updates page with seven apps to update from Homebrew, Sparkle and the App Store, with sources and automatic checks on the right"
+    },
+    "02-installed": {
+      "it": "Le app installate in elenco, con versione, dimensione, ultimo utilizzo e fonte degli aggiornamenti",
+      "en": "Installed apps as a list, with version, size, last use and update source"
+    },
+    "03-versions": {
+      "it": "Le versioni precedenti conservate, ognuna con il pulsante Ripristina e i giorni che mancano alla cancellazione",
+      "en": "Previous versions kept after updates, each with a Restore button and the days left before deletion"
+    },
+    "04-discover": {
+      "it": "La pagina Scopri con l'app del giorno, le categorie, le raccolte e le app popolari di Homebrew",
+      "en": "The Discover page with the app of the day, categories, collections and popular Homebrew apps"
+    },
+    "05-rankings": {
+      "it": "La classifica delle app più installate con Homebrew negli ultimi 30 giorni",
+      "en": "The ranking of the apps most installed with Homebrew in the last 30 days"
+    },
+    "06-cleanup": {
+      "it": "I risultati della pulizia del disco, divisi tra elementi rigenerabili e da verificare, con lo spazio recuperabile",
+      "en": "Disk cleanup results, split into rebuildable items and items to review, with the reclaimable space"
+    },
+    "07-leftovers": {
+      "it": "I file residui di app rimosse, raggruppati per app e divisi tra sicuri da rimuovere e da controllare",
+      "en": "Leftover files of removed apps, grouped by app and split into safe to remove and check first"
+    },
+    "08-startup": {
+      "it": "Gli elementi di avvio: un servizio da sistemare, le app che si aprono al login e i servizi in background",
+      "en": "Startup items: a service that needs fixing, apps that open at login and background services"
+    },
+    "09-monitor": {
+      "it": "Il Monitor con i grafici di CPU, memoria, GPU e rete, più disco, batteria e temperature",
+      "en": "The Monitor with CPU, memory, GPU and network graphs, plus disk, battery and temperatures"
+    },
+    "10-dark": {
+      "it": "Le app installate a icone con il tema scuro, con la versione nuova e il pulsante per aggiornare",
+      "en": "Installed apps as a grid in dark mode, with the new version and the update button"
+    }
+  }
+}
