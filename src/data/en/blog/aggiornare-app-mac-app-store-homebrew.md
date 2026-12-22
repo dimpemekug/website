@@ -4,6 +4,7 @@ seoTitle: "How to update every Mac app, not just App Store ones"
 description: The Mac App Store only updates the apps that came from it. The others update themselves, through Homebrew or not at all. How to tell where each app comes from, how to keep them all current and how to spot a fake update.
 seoDescription: "How to update Mac apps that come from the App Store, Homebrew or the web, and how to tell a genuine update from a fake one."
 pubDatetime: 2026-12-22T09:00:00Z
+modDatetime: 2026-12-22T10:02:00Z
 related:
   - app-mac-connessioni-internet-firewall
   - torrent-sicuri-mac-2026
@@ -57,7 +58,7 @@ There is one change to know about. On 1 September 2026 Homebrew disabled the app
 
 For years the usual answer was MacUpdater, but it shut down on 1 January 2026. Among the apps that do a similar job there's Latest, free and open source, which covers the App Store and Sparkle. Updatest adds Homebrew and other sources. None of them recognises absolutely everything: apps with no update channel stay out of any list.
 
-[Recens](/en/projects/recens/), free and coming soon, brings the App Store, Homebrew and Sparkle together in a single list. For Sparkle updates it checks that the new version is signed by the same developer as the one you have, and otherwise doesn't install it; before replacing an app through Homebrew or Sparkle it keeps a copy, so you can go back. It will run on Macs with Apple silicon and macOS 15 or later, and will be downloaded outside the Mac App Store. The guide explains [how it picks the source and what it checks](/en/projects/recens/docs/sources-and-signature-checks/).
+[Recens](/en/projects/recens/), free, brings the App Store, Homebrew and Sparkle together in a single list. For Sparkle updates it checks that the new version is signed by the same developer as the one you have, and otherwise doesn't install it; before replacing an app through Homebrew or Sparkle it keeps a copy, so you can go back. It runs on Macs with Apple silicon and macOS 15 or later, and is downloaded from GitHub, outside the Mac App Store. The guide explains [how it picks the source and what it checks](/en/projects/recens/docs/sources-and-signature-checks/).
 
 ## Spotting a fake update
 

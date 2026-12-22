@@ -7,7 +7,7 @@ description: "Keeps your Mac apps up to date: it brings Mac App Store, Homebrew 
 pubDatetime: 2026-12-22T00:00:00+01:00
 draft: false
 tags: ["macOS", "Homebrew", "updates", "cleanup"]
-storeStatus: "coming-soon"
+download: "https://github.com/dimpemekug/Recens-releases/releases/latest"
 privacyDataTypes: "preferences, the list of installed apps, the history of updates and uninstalls and, to look for new versions, the app identifiers sent to Apple"
 privacyStorageNote: "Preferences, history, the catalog and previous versions stay on your Mac and no data reaches the developer. To find updates the app contacts Apple, Homebrew, GitHub and developers' websites, which see your IP address; each source can be turned off."
 privacyUpdatedAt: "December 22, 2026"
@@ -42,4 +42,4 @@ Without Homebrew you still get App Store and Sparkle updates, cleanup and the to
 
 ## Platforms
 
-**Mac** with Apple silicon and macOS 15 Sequoia or later; it doesn't run on Intel Macs. Interface in English and Italian, with light and dark appearance. Recens is coming soon: it won't be on the Mac App Store, because the sandbox the store requires wouldn't let it replace other apps, but will be available as a disk image (DMG) signed with Developer ID and notarized by Apple. Later versions will arrive from within the app.
+**Mac** with Apple silicon and macOS 15 Sequoia or later; it doesn't run on Intel Macs. Interface in English and Italian, with light and dark appearance. Recens is not on the Mac App Store, because the sandbox the store requires wouldn't let it replace other apps: download it as a disk image (DMG) signed with Developer ID and notarized by Apple from the [releases page on GitHub](https://github.com/dimpemekug/Recens-releases/releases/latest). Later versions arrive from within the app.

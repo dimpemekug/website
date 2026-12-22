@@ -7,7 +7,7 @@ description: "Tiene aggiornate le app del Mac: riunisce in un'unica lista gli ag
 pubDatetime: 2026-12-22T00:00:00+01:00
 draft: false
 tags: ["macOS", "Homebrew", "aggiornamenti", "pulizia"]
-storeStatus: "coming-soon"
+download: "https://github.com/dimpemekug/Recens-releases/releases/latest"
 privacyDataTypes: "le preferenze, l'elenco delle app installate, la cronologia di aggiornamenti e disinstallazioni e, per cercare le versioni nuove, gli identificativi delle app inviati ad Apple"
 privacyStorageNote: "Preferenze, cronologia, catalogo e versioni precedenti restano sul Mac e nessun dato arriva allo sviluppatore. Per gli aggiornamenti l'app contatta Apple, Homebrew, GitHub e i siti degli sviluppatori, che vedono il tuo indirizzo IP; le fonti si possono spegnere una per una."
 privacyUpdatedAt: "22 dicembre 2026"
@@ -42,4 +42,4 @@ Senza Homebrew restano gli aggiornamenti di App Store e Sparkle, la pulizia e gl
 
 ## Piattaforme
 
-**Mac** con chip Apple (Apple silicon) e macOS 15 Sequoia o successivo; non funziona sui Mac con processore Intel. Interfaccia in italiano e in inglese, con tema chiaro e scuro. Recens è in arrivo: non sarà sul Mac App Store, perché la sandbox richiesta dallo store non le permetterebbe di sostituire le altre app, ma si scaricherà come immagine disco (DMG) firmata con Developer ID e notarizzata da Apple. Le versioni successive arriveranno dall'app.
+**Mac** con chip Apple (Apple silicon) e macOS 15 Sequoia o successivo; non funziona sui Mac con processore Intel. Interfaccia in italiano e in inglese, con tema chiaro e scuro. Recens non è sul Mac App Store, perché la sandbox richiesta dallo store non le permetterebbe di sostituire le altre app: si scarica come immagine disco (DMG) firmata con Developer ID e notarizzata da Apple dalla [pagina delle release su GitHub](https://github.com/dimpemekug/Recens-releases/releases/latest). Le versioni successive arrivano dall'app.

@@ -59,7 +59,7 @@ I principi guida del progetto e del software ospitato sono:
 
 | Applicazione                                                  | Piattaforme        | Descrizione sintetica                                                                                                           | Guida |
 | ------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- | :---: |
-| **[Recens](src/data/projects/recens.md)** ¹                   | macOS              | Aggiornamenti di Mac App Store, Homebrew e Sparkle in un'unica lista, con catalogo, disinstallazione, residui e pulizia.        |  ✅   |
+| **[Recens](src/data/projects/recens.md)**                     | macOS              | Aggiornamenti di Mac App Store, Homebrew e Sparkle in un'unica lista, con catalogo, disinstallazione, residui e pulizia.        |  ✅   |
 | **[Portus](src/data/projects/portus.md)** ¹                   | iOS, iPadOS, macOS | Client FTP, FTPS, SFTP, WebDAV e Amazon S3 con trasferimenti in background, sincronizzazione e server nell'app File e nel Finder. |  ✅   |
 | **[Nabu](src/data/projects/nabu.md)** ¹                       | iOS, iPadOS, macOS | Editor PDF che cambia davvero il testo delle pagine, con annotazioni, moduli, firme, oscuramento, OCR ed export Word.           |  ✅   |
 | **[Tonalis](src/data/projects/tonalis.md)** ¹                 | macOS              | Convertitore audio (MP3, AAC, Apple Lossless, FLAC, WAV, AIFF) con preset, volume normalizzato, tag e cartelle sorvegliate.     |  ✅   |

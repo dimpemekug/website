@@ -4,6 +4,7 @@ seoTitle: "Aggiornare tutte le app del Mac: App Store, Homebrew e web"
 description: Il Mac App Store aggiorna solo le app che arrivano da lì. Le altre si aggiornano da sole, con Homebrew o per niente. Come capire da dove viene ogni app, come tenerle tutte in pari e come riconoscere un aggiornamento falso.
 seoDescription: "Come aggiornare le app del Mac che arrivano dall'App Store, da Homebrew o dal web, e come distinguere un aggiornamento vero da uno falso."
 pubDatetime: 2026-12-22T09:00:00Z
+modDatetime: 2026-12-22T10:02:00Z
 related:
   - app-mac-connessioni-internet-firewall
   - torrent-sicuri-mac-2026
@@ -57,7 +58,7 @@ C'è una novità da conoscere. Dal 1° settembre 2026 Homebrew ha disattivato le
 
 Per anni la risposta più comune è stata MacUpdater, che però ha chiuso il 1° gennaio 2026. Tra le app che fanno un lavoro simile c'è Latest, gratuita e open source, che copre App Store e Sparkle. Updatest aggiunge Homebrew e altre fonti. Nessuna riconosce proprio tutto: le app senza un canale di aggiornamento restano fuori da qualsiasi elenco.
 
-[Recens](/progetti/recens/), gratuita e in arrivo, riunisce App Store, Homebrew e Sparkle in un'unica lista. Per gli aggiornamenti Sparkle controlla che la versione nuova sia firmata dallo stesso sviluppatore di quella che hai, e altrimenti non la installa; prima di sostituire un'app con Homebrew o Sparkle ne conserva una copia, per poter tornare indietro. Funzionerà sui Mac con chip Apple e macOS 15 o successivo, e si scaricherà fuori dal Mac App Store. La guida spiega [come sceglie la fonte e cosa verifica](/progetti/recens/docs/fonti-e-controllo-delle-firme/).
+[Recens](/progetti/recens/), gratuita, riunisce App Store, Homebrew e Sparkle in un'unica lista. Per gli aggiornamenti Sparkle controlla che la versione nuova sia firmata dallo stesso sviluppatore di quella che hai, e altrimenti non la installa; prima di sostituire un'app con Homebrew o Sparkle ne conserva una copia, per poter tornare indietro. Funziona sui Mac con chip Apple e macOS 15 o successivo, e si scarica da GitHub, fuori dal Mac App Store. La guida spiega [come sceglie la fonte e cosa verifica](/progetti/recens/docs/fonti-e-controllo-delle-firme/).
 
 ## Riconoscere un aggiornamento falso
 

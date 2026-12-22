@@ -80,7 +80,8 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
   </div>
 
   <!-- Wide screens: the icons of the apps listed just below, as a picture of what the site is about -->
-  <HeroIcons items={pinned.map(project => ({ id: project.id, title: project.data.title, href: projectHref(project.id) }))} />
+  {/* Twelve icons fill three full rows of four */}
+  <HeroIcons items={pinned.slice(0, 12).map(project => ({ id: project.id, title: project.data.title, href: projectHref(project.id) }))} />
 </section>
 
 

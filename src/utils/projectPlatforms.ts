@@ -40,7 +40,7 @@ export const projectSubtitle = (seoTitle: string | undefined, description: strin
 
 /** Apps shown first, in this order, on the home page and in the app list. */
 export const PINNED_PROJECT_IDS = [
-  "portus", "nabu", "tonalis", "lectio", "excubia", "charta",
+  "recens", "portus", "nabu", "tonalis", "lectio", "excubia", "charta",
   "omnipeer", "documenta", "archiva", "rexif", "codevault", "rmux",
 ];
 
