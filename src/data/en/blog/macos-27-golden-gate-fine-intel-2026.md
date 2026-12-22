@@ -12,7 +12,7 @@ draft: false
 related:
   - ios-27-ipados-27-cosa-cambia-2026
   - torrent-sicuri-mac-2026
-  - tagliare-video-senza-ricodifica-mac
+  - aggiornare-app-mac-app-store-homebrew
 relatedProjects:
   - rmux
 ---
