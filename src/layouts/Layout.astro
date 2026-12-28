@@ -12,6 +12,7 @@ import { SITE } from "@/config";
 import SearchModal from "@/components/SearchModal.astro";
 import { getLangFromUrl, getAlternateUrl } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
+import { getFeed } from "@/utils/rssFeed";
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
 import { postTopicLink } from "@/utils/postTopic";
 import "@/styles/global.css";
@@ -290,8 +291,8 @@ const finalStructuredData = structuredDataProp ?? (
           {
             rel: "alternate",
             type: "application/rss+xml",
-            title: SITE.title,
-            href: new URL("rss.xml", SITE.website).href,
+            title: getFeed(lang).title,
+            href: new URL(getFeed(lang).path, SITE.website).href,
           },
         ],
         meta: [

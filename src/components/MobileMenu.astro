@@ -5,6 +5,7 @@ import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 import IconDeviceDesktop from "@/assets/icons/IconDeviceDesktop.svg";
 import { SITE } from "@/config";
 import { getLangFromUrl, useTranslations, getAlternateUrl } from "@/i18n/utils";
+import { getFeed } from "@/utils/rssFeed";
 import { pairedPath } from "@/utils/pageIndex";
 
 interface Props {
@@ -183,7 +184,7 @@ const themeOptions = [
         <p class="mobile-menu-small">
           <a href={lang === "en" ? "/en/privacy/" : "/privacy/"}>{t("footer.privacy")}</a>
           <span aria-hidden="true">·</span>
-          <a href="/rss.xml">{t("footer.rss")}</a>
+          <a href={getFeed(lang).path}>{t("footer.rss")}</a>
         </p>
       </div>
     </div>

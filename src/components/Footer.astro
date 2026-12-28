@@ -4,6 +4,7 @@ import { SOCIALS } from "@/constants";
 import { SITE } from "@/config";
 import { getLangFromUrl, useTranslations, getAlternateUrl, localePath } from "@/i18n/utils";
 import { pairedPath } from "@/utils/pageIndex";
+import { getFeed } from "@/utils/rssFeed";
 
 const lang = Astro.props.lang ?? getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -17,11 +18,11 @@ const menuLinks = [
   { href: localePath(lang, "/search/"), label: t("nav.search") },
   { href: localePath(lang, "/about/"), label: t("nav.about") },
   { href: localePath(lang, "/privacy/"), label: t("footer.privacy") },
-  { href: "/rss.xml", label: t("footer.rss") },
+  { href: getFeed(lang).path, label: t("footer.rss") },
 ];
 // The section you are in is bold, as in the counts under the page titles
 const path = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
-const isCurrent = (href: string) => href !== "/rss.xml" && path.startsWith(href);
+const isCurrent = (href: string) => href !== getFeed(lang).path && path.startsWith(href);
 const privacyHref = localePath(lang, "/privacy/");
 
 // Localized labels for the profile icons (SOCIALS titles are English-only)
