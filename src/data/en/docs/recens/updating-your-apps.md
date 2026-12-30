@@ -24,7 +24,7 @@ Each row shows the version you have and the new one. **What's New** opens the re
 - **App Store** apps, if you don't use `mas`;
 - those that would be replaced with the version in the Homebrew **catalog**.
 
-Tasks run one at a time. You can remove the ones that haven't started from the queue; the current one runs to the end. If you quit Recens while it's working, it offers to quit when it's done.
+Tasks run one at a time, with the download progress when its size is known. You can remove the ones that haven't started from the queue; the current one runs to the end. If you quit Recens while it's working, it offers to quit when it's done.
 
 ## Ignoring a version or an app
 

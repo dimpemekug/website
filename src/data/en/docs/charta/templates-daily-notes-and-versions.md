@@ -13,7 +13,7 @@ Charta has two kinds of templates: those for a **new document**, in the welcome 
 Charta has ten ready-made templates, written in the app's language and with today's date: **Blank**, **Notes**, **Meeting**, **Journal** (with a word goal), **Project**, **Article** (with front matter and a `[TOC]` table of contents), **README**, **To-Do**, **Letter** and **Study**.
 
 - **Mac**: the **Welcome to Charta** window has three tabs, **Recent**, **Templates** and **My Templates**. Click a template to open a new untitled document with that text. **File › New from Template…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) opens the welcome window on the templates tab.
-- **iPhone and iPad**: on the launch screen, below **New Document** and **Open Folder**, there's the **Templates** row with the templates' thumbnails (except **Blank**: that's what **New Document** is for). Tap one to create the document.
+- **iPhone and iPad**: on the launch screen, **New Document** opens a menu with **Blank Document**, the last four ready-made templates you used (at first **Notes**, **Meeting**, **Journal** and **To-Do**), the **My Templates** submenu, if you have any, and **All Templates…**. That last item opens the **Templates** gallery, with thumbnails of the ready-made ones and of yours: tap one to create the document.
 
 ### My templates
 
@@ -21,7 +21,7 @@ A template of your own is a plain Markdown file that stays where you saved it: C
 
 - **Save as Template…** saves the open document's text to a new file and adds it to your templates. On the Mac it's in the **File** menu, on iPhone and iPad in the toolbar's **More** (…) menu; it's also in the command palette.
 - **Mac**: in the **My Templates** tab, **Add Template…** adds Markdown files you already have. Right-click a template for **New Document**, **Show in Finder** and **Remove from List**.
-- **iPhone and iPad**: at the end of the templates row, **Add…** picks files from the Files app. Press and hold one of your templates for **Remove from Templates**.
+- **iPhone and iPad**: at the end of the gallery, under **My Templates**, **Add…** picks files from the Files app. Press and hold one of your templates for **Remove from Templates**.
 
 Removing a template from the list doesn't delete the file.
 

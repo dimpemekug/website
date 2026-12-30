@@ -14,7 +14,7 @@ Nabu offers its actions to the Shortcuts app, the same on Mac, iPhone, and iPad.
 
 | Action | Parameters | What it does |
 | :--- | :--- | :--- |
-| **Combine PDFs** | **Files**: PDFs and images; **Page Size**, **Margins**, **Images per Page**, **Image Quality**, **Clean Up as Scans**, **Recognize Text**, **Bookmark Each Image** (on at first) | One PDF, in the given order, with the choices of [Images to PDF](/en/projects/nabu/docs/images-to-pdf) |
+| **Combine PDFs** | **Files**: PDFs and images; **Page Size**, **Margins**, **Images per Page**, **Image Quality**, **Clean Up as Scans**, **Recognize Text**, **Bookmark Each Image** (on at first) | One PDF, in the given order, with the files' bookmarks and the choices of [Images to PDF](/en/projects/nabu/docs/images-to-pdf); it stops if a file is protected or unreadable |
 | **Split PDF** | PDF, **Split** (**Every Few Pages**, **At Bookmarks**, **By File Size**), **Pages per File** (10 at first), **Maximum Size (MB)** (10 at first) | Several PDFs, like [Split Document](/en/projects/nabu/docs/pages-and-content) |
 | **Extract PDF Pages** | PDF, **Pages** (for example `1-3, 5`) | A new PDF with those pages |
 | **Rotate PDF Pages** | PDF, **Rotation** (right at first, left, or upside down), **Pages** (empty: all) | The rotated pages |
@@ -27,7 +27,7 @@ Nabu offers its actions to the Shortcuts app, the same on Mac, iPhone, and iPad.
 
 | Action | Parameters | What it does |
 | :--- | :--- | :--- |
-| **Redact PDF** | PDF, **Words**, **Data** (email addresses, phone numbers, IBANs, Italian tax codes), **Match Case**, **Whole Words** | Removes the chosen words and data for good, like [Find and Redact](/en/projects/nabu/docs/redacting-and-protecting); scans need recognized text first |
+| **Redact PDF** | PDF, **Words**, **Data** (email addresses, phone numbers, IBANs, Italian tax codes), **Match Case**, **Whole Words** | Removes the chosen words and data for good, like [Find and Redact](/en/projects/nabu/docs/redacting-and-protecting); it stops if it finds nothing, if a page is a scan without recognized text, or if what you're looking for remains where redaction can't cover it, such as bookmarks or properties |
 | **Remove Hidden Information from PDF** | PDF, **Remove Comments Too** | Removes metadata, hidden layers and text, scripts, and attachments |
 | **Save PDF as PDF/A** | PDF | A PDF/A-2b copy for archiving |
 | **Protect PDF with Password** | PDF, **Password**, **Owner Password** (empty: the same), **Allow Printing**, **Allow Copying**, **Allow Editing** (on at first) | A password to open the PDF, with AES-256 encryption, and the permissions |

@@ -6,7 +6,7 @@ order: 4
 section: "Search"
 ---
 
-Open **Search files** in the sidebar, type in the toolbar search field and press <kbd>↩</kbd> or **Search**.
+Open **Search files** in the sidebar, type in the toolbar search field and press <kbd>↩</kbd> or **Search**. While it's searching the button becomes **Stop**: it ends the search and keeps the results found so far.
 
 ## Where it searches
 
@@ -21,7 +21,7 @@ What you search for reaches these servers and services: see the [privacy policy]
 
 The columns are the rating icon, **Name** (with the source and the reason for the rating below it), **Size**, **Sources** and **Network**. Below the table:
 
-- **Download** adds the selected file to the transfers, in the default download folder, and opens the **Downloading** section;
+- **Download** adds the selected file to the transfers, in the default download folder, and opens the **Downloading** section. If the file is labeled Malware Risk, OmniPeer asks you to confirm first;
 - **Security details** opens the file's rating sheet.
 
 A result's context menu has **Download this file**, **Copy P2P Link** (the magnet or ed2k link), **Security Details & Analysis** and **Report as Spam / Fake**.

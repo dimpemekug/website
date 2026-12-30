@@ -24,7 +24,7 @@ Ogni riga mostra la versione che hai e quella nuova. **Novità** apre le note di
 - le app dell'**App Store**, se non usi `mas`;
 - quelle che verrebbero sostituite con la versione del **catalogo** di Homebrew.
 
-I lavori vanno uno alla volta. Puoi togliere dalla coda quelli che non sono partiti; quello in corso arriva in fondo. Se esci da Recens mentre lavora, l'app propone di chiudersi a lavoro finito.
+I lavori vanno uno alla volta, con l'avanzamento dello scaricamento quando se ne conosce la dimensione. Puoi togliere dalla coda quelli che non sono partiti; quello in corso arriva in fondo. Se esci da Recens mentre lavora, l'app propone di chiudersi a lavoro finito.
 
 ## Ignorare una versione o un'app
 

@@ -28,17 +28,22 @@ Choose **Sign Digitally…** (in the **File** menu on the Mac; on iPhone and iPa
 2. **Reason** and **Location**, both optional.
 3. **Show the signature on the page** (on at first) puts a box at the bottom right of the page with “Digitally signed by…”, the date, and the reason. With it off, the signature is there but not visible.
 
-The signature follows the PAdES standard (level B-B) and Nabu saves a separate **signed copy**, including changes not yet saved. The copy doesn't carry the original document's password.
+The signature follows the PAdES standard (level B-B) and Nabu saves a separate **signed copy**, including changes not yet saved. The copy doesn't carry the original document's password. It opens as soon as it's saved: in a new window on iPad, in place of the document on iPhone.
 
 ### Long-term signature
 
 A normal signature can be verified as long as the certificate is valid. To make it last longer, turn on **Add a timestamp** in the **Long-Term Signature** section and choose the **Timestamp Server**: DigiCert (the default), Sectigo, GlobalSign, FreeTSA, or **Other Server**, with an address of your own.
 
-With the option on, Nabu adds a timestamp of the signature, the certificates' status (from OCSP responses or the revocation lists named in the certificates), and a timestamp of the whole document: this is PAdES level B-LTA. It's the only time Nabu connects to the Internet: the server gets only the signature's fingerprint, not the document. The option is off at first and Nabu remembers the server you chose.
+With the option on, Nabu adds a timestamp of the signature, the certificates' status (from OCSP responses or the revocation lists named in the certificates), and a timestamp of the whole document: this is PAdES level B-LTA. It's the only time Nabu connects to the Internet: the server gets only the signature's fingerprint, not the document. The option is off at first and Nabu remembers the server you chose. If the responses show that your certificate was revoked, Nabu doesn't sign and tells you since when, so you can choose another one.
 
 ### Checking signatures you receive
 
 When you open a signed PDF, a capsule on the page and the **Signatures in This Document** panel show for each signature who signed, when and why, whether the content is intact, whether the signature covers the whole file or the file changed afterwards, the timestamp, whether the certificate comes from a trusted authority, and whether the file holds the data to verify it offline.
+
+Two warnings point out signatures you shouldn't rely on:
+
+- **certificate revoked**, with the date, if the verification data inside the file says the certificate was revoked and no trusted timestamp proves the signature was already there. For this check Nabu uses only what's in the file and doesn't connect to the Internet: without that data it can't tell whether the certificate was revoked;
+- **weak digest (SHA-1)**, because a signature made with that old algorithm could be forged.
 
 A signed file opens in **Read Only**, so you don't break the signature by mistake.
 

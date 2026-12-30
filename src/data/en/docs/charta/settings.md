@@ -47,7 +47,7 @@ Details in [Widgets, Shortcuts and sharing](/en/projects/charta/docs/widgets-sho
 | Font | System, Serif (New York), Rounded, Monospaced | System |
 | Size | 10 to 32 pt on the Mac, 12 to 30 pt on iPhone and iPad | 16 pt |
 | Line Spacing | 1 to 2 | 1.35 |
-| Text Width (Mac) | Narrow, Medium, Wide, Full Window | Medium |
+| Text Width | Narrow, Medium, Wide, Full Window | Medium |
 | Draw Formulas | drawn math or text | on |
 | Draw Mermaid Diagrams | drawn diagrams or text | on |
 | Always Show Front Matter | off: it only appears when the cursor reaches it | on |
@@ -58,9 +58,9 @@ Details in [Widgets, Shortcuts and sharing](/en/projects/charta/docs/widgets-sho
 |---|---|---|
 | Size | 10 to 28 pt on the Mac, 11 to 26 pt on iPhone and iPad | 14 pt |
 | Line Numbers | | on |
-| Highlight Current Line (Mac) | | on |
+| Highlight Current Line | | on |
 
-On the Mac, <kbd>⌘</kbd> <kbd>+</kbd> and <kbd>⌘</kbd> <kbd>-</kbd> change both sizes together.
+On the Mac, and on iPad with a keyboard, <kbd>⌘</kbd> <kbd>+</kbd> and <kbd>⌘</kbd> <kbd>-</kbd> change both sizes together.
 
 ## Writing
 
@@ -85,10 +85,10 @@ On the Mac these options are in the **Editor** tab. Details in [Style check and 
 | Setting | Values | Default |
 |---|---|---|
 | Style | GitHub, Paper, Compact | GitHub |
-| In the Code Editor (Mac) | Editor Only, Editor and Preview Side by Side, Preview Only | side by side |
+| In the Code Editor | Editor Only, Editor and Preview Side by Side, Preview Only | side by side |
 | Synchronized Scrolling | | on |
 
-The style is also used when exporting to HTML and PDF. On iPhone and iPad, choose the layout with the view switcher.
+The style is also used when exporting to HTML and PDF. You can also change the code editor's layout with the view switcher.
 
 ### Quick Look
 

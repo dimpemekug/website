@@ -30,6 +30,8 @@ Both commands are in the **Updates** menu.
 | App above or below | <kbd>↑</kbd> <kbd>↓</kbd> |
 | Add or remove an app from the selection | <kbd>⌘</kbd> click |
 | Select a range | <kbd>⇧</kbd> click |
+| Select all | <kbd>⌘</kbd> <kbd>A</kbd> |
+| Uninstall the selected apps | <kbd>⌘</kbd> <kbd>⌫</kbd> |
 | Clear the selection | <kbd>Esc</kbd> |
 
 ## Leftovers and Maintenance

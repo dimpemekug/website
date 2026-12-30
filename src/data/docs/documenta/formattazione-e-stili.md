@@ -21,7 +21,7 @@ Cambiando uno stile, nei paragrafi cambia solo quello che coincideva con lo stil
 
 ## Stili di carattere
 
-**Formato › Stile carattere**: Enfasi, Forte, Codice e Citazione breve, o Nessuno stile di carattere. Si conservano nei file Word e ODT.
+**Formato › Stile di carattere**: Enfasi, Forte, Codice e Citazione breve, o Nessuno stile di carattere. Si conservano nei file Word e ODT.
 
 ## Carattere
 
@@ -32,7 +32,7 @@ Dal menu **Formato › Carattere** e dalla sezione Font dell'inspector:
 - **Maiuscoletto** e **Tutto maiuscolo**: il testo resta scritto com'è e si mostra in maiuscolo. **Maiuscole e minuscole** invece cambia davvero il testo (MAIUSCOLO, minuscolo, Iniziali Maiuscole, Come una frase).
 - **Apice** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>=</kbd>) e **Pedice** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>-</kbd>), **Più grande** (<kbd>⌘</kbd> <kbd>+</kbd>) e **Più piccolo** (<kbd>⌘</kbd> <kbd>-</kbd>).
 - Colore del testo, evidenziazione, spaziatura tra le lettere, **Effetti** (contorno delle lettere e ombra).
-- **Copia stile** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>) e **Incolla stile** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>) portano carattere e paragrafo da un punto all'altro; **Rimuovi formattazione** riporta il testo allo stile del paragrafo.
+- **Copia stile** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>) e **Incolla stile** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>) portano carattere e paragrafo da un punto all'altro; **Rimuovi formattazione** riporta il testo allo stile del paragrafo. Su iPhone e iPad sono nella scheda Stile e nel menu dello stile sopra la tastiera.
 
 ## Paragrafo
 

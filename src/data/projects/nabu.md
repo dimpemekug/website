@@ -21,14 +21,14 @@ Nabu è un editor PDF per Mac, iPhone e iPad. Cambia davvero il testo delle pagi
 ## Funzionalità principali
 
 - **Modifica del testo**: clic su una riga e la riscrivi nella pagina, con trova e sostituisci e il controllo ortografico su tutto il documento
-- **Pagine**: inserisci, elimina, duplica, ruota e ritaglia, rifila i margini e porta tutte le pagine allo stesso formato; unisci più file in un PDF solo, estrai le pagine che ti servono o dividi il documento in più file
+- **Pagine**: inserisci, elimina, duplica, ruota e ritaglia, rifila i margini e porta tutte le pagine allo stesso formato; unisci più file in un PDF solo, che conserva i loro segnalibri, estrai le pagine che ti servono o dividi il documento in più file
 - **Immagini in PDF**: foto e cartelle diventano un PDF, con formato della pagina, margini, fino a quattro immagini per pagina, qualità e pulizia come scansioni; sul Mac basta trascinarle su Nabu nel Dock
 - **Contenuti del documento**: intestazione e piè di pagina, filigrana, immagini, link, segnalibri (anche creati dai titoli del documento), etichette delle pagine e allegati
 - **Annotazioni e commenti**: evidenzia, sottolinea, barra, disegna, forme, caselle di testo, note, timbri, misure e, su iPhone e iPad, note vocali; un tratto tenuto fermo diventa una linea, una freccia o una forma; commenti con risposte, stato e filtri, e il riepilogo delle annotazioni da esportare
 - **Apple Pencil** su iPad, per scrivere e disegnare sulla pagina
 - **Moduli**: compili i campi, anche con calcoli e formati; Prepara modulo trova da sé i campi di un modulo piatto; i dati si esportano e importano (FDF, XFDF, CSV, JSON) e un foglio di calcolo compila un modulo per ogni riga
-- **Firme**: la tua firma a mano, uguale su tutti i dispositivi con iCloud, e la firma digitale con un certificato (PAdES), anche a lungo termine con la marca temporale; controllo delle firme dei PDF che ricevi
-- **Oscuramento**: testo e aree tolti per sempre dal file, anche cercando email, numeri di telefono e parole; Togli informazioni nascoste elimina metadati, livelli e testo nascosti, script e allegati
+- **Firme**: la tua firma a mano, uguale su tutti i dispositivi con iCloud, e la firma digitale con un certificato (PAdES), anche a lungo termine con la marca temporale; controllo delle firme dei PDF che ricevi, con un avviso per quelle deboli (SHA-1) o con il certificato revocato
+- **Oscuramento**: testo e aree tolti per sempre dal file, anche cercando email, numeri di telefono, IBAN, codici fiscali e parole nelle pagine, nei campi compilati e nei commenti; Togli informazioni nascoste elimina metadati, livelli e testo nascosti, script e allegati
 - **Password e permessi**, o cifratura per certificati
 - **Scansioni e OCR**: scansiona documenti con la fotocamera di iPhone e iPad, riconosci il testo per cercarlo e copiarlo, e Migliora scansione per raddrizzare le pagine e schiarire la carta
 - **Confronto**: due versioni dello stesso documento, nel testo o come immagini, con l'elenco delle modifiche da esportare in PDF o CSV

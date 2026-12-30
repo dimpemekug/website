@@ -1,6 +1,6 @@
 ---
 title: "Disinstallare e tornare indietro"
-description: "Togliere un'app con i suoi file collegati e ripristinare la versione precedente dopo un aggiornamento: cosa va nel Cestino e cosa si cancella."
+description: "Togliere una o più app con i file collegati e ripristinare la versione precedente dopo un aggiornamento: cosa va nel Cestino e cosa si cancella."
 project: "recens"
 order: 5
 section: "Le tue app"
@@ -19,6 +19,18 @@ Tra i file collegati sono già scelti quelli riconosciuti dall'identificativo de
 Per le app di Homebrew c'è anche **Togli anche impostazioni e file di supporto (zap)**. Attenzione: questi file li cancella Homebrew e **non passano dal Cestino**.
 
 Se hai già tolto un'app senza Recens, cerca quello che ha lasciato in [File residui](/progetti/recens/docs/file-residui).
+
+## Disinstallare più app insieme
+
+1. In **App installate** premi **Scegli** e fai clic sulle app da togliere, anche in griglia. Vanno bene anche le caselle, <kbd>⌘</kbd> clic, <kbd>⇧</kbd> clic e <kbd>⌘</kbd> <kbd>A</kbd>.
+2. Premi **Disinstalla … app…** nella barra in basso, oppure <kbd>⌘</kbd> <kbd>⌫</kbd>.
+3. Nel foglio di conferma controlla le app e apri una riga per vedere i suoi file collegati. In fondo leggi quante app e quanti file stai per togliere, con lo spazio che occupano.
+
+Per i file collegati e per l'opzione zap valgono le stesse regole di un'app sola; zap vale per tutte le app di Homebrew scelte. Le app di macOS sono elencate come non disinstallabili.
+
+Le app vengono tolte una alla volta, e se una non riesce le altre continuano. Quelle dell'amministratore vanno al Finder tutte insieme, così la password si chiede una volta; i cask installati con un pacchetto possono chiederla per conto loro. Alla fine un riepilogo dice quali app sono state tolte, lo spazio liberato o finito nel Cestino e il motivo di quelle rimaste.
+
+Nella colonna a destra, la scheda delle app inutilizzate ha il pulsante **Scegli cosa disinstallare…**: apre lo stesso foglio con quelle non aperte da più di 90 giorni, senza nessuna già scelta.
 
 ## Le versioni precedenti
 

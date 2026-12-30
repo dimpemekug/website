@@ -17,7 +17,7 @@ The server table has the columns **Status**, **Server Name**, **IP Address:Port*
 - **Connect**: select a server and press **Connect to Selected**, or use **Connect to this server** in the context menu. You're connected to one server at a time. If the server doesn't answer within 20 seconds, the attempt is dropped.
 - **Disconnect**: **Disconnect**.
 - **Remove a server**: context menu › **Remove from list**.
-- **Add a server by hand**: **Add Server**, then name, IP address or hostname and TCP port.
+- **Add a server by hand**: **Add Server**, then name, IP address or hostname and TCP port. An `ed2k://|server|…|/` link opened from the browser adds the server too.
 
 ### Updating the list
 
@@ -27,7 +27,7 @@ On first launch, with an empty list, OmniPeer downloads the default `server.met`
 
 ## Kad network
 
-Open **Kad Network** in the sidebar. At the top, the **Connect to Kad** (or **Disconnect**) button turns Kad on and off: the choice is the same as **Enable Kademlia Network** in [Settings](/en/projects/omnipeer/docs/settings) and restarts the engine.
+Open **Kad Network** in the sidebar. At the top, the **Connect to Kad** (or **Disconnect**) button turns Kad on and off: the choice is the same as **Enable Kademlia Network** in [Settings](/en/projects/omnipeer/docs/settings) and restarts the engine, after you confirm: transfers stop for a few seconds.
 
 The page shows:
 

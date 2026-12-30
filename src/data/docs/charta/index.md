@@ -20,7 +20,7 @@ Si passa da un modo all'altro con <kbd>⌘</kbd> <kbd>E</kbd> o con il selettore
 - **Un file**: sul Mac dalla finestra di benvenuto, con **Archivio › Apri…** o dal Finder; su iPhone e iPad dall'app File o dalla schermata iniziale di Charta.
 - **Una cartella**: con **Archivio › Apri cartella…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) sul Mac, o **Apri cartella** nella schermata iniziale su iPhone e iPad. La cartella diventa un progetto, con l'albero delle note, la ricerca, i collegamenti `[[nota]]` e il grafo. Vedi [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate).
 
-Sul Mac, all'avvio, la finestra **Benvenuto in Charta** ha **Nuovo documento**, **Apri cartella…** e, a destra, tre schede: **Recenti** (progetti e documenti aperti di recente), **Modelli** e **I tuoi modelli**. Si riapre da **Finestra › Benvenuto in Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); i documenti recenti sono anche in **Archivio › Documenti recenti**. Su iPhone e iPad la schermata iniziale ha **Nuovo documento**, **Apri cartella** e la fila dei **Modelli**. Vedi [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
+Sul Mac, all'avvio, la finestra **Benvenuto in Charta** ha **Nuovo documento**, **Apri cartella…** e, a destra, tre schede: **Recenti** (progetti e documenti aperti di recente), **Modelli** e **I tuoi modelli**. Si riapre da **Finestra › Benvenuto in Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); i documenti recenti sono anche in **Archivio › Documenti recenti**. Su iPhone e iPad la schermata iniziale ha **Nuovo documento**, un menu con il documento vuoto e i modelli, e **Apri cartella**. Vedi [Modelli, nota del giorno e versioni](/progetti/charta/docs/modelli-nota-del-giorno-e-versioni).
 
 Nelle cartelle le note si salvano da sole poco dopo ogni modifica. Sul Mac, sotto il titolo della finestra, compare lo stato del salvataggio (per esempio «Salvato 2 min fa»).
 
@@ -28,7 +28,7 @@ Nelle cartelle le note si salvano da sole poco dopo ogni modifica. Sul Mac, sott
 
 - [WYSIWYG ed editor di codice](/progetti/charta/docs/wysiwyg-ed-editor-di-codice): i due modi, l'anteprima, la struttura dei titoli e la barra di stato
 - [Markdown supportato](/progetti/charta/docs/markdown-supportato): tabelle, formule, diagrammi, note, front matter e le altre estensioni
-- [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura): menu, tasto destro, elenchi, tabelle, incolla, obiettivo di parole, Focus e Macchina da scrivere
+- [Formato, tabelle e scrittura](/progetti/charta/docs/formato-tabelle-e-scrittura): menu, tasto destro, elenchi, tabelle, trova e sostituisci, incolla, obiettivo di parole, Focus e Macchina da scrivere
 - [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia): citazioni `[@chiave]` da un file BibTeX o CSL JSON
 - [Controllo dello stile e testo incollato](/progetti/charta/docs/controllo-dello-stile-e-testo-incollato): riempitivi, frasi fatte e ripetizioni, testo incollato attenuato, Strumenti di scrittura
 - [Cartelle e note collegate](/progetti/charta/docs/cartelle-e-note-collegate): progetti, collegamenti, grafo, ricerca e immagini

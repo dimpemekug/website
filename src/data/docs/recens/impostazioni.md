@@ -35,6 +35,8 @@ Le impostazioni si aprono con <kbd>⌘</kbd> <kbd>,</kbd> o da **Impostazioni** 
 | Mostra le formule (strumenti da riga di comando) | Accesa |
 | Aggiorna con «mas» invece di aprire l'App Store | Spenta |
 
+Se manca `mas` e c'è Homebrew, qui trovi anche **Installa «mas»**; se manca Homebrew, **Installa Homebrew…**.
+
 Con **A mano** Recens controlla solo quando si apre o quando lo chiedi.
 
 ## App

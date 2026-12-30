@@ -1,6 +1,6 @@
 ---
 title: "Markdown Notes and Links"
-description: "How to write Markdown notes in CodeVault: the bar above the keyboard, tables, the editor menu, preview, PDF and links between notes with [[Title]]."
+description: "How to write Markdown notes in CodeVault: the bar above the keyboard, tables, the editor menu, preview, PDF and links to notes and snippets with [[Title]]."
 project: "codevault"
 order: 3
 section: "Features"
@@ -53,9 +53,9 @@ Long-press in the text (right-click on Mac). Depending on where you are, the men
 
 ---
 
-## Links Between Notes
+## Links to Notes and Snippets
 
-In Markdown notes you link one note to another by writing its title between double square brackets:
+In Markdown notes you link another note or a snippet by writing its title between double square brackets:
 
 | You type | You get |
 | :--- | :--- |
@@ -64,13 +64,13 @@ In Markdown notes you link one note to another by writing its title between doub
 | `[[Release Runbook\|the runbook]]` | a link to the note that reads "the runbook" |
 | `[[#Build]]` | a jump to the *Build* heading of the same note |
 
-- **As you type**: after `[[` the titles of your other notes appear, above the keyboard on iPhone and iPad and in the completion list on Mac; after `[[#` the headings of the open note appear.
-- **In the preview**: tapping a link opens the note. If the note doesn't exist the link shows as broken, and works again once you create a note with that title.
+- **As you type**: after `[[` the titles of your other notes and snippets appear, above the keyboard on iPhone and iPad and in the completion list on Mac; after `[[#` the headings of the open note appear.
+- **In the preview**: tapping a link opens the note or snippet. If nothing has that title the link shows as broken, and works again once you create a note with that title.
 - **Linked From**: at the bottom of every note there is a list of the notes that point to it, with the line of the link.
 
 Good to know:
 
 - Titles are matched ignoring case, accents and leading or trailing spaces: `[[release runbook]]` works.
-- Links work between notes, not to snippets.
+- If a note and a snippet share a title, the note opens.
 - Inside code blocks `[[…]]` stays plain text.
-- If you rename a note, links in other notes don't update on their own: change them by hand.
+- If you rename a note or a snippet, the links in your notes update on their own. They stay as they were if the old title still belongs to another note.

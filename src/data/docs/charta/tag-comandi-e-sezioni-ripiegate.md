@@ -34,7 +34,7 @@ Il menu contestuale di un tag nella sezione **Tag** ha **Mostra solo le note con
 
 **Vista › Comandi…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>; su iPhone e iPad nel menu **Altro**, e <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> con la tastiera) apre un campo dove scrivi parte del nome di un comando:
 
-- i comandi di formato, inserimento, tabella, vista, sezioni ed esportazione, con la loro scorciatoia;
+- i comandi di formato, inserimento, ricerca, tabella (anche per spostare e allineare righe e colonne), vista, dimensione del testo, sezioni ed esportazione, sul Mac con la loro scorciatoia;
 - i titoli del documento, per andarci;
 - nelle cartelle, anche le note e i tag.
 
@@ -51,7 +51,7 @@ La guida **Comandi di Charta** elenca tutte le scorciatoie e i gesti, divisi in 
 Una sezione va da un titolo al titolo successivo dello stesso livello o più alto. Ripiegarla nasconde il suo testo e lascia il titolo con «…»; il file non cambia.
 
 - Una freccia accanto ai titoli ripiega e riapre la sezione. Sul Mac compare passando con il puntatore nel margine; su iPhone e nelle colonne strette sta dopo il testo del titolo dove c'è il cursore.
-- Sul Mac, nel menu **Vista**: **Ripiega la sezione** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>), **Espandi la sezione** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>), **Ripiega tutte le sezioni** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>) ed **Espandi tutte le sezioni** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>). Gli stessi comandi sono nel tasto destro su un titolo e nel riquadro dei comandi.
+- Sul Mac, nel menu **Vista**: **Ripiega la sezione** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>), **Espandi la sezione** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>), **Ripiega tutte le sezioni** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>) ed **Espandi tutte le sezioni** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>). Gli stessi comandi sono nel tasto destro su un titolo e nel riquadro dei comandi; su iPhone e iPad **Altro › Sezioni** ripiega o espande tutte le sezioni.
 - Nella **Struttura** i titoli hanno le stesse frecce, e il menu contestuale ha **Ripiega i titoli di livello N**. Trascinando un titolo nella Struttura sposti tutta la sua sezione; le righe vuote tra le sezioni restano al loro posto.
 - Scrivere dentro il tratto nascosto o andare a capo alla fine del titolo riapre la sezione. Il cursore non resta nascosto: la freccia → alla fine del titolo salta la sezione.
 

@@ -14,6 +14,8 @@ A black box drawn over text hides it from view, but the text stays in the file a
 
 - **Redact tool** (the **Redact** section of the Markup toolbar on the Mac, the **Redact** button on iPhone and iPad): drag over the areas to remove; on iPhone and iPad a tap on a word marks it.
 - **Find and Redact…** (the **Tools** menu on the Mac; on iPhone and iPad touch and hold the magnifier in the top bar, or tap it with the Redact tool on): looks for words and phrases as written, with **Match Case** and **Whole Words Only**. In **Also Find** Nabu can look for **Email addresses**, **Phone numbers**, **IBANs** (with the check digits verified), and **Italian tax codes**. **Mark for Redaction** marks the results. Pages without text (unrecognized scans) can't be searched and are listed.
+  - **Where it looks**: in the text of the pages, filled-in fields, text boxes, and comments with their replies. It also finds what is split between two lines or two pages.
+  - **What it can't cover**: if the word or data is also in the bookmarks, the document properties, or hidden comments or fields, the sheet warns “Also found where redaction can't cover it” and says where: change or remove it there by hand.
 - **Redact Pages** marks whole pages, including the part hidden by cropping; on iPhone and iPad you pick the pages in **Whole Pages**.
 
 Marked areas don't change the document yet: you can check, move, or remove them.
@@ -29,11 +31,11 @@ For marked areas choose the **Fill Color** (black, gray, white, red, or blue) an
 - removes the characters the area touches, even partly;
 - removes the drawings that lie inside the area, and only the covered part of larger drawings;
 - turns black, in the file, the image pixels under the area;
-- removes the annotations that touch the area.
+- removes the annotations that touch the area, with their replies.
 
 The rest of the page stays real text that can be searched and copied. If in a special case Nabu can't remove just the covered part, that page becomes a 200 dpi image and its text can no longer be selected.
 
-Even before you apply, Export, Extract Pages, and the other outputs make an already-redacted copy. On the Mac, **Share** sends a redacted copy without changing the open document.
+Even before you apply, Export, Extract Pages, printing, and the other outputs make an already-redacted copy. **Send with AirDrop…** and, on the Mac, **Share** send a redacted copy without changing the open document.
 
 ## Remove Hidden Information
 

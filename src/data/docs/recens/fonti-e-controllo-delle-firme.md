@@ -40,7 +40,7 @@ Alcuni sviluppatori distribuiscono una versione un po' alla volta. Nei controlli
 
 ## App Store con mas
 
-`mas` è uno strumento a riga di comando per il Mac App Store. Se lo installi con Homebrew, in **Impostazioni › Aggiornamenti** puoi accendere **Aggiorna con «mas» invece di aprire l'App Store**. macOS chiede la password di amministratore quando parte un aggiornamento. Le app per iPhone e iPad si aprono comunque nello store.
+`mas` è uno strumento a riga di comando per il Mac App Store. In **Impostazioni › Aggiornamenti**, **Installa «mas»** lo installa con Homebrew e accende **Aggiorna con «mas» invece di aprire l'App Store**; se lo hai già, accendi tu l'opzione. macOS chiede la password di amministratore quando parte un aggiornamento. Le app per iPhone e iPad si aprono comunque nello store.
 
 ## App dell'amministratore
 

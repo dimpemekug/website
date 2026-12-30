@@ -12,7 +12,7 @@ section: "Tabelle e oggetti"
 - **Inserisci › Converti in tabella** trasforma il testo selezionato in tabella, con il separatore automatico o uno scelto. **Formato › Tabella › Converti in testo** fa il contrario. Su iPhone e iPad **Converti in tabella** è nel menu **+ › Tabella** e **Converti in testo** nel menu della tabella.
 - **Dati da un foglio di calcolo**: le righe copiate da Excel, Numbers o Fogli Google si incollano come tabella, sul Mac come su iPhone e iPad. Vale per un testo con le tabulazioni su almeno due righe, con lo stesso numero di colonne in tutte; dentro una tabella si incolla il testo. Un **Annulla** toglie la tabella intera.
 
-Con il cursore in una tabella compaiono il menu **Formato › Tabella** e la scheda **Tabella** dell'inspector.
+Con il cursore in una tabella compaiono il menu **Formato › Tabella** e la scheda **Tabella** dell'inspector; sul Mac i comandi per righe, colonne e celle sono anche nel menu del tasto destro.
 
 ## Righe, colonne e celle
 

@@ -25,6 +25,7 @@ Si accendono con **Formato › Pagina › Intestazione** e **Piè di pagina**, o
 - Il numero di pagina e il totale si scrivono come `{pagina}` e `{pagine}` (con l'interfaccia in inglese `{page}` e `{pages}`): per esempio `Pagina {pagina} di {pagine}`.
 - `{capitolo}` (in inglese `{chapter}`) mostra il **titolo del capitolo**: la prima Intestazione 1 della pagina o, se non ce n'è, l'ultima prima; `{file}` mostra il **nome del file**, senza estensione. Nei file Word diventano i campi STYLEREF e FILENAME, in ODT quelli del capitolo e del nome del file.
 - Con un campo solo a tutta larghezza, il menu **Inserisci il numero di pagina** dell'inspector (l'icona #) aggiunge Numero di pagina, Numero di pagine, Pagina N di M, Titolo del capitolo e Nome del file; su iPhone e iPad lo stesso menu è nella pagina Intestazione e piè di pagina della scheda Pagina.
+- Con il cursore in un'intestazione o in un piè di pagina, sulla pagina o nell'inspector, anche **Inserisci › Campo › Numero di pagina** e **Numero di pagine**, **Data** e **Ora** scrivono lì.
 - **Prima pagina diversa** e **Pagine pari diverse** danno un'intestazione e un piè di pagina propri alla prima pagina e alle pagine pari.
 - La distanza dal bordo del foglio si cambia nella scheda Pagina; se non la scegli, l'intestazione sta a metà del margine.
 

@@ -55,9 +55,9 @@ The **Images to PDF** section decides what happens to images and folders dragged
 
 At the top of the section, a preview on a white page shows the highlighter, shapes, and text with the chosen colors and sizes, and updates as you change them. These are the values documents you open from then on start with: colors and sizes can be changed for each annotation in the Markup toolbar.
 
-## Export (Mac)
+## Export
 
-The values **Export** starts with; you can change them each time.
+The same choices on the Mac and on iPhone and iPad. These are the values **Export** starts with; you can change them each time.
 
 | Setting | At first |
 | :--- | :--- |
@@ -75,6 +75,7 @@ The values **Export** starts with; you can change them each time.
 - **Sync with iCloud**;
 - **Author**: **Add my name to annotations** and the name;
 - **Annotations**: the preview, the three colors, **Line width** (picked from a list with sample lines, 0.5 to 12 pt), and **Text size**;
+- **Export**: the same choices as on the Mac, listed [above](#export);
 - **Opening**: the **Page layout** for documents you open;
 - **App language**, which opens Nabu's page in the Settings app, where you choose the language;
 - Nabu's version, **Rate Nabu**, **Support**, and **Privacy Policy**;

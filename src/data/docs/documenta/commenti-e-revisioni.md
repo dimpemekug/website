@@ -14,7 +14,7 @@ section: "Revisione"
 
 ### Risolvere un commento
 
-Quando una discussione è chiusa, **Risolvi** nella finestra del commento la risolve: il commento resta nel documento, ma il testo non è più evidenziato e nel margine resta un segno grigio. **Riapri** lo riporta tra quelli aperti.
+Quando una discussione è chiusa, **Risolvi** nella finestra del commento la risolve: il commento resta nel documento, ma il testo non è più evidenziato e nel margine resta un segno grigio. **Riapri** lo riporta tra quelli aperti. Sul Mac si modifica, si risolve e si elimina anche con il tasto destro sul testo commentato.
 
 Nel menu **Modifica › Revisioni**:
 

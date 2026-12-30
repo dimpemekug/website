@@ -36,6 +36,16 @@ Recens asks for permission to send notifications, looks for apps in `/Applicatio
 | Adopting apps installed by hand | No | Yes |
 | Cleanup, leftovers, Monitor, startup | Yes | Yes |
 
+### Setting up Homebrew
+
+If Homebrew is missing, the **Set Up Homebrew** guide opens once at first launch. Later you find it under **Set Up Homebrew…** in the catalog, on the Homebrew page and in **Settings › Updates**.
+
+1. **Download Homebrew** gets the official installer, `Homebrew.pkg`, in your browser.
+2. Open the file and follow the steps: macOS asks for the administrator password.
+3. Come back to Recens, which notices Homebrew by itself and checks for updates again.
+
+If you prefer Terminal, **Use Terminal instead** shows the official command to copy. You always install Homebrew yourself: Recens doesn't do it for you.
+
 ## What's in this guide
 
 - [Updating your apps](/en/projects/recens/docs/updating-your-apps) and [Sources and signature checks](/en/projects/recens/docs/sources-and-signature-checks)

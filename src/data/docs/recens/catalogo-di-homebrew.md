@@ -24,6 +24,8 @@ La popolarità è il numero di installazioni fatte con Homebrew, non quello degl
 1. Scegli un'app per vedere la descrizione, la versione, da dove si scarica e la versione di macOS richiesta.
 2. Premi **Installa con Homebrew** e conferma.
 
+Se Homebrew non c'è ancora, **Installa Homebrew…** apre la [guida per installarlo](/progetti/recens/docs#installare-homebrew).
+
 Homebrew la scarica dal sito indicato e la mette in Applicazioni. Se si installa con un pacchetto, macOS chiede la password. Le app che hai già mostrano **Installata**, **Aggiorna** o **Adotta** (vedi [App installate e adozione](/progetti/recens/docs/app-installate-e-adozione)).
 
 Dal menu contestuale puoi copiare il nome Homebrew o il comando di installazione da usare nel Terminale.

@@ -36,6 +36,16 @@ Recens chiede il permesso per le notifiche, cerca le app in `/Applications` e `~
 | Adozione delle app installate a mano | No | Sì |
 | Pulizia, residui, Monitor, avvio | Sì | Sì |
 
+### Installare Homebrew
+
+Se Homebrew non c'è, al primo avvio si apre una volta la guida **Installa Homebrew**. Poi la ritrovi con **Installa Homebrew…** nel catalogo, nella pagina Homebrew e in **Impostazioni › Aggiornamenti**.
+
+1. **Scarica** apre nel browser l'installatore ufficiale, `Homebrew.pkg`.
+2. Apri il file e segui i passi: macOS chiede la password di amministratore.
+3. Torna a Recens, che si accorge da sola di Homebrew e rifà il controllo degli aggiornamenti.
+
+Se preferisci il Terminale, **Usa il Terminale** mostra il comando ufficiale da copiare. Homebrew lo installi sempre tu: Recens non lo fa al posto tuo.
+
 ## Cosa trovi nella guida
 
 - [Aggiornare le app](/progetti/recens/docs/aggiornare-le-app) e [Fonti e controllo delle firme](/progetti/recens/docs/fonti-e-controllo-delle-firme)

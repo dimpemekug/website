@@ -17,7 +17,7 @@ For each app you see its update source, version, size and last use according to 
 - **Recalculate Space** measures the apps again.
 - The filters split apps by source; separate ones show **Adoptable** and **Not Opened Lately**, that is, apps not opened for more than 90 days.
 
-With the checkboxes, or with <kbd>⌘</kbd> click and <kbd>⇧</kbd> click, you select several apps: the **…** menu then acts on all of them.
+With the checkboxes, or with <kbd>⌘</kbd> click and <kbd>⇧</kbd> click, you select several apps. With **Select**, one click on each is enough, in the grid too. The **…** menu and the bar at the bottom act on all of them: you update or [uninstall](/en/projects/recens/docs/uninstalling-and-going-back) them together.
 
 ## Details
 

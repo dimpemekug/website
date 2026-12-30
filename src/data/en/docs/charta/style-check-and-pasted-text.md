@@ -10,7 +10,7 @@ Three aids for rereading what you write, added in Charta 1.3. They're off at fir
 
 ## Style check
 
-**View › Style Check** (<kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Y</kbd>; also in the command palette and in **Settings**, **Style** section) underlines four kinds of words and phrases with dots:
+**View › Style Check** (<kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Y</kbd>; on iPhone and iPad in **More › Writing**; also in the command palette and in **Settings**, **Style** section) underlines four kinds of words and phrases with dots:
 
 - **filler words** that can almost always go ("really", "molto", "davvero");
 - **clichés** ("at the end of the day", "al giorno d'oggi");
@@ -29,10 +29,10 @@ Ignored words are in **Settings › Style › Ignored Words**: **Flag Again** pu
 
 ## Dim pasted text
 
-With **Dim Pasted Text** (on the Mac in the **View** menu; also in the command palette and in the settings, below the **Style** section) text that came from the clipboard looks lighter than what you typed, so you can tell what's yours from what you copied.
+With **Dim Pasted Text** (on the Mac in the **View** menu, on iPhone and iPad in **More › Writing**; also in the command palette and in the settings, below the **Style** section) text that came from the clipboard looks lighter than what you typed, so you can tell what's yours from what you copied.
 
 - Text pasted with **Paste and Match Style** and text rewritten by Writing Tools count as pasted too.
-- Right-click a selection for **Mark as Written by Me** or **Mark as Pasted**. In the command palette, **Mark All as Written by Me** applies to the whole document.
+- Right-click a selection for **Mark as Written by Me** or **Mark as Pasted**. **Mark All as Written by Me** (on the Mac in the **Edit** menu, on iPhone and iPad in **More › Writing**, and in the command palette) applies to the whole document.
 - Charta remembers the pasted parts of each file in the app's own space, not in the file, and follows the note if you rename it. If the file changes in another app, Charta forgets them for that file.
 
 ## Writing Tools

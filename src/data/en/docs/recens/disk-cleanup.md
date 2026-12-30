@@ -6,7 +6,7 @@ order: 8
 section: "Cleanup"
 ---
 
-In **Clean Up Mac › Disk** press **Start Scan**. The scan only reads: it deletes nothing and you can cancel it.
+In **Clean Up Mac › Disk** press **Start Scan**. The scan only reads: it deletes nothing and you can cancel it. The bar shows the percentage and the category Recens is measuring.
 
 ## The three levels
 

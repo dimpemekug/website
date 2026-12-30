@@ -32,9 +32,11 @@ La barra a blocchi sta nella scheda **Pezzi** del [pannello dei dettagli](#il-pa
 | Metti in pausa o riprendi | <kbd>Spazio</kbd>, <kbd>⌘</kbd> <kbd>P</kbd>, menu **Trasferimenti** o menu contestuale |
 | Metti tutti in pausa | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>P</kbd> o il pulsante nella barra degli strumenti |
 | Riprendi tutti | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> |
-| Copia il link | menu contestuale › **Copia link (eD2k)** o **Copia link (BitTorrent)** |
+| Copia il link | menu contestuale › **Copia link (eD2k)** o **Copia link (BitTorrent)**; con più trasferimenti, **Copia … link** |
 | Mostra nel Finder | menu contestuale › **Mostra nel Finder** |
 | Elimina | <kbd>⌫</kbd> o menu contestuale › **Elimina…**, con conferma |
+
+Se selezioni più trasferimenti, pausa, copia del link, Mostra nel Finder ed eliminazione valgono per tutti quelli selezionati e visibili. Un doppio clic apre un file finito, o mostra i dettagli di un download in corso.
 
 **Elimina** toglie il trasferimento dall'elenco; i file già scaricati restano nella cartella.
 
@@ -43,8 +45,12 @@ La barra a blocchi sta nella scheda **Pezzi** del [pannello dei dettagli](#il-pa
 <kbd>⌘</kbd> <kbd>I</kbd>, il pulsante **Dettagli** o **Trasferimenti › Mostra dettagli** aprono un pannello sotto l'elenco per il trasferimento selezionato, con i pulsanti per la pausa, l'eliminazione e la chiusura. Ha tre schede:
 
 - **Pezzi**: **Avanzamento dei pezzi** (quanti pezzi su quanti e percentuale), la barra a blocchi grande, la **Dimensione pezzo** e il conto dei pezzi scaricati, in arrivo e mancanti, con la legenda dei colori. Sotto c'è la **Griglia dei pezzi**: un quadratino per pezzo; passando il mouse si legge il numero del pezzo e il suo stato.
-- **Dettagli**: **Statistiche Trasferimento** (dimensione totale, byte scaricati, velocità in download e upload, tempo stimato) e **Integrità & Rete**. Per BitTorrent: infohash (BTIH), seed connessi e peer totali. Per eD2k: hash MD4, hash AICH se c'è, fonti trovate e attive, posizione in coda. Gli hash si copiano con il pulsante accanto; la cartella di download si apre nel Finder.
-- **Peer**: la tabella dei peer connessi, con **Client Software**, **Indirizzo IP:Porta**, **Stato**, **Velocità ↓**, **Velocità ↑** e **Avanzamento Peer**. Il numero dei peer è nel nome della scheda.
+- **Dettagli**: **Statistiche del trasferimento** (dimensione totale, byte scaricati, velocità in download e upload, tempo stimato) e **Integrità e rete**. Per BitTorrent: infohash (BTIH), seed connessi e peer totali. Per eD2k: hash MD4, hash AICH se c'è, fonti trovate e attive, posizione in coda. Gli hash si copiano con il pulsante accanto; la cartella di download si apre nel Finder.
+- **Peer**: la tabella dei peer connessi, con **Client Software**, **Indirizzo IP:porta**, **Stato**, **Velocità ↓**, **Velocità ↑** e **Avanzamento del peer**. Il numero dei peer è nel nome della scheda.
+
+## I file durante il download
+
+Un download eD2k scrive in un file `nome.HASH.part` nella cartella di destinazione. Quando tutti i pezzi sono verificati, il file prende il suo nome; se nella cartella ce n'è già uno uguale, OmniPeer ne usa uno libero, come «nome (1)», e non sovrascrive nulla. Finché il download è in corso, **Mostra nel Finder** mostra il file `.part`.
 
 ## Quando un download finisce
 

@@ -6,11 +6,11 @@ order: 4
 section: "Ricerca"
 ---
 
-Apri **Cerca file** nella barra laterale, scrivi nel campo di ricerca della barra degli strumenti e premi <kbd>↩</kbd> o **Cerca**.
+Apri **Cerca file** nella barra laterale, scrivi nel campo di ricerca della barra degli strumenti e premi <kbd>↩</kbd> o **Cerca**. Mentre cerca, il pulsante diventa **Interrompi**: ferma la ricerca e tiene i risultati già arrivati.
 
 ## Dove cerca
 
-Sopra i risultati scegli le reti: **Tutte le Reti**, **eD2k + Kad** o **BitTorrent**.
+Sopra i risultati scegli le reti: **Tutte le reti**, **eD2k + Kad** o **BitTorrent**.
 
 - **eD2k + Kad**: la ricerca va al server eD2k a cui sei connesso e ai nodi della rete Kad. Senza server connesso rispondono solo i nodi Kad. Ogni risultato dice da dove arriva (Server eD2k, Kad o entrambi).
 - **BitTorrent**: la rete BitTorrent non ha una ricerca propria; OmniPeer interroga il servizio esterno **apibay.org** via HTTPS. Se il servizio non risponde, compare un avviso e restano i risultati eD2k.
@@ -21,10 +21,10 @@ Il testo che cerchi arriva a questi server e servizi: vedi l'[informativa sulla 
 
 Le colonne sono l'icona della valutazione, **Nome** (con sotto la fonte e il motivo della valutazione), **Dimensione**, **Fonti** e **Rete**. Sotto la tabella:
 
-- **Scarica** aggiunge il file selezionato ai trasferimenti, nella cartella di download predefinita, e apre la sezione **In download**;
+- **Scarica** aggiunge il file selezionato ai trasferimenti, nella cartella di download predefinita, e apre la sezione **In download**. Se il file ha l'etichetta Rischio malware, OmniPeer chiede prima conferma;
 - **Dettagli sicurezza** apre la scheda di valutazione del file.
 
-Il menu contestuale di un risultato ha **Scarica questo file**, **Copia Link P2P** (il link magnet o ed2k), **Dettagli Sicurezza & Analisi** e **Segnala come Spam / Fake**.
+Il menu contestuale di un risultato ha **Scarica questo file**, **Copia link P2P** (il link magnet o ed2k), **Dettagli di sicurezza e analisi** e **Segnala come spam o falso**.
 
 ## Filtri
 
@@ -41,7 +41,7 @@ I filtri attivi compaiono come etichette sotto la barra (per esempio «Almeno 15
 
 ## Filtro anti-spam
 
-Le reti P2P contengono molti file falsi: video che sono programmi, archivi con password, «codec» da installare. OmniPeer valuta ogni risultato con alcune regole sul nome, sulla dimensione e sul numero di fonti e gli dà un'etichetta: **Affidabile**, **Normale**, **Sospetto Fake** o **Rischio Malware**, con un punteggio da 0 a 100.
+Le reti P2P contengono molti file falsi: video che sono programmi, archivi con password, «codec» da installare. OmniPeer valuta ogni risultato con alcune regole sul nome, sulla dimensione e sul numero di fonti e gli dà un'etichetta: **Affidabile**, **Normale**, **Sospetto falso** o **Rischio malware**, con un punteggio da 0 a 100.
 
 Tra i segnali considerati:
 
@@ -55,10 +55,10 @@ Tra i segnali considerati:
 
 Il filtro **Protezione** decide cosa mostrare:
 
-- **Protezione Attiva (Nascondi Spam & Malware)**, la scelta iniziale: nasconde i file con Rischio Malware;
-- **Solo File Verificati (Alta Affidabilità)**: mostra solo i file Affidabili;
-- **Mostra Tutto (Con Etichette di Rischio)**: mostra tutto, con l'etichetta.
+- **Protezione attiva (nascondi spam e malware)**, la scelta iniziale: nasconde i file con Rischio malware;
+- **Solo file verificati (alta affidabilità)**: mostra solo i file Affidabili;
+- **Mostra tutto (con etichette di rischio)**: mostra tutto, con l'etichetta.
 
-Sotto i risultati OmniPeer dice quanti ne ha nascosti; **Mostra** passa a «Mostra Tutto». **Segnala come Spam / Fake** nasconde un risultato dall'elenco della ricerca in corso.
+Sotto i risultati OmniPeer dice quanti ne ha nascosti; **Mostra** passa a «Mostra tutto». **Segnala come spam o falso** nasconde un risultato dall'elenco della ricerca in corso.
 
 Il filtro è una stima basata sui nomi e sui numeri, non un antivirus: non apre i file e non li controlla dopo il download.

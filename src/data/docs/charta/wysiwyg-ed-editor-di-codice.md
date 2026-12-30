@@ -34,7 +34,7 @@ Sul Mac i comandi sono anche nel menu **Vista**: **Mostra anteprima affiancata**
 
 Con **Scorrimento sincronizzato** attivo, testo e anteprima scorrono insieme in entrambe le direzioni. Sul Mac un doppio clic su un blocco dell'anteprima porta il cursore alla sua riga nel testo. Nell'anteprima si spuntano anche le caselle, e i collegamenti `[[nota]]` aprono la nota.
 
-L'anteprima usa uno dei tre stili di **Impostazioni › Anteprima › Stile**: **GitHub**, **Carta** (con grazie, titoli centrati, per i testi lunghi) e **Compatto**. Lo stesso stile vale per l'esportazione in HTML e PDF. L'HTML scritto nei documenti viene mostrato senza script.
+L'anteprima usa uno dei tre stili di **Impostazioni › Anteprima › Stile**: **GitHub**, **Carta** (con grazie, titoli centrati, per i testi lunghi) e **Compatto**. Lo stesso stile vale per l'esportazione in HTML e PDF. L'HTML scritto nei documenti passa solo con i tag e gli attributi di testo e impaginazione: script, fogli di stile e SVG restano fuori.
 
 ## Il selettore della vista
 

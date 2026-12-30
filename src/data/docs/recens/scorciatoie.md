@@ -30,6 +30,8 @@ I due comandi stanno nel menu **Aggiornamenti**.
 | App sopra o sotto | <kbd>↑</kbd> <kbd>↓</kbd> |
 | Aggiungi o togli un'app dalla scelta | <kbd>⌘</kbd> clic |
 | Scegli un intervallo | <kbd>⇧</kbd> clic |
+| Scegli tutte | <kbd>⌘</kbd> <kbd>A</kbd> |
+| Disinstalla le app scelte | <kbd>⌘</kbd> <kbd>⌫</kbd> |
 | Annulla la scelta | <kbd>Esc</kbd> |
 
 ## Residui e Manutenzione

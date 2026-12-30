@@ -26,7 +26,7 @@ Nabu saves to the file you opened. With **Optimize for web** turned on in [Setti
 | **Save as PDF/A for archiving** | Writes a PDF/A-2b, suited to long-term storage: it removes attachments, scripts, and media, and has no password |
 | **Remove hidden information** | Like [Remove Hidden Information](/en/projects/nabu/docs/redacting-and-protecting), but comments stay |
 
-They're all off at first; the ones you always use can be turned on in the Mac settings.
+They're all off at first; the ones you always use can be turned on in [Settings](/en/projects/nabu/docs/settings) (the first four, on Mac, iPhone, and iPad).
 
 **Make accessible** also asks for the **Document Language** (Nabu suggests it) and the **Image Descriptions**, the text VoiceOver reads instead of each image. **Suggest** and **Suggest All** write them with Apple Intelligence on device, from macOS and iOS 27 on models that can look at images. **Declare PDF/UA** marks the file as meeting the accessibility standard, and a list shows what's still missing.
 

@@ -22,7 +22,7 @@ section: "Iniziare"
 - **Nessun account, nessuna telemetria**: niente registrazione, analytics, SDK di terze parti o pubblicità.
 
 ### 2. Dati in SwiftData con schema versionato
-La persistenza usa **SwiftData** con uno schema versionato (`SnippetSchemaV1`–`SnippetSchemaV9`) e un piano di migrazione esplicito (`SnippetMigrationPlan`). Ogni aggiornamento dell'app porta con sé snippet, note, categorie e tag senza perdite.
+La persistenza usa **SwiftData** con uno schema versionato (`SnippetSchemaV1`–`SnippetSchemaV10`) e un piano di migrazione esplicito (`SnippetMigrationPlan`). Ogni aggiornamento dell'app porta con sé snippet, note, categorie e tag senza perdite.
 
 ### 3. Un'interfaccia per ogni dispositivo
 - **Su Mac**: barra laterale con le sezioni, più colonne, comandi nella barra dei menu con scorciatoie da tastiera e impostazioni in una finestra dedicata (<kbd>⌘</kbd> <kbd>,</kbd>).
@@ -37,15 +37,16 @@ Dalle Impostazioni puoi scegliere tra tre stili, che cambiano solo l'aspetto e n
 
 Il tema può essere chiaro, scuro o automatico. Tipografico e Vetro hanno sette colori di accento; il Terminale usa sempre l'ambra e rende al meglio con il tema scuro.
 
-L'interfaccia è disponibile in italiano, inglese, tedesco, spagnolo, francese, portoghese e russo; la lingua si può cambiare dalle Impostazioni senza toccare quella di sistema. In **Impostazioni › Informazioni › Guida all'uso** c'è una guida all'uso dell'app, in italiano e inglese.
+L'interfaccia è disponibile in italiano, inglese, tedesco, spagnolo, francese, portoghese e russo; la lingua si può cambiare dalle Impostazioni senza toccare quella di sistema. In **Impostazioni › Informazioni › Guida all'uso** c'è una guida all'uso dell'app, in italiano e inglese; **Comandi di CodeVault** (<kbd>⌘</kbd> <kbd>?</kbd> su Mac e su iPad con tastiera) elenca scorciatoie, gesti e filtri di ricerca.
 
 ---
 
 ## Flusso di lavoro rapido
 
 1. **Crea uno snippet**: premi <kbd>⌘</kbd> <kbd>N</kbd> (Mac e iPad con tastiera) o tocca `+`. Per una nota usa <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>.
-2. **Scegli il linguaggio**: tra i 20 supportati; per uno snippet nuovo CodeVault prova a riconoscerlo da solo dal codice che scrivi o incolli.
+2. **Scegli il linguaggio**: tra i 32 supportati; per uno snippet nuovo CodeVault prova a riconoscerlo da solo dal codice che scrivi o incolli.
 3. **Organizza**: assegna una categoria e uno o più tag, e fissa in alto gli elementi che usi più spesso.
-4. **Scrivi note**: in Markdown, con la barra sopra la tastiera e i collegamenti `[[Titolo]]` fra note (vedi [Note Markdown e collegamenti](/progetti/codevault/docs/note-markdown-e-collegamenti)).
+4. **Scrivi note**: in Markdown, con la barra sopra la tastiera e i collegamenti `[[Titolo]]` a note e snippet (vedi [Note Markdown e collegamenti](/progetti/codevault/docs/note-markdown-e-collegamenti)).
 5. **Cerca**: la ricerca guarda titoli, descrizioni, codice, testo delle note, categorie e tag, con filtri come `lang:swift` o `tag:cache`.
 6. **Copia, condividi o esporta**: copia il codice con un tocco, condividilo in Markdown o esporta l'intera libreria in JSON o Markdown.
+7. **Usalo dalle altre app**: con il pannello rapido su Mac, il menu Condividi, i widget e i Comandi Rapidi (vedi [Pannello rapido, Condividi, widget e Siri](/progetti/codevault/docs/pannello-rapido-condividi-e-widget)).

@@ -45,7 +45,7 @@ In **Impostazioni › Esportazione**:
 
 ## Copia come testo formattato
 
-**Composizione › Copia come testo formattato** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>C</kbd>; anche nel tasto destro su una selezione e nel riquadro dei comandi) mette negli appunti la selezione, o tutto il documento senza selezione, in tre forme: HTML e RTF per Mail, Pages e Word, con titoli, grassetto ed elenchi, e il Markdown per gli editor di testo. Ogni app prende la forma che preferisce. I collegamenti `[[nota]]` diventano testo.
+**Copia come testo formattato** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>C</kbd>; sul Mac nel menu **Modifica**, ovunque nel tasto destro o nel menu del testo su una selezione e nel riquadro dei comandi) mette negli appunti la selezione, o tutto il documento senza selezione, in tre forme: HTML e RTF per Mail, Pages e Word, con titoli, grassetto ed elenchi, e il Markdown per gli editor di testo. Ogni app prende la forma che preferisce. I collegamenti `[[nota]]` diventano testo.
 
 ## Titolo, autore e lingua
 
@@ -61,7 +61,7 @@ lang: it
 
 ## Citazioni e note incorporate
 
-Con una bibliografia nel front matter, le citazioni `[@chiave]` diventano autore e anno e in fondo compare l'elenco delle fonti, in HTML, PDF, stampa, Word ed EPUB (vedi [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia)). Le note incorporate con `![[nota]]` entrano con il loro testo in HTML, PDF e stampa; in Word ed EPUB resta il nome della nota.
+Con una bibliografia nel front matter, le citazioni `[@chiave]` diventano autore e anno e in fondo compare l'elenco delle fonti, in HTML, PDF, stampa, Word ed EPUB (vedi [Citazioni e bibliografia](/progetti/charta/docs/citazioni-e-bibliografia)). Le note incorporate con `![[nota]]` entrano con il loro testo in HTML, PDF, stampa, Word ed EPUB.
 
 ## Formule, diagrammi e immagini nei file esportati
 

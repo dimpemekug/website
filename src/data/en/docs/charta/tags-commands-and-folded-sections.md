@@ -34,7 +34,7 @@ The context menu of a tag in the **Tags** section has **Show Only Notes with #�
 
 **View › Commands…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd>; on iPhone and iPad in the **More** menu, and <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> with a keyboard) opens a field where you type part of a command's name:
 
-- format, insert, table, view, section and export commands, with their shortcut;
+- format, insert, find, table (including moving and aligning rows and columns), view, text size, section and export commands, on the Mac with their shortcut;
 - the document's headings, to jump to them;
 - in folders, notes and tags too.
 
@@ -51,7 +51,7 @@ The **Charta Commands** guide lists every shortcut and gesture, grouped into **F
 A section runs from a heading to the next heading of the same or a higher level. Folding it hides its text and leaves the heading with "…"; the file doesn't change.
 
 - An arrow next to headings folds and unfolds the section. On the Mac it appears when the pointer passes over the margin; on iPhone and in narrow columns it sits after the text of the heading where the cursor is.
-- On the Mac, in the **View** menu: **Fold Section** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>), **Expand Section** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>), **Fold All Sections** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>) and **Expand All Sections** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>). The same commands are in the right-click menu on a heading and in the command palette.
+- On the Mac, in the **View** menu: **Fold Section** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>), **Expand Section** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>), **Fold All Sections** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd>) and **Expand All Sections** (<kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd>). The same commands are in the right-click menu on a heading and in the command palette; on iPhone and iPad **More › Sections** folds or expands every section.
 - In the **Outline**, headings have the same arrows, and the context menu has **Fold Level N Headings**. Dragging a heading in the Outline moves its whole section; the blank lines between sections stay where they are.
 - Typing inside the hidden part, or pressing Return at the end of the heading, unfolds the section. The cursor never stays hidden: the → key at the end of the heading skips the section.
 

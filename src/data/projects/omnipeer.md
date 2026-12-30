@@ -20,12 +20,13 @@ OmniPeer è un client peer-to-peer per Mac che mette insieme la rete **eD2k** (s
 
 ## Funzionalità principali
 
-- **Un link, qualsiasi rete**: link magnet, link ed2k e file `.torrent`, riconosciuti da soli; i link aperti dal browser arrivano direttamente nell'app, i file `.torrent` si trascinano nella finestra o si aprono dal Finder e dal Dock, e se negli appunti c'è un link OmniPeer lo propone
+- **Un link, qualsiasi rete**: link magnet (anche v2 e ibridi), link ed2k e file `.torrent`, riconosciuti da soli, anche più d'uno insieme; i link aperti dal browser arrivano direttamente nell'app, i file `.torrent` si trascinano nella finestra o si aprono dal Finder e dal Dock, e se negli appunti c'è un link OmniPeer lo propone
 - **Barra a blocchi**: nei dettagli di ogni trasferimento, i pezzi completati, in arrivo, mancanti e quelli che nessuna fonte ha
 - **Dettagli del trasferimento**: griglia di tutti i pezzi, statistiche, peer connessi con il loro client e la loro velocità; per eD2k gli hash MD4 e AICH, da copiare con un clic
-- **Elenco ordinato**: sezioni per stato (in download, in condivisione, completati, in pausa), filtro per rete, pausa e ripresa di uno o di tutti i trasferimenti
+- **Elenco ordinato**: sezioni per stato (in download, in condivisione, completati, in pausa), filtro per rete, pausa e ripresa di un trasferimento, di quelli selezionati o di tutti
 - **Ricerca su più reti**: un solo campo cerca sui server eD2k, su Kad e su BitTorrent, con filtri per tipo, dimensione e numero di fonti
 - **Filtro anti-spam**: nasconde i risultati con segni di file falsi o pericolosi (estensioni doppie, eseguibili con nomi da video, video troppo piccoli) o li mostra con un'etichetta di rischio
+- **File al sicuro**: un download eD2k scarica in un file `.part` e solo alla fine prende il nome vero, senza sovrascrivere un file con lo stesso nome
 - **Server eD2k e rete Kad**: elenco dei server con ping, utenti e file indicizzati, aggiornato da un file `server.met`; stato di Kad, numero di nodi, avvio da un nodo noto o da `nodes.dat`
 - **Porte sul router**: aperte da sole con PCP, NAT-PMP o UPnP, con lo stato di ogni porta e gli avvisi per doppio NAT e CGNAT
 - **BitTorrent senza tracker**: DHT e scambio di peer (PEX), connessioni cifrate

@@ -20,12 +20,13 @@ OmniPeer is a peer-to-peer client for Mac that brings the **eD2k** network (serv
 
 ## Key Features
 
-- **One link, any network**: magnet links, ed2k links and `.torrent` files, detected automatically; links opened in the browser go straight to the app, `.torrent` files can be dropped on the window or opened from the Finder and the Dock, and if there's a link on the clipboard OmniPeer offers it
+- **One link, any network**: magnet links (v2 and hybrid too), ed2k links and `.torrent` files, detected automatically, even several at once; links opened in the browser go straight to the app, `.torrent` files can be dropped on the window or opened from the Finder and the Dock, and if there's a link on the clipboard OmniPeer offers it
 - **Block bar**: in each transfer's details, the completed, incoming and missing pieces, and the ones no source has
 - **Transfer details**: a grid of every piece, statistics, connected peers with their client and speed; for eD2k, the MD4 and AICH hashes, ready to copy with one click
-- **A tidy list**: sections by status (downloading, seeding, completed, paused), a network filter, pause and resume one or all transfers
+- **A tidy list**: sections by status (downloading, seeding, completed, paused), a network filter, pause and resume one transfer, the selected ones or all of them
 - **Search across networks**: one field searches eD2k servers, Kad and BitTorrent, with filters for type, size and number of sources
 - **Anti-spam filter**: hides results with signs of fake or dangerous files (double extensions, executables with video names, videos that are too small) or shows them with a risk label
+- **Safe files**: an eD2k download goes into a `.part` file and takes its real name only at the end, without overwriting a file with the same name
 - **eD2k servers and the Kad network**: a server list with ping, users and indexed files, updated from a `server.met` file; Kad status, node count, bootstrap from a known node or from `nodes.dat`
 - **Router ports**: opened automatically with PCP, NAT-PMP or UPnP, with the state of each port and warnings for double NAT and CGNAT
 - **Trackerless BitTorrent**: DHT and peer exchange (PEX), encrypted connections

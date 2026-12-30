@@ -10,7 +10,7 @@ Tre aiuti per rileggere ciò che scrivi, arrivati con Charta 1.3. Sono spenti al
 
 ## Controllo dello stile
 
-**Vista › Controllo dello stile** (<kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Y</kbd>; anche nel riquadro dei comandi e in **Impostazioni**, sezione **Stile**) sottolinea con dei punti quattro tipi di parole e frasi:
+**Vista › Controllo dello stile** (<kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>Y</kbd>; su iPhone e iPad in **Altro › Scrittura**; anche nel riquadro dei comandi e in **Impostazioni**, sezione **Stile**) sottolinea con dei punti quattro tipi di parole e frasi:
 
 - **riempitivi**, parole che si possono quasi sempre togliere («molto», «davvero», «really»);
 - **frasi fatte** («al giorno d'oggi», «at the end of the day»);
@@ -29,10 +29,10 @@ Le parole ignorate sono in **Impostazioni › Stile › Parole ignorate**: **Seg
 
 ## Testo incollato attenuato
 
-Con **Testo incollato attenuato** (sul Mac nel menu **Vista**; anche nel riquadro dei comandi e nelle impostazioni, sotto la sezione **Stile**) il testo arrivato dagli appunti si vede più chiaro di quello scritto, così distingui ciò che è tuo da ciò che hai copiato.
+Con **Testo incollato attenuato** (sul Mac nel menu **Vista**, su iPhone e iPad in **Altro › Scrittura**; anche nel riquadro dei comandi e nelle impostazioni, sotto la sezione **Stile**) il testo arrivato dagli appunti si vede più chiaro di quello scritto, così distingui ciò che è tuo da ciò che hai copiato.
 
 - Conta come incollato anche il testo incollato con **Incolla e adatta stile** e quello riscritto dagli Strumenti di scrittura.
-- Con il tasto destro su una selezione: **Segna come scritto da me** o **Segna come incollato**. Nel riquadro dei comandi, **Segna tutto come scritto da me** vale per tutto il documento.
+- Con il tasto destro su una selezione: **Segna come scritto da me** o **Segna come incollato**. **Segna tutto come scritto da me** (sul Mac nel menu **Modifica**, su iPhone e iPad in **Altro › Scrittura**, e nel riquadro dei comandi) vale per tutto il documento.
 - Charta ricorda i tratti incollati di ogni file nello spazio dell'app, non nel file, e li segue se rinomini la nota. Se il file cambia in un'altra app, per quel file li dimentica.
 
 ## Strumenti di scrittura

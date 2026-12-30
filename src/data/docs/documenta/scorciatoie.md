@@ -8,7 +8,7 @@ section: "Riferimento"
 
 Oltre a queste valgono le scorciatoie standard di macOS: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>F</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> e così via.
 
-Su iPad con una tastiera valgono le stesse scorciatoie per stili, grassetto, corsivo e sottolineato, allineamento, rientri, elenchi, apice e pedice, commenti, revisioni, Trova avanzato, stampa, Vai alla pagina, Vai indietro e avanti, inspector, Modalità Focus e Comandi di Documenta.
+Su iPad con una tastiera valgono quasi tutte: il menu Formato, tranne Mostra Font, Mostra Colori, Raggruppa e Separa; il menu Inserisci, tranne Tabella…; Trova, Trova avanzato, Incolla e adatta stile, commenti, revisioni e stampa; nella vista Vai alla pagina, Vai indietro e avanti, inspector, Modalità Focus, Macchina da scrivere, Senza pagina e Comandi di Documenta.
 
 La stessa tabella è nell'app: **Aiuto › Comandi di Documenta** (<kbd>⌘</kbd> <kbd>?</kbd>) mostra tasti e gesti divisi per sezione, presi dai menu; sull'iPad si apre anche dal menu «…». Sul Mac **Modifica › Comandi…** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>P</kbd>) cerca qualunque voce dei menu per nome, anche scrivendo solo l'inizio delle parole («tab ins» trova Inserisci › Tabella), e mostra la sua scorciatoia.
 
@@ -20,8 +20,13 @@ La stessa tabella è nell'app: **Aiuto › Comandi di Documenta** (<kbd>⌘</kbd
 | Formato di stampa… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Stampa… | <kbd>⌘</kbd> <kbd>P</kbd> |
 | Comandi… | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
+| Incolla e adatta stile | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> |
 | Incolla come modifiche | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>V</kbd> |
+| Trova… | <kbd>⌘</kbd> <kbd>F</kbd> |
+| Trova successivo · Trova precedente | <kbd>⌘</kbd> <kbd>G</kbd> · <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> |
+| Usa la selezione per trovare | <kbd>⌘</kbd> <kbd>E</kbd> |
 | Trova e sostituisci… | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd> |
+| Mostra ortografia e grammatica · Controlla il documento ora | <kbd>⌘</kbd> <kbd>:</kbd> · <kbd>⌘</kbd> <kbd>;</kbd> |
 | Cerca nel dizionario | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd> |
 | Registra le modifiche | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>E</kbd> |
 
@@ -78,4 +83,4 @@ I nove stili, in ordine: Titolo, Sottotitolo, Intestazione 1–6, Corpo.
 - <kbd>Tab</kbd> e <kbd>⇧</kbd> <kbd>Tab</kbd> all'inizio di una voce di elenco cambiano il livello.
 - <kbd>Invio</kbd> alla fine di un titolo continua con un paragrafo in stile Corpo.
 - Doppio clic nel margine superiore o inferiore: modifica di intestazione e piè di pagina; <kbd>Invio</kbd> o <kbd>Esc</kbd> per chiudere.
-- <kbd>⇧</kbd> o <kbd>⌘</kbd> e clic: aggiunge un oggetto alla selezione; le frecce spostano gli oggetti selezionati.
+- <kbd>⇧</kbd> o <kbd>⌘</kbd> e clic: aggiunge un oggetto alla selezione; le frecce spostano gli oggetti selezionati di 1 punto, con <kbd>⇧</kbd> di 10.

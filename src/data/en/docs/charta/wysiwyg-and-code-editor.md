@@ -34,7 +34,7 @@ On the Mac the commands are also in the **View** menu: **Show Side-by-Side Previ
 
 With **Synchronized Scrolling** on, text and preview scroll together both ways. On the Mac, double-clicking a block in the preview moves the cursor to its line in the text. You can also check boxes in the preview, and `[[note]]` links open the note.
 
-The preview uses one of the three styles in **Settings › Preview › Style**: **GitHub**, **Paper** (serif, centered headings, for long texts) and **Compact**. The same style is used when exporting to HTML and PDF. HTML written in documents is shown without scripts.
+The preview uses one of the three styles in **Settings › Preview › Style**: **GitHub**, **Paper** (serif, centered headings, for long texts) and **Compact**. The same style is used when exporting to HTML and PDF. HTML written in documents only gets through with text and layout tags and attributes: scripts, style sheets and SVG are left out.
 
 ## The view switcher
 

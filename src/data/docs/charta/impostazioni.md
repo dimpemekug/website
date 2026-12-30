@@ -47,7 +47,7 @@ Dettagli in [Widget, Comandi rapidi e condivisione](/progetti/charta/docs/widget
 | Carattere | Sistema, Con grazie (New York), Arrotondato, A spaziatura fissa | Sistema |
 | Dimensione | da 10 a 32 pt sul Mac, da 12 a 30 pt su iPhone e iPad | 16 pt |
 | Interlinea | da 1 a 2 | 1,35 |
-| Larghezza del testo (Mac) | Stretta, Media, Larga, Tutta la finestra | Media |
+| Larghezza del testo | Stretta, Media, Larga, Tutta la finestra | Media |
 | Disegna le formule | formule disegnate o testo | attiva |
 | Disegna i diagrammi Mermaid | diagrammi disegnati o testo | attiva |
 | Mostra sempre il front matter | spenta: compare solo quando il cursore ci arriva | attiva |
@@ -58,9 +58,9 @@ Dettagli in [Widget, Comandi rapidi e condivisione](/progetti/charta/docs/widget
 |---|---|---|
 | Dimensione | da 10 a 28 pt sul Mac, da 11 a 26 pt su iPhone e iPad | 14 pt |
 | Numeri di riga | | attiva |
-| Evidenzia la riga corrente (Mac) | | attiva |
+| Evidenzia la riga corrente | | attiva |
 
-Sul Mac <kbd>⌘</kbd> <kbd>+</kbd> e <kbd>⌘</kbd> <kbd>-</kbd> cambiano insieme le due dimensioni.
+Sul Mac e su iPad con una tastiera <kbd>⌘</kbd> <kbd>+</kbd> e <kbd>⌘</kbd> <kbd>-</kbd> cambiano insieme le due dimensioni.
 
 ## Scrittura
 
@@ -85,10 +85,10 @@ Sul Mac queste opzioni sono nella scheda **Editor**. Dettagli in [Controllo dell
 | Impostazione | Valori | Predefinito |
 |---|---|---|
 | Stile | GitHub, Carta, Compatto | GitHub |
-| Nell'editor di codice (Mac) | Solo editor, Editor e anteprima affiancati, Solo anteprima | affiancati |
+| Nell'editor di codice | Solo editor, Editor e anteprima affiancati, Solo anteprima | affiancati |
 | Scorrimento sincronizzato | | attivo |
 
-Lo stile vale anche per l'esportazione in HTML e PDF. Su iPhone e iPad la disposizione si sceglie con il selettore della vista.
+Lo stile vale anche per l'esportazione in HTML e PDF. La disposizione dell'editor di codice si cambia anche con il selettore della vista.
 
 ### Quick Look
 

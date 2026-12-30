@@ -55,9 +55,9 @@ La sezione **Immagini in PDF** decide cosa succede alle immagini e alle cartelle
 
 In cima alla sezione un'anteprima su una pagina bianca mostra evidenziatore, forme e testo con i colori e le misure scelti, e cambia mentre li modifichi. Sono i valori con cui partono i documenti che apri da quel momento: colori e dimensioni si cambiano per ogni annotazione nella barra Marcatura.
 
-## Esportazione (Mac)
+## Esportazione
 
-I valori con cui parte **Esporta**; si possono cambiare ogni volta.
+Le stesse scelte sul Mac e su iPhone e iPad. Sono i valori con cui parte **Esporta**; si possono cambiare ogni volta.
 
 | Impostazione | All'inizio |
 | :--- | :--- |
@@ -75,6 +75,7 @@ Le **Impostazioni** si aprono da **Impostazioni…** nel menu del titolo di un d
 - **Sincronizza con iCloud**;
 - **Autore**: **Aggiungi il mio nome alle annotazioni** e il nome;
 - **Annotazioni**: l'anteprima, i tre colori, lo **Spessore della linea** (scelto da un elenco con le linee di esempio, da 0,5 a 12 pt) e la **Dimensione del testo**;
+- **Esportazione**: le stesse scelte del Mac, elencate [qui sopra](#esportazione);
 - **Apertura**: la **Disposizione delle pagine** per i documenti che apri;
 - **Lingua dell'app**, che apre la pagina di Nabu nell'app Impostazioni, dove si sceglie la lingua;
 - la versione di Nabu, **Valuta Nabu**, **Supporto** e **Informativa sulla privacy**;

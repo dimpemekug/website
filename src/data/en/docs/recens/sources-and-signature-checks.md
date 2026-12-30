@@ -40,7 +40,7 @@ Some developers release a version gradually. In automatic checks Recens waits fo
 
 ## App Store with mas
 
-`mas` is a command-line tool for the Mac App Store. If you install it with Homebrew, you can turn on **Update with “mas” instead of opening the App Store** in **Settings › Updates**. macOS asks for the administrator password when an update starts. Apps for iPhone and iPad still open in the store.
+`mas` is a command-line tool for the Mac App Store. In **Settings › Updates**, **Install “mas”** installs it with Homebrew and turns on **Update with “mas” instead of opening the App Store**; if you already have it, turn the option on yourself. macOS asks for the administrator password when an update starts. Apps for iPhone and iPad still open in the store.
 
 ## Apps that belong to the administrator
 

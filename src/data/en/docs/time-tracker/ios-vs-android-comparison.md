@@ -8,7 +8,7 @@ section: "Platforms"
 
 ## Two Native Versions
 
-Both versions of Time Tracker have the same hours, rate and VAT calculations and the same backup format, and each closely follows its own platform's conventions. The features of version 1.4.0 for iOS (Undo after a deletion or archiving, Resume from the Last tracked card, past periods in the Dashboard, the project page, quick times when editing an activity) are also in the Android version that follows 2.1.0, along with those of 1.3.0 (the Pomodoro ring, Resume and Duplicate to Today, the activity calendar, comparison and trend). Android also lets you choose the length of a Pomodoro cycle.
+Both versions of Time Tracker have the same hours, rate and VAT calculations and the same backup format, and each closely follows its own platform's conventions. The features of version 1.4.0 for iOS (Undo after a deletion or archiving, Resume from the Last tracked card, past periods in the Dashboard, the project page, quick times when editing an activity) are also in version 2.2 for Android, along with those of 1.3.0 (the Pomodoro ring, Resume and Duplicate to Today, the activity calendar, comparison and trend). Since 1.4.1 you can choose the length of a Pomodoro cycle on iOS too.
 
 ---
 
@@ -16,7 +16,7 @@ Both versions of Time Tracker have the same hours, rate and VAT calculations and
 
 | Feature | Time Tracker for iOS | Time Tracker for Android |
 | :--- | :--- | :--- |
-| **Language and UI** | Swift 6, SwiftUI | Kotlin 2.4, Jetpack Compose |
+| **Language and UI** | Swift 6, SwiftUI | Kotlin 2.5, Jetpack Compose |
 | **Design** | Apple guidelines, choice of accent color | Material 3, dynamic color (Material You) or six accents |
 | **Minimum requirements** | iOS/iPadOS 18.0 or later | Android 7.0 (API 24) or later |
 | **Timer outside the app** | **Live Activity** in the Dynamic Island and on the Lock Screen | **Ongoing notification** with Pause, Resume and Stop |
@@ -26,10 +26,10 @@ Both versions of Time Tracker have the same hours, rate and VAT calculations and
 | **Sync** | iCloud (CloudKit, private database) | None, file backups only |
 | **Large screens** | Collapsible sidebar on iPad (`.sidebarAdaptable`) | Navigation rail and side-by-side panes |
 | **Backup format** | Shared JSON | Shared JSON |
-| **Pomodoro cycle length** | 25 minutes | Your choice, 15 to 90 minutes |
+| **Pomodoro cycle length** | Your choice, 15 to 90 minutes | Your choice, 15 to 90 minutes |
 | **Deleting a project** | With confirmation, can't be undone | Right away, with **Undo** that also restores its hours |
 | **Project page from the Dashboard** | In a sheet, closed with **Done** | A page on top of the Dashboard |
-| **Rate Time Tracker** (About) | App Store rating prompt | Google Play review prompt, or the store listing if it doesn't open |
+| **Rate Time Tracker** (About) | App Store rating prompt | Opens the app's page on Google Play |
 
 ---
 
@@ -37,7 +37,7 @@ Both versions of Time Tracker have the same hours, rate and VAT calculations and
 
 ### Time Tracker for iOS
 - **Live Activity and Dynamic Island**: when you start the timer, the `TimeTrackerWidgets` extension shows the activity, project and elapsed time in the Dynamic Island and on the Lock Screen. The time ticks on its own and the app only updates the Live Activity when something changes (pause, resume, activity or project), without draining the battery.
-- **iCloud sync**: projects and activities sync between iPhone and iPad through your private CloudKit database. A page in Settings shows the sync status and the last error.
+- **iCloud sync**: projects and activities sync between iPhone and iPad through your private CloudKit database. A page in Settings shows the sync status and the last error. If the data on the device and in iCloud differ and the app can't tell which is right, it asks you which to keep.
 - **iPad**: a sidebar that can collapse into a floating bar at the top; dashboard cards spread across several columns.
 
 ### Time Tracker for Android

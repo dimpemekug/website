@@ -68,10 +68,6 @@
       "it": "Commenti su iPhone: il riquadro diviso in aperti e risolti, con autore, testo commentato e le frecce per passare da un commento all'altro",
       "en": "Comments on iPhone: the panel split into open and resolved, with author, commented text and arrows to move from one comment to the next"
     },
-    "08-templates": {
-      "it": "La schermata iniziale su iPad: Nuovo documento, i nove modelli e sotto i documenti con l'anteprima della prima pagina",
-      "en": "The start screen on iPad: New Document, the nine templates and, below, the documents with a preview of their first page"
-    },
     "ipad/01-pages": {
       "it": "Su iPad la struttura a sinistra, le pagine al centro e l'inspector Stile a destra",
       "en": "On iPad, the outline on the left, the pages in the middle and the Style inspector on the right"
@@ -119,6 +115,10 @@
     "ipad/10-dark": {
       "it": "Il saggio su iPad in modalità scura, con la pagina che resta chiara, la struttura e l'inspector Stile",
       "en": "The essay on iPad in dark mode, with the page staying light, the outline and the Style inspector"
+    },
+    "08-equations": {
+      "it": "Un documento su iPad con equazioni, un diagramma di flusso e un grafico a torta di Mermaid disegnati sulla pagina, con la struttura e l'inspector Stile",
+      "en": "A document on iPad with equations, a Mermaid flowchart and pie chart drawn on the page, with the outline and the Style inspector"
     }
   }
 }

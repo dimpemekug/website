@@ -22,14 +22,14 @@ Recens keeps the apps on your Mac up to date. It finds them by itself, works out
 
 - **One list**: updates from every source together, with the version, plus size and release notes when the source publishes them
 - **Update All**: queues the updates, smallest first, and installs them one at a time; major versions are left for you to confirm app by app
-- **App Store**: Recens opens the store page, or updates with the `mas` tool if you have it installed and choose it
+- **App Store**: Recens opens the store page, or updates with the `mas` tool if you choose it; with Homebrew, Recens installs it for you
 - **Signature checks**: a Sparkle update is installed only if its signature matches the developer of the app you already have, and never if the version isn't newer
 - **Go back to the previous version**: before updating with Homebrew or Sparkle, Recens keeps a copy of the app for 3, 7, 14 or 30 days
 - **Background checks**: from every hour to once a day, with notifications; if you like, minor Homebrew updates install by themselves when the app is closed
 - **The Homebrew catalog**: thousands of apps to browse by category, developer, collection and ranking, with what's new in the last 30 days and descriptions you can translate on your Mac
 - **Adoption**: an app you installed by hand can move to Homebrew, which keeps it updated from then on
 - **Installed apps**: size, last use and origin of each one, as a list or a grid, with those not opened for more than 90 days
-- **Thorough uninstalls**: along with the app you remove its related files, which you choose
+- **Thorough uninstalls**: remove one app, or several at once, along with their related files, which you choose
 - **Disk cleanup**: caches, logs, installers and, for developers, files from Xcode and other tools, split into what rebuilds itself, what needs a check and personal files
 - **Leftover files**: what apps you already removed left behind, with the reason Recens lists it; it goes to the Trash and can be put back
 - **Monitor**: CPU, memory, GPU, network, disk, battery, temperatures and fans, also in the menu bar
@@ -38,7 +38,7 @@ Recens keeps the apps on your Mac up to date. It finds them by itself, works out
 - **Private**: no account, and no data sent to the developer
 - **No subscription**: free, with no ads and no in-app purchases
 
-Without Homebrew you still get App Store and Sparkle updates, cleanup and the tools; you can browse the catalog, but installing needs [Homebrew](https://brew.sh).
+Without Homebrew you still get App Store and Sparkle updates, cleanup and the tools; you can browse the catalog, but installing needs [Homebrew](https://brew.sh). A three-step guide explains how to set it up, and Recens finds it without being reopened.
 
 ## Platforms
 

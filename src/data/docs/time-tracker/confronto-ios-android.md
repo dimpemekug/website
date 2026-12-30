@@ -8,7 +8,7 @@ section: "Piattaforme"
 
 ## Due versioni native
 
-Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e lo stesso formato di backup, e ciascuna segue da vicino le convenzioni della propria piattaforma. Le funzioni della versione 1.4.0 per iOS (Annulla dopo un'eliminazione o un'archiviazione, Riprendi dalla scheda Ultima attività, periodi passati nella Dashboard, pagina del progetto, orari rapidi nella modifica di un'attività) sono anche nella versione per Android che segue la 2.1.0, insieme a quelle della 1.3.0 (anello del Pomodoro, Riprendi e Duplica su oggi, calendario attività, confronto e andamento). Android in più permette di scegliere la durata del ciclo del Pomodoro.
+Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e lo stesso formato di backup, e ciascuna segue da vicino le convenzioni della propria piattaforma. Le funzioni della versione 1.4.0 per iOS (Annulla dopo un'eliminazione o un'archiviazione, Riprendi dalla scheda Ultima attività, periodi passati nella Dashboard, pagina del progetto, orari rapidi nella modifica di un'attività) sono anche nella 2.2 per Android, insieme a quelle della 1.3.0 (anello del Pomodoro, Riprendi e Duplica su oggi, calendario attività, confronto e andamento). Dalla 1.4.1 anche su iOS si sceglie la durata del ciclo del Pomodoro.
 
 ---
 
@@ -16,7 +16,7 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 
 | Funzionalità | Time Tracker per iOS | Time Tracker per Android |
 | :--- | :--- | :--- |
-| **Linguaggio e UI** | Swift 6, SwiftUI | Kotlin 2.4, Jetpack Compose |
+| **Linguaggio e UI** | Swift 6, SwiftUI | Kotlin 2.5, Jetpack Compose |
 | **Design** | Linee guida Apple, colore d'accento a scelta | Material 3, colori dinamici (Material You) o sei accenti |
 | **Requisiti minimi** | iOS/iPadOS 18.0 o successivo | Android 7.0 (API 24) o successivo |
 | **Timer fuori dall'app** | **Live Activity** nella Dynamic Island e sulla schermata di blocco | **Notifica continua** con Pausa, Riprendi e Stop |
@@ -26,10 +26,10 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 | **Sincronizzazione** | iCloud (CloudKit, database privato) | Nessuna, solo backup su file |
 | **Schermi grandi** | Barra laterale comprimibile su iPad (`.sidebarAdaptable`) | Barra laterale (*navigation rail*) e riquadri affiancati |
 | **Formato di backup** | JSON comune | JSON comune |
-| **Durata del ciclo Pomodoro** | 25 minuti | A scelta, da 15 a 90 minuti |
+| **Durata del ciclo Pomodoro** | A scelta, da 15 a 90 minuti | A scelta, da 15 a 90 minuti |
 | **Eliminare un progetto** | Con conferma, non si annulla | Subito, con **Annulla** che rimette anche le ore |
 | **Pagina del progetto dalla Dashboard** | In un foglio, chiuso con **Fine** | Una pagina sopra la Dashboard |
-| **Valuta Time Tracker** (Informazioni) | Finestra di valutazione dell'App Store | Finestra di recensione di Google Play, o la scheda dello store se non si apre |
+| **Valuta Time Tracker** (Informazioni) | Finestra di valutazione dell'App Store | Apre la scheda dell'app su Google Play |
 
 ---
 
@@ -37,7 +37,7 @@ Le due versioni di Time Tracker hanno lo stesso calcolo di ore, tariffe e IVA e 
 
 ### Time Tracker per iOS
 - **Live Activity e Dynamic Island**: quando avvii il timer, l'estensione `TimeTrackerWidgets` mostra attività, progetto e tempo trascorso nella Dynamic Island e sulla schermata di blocco. Il tempo scorre da solo e l'app aggiorna la Live Activity solo quando cambia qualcosa (pausa, ripresa, attività o progetto), senza consumare batteria.
-- **Sincronizzazione iCloud**: progetti e attività si sincronizzano tra iPhone e iPad tramite il tuo database privato CloudKit. Una pagina nelle Impostazioni mostra lo stato della sincronizzazione e l'ultimo errore.
+- **Sincronizzazione iCloud**: progetti e attività si sincronizzano tra iPhone e iPad tramite il tuo database privato CloudKit. Una pagina nelle Impostazioni mostra lo stato della sincronizzazione e l'ultimo errore. Se i dati sul dispositivo e su iCloud sono diversi e l'app non può sapere quali valgono, ti chiede quali tenere.
 - **iPad**: barra laterale che si può comprimere in una barra flottante in alto; le schede della dashboard si dispongono su più colonne.
 
 ### Time Tracker per Android

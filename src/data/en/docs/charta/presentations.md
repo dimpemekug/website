@@ -11,7 +11,7 @@ Since Charta 1.3 any document can be shown as full-screen slides, without prepar
 ## Starting a presentation
 
 - **Mac**: **View › Present** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↩</kbd>) starts from the first slide; **View › Present from This Slide** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd>) from the one where the cursor is.
-- **iPhone and iPad**: **Present** in the toolbar's **More** (…) menu. On iPad with a keyboard the Mac shortcuts work too.
+- **iPhone and iPad**: in the toolbar's **More** (…) menu, **Present › From the Beginning** or **From This Slide**. On iPad with a keyboard the Mac shortcuts work too.
 - Everywhere: **Present** and **Present from This Slide** in the command palette.
 
 ## How the document is split

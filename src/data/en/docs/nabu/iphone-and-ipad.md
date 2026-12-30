@@ -10,7 +10,7 @@ Nabu for iPhone and iPad is the same app as on the Mac, with the same documents 
 
 ## Where the commands are
 
-- **Start screen**: the system document browser, with **New Document** (**New Blank PDF**, **New from Clipboard**, **New from Files…**) and **Scan Documents**. On iPad, photos dragged here become a PDF (see [Images to PDF](/en/projects/nabu/docs/images-to-pdf)).
+- **Start screen**: the system document browser, light or dark like the device, with **New Document** (**New Blank PDF**, **New from Clipboard**, **New from Files…**) and **Scan Documents**. On iPad, photos dragged here become a PDF (see [Images to PDF](/en/projects/nabu/docs/images-to-pdf)).
 - **Top bar**: **Undo**, **Redo**, and **Pages** (the thumbnails), always visible; then **Contents** (bookmarks, annotations, attachments, and layers) and the magnifier, in the middle of the bar on iPad and in the **…** menu on iPhone. A tap on the magnifier opens **Find and Replace**; touch and hold it for **Find and Redact** too.
 - **Title menu** (tap the document's name), from the top:
   - a row with **Export…**, **Print…**, and **AirDrop**;
@@ -19,6 +19,7 @@ Nabu for iPhone and iPad is the same app as on the Mac, with the same documents 
   - **Pages**: **Crop Page**, **Trim Margins…**, **Same Page Size…**, **Header and Footer…**, **Watermark…**, and **Page Labels…**;
   - **Protection**: **Password and Permissions…**, **Sign Digitally…**, and **Remove Hidden Information…**;
   - **Properties…**;
+  - **Rename**, to change the file's name;
   - at the bottom **Open in New Window** (iPad), **Recents**, and **Settings…**.
 
   In **Read Only** the items that would change the document don't appear.
@@ -39,7 +40,7 @@ On iPad you can keep several documents in different windows (**Open in New Windo
 | Highlight Fields and Duplicate Across Pages | Yes | No |
 | Form field properties (name, options) | Yes, in the inspector | No |
 | Certificates for digital signatures | Keychain or .p12 file | .p12 file |
-| Share an already-redacted copy | Yes | No |
+| Send an already-redacted copy | With Share and AirDrop | With AirDrop |
 | Export a table from the context menu | Yes | No (use Export › Tables) |
 | Read Aloud with the screen off | — | Yes |
 | Creation and modification dates in Properties | No | Yes |

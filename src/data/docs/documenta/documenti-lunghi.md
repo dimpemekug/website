@@ -12,7 +12,7 @@ section: "Scrittura"
 
 - Un clic porta al titolo.
 - Trascinando un titolo si sposta **il capitolo intero**: il titolo e tutto quello che segue fino al titolo successivo dello stesso livello o più alto.
-- Il menu contestuale ha **Sposta su**, **Sposta giù**, **Alza di livello** e **Abbassa di livello**; cambiando livello si spostano anche i sottotitoli.
+- Il menu contestuale ha **Sposta su**, **Sposta giù**, **Alza di livello** e **Abbassa di livello**; cambiando livello si spostano anche i sottotitoli. Su iPad ci sono gli stessi comandi.
 
 Ogni operazione si annulla in un solo passo.
 
@@ -60,7 +60,7 @@ Le citazioni e la bibliografia da un file BibTeX hanno una pagina loro: [Citazio
 ## Note
 
 - **Nota a piè di pagina** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>) e **Nota di chiusura** dal menu Inserisci.
-- Inserendo una nota si apre un riquadro in cui scriverla, anche formattata; un clic sul numero della nota lo riapre.
+- Inserendo una nota si apre un riquadro in cui scriverla, anche formattata; un clic sul numero della nota, o **Formato › Modifica nota…**, lo riapre.
 - Le note a piè di pagina vanno in fondo alla pagina del richiamo, al massimo per metà pagina; una nota troppo lunga continua sulla pagina seguente. Le note di chiusura vanno dopo il testo.
 - I numeri si contano da soli.
 

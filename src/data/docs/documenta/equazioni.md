@@ -18,7 +18,7 @@ section: "Tabelle e oggetti"
 
 Un comando che Documenta non conosce resta scritto come testo e l'editor lo segnala con **Comandi non riconosciuti**.
 
-Per cambiare un'equazione già nel documento, sul Mac fai doppio clic su di lei; su iPhone e iPad scegli **Modifica equazione** nel menu del testo.
+Per cambiare un'equazione già nel documento, sul Mac fai doppio clic su di lei o scegli **Formato › Modifica equazione…**; su iPhone e iPad scegli **Modifica equazione** nel menu del testo.
 
 ## Nel testo o su una riga da sola
 

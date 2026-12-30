@@ -6,7 +6,7 @@ order: 16
 section: "Riferimento"
 ---
 
-Oltre a queste valgono le scorciatoie standard di macOS: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>F</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> e così via. Su iPad con una tastiera valgono quasi tutte: vedi in fondo.
+Oltre a queste valgono le scorciatoie standard di macOS: <kbd>⌘</kbd> <kbd>N</kbd>, <kbd>⌘</kbd> <kbd>O</kbd>, <kbd>⌘</kbd> <kbd>S</kbd>, <kbd>⌘</kbd> <kbd>Z</kbd>, <kbd>⌘</kbd> <kbd>,</kbd> e così via. Su iPad con una tastiera valgono quasi tutte: vedi in fondo.
 
 Lo stesso elenco, con i gesti, è nell'app: **Aiuto › Comandi di Charta** (<kbd>⌘</kbd> <kbd>?</kbd>) sul Mac, **Impostazioni › Comandi di Charta** su iPhone e iPad.
 
@@ -22,11 +22,18 @@ Lo stesso elenco, con i gesti, è nell'app: **Aiuto › Comandi di Charta** (<kb
 | Apri cartella… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd> |
 | Stampa… | <kbd>⌘</kbd> <kbd>P</kbd> |
 
-## Composizione
+## Modifica
 
 | Comando | Scorciatoia |
 |---|---|
+| Incolla e adatta stile (sempre testo semplice) | <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> |
 | Copia come testo formattato | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>C</kbd> |
+| Trova… | <kbd>⌘</kbd> <kbd>F</kbd> |
+| Trova successivo · precedente | <kbd>⌘</kbd> <kbd>G</kbd> · <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd> |
+| Mostra ortografia e grammatica | <kbd>⌘</kbd> <kbd>:</kbd> |
+| Controlla il documento ora | <kbd>⌘</kbd> <kbd>;</kbd> |
+
+**Trova e sostituisci…** e le voci di **Trasformazioni** non hanno scorciatoia.
 
 ## Formato
 
@@ -70,6 +77,7 @@ Lo stesso elenco, con i gesti, è nell'app: **Aiuto › Comandi di Charta** (<kb
 | Mostra · Nascondi struttura | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>L</kbd> |
 | Mostra · Nascondi proprietà | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd> |
 | Collegamenti in entrata | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> |
+| Mostra · Nascondi barra laterale delle cartelle | <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>S</kbd> |
 | Comandi… | <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>P</kbd> |
 | Ripiega la sezione · Espandi la sezione | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd> · <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd> |
 | Ripiega tutte le sezioni · Espandi tutte le sezioni | <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>[</kbd> · <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>]</kbd> |
@@ -100,7 +108,6 @@ Lo stesso elenco, con i gesti, è nell'app: **Aiuto › Comandi di Charta** (<kb
 | Invio | in un elenco o in una citazione continua il segno; su una voce vuota esce; in una tabella va alla riga sotto |
 | Tab · <kbd>⇧</kbd> Tab | nelle tabelle cella dopo e cella prima; negli elenchi rientro |
 | <kbd>→</kbd> alla fine di un titolo ripiegato | salta la sezione |
-| <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd> | Incolla e adatta stile: sempre testo semplice |
 
 ## Presentazione
 
@@ -113,6 +120,6 @@ Lo stesso elenco, con i gesti, è nell'app: **Aiuto › Comandi di Charta** (<kb
 
 ## iPad con una tastiera
 
-Da Charta 1.3 l'iPad con una tastiera ha le stesse scorciatoie del Mac per **Formato**, **Inserisci**, **Formatta tabella**, **Composizione › Copia come testo formattato**, **Stampa…**, i comandi della vista (**Comandi…**, WYSIWYG o codice, anteprima, struttura, proprietà, **Controllo dello stile**), le sezioni e la presentazione, più, nelle cartelle, <kbd>⌘</kbd> <kbd>T</kbd> (**Vai alla nota**), <kbd>⌘</kbd> <kbd>D</kbd> (**Nota del giorno**) e <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> (**Collegamenti in entrata**). Una scorciatoia esegue lo stesso comando del riquadro dei comandi, dove si vede accanto al nome.
+L'iPad con una tastiera ha le stesse scorciatoie del Mac per **Formato**, **Inserisci**, **Formatta tabella**, **Copia come testo formattato**, **Trova…** (anche successivo e precedente), **Stampa…**, i comandi della vista (**Comandi…**, WYSIWYG o codice, anteprima, struttura, proprietà, **Modalità Focus**, **Macchina da scrivere**, **Controllo dello stile**, dimensione del testo), le sezioni e la presentazione, più, nelle cartelle, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>N</kbd> (**Nuova nota**), <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>G</kbd> (**Grafo delle note**), <kbd>⌘</kbd> <kbd>T</kbd> (**Vai alla nota**), <kbd>⌘</kbd> <kbd>D</kbd> (**Nota del giorno**) e <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>B</kbd> (**Collegamenti in entrata**). Una scorciatoia esegue lo stesso comando del riquadro dei comandi. Quelle della vista, della ricerca, della presentazione e della stampa valgono anche con la tastiera a schermo chiusa e in **Solo anteprima**.
 
-Non ci sono su iPad: **Nuova nota nella cartella**, **Grafo delle note**, **Nuovo da modello…**, **Apri cartella…**, **Benvenuto in Charta**, **Comandi di Charta**, **Ingrandisci testo**, **Riduci testo**, **Dimensione originale** e lo spostamento di righe e colonne delle tabelle. Tieni premuto <kbd>⌘</kbd> per vedere l'elenco dell'app in primo piano.
+Tra le scorciatoie di Charta non ci sono su iPad: **Nuovo da modello…**, **Apri cartella…**, **Benvenuto in Charta**, **Comandi di Charta**, **Incolla e adatta stile**, quelle dell'ortografia, la barra laterale e lo spostamento di righe e colonne delle tabelle. Tieni premuto <kbd>⌘</kbd> per vedere l'elenco dell'app in primo piano.

@@ -13,7 +13,7 @@ From the **Insert** menu:
 - **Text Box**;
 - **WordArt**: a box with curved text;
 - **Shape**: rectangle, rounded rectangle, ellipse, triangle, diamond, hexagon, star, block arrow, callout, line and arrow. You can type inside closed shapes;
-- **Image on Page…**: an image placed freely on the page, unlike **Image…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>I</kbd>), which puts it in the line of text. **Format › Object › Place on Page** moves an in-line image onto the page.
+- **Image on Page…**: an image placed freely on the page, unlike **Image…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>I</kbd>), which puts it in the line of text. **Format › Object › Place on Page** moves an in-line image onto the page; on iPhone and iPad it's in **+ › Objects**.
 
 Every object is anchored to a paragraph: it moves with it if **Move with Text** is on, otherwise it stays put on the page.
 

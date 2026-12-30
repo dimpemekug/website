@@ -17,7 +17,7 @@ Per ogni app vedi la fonte degli aggiornamenti, la versione, la dimensione e l'u
 - **Ricalcola spazio** misura di nuovo le app.
 - I filtri dividono le app per fonte; a parte ci sono **Adottabili** e **Inutilizzate**, cioè quelle non aperte da più di 90 giorni.
 
-Con le caselle, o con <kbd>⌘</kbd> clic e <kbd>⇧</kbd> clic, scegli più app: il menu **…** agisce su tutte insieme.
+Con le caselle, o con <kbd>⌘</kbd> clic e <kbd>⇧</kbd> clic, scegli più app. Con **Scegli** basta un clic su ognuna, anche in griglia. Il menu **…** e la barra in basso agiscono su tutte insieme: le aggiorni o le [disinstalli](/progetti/recens/docs/disinstallare-e-tornare-indietro).
 
 ## I dettagli
 

@@ -15,7 +15,7 @@ Il pannello **Pomodoro** di Time Tracker è un cronometro per le sessioni di lav
 - **Orologio leggibile**: il tempo si legge in minuti e secondi, con le ore solo quando servono (*18:28*, *1:05:12*).
 - **Ancorato all'orologio di sistema**: il tempo trascorso non dipende da un conteggio in memoria ma dall'istante di avvio salvato, quindi resta corretto anche se l'app viene sospesa o chiusa.
 - **Salvataggio come attività**: quando fermi il timer, la sessione viene registrata come attività del progetto scelto, con il nome dell'attività come titolo. Le sessioni sotto il minuto non vengono salvate.
-- **Anello del ciclo**: un anello nel colore del progetto si riempie verso la fine di ogni ciclo, e sotto il tempo compare il ciclo in corso con quanto manca (es. *Pomodoro 1 · mancano 06:31*). Il timer resta un cronometro: registra tutto il tempo trascorso, i cicli servono solo da traguardo. Il ciclo dura 25 minuti; su Android puoi cambiarlo nelle Impostazioni, alla voce **Durata del Pomodoro**: 15, 20, 25, 30, 45, 50, 60 o 90 minuti.
+- **Anello del ciclo**: un anello nel colore del progetto si riempie verso la fine di ogni ciclo, e sotto il tempo compare il ciclo in corso con quanto manca (es. *Pomodoro 1 · mancano 06:31*). Il timer resta un cronometro: registra tutto il tempo trascorso, i cicli servono solo da traguardo. Il ciclo dura 25 minuti; puoi cambiarlo nelle Impostazioni, alla voce **Durata del Pomodoro**: 15, 20, 25, 30, 45, 50, 60 o 90 minuti.
 - **Annulla**: dopo lo stop il pannello mostra *Salvata in* e il nome del progetto, con il pulsante **Annulla**, che elimina l'attività appena salvata.
 
 ---
@@ -41,7 +41,9 @@ Sotto gli orari ci sono gli **orari rapidi**:
 - **Finita adesso** porta la fine al minuto corrente e sposta l'inizio di conseguenza, così la durata non cambia;
 - **15 min**, **30 min**, **1 h** e **2 h** danno all'attività quella durata, lasciando ferma la fine: di solito si registra un lavoro appena concluso.
 
-Quando modifichi un'attività esistente, in fondo alla pagina c'è **Elimina**.
+Spostando l'inizio si sposta anche la fine, e la durata non cambia. Se passi al totale giornaliero e torni indietro, ritrovi gli orari di prima.
+
+Quando modifichi un'attività esistente, in fondo alla pagina c'è **Elimina**. Se chiudi l'editor con modifiche non salvate, l'app chiede se scartarle.
 
 La nuova attività parte dal progetto dell'ultima attività registrata, se è ancora attivo; altrimenti dal primo progetto attivo.
 

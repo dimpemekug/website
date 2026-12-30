@@ -14,7 +14,7 @@ Open Settings with **OmniPeer › Settings…** (<kbd>⌘</kbd> <kbd>,</kbd>) or
 |---|---|---|
 | Theme | System | System, Light or Dark |
 | Language | System | English or Italian; takes effect when the app reopens, with **Reopen Now** |
-| Download Folder | Downloads | **Choose...** opens the Finder |
+| Download Folder | Downloads | **Choose...** opens the Finder; only a folder that exists and can be written to is saved |
 | Prevent the Mac from sleeping during active downloads | on | the Mac doesn't sleep while a download is running |
 | Show a system notification when a file completes | on | the notification is generated on your Mac |
 | Automatically check for updates | on | once a day; **Check Now** checks right away |
@@ -32,11 +32,13 @@ OmniPeer updates itself with Sparkle: when a new version is available, it shows 
 | BitTorrent Port | 6881 |
 | Use UPnP, NAT-PMP or PCP to open ports on the router automatically | on |
 
+The ports must differ from each other and be between 1 and 65535: until all are valid, none is saved. If a port is already used by another app, the engine still starts on a free one and says so here, in **P2P Engine Warnings**.
+
 See [Ports and router](/en/projects/omnipeer/docs/ports-and-router).
 
 ## Bandwidth
 
-**Maximum Download Speed** and **Maximum Upload Speed**, in KB/s; 0 means no limit (the initial value). The download limit applies only to BitTorrent: the eD2k network has none. The upload limit applies to both. Limits take effect right away.
+**Maximum Download Speed** and **Maximum Upload Speed**, in KB/s; 0 means no limit (the initial value). The download limit applies only to BitTorrent: the eD2k network has none. The upload limit is an exact speed on BitTorrent; on eD2k it only reduces the number of slots, that is, how many clients download from you at once. Limits take effect right away.
 
 ## P2P Networks
 
@@ -51,7 +53,9 @@ Encrypted connections use the BitTorrent protocol's encryption (MSE/PE): they ma
 
 ## Restarting the engine
 
-Download folder, ports, automatic opening and networks apply from when the `omnipeerd` engine starts. When you change one, a bar appears at the bottom of the window, "Some changes take effect when the P2P engine restarts", with the **Restart Engine** button. Transfers resume on their own after the restart. Speed limits, theme and notifications don't need a restart.
+Ports, automatic opening and networks apply from when the `omnipeerd` engine starts. When you change one, a bar appears at the bottom of the window, "Some changes take effect when the P2P engine restarts", with the **Restart Engine** button. Transfers resume on their own after the restart. The download folder, speed limits, theme and notifications don't need a restart.
+
+If the engine stops and doesn't start again, the status bar says "P2P engine stopped" and the same bar in Settings shows the reason; **Restart Engine** starts it again. If the download folder is no longer available, for example because the disk is unplugged, files go to the Downloads folder and OmniPeer tells you.
 
 ## Where the data is
 

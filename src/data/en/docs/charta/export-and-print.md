@@ -45,7 +45,7 @@ In **Settings › Export**:
 
 ## Copy as rich text
 
-**Edit › Copy as Rich Text** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>C</kbd>; also in the right-click menu on a selection and in the command palette) puts the selection, or the whole document when nothing is selected, on the clipboard in three forms: HTML and RTF for Mail, Pages and Word, with headings, bold and lists, and the Markdown for text editors. Each app takes the form it prefers. `[[note]]` links become text.
+**Copy as Rich Text** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>C</kbd>; in the **Edit** menu on the Mac, everywhere in the right-click or text menu on a selection and in the command palette) puts the selection, or the whole document when nothing is selected, on the clipboard in three forms: HTML and RTF for Mail, Pages and Word, with headings, bold and lists, and the Markdown for text editors. Each app takes the form it prefers. `[[note]]` links become text.
 
 ## Title, author and language
 
@@ -61,7 +61,7 @@ lang: en
 
 ## Citations and embedded notes
 
-With a bibliography in the front matter, `[@key]` citations become author and year and the list of sources appears at the end, in HTML, PDF, printouts, Word and EPUB (see [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography)). Notes embedded with `![[note]]` are included with their text in HTML, PDF and printouts; in Word and EPUB the note's name stays.
+With a bibliography in the front matter, `[@key]` citations become author and year and the list of sources appears at the end, in HTML, PDF, printouts, Word and EPUB (see [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography)). Notes embedded with `![[note]]` are included with their text in HTML, PDF, printouts, Word and EPUB.
 
 ## Math, diagrams and images in exported files
 

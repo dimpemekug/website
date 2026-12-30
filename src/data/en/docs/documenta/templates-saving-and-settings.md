@@ -8,22 +8,30 @@ section: "Reference"
 
 ## Welcome window and templates
 
-At launch Documenta shows the welcome window: **New Blank Document** and **Open…** on the left, templates and recent documents on the right. Reopen it with **File › New from Template…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>).
+At launch Documenta shows the welcome window: **New Blank Document** and **Open…** on the left, three tabs on the right, **Recent**, **Templates** and **My Templates**. **File › New from Template…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) reopens it on the templates tab. Recent documents are also in **File › Open Recent**.
 
-The ten ready-made templates:
+The sixteen ready-made templates are the same on Mac, iPhone and iPad, in four groups:
 
-| Template | What it contains |
-|---|---|
-| Blank | Start from scratch |
-| Letter | Address and signature |
-| Report | Numbered sections, contents, table |
-| Thesis | Title page, chapters, figures, notes |
-| Notes | Points, ideas and to-dos |
-| Minutes | Agenda, decisions, action items |
-| Manuscript | Standard submission format |
-| Résumé | Experience, education and skills |
-| Quote | Items, calculated totals, terms |
-| Self-Declaration | Declaration in lieu of certificate (Italian *autocertificazione*) |
+| Group | Template | What it contains |
+|---|---|---|
+| Work | Letter | Address and signature |
+| Work | Report | Cover, contents, numbered sections |
+| Work | Minutes | Agenda, decisions, action items |
+| Work | Quote | Items, calculated totals, terms |
+| Work | Résumé | Experience, education and skills |
+| Work | Simple Résumé | One column, for online applications |
+| Work | Self-Declaration | Declaration in lieu of certificate (Italian *autocertificazione*) |
+| Study | Notes | Points, ideas and to-dos |
+| Study | Thesis | Title page, chapters, figures, notes |
+| Study | Manuscript | Standard submission format |
+| Home | Weekly Planner | Plans day by day |
+| Home | Recipe | Ingredients and steps |
+| Home | Travel Journal | Photos, days and memories |
+| Creative | Newsletter | Article, photo and upcoming dates |
+| Creative | Flyer | A full-page event |
+| Creative | Invitation | Weddings, parties and celebrations |
+
+Above the templates you choose the **color**: purple, blue, teal, green, orange or pink, or **Original Colors**, which leaves each template its own. The previews change right away and the choice is remembered. Simple Résumé, Self-Declaration, Thesis and Manuscript are black and white and don't follow the color.
 
 ## Your own templates
 
@@ -31,7 +39,7 @@ The ten ready-made templates:
 
 **Use for New Documents** (in the template's context menu or next to the buttons, in **Settings › Templates**) makes every **File › New** (<kbd>⌘</kbd> <kbd>N</kbd>) start from that template, with its text, styles, page setup and headers; in the list the template is labeled “New documents”. Clearing the choice, or losing the file, brings back the blank document.
 
-On iPhone and iPad, the start screen shows the ready-made templates except Blank (a blank document comes from **New Document**); personal templates are files in the Templates folder, `.dotx` too, and are managed from the start screen, where one can be chosen for new documents: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
+On iPhone and iPad, ready-made and personal templates are in the **Templates** gallery on the start screen; personal templates are files in the Templates folder, `.dotx` too, and you add, rename and delete them in the gallery, where one can be chosen for new documents: see [iPhone and iPad](/en/projects/documenta/docs/iphone-and-ipad).
 
 ## Saving
 
@@ -42,11 +50,12 @@ On iPhone and iPad, the start screen shows the ready-made templates except Blank
 
 ## Writing and proofing
 
-- macOS spelling and grammar checking, automatic correction, an automatic or chosen spelling language.
+- macOS spelling and grammar checking, automatic correction, an automatic or chosen spelling language. The switches are also in **Edit › Spelling and Grammar**, with **Show Spelling and Grammar** (<kbd>⌘</kbd> <kbd>:</kbd>) and **Check Document Now** (<kbd>⌘</kbd> <kbd>;</kbd>).
 - **Check each text in its own language**: text you gave a language (Format › Language) is checked with its own dictionary.
 - **Personal Dictionary**: words you add (right-click › **Add to Personal Dictionary**) are never marked as errors, in any language. The list can be imported and exported.
 - **Substitutions**: smart quotes and dashes, links detected while typing, and **Custom Replacements**: a word or symbol becomes the text you choose when you type a space or punctuation mark after it. <kbd>⌘</kbd> <kbd>Z</kbd> brings back what you typed.
-- **Find and Replace…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): match case, whole words, regular expression, in selection only; formatting can be found and replaced too (paragraph style, bold, italic, underline, highlight). With no text to find, only the formatting is searched. **Select All** selects every match at once, to format, copy or delete them in one go. For a quick search there is the find bar on <kbd>⌘</kbd> <kbd>F</kbd>.
+- **Find and Replace…** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>F</kbd>): match case, whole words, regular expression, in selection only; formatting can be found and replaced too (paragraph style, bold, italic, underline, highlight). With no text to find, only the formatting is searched. **Select All** selects every match at once, to format, copy or delete them in one go. For a quick search there is the find bar on <kbd>⌘</kbd> <kbd>F</kbd>, in **Edit › Find** with **Find Next** and **Find Previous**.
+- **Edit › Paste and Match Style** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>V</kbd>) pastes only the text, in the style of the place you're writing.
 - **Edit › Read Aloud** reads from the selection, or from the cursor to the end, with the system voice for the text's language, or with the voice and speed chosen in **Settings › Writing**; the word being read is highlighted. Typing stops the reading.
 - **Edit › Look Up in Dictionary** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd>).
 

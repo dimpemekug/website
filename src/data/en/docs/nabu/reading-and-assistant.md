@@ -14,7 +14,7 @@ section: "Reading and Comparing"
 
 ## Read Only
 
-**Read Only** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> on the Mac, the **View** section of the title menu on iPhone and iPad) blocks everything that would change the document: handy for reading without worrying about moving something. It turns on by itself for digitally signed files, files that can't be changed, and the **Open PDF Read-Only** Shortcuts action. Extracting or exporting pages still works, because it makes a new file.
+**Read Only** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> on the Mac, the **View** section of the title menu on iPhone and iPad) blocks everything that would change the document: handy for reading without worrying about moving something. It turns on by itself for digitally signed files, files that can't be changed or that Nabu can't read, and the **Open PDF Read-Only** Shortcuts action. Extracting or exporting pages still works, because it makes a new file.
 
 ## Reading view
 
@@ -28,7 +28,7 @@ In the same menu, the **Translation** section translates all the text in the rea
 
 ## Read Aloud
 
-In the reading view, **Read Aloud** starts from what's visible, or from a paragraph with **Read Aloud from Here**. The view follows the paragraph and the word being read. There are **Previous Paragraph**, **Next Paragraph**, **Pause**, and **Stop Reading**; you can also control reading from headphones, media keys, and Control Center.
+In the reading view, **Read Aloud** starts from what's visible, or from a paragraph with **Read Aloud from Here**. The view follows the paragraph and the word being read. There are **Previous Paragraph**, **Next Paragraph**, **Pause**, and **Stop Reading**; you can also control reading from headphones, media keys, and Control Center. On iPhone and iPad it stops music and other sounds.
 
 In **Voice and Speed** choose the **Voice** (the system voice at first) and the **Speed**, from 0.5× to 2×. Nabu remembers them for each document language. Better voices (Enhanced, Premium) are downloaded in the system settings, under Accessibility › Spoken Content.
 

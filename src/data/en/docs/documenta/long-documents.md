@@ -12,7 +12,7 @@ section: "Writing"
 
 - A click takes you to the heading.
 - Dragging a heading moves **the whole chapter**: the heading and everything after it up to the next heading of the same or a higher level.
-- The context menu has **Move Up**, **Move Down**, **Promote** and **Demote**; changing the level moves the subheadings too.
+- The context menu has **Move Up**, **Move Down**, **Promote** and **Demote**; changing the level moves the subheadings too. The same commands are on iPad.
 
 Each operation undoes in a single step.
 
@@ -60,7 +60,7 @@ Citations and a bibliography from a BibTeX file have a page of their own: [Citat
 ## Notes
 
 - **Footnote** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>F</kbd>) and **Endnote** from the Insert menu.
-- Inserting a note opens a box to write it in, with formatting too; clicking the note number reopens it.
+- Inserting a note opens a box to write it in, with formatting too; clicking the note number, or **Format › Edit Note…**, reopens it.
 - Footnotes go at the bottom of the page with the reference, taking up to half the page; a note that's too long continues on the next page. Endnotes go after the text.
 - Numbers count themselves.
 

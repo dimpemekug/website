@@ -14,7 +14,7 @@ section: "Review"
 
 ### Resolving a comment
 
-When a discussion is over, **Resolve** in the comment window resolves it: the comment stays in the document, but its text is no longer highlighted and a grey mark stays in the margin. **Reopen** brings it back among the open ones.
+When a discussion is over, **Resolve** in the comment window resolves it: the comment stays in the document, but its text is no longer highlighted and a grey mark stays in the margin. **Reopen** brings it back among the open ones. On the Mac you can also edit, resolve and delete it by right-clicking the commented text.
 
 In the **Edit › Tracked Changes** menu:
 

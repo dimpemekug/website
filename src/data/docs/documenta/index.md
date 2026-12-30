@@ -24,7 +24,7 @@ Questa guida descrive l'app per Mac; cosa cambia su iPhone e iPad è in [iPhone 
 
 - **Barra degli strumenti**: a destra del titolo, che resta sempre intero, stile di paragrafo, font e dimensione, grassetto, corsivo, sottolineato, colore ed evidenziazione, allineamento, interlinea, rientri, elenchi, tabella, casella di testo, forme e il pulsante <kbd>+</kbd> per gli altri inserimenti; all'estremità destra Trova, Focus e il pulsante dell'inspector. Nelle finestre strette i comandi meno usati passano nel menu <kbd>+</kbd> o restano nell'inspector e nel menu Formato.
 - **Barra laterale** (a sinistra): la **Struttura** dei titoli (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>O</kbd>), rientrati per livello, e l'elenco dei **Commenti** (**Vista › Mostra commenti**). Vedi [Documenti lunghi](/progetti/documenta/docs/documenti-lunghi) e [Commenti e revisioni](/progetti/documenta/docs/commenti-e-revisioni).
-- **Inspector** (a destra, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>): raccoglie testo, paragrafo, pagina, documento e l'oggetto o la tabella selezionati. In **Impostazioni › Aspetto › Disposizione dell'inspector** si sceglie come mostrarlo:
+- **Inspector** (a destra, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>): raccoglie testo, paragrafo, pagina, documento e l'oggetto o la tabella selezionati. Si riapre largo come l'hai lasciato. In **Impostazioni › Aspetto › Disposizione dell'inspector** si sceglie come mostrarlo:
   - **Riquadri** (la scelta iniziale): le schede di Pages con le sezioni in riquadri arrotondati, come su iPad;
   - **Schede**: Stile, Pagina e Documento, come in Pages, più una scheda per la tabella o l'oggetto selezionato;
   - **Sezioni**: una colonna di sezioni da aprire e chiudere;

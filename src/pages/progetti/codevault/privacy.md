@@ -2,7 +2,7 @@
 layout: ../../../layouts/LegalLayout.astro
 title: "Privacy di CodeVault"
 description: "Privacy dell'app CodeVault: quali dati vengono trattati, come funziona la sincronizzazione iCloud e perché lo sviluppatore non riceve alcun dato."
-lastUpdated: 2026-10-12
+lastUpdated: 2026-12-23
 ---
 Questa Informativa sulla Privacy descrive come **CodeVault** tratta i dati.
 
@@ -22,6 +22,9 @@ CodeVault tratta esclusivamente i contenuti che l'utente crea o importa:
 - snippet di codice (titolo, descrizione, codice, linguaggio, categoria, tag)
 - note (titolo, descrizione, contenuto, formato, categoria, tag)
 - elementi nel cestino, conservati per 30 giorni e poi eliminati definitivamente
+- le versioni precedenti di snippet e note (le ultime 20 per elemento)
+- testi, codice e file che l'utente salva dal menu Condividi, importa o trascina nell'app
+- le ricerche salvate
 - le preferenze dell'app: tema, colore di accento, lingua, impostazioni dell'editor, blocco biometrico, sincronizzazione iCloud
 
 ## Raccolta dei dati
@@ -32,13 +35,21 @@ Lo sviluppatore non raccoglie, non riceve, non vende e non condivide dati dell'u
 
 La sincronizzazione iCloud è attiva per impostazione predefinita e può essere disattivata in Impostazioni › Backup e importazione.
 
-Quando è attiva, snippet e note vengono sincronizzati tra i dispositivi dell'utente tramite il **database privato CloudKit** del suo account iCloud, e le preferenze tramite l'archivio chiave-valore di iCloud. Questi dati sono gestiti da Apple secondo la propria informativa sulla privacy e non sono accessibili allo sviluppatore.
+Quando è attiva, snippet, note e le loro versioni precedenti vengono sincronizzati tra i dispositivi dell'utente tramite il **database privato CloudKit** del suo account iCloud, e le preferenze tramite l'archivio chiave-valore di iCloud. Questi dati sono gestiti da Apple secondo la propria informativa sulla privacy e non sono accessibili allo sviluppatore.
 
 Se iCloud non è disponibile, l'app funziona in sola modalità locale.
 
 ## Blocco biometrico
 
 Il blocco con Face ID o Touch ID è facoltativo. L'autenticazione è gestita interamente dal sistema operativo: CodeVault riceve solo l'esito (riuscita o non riuscita) e non ha mai accesso a dati biometrici.
+
+## Spotlight, widget, Comandi Rapidi e Siri
+
+Per la ricerca di sistema e i widget, CodeVault mette a disposizione del sistema operativo, sul dispositivo, solo titoli, descrizioni, tag e linguaggi di snippet e note, mai il codice. Comandi Rapidi e Siri possono leggere il codice di uno snippet solo quando l'utente chiede di copiarlo. Con il blocco dell'app attivo snippet e note non sono disponibili fuori dall'app.
+
+## Condividi
+
+Ciò che l'utente salva in CodeVault dal menu Condividi di un'altra app resta sul dispositivo, in una cartella comune all'app e alla sua estensione, finché l'app non lo importa.
 
 ## Appunti
 
@@ -56,18 +67,19 @@ CodeVault non contiene SDK di analytics, pubblicità, crash reporting o tracciam
 
 CodeVault non condivide dati dell'utente con lo sviluppatore o con terze parti, per nessuna finalità: analytics, pubblicità, profilazione o tracciamento. Se la sincronizzazione iCloud è attiva, i dati restano nell'account iCloud privato dell'utente (vedi «Sincronizzazione iCloud»).
 
-## Dove restano i dati e come cancellarli
+## Conservazione dei dati
 
 L'app salva sul dispositivo, nel proprio contenitore:
 
-- snippet, note ed elementi nel cestino
+- snippet, note, elementi nel cestino e versioni precedenti
+- le bozze degli editor non ancora salvate
 - le preferenze: tema, colore di accento, lingua, impostazioni dell'editor, blocco biometrico, sincronizzazione iCloud
 
-Se la sincronizzazione iCloud è attiva, snippet e note sono conservati anche nel database privato CloudKit dell'utente e le preferenze nell'archivio chiave-valore di iCloud.
+Se la sincronizzazione iCloud è attiva, snippet, note e versioni precedenti sono conservati anche nel database privato CloudKit dell'utente e le preferenze nell'archivio chiave-valore di iCloud.
 
-Per cancellarli:
+## Conservazione e cancellazione
 
-- Gli elementi eliminati finiscono nel cestino e vengono rimossi definitivamente dopo 30 giorni, o subito con "Svuota cestino".
+- Gli elementi eliminati finiscono nel cestino e vengono rimossi definitivamente dopo 30 giorni, o subito con "Svuota cestino". Se la sincronizzazione iCloud è stata disattivata possono restarci più a lungo, finché l'utente non svuota il cestino.
 - Eliminando l'app vengono rimossi i dati locali.
 - I dati sincronizzati in iCloud possono essere eliminati da Impostazioni › [nome utente] › iCloud › Gestisci spazio › CodeVault (iPhone/iPad) o da Impostazioni di Sistema › [nome utente] › iCloud (Mac).
 

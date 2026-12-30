@@ -13,8 +13,8 @@
       "en": "Time entries, with the activity calendar at the top and today's and this week's hours"
     },
     "02-dashboard": {
-      "it": "La dashboard con le ore per progetto, la quota fatturabile e i ricavi",
-      "en": "The dashboard with hours per project, billable share and revenue"
+      "it": "La dashboard del mese, con il totale delle ore, la quota fatturabile, i ricavi e il confronto con il periodo precedente",
+      "en": "The month's dashboard, with total hours, billable share, revenue and the comparison with the previous period"
     },
     "ipad/02-dashboard": {
       "it": "La dashboard del mese, con le frecce per i periodi precedenti, il confronto con il mese prima e le ore per progetto",
@@ -24,21 +24,9 @@
       "it": "La dashboard del mese, con le frecce per i periodi precedenti, il confronto con il mese prima e le ore per progetto",
       "en": "The month's dashboard, with arrows for past periods, the comparison with the month before and hours per project"
     },
-    "02-entries": {
-      "it": "Le attività raggruppate per giorno, con l'aggiunta rapida in cima",
-      "en": "Activities grouped by day, with quick add at the top"
-    },
-    "03-dashboard": {
-      "it": "La dashboard con il grafico dell'andamento e le ore per progetto",
-      "en": "The dashboard with the trend chart and hours per project"
-    },
     "03-project": {
       "it": "La pagina di un progetto, con ore, attività e ricavi in cima e le attività giorno per giorno",
       "en": "A project's page, with hours, activities and revenue at the top and its entries day by day"
-    },
-    "03-timer": {
-      "it": "Il Pomodoro su tablet, con l'anello del ciclo nel colore del progetto",
-      "en": "The Pomodoro on a tablet, with the cycle ring in the project's color"
     },
     "04-editor": {
       "it": "La modifica di un'attività, con «Finita adesso», le durate rapide da 15 minuti a 2 ore ed Elimina",
@@ -48,18 +36,6 @@
       "it": "La modifica di un'attività su iPad, con «Finita adesso» e le durate rapide da 15 minuti a 2 ore",
       "en": "Editing an entry on iPad, with Ended now and quick durations from 15 minutes to 2 hours"
     },
-    "04-new-entry": {
-      "it": "Una nuova attività, con i titoli già usati proposti come suggerimenti",
-      "en": "A new activity, with previously used titles offered as suggestions"
-    },
-    "04-projects": {
-      "it": "L'elenco dei progetti e l'editor con tariffa oraria e IVA",
-      "en": "The project list and the editor with hourly rate and VAT"
-    },
-    "05-dark": {
-      "it": "La dashboard con il tema scuro",
-      "en": "The dashboard in dark mode"
-    },
     "05-pomodoro": {
       "it": "Il Pomodoro, con l'anello del ciclo, il progetto in cui salvare la sessione e le attività",
       "en": "The Pomodoro, with the cycle ring, the project the session is saved to and the activities"
@@ -67,10 +43,6 @@
     "ipad/05-pomodoro": {
       "it": "Il Pomodoro su iPad, con l'anello del ciclo e la barra della sessione in corso in basso",
       "en": "The Pomodoro on iPad, with the cycle ring and the running session's bar at the bottom"
-    },
-    "05-timer": {
-      "it": "Il Pomodoro, con l'anello del ciclo nel colore del progetto, che registra il tempo come attività",
-      "en": "The Pomodoro, with the cycle ring in the project's color, which logs the time as an activity"
     },
     "06-billing": {
       "it": "La modifica di un progetto con tariffa oraria e IVA",
@@ -99,6 +71,18 @@
     "09-dark": {
       "it": "La dashboard con il tema scuro",
       "en": "The dashboard in dark mode"
+    },
+    "06-dark": {
+      "it": "La dashboard con il tema scuro",
+      "en": "The dashboard in dark mode"
+    },
+    "android-tablet/04-editor": {
+      "it": "Su tablet, la modifica di un'attività accanto all'elenco",
+      "en": "On a tablet, editing an entry next to the list"
+    },
+    "android-tablet/05-pomodoro": {
+      "it": "Il Pomodoro su tablet, con l'anello del ciclo, il progetto in cui salvare la sessione e le attività",
+      "en": "The Pomodoro on a tablet, with the cycle ring, the project the session is saved to and the activities"
     }
   }
 }

@@ -11,7 +11,7 @@ Da Charta 1.3 ogni documento si può mostrare come una serie di diapositive a sc
 ## Avviare la presentazione
 
 - **Mac**: **Vista › Presenta** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↩</kbd>) parte dalla prima diapositiva; **Vista › Presenta da questa diapositiva** (<kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>↩</kbd>) da quella dove c'è il cursore.
-- **iPhone e iPad**: **Presenta** nel menu **Altro** (…) della barra. Su iPad con una tastiera valgono le stesse scorciatoie del Mac.
+- **iPhone e iPad**: nel menu **Altro** (…) della barra, **Presenta › Dall'inizio** o **Da questa diapositiva**. Su iPad con una tastiera valgono le stesse scorciatoie del Mac.
 - Ovunque: **Presenta** e **Presenta da questa diapositiva** nel riquadro dei comandi.
 
 ## Come si divide il documento

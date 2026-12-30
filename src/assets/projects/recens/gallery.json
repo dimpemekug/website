@@ -36,7 +36,19 @@
       "it": "Il Monitor con i grafici di CPU, memoria, GPU e rete, più disco, batteria e temperature",
       "en": "The Monitor with CPU, memory, GPU and network graphs, plus disk, battery and temperatures"
     },
-    "10-dark": {
+    "10-downloads": {
+      "it": "La pagina Aggiornamenti durante uno scaricamento, con la percentuale dell'app in corso e le altre in coda",
+      "en": "The Updates page during a download, with the current app's percentage and the others in the queue"
+    },
+    "11-uninstall": {
+      "it": "Il foglio per disinstallare cinque app insieme, con i file collegati di ognuna e lo spazio in tutto",
+      "en": "The sheet for uninstalling five apps at once, with each one's related files and the total space"
+    },
+    "12-homebrew": {
+      "it": "La guida in tre passi per installare Homebrew, aperta sopra il catalogo",
+      "en": "The three-step guide for setting up Homebrew, open over the catalog"
+    },
+    "13-dark": {
       "it": "Le app installate a icone con il tema scuro, con la versione nuova e il pulsante per aggiornare",
       "en": "Installed apps as a grid in dark mode, with the new version and the update button"
     }

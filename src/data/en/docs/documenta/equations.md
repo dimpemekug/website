@@ -18,7 +18,7 @@ section: "Tables and Objects"
 
 A command Documenta doesn't know stays written as text, and the editor points it out under **Unknown commands**.
 
-To change an equation already in the document, double-click it on the Mac; on iPhone and iPad choose **Edit Equation** in the text menu.
+To change an equation already in the document, double-click it on the Mac or choose **Format › Edit Equation…**; on iPhone and iPad choose **Edit Equation** in the text menu.
 
 ## Inline or on its own line
 

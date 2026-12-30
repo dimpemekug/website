@@ -26,7 +26,7 @@ Nabu salva nel file che hai aperto. Con **Ottimizza per il web** acceso nelle [i
 | **Salva come PDF/A per l'archiviazione** | Scrive un PDF/A-2b, adatto alla conservazione: toglie allegati, script e contenuti multimediali e non ha password |
 | **Togli le informazioni nascoste** | Come [Togli informazioni nascoste](/progetti/nabu/docs/oscurare-e-proteggere), ma i commenti restano |
 
-All'inizio sono tutte spente; quelle che usi sempre si accendono nelle impostazioni del Mac.
+All'inizio sono tutte spente; quelle che usi sempre si accendono nelle [impostazioni](/progetti/nabu/docs/impostazioni) (le prime quattro, su Mac, iPhone e iPad).
 
 **Rendi accessibile** chiede anche la **Lingua del documento** (proposta da Nabu) e le **Descrizioni delle immagini**, il testo che VoiceOver legge al posto di ogni immagine. **Suggerisci** e **Suggerisci tutte** le scrivono con Apple Intelligence sul dispositivo, da macOS e iOS 27 sui modelli che sanno guardare le immagini. **Dichiara PDF/UA** segna il file come conforme allo standard per l'accessibilità, e un elenco mostra cosa manca ancora.
 

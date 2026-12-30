@@ -10,18 +10,21 @@ Documenta for iPhone and iPad opens, edits and saves the same documents as the M
 
 ## The start screen
 
-When the app opens you see the **New Document** button, the row of **Templates** and, in a sheet you drag up, the system file browser: recents, shared, iCloud Drive and other services. Documents saved by Documenta show a preview of their first page. The browser opens DOCX, ODT, RTF, Markdown, plain text and `.doc`; documents also open from the Files app. The **Documents** button at the top left brings you back to this screen.
+When the app opens you see the **New Document** and **Templates** buttons and, in a sheet you drag up, the system file browser: recents, shared, iCloud Drive and other services. Documents saved by Documenta show a preview of their first page. The browser opens DOCX, ODT, RTF, Markdown, plain text and `.doc`; documents also open from the Files app. The **Documents** button at the top left brings you back to this screen.
 
 - **New Document** creates a blank document in the new-documents folder and opens it.
 - In the browser, the **Create Document** tile creates a blank document in the folder you're looking at and opens it.
-- Tapping a template creates a new document from it. The start screen has no Blank template, which on the Mac appears in the welcome window: the two commands above already make a blank document.
-- Touching and holding a template shows its first page large, with **Create**. Personal templates also have **Use for New Documents**, **Rename…** and **Delete Template**: deleting a template removes its file, not the documents already created from it.
+- **Templates** opens the gallery with the first page of every template: the sixteen ready-made templates, the same as on the Mac, in four groups (Work, Study, Home, Creative), and **My Templates** below. At the top you choose the color of the color templates. Tapping a template creates a new document from it. The full list is in [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
 
-New documents go in the **Documenta** folder in iCloud Drive or on the device, as Word, OpenDocument or RTF, as you choose in **Settings › New Documents**. Those in the Documenta folder in iCloud Drive show up on the Mac; with **Handoff** a document in iCloud Drive open on one device can be picked up on the other. Saving is automatic.
+The screen is light or dark like the system.
+
+New documents go in the **Documenta** folder in iCloud Drive or on the device, as Word, OpenDocument or RTF, as you choose in **Settings › New Documents**. Those in the Documenta folder in iCloud Drive show up on the Mac; with **Handoff** a document in iCloud Drive open on one device can be picked up on the other. Saving is automatic; if a document can't be saved, Documenta doesn't close it and asks whether to try again (**Try Again**), save a copy elsewhere (**Save a Copy…**) or close it without saving.
 
 ## Personal templates
 
-**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder (DOCX files or Word templates, `.dotx`, which you can copy there from the Files app) and appear on the start screen after the nine ready-made templates, with a preview of their first page. With **Use for New Documents**, in the menu that opens when you touch and hold the template, **New Document** and **Create Document** start from that template instead of a blank document; a checkmark shows it in the row of templates. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
+**Save as Template…** (in the … menu on iPhone, in the title menu on iPad) saves the open document as a template. Personal templates are files in the **Templates** folder inside the new-documents folder (DOCX files or Word templates, `.dotx`) and appear in the gallery after the ready-made templates, with a preview of their first page. **Add…**, at the end of the gallery, copies one or more DOCX or `.dotx` files you already have into your templates.
+
+Touching and holding a personal template opens **Use for New Documents**, **Rename…** and **Delete Template**: deleting a template removes its file, not the documents already created from it. With **Use for New Documents**, **New Document** and **Create Document** start from that template instead of a blank document; in the gallery it is labeled “Used for new documents”. On the Mac, a personal template is instead a document you choose, wherever you keep it: see [Templates, saving and settings](/en/projects/documenta/docs/templates-saving-and-settings).
 
 ## The top bar
 
@@ -29,8 +32,8 @@ To the right of the title are **Undo**, **Redo** (on iPad), the **+** menu for i
 
 The **+** menu has table (with ready-made sizes and **Convert to Table**), image, text box, shape, footnote, comment and equation at the top, and four submenus below:
 
-- **Objects**: WordArt, Image on Page…, Drawing…, Text from Image…, Scan Document…;
-- **Breaks**: page, column, line and section breaks (on a new page or on the same page);
+- **Objects**: WordArt, Image on Page…, **Place on Page** (for an image in the line of text), **Replace Image…**, Drawing…, Text from Image…, Scan Document…;
+- **Breaks**: page, column, line and section breaks (on a new page or on the same page), and the **horizontal line**;
 - **Notes and References**: endnote, link, bookmarks, caption, cross-reference, **Citation…** and **Bibliography** (see [Citations and bibliography](/en/projects/documenta/docs/citations-and-bibliography)), table of figures and table of contents;
 - **Fields and Date**: page number, page count, today's date that updates, date and time, **Form Field**.
 
@@ -47,25 +50,25 @@ A protected Word document has a lock in the top bar, with the protection and **R
 ## Writing on iPhone
 
 - On iPhone the text starts **pageless**, as wide as the screen; the **Pageless** item in the … menu switches to real pages, which you zoom with your fingers. Paper, margins and columns stay in the file even without pages.
-- The **bar above the keyboard** scrolls sideways and has the **+** menu, the table menu (with the cursor in a table), paragraph style, bold, italic, lists and indents, alignment and underline. **Undo** and the button to hide the keyboard always stay visible on the right.
+- The **bar above the keyboard** scrolls sideways and has the **+** menu, the table menu (with the cursor in a table), paragraph style, bold, italic, lists and indents, alignment and underline. The style menu also has **Copy Style**, **Paste Style**, **Clear Formatting** and **Change Case**; the alignment menu has **Move Paragraph Up** and **Down** and **Sort Paragraphs**. **Undo** and the button to hide the keyboard always stay visible on the right.
 - The **text menu** (the one with Copy and Paste) also has **Paste as Changes** when text is selected, **Fill In Field** on a form field and, with text analysis on, the reason for a writing-aid mark. The system also puts Apple Intelligence **Writing Tools** there, and they work on the page as on the Mac.
 
 ## The Format sheet
 
 The **Format** sheet (on iPad, the inspector) has the **Style**, **Page** and **Document** tabs, plus **Table** with the cursor in a table and **Object** with an object selected. It reopens on the last tab you used.
 
-- **Style**: font, size and text style, color, effects (character style, capitals, superscript and subscript, highlight, language), alignment and paragraph direction, lists and indents, line spacing, spacing, tabs, borders and background, drop cap and paragraph style.
+- **Style**: font, size and text style, copying and pasting the style, color, effects (character style, capitals, superscript and subscript, double strikethrough, highlight, language), alignment and paragraph direction, moving and sorting paragraphs, lists (symbol, starting number, numbers like 1.1 below the first level) and indents, line spacing, spacing, tabs, borders and background, drop cap and paragraph style.
 - **Table**: rows and columns, merged cells, cell background and alignment, style, borders, repeated header and **formulas**, also **On Specific Cells…**; see [Tables](/en/projects/documenta/docs/tables).
 - **Object**: text wrap, fill, border, size and rotation, position and order; for text boxes, WordArt's **Curved Text**.
 - **Page**: paper, orientation, margins, including **mirror margins** and a **gutter**, and text columns. From here you open **Header and Footer** (one or three columns, different first page and even pages, page number format and starting number) and **Border, Watermark and More** (automatic hyphenation, line numbers, page border, text or image watermark). The settings apply to the section the cursor is in, as on the Mac.
 - **Document**: pages, words, characters, words and characters in the selection, reading time, word goal and readability; change tracking with the author's name, and **Number Headings**.
 
-In headers and footers the page number and total are written as `{page}` and `{pages}`; with a single column the **Insert Page Number** menu adds them for you, also as **Page N of M**.
+In headers and footers the page number and total are written as `{page}` and `{pages}`; with a single column the **Insert Page Number** menu adds them for you, also as **Page N of M**. While you type in one of these fields, on iPad **+ › Fields and Date** also puts the page number, the total, the date and the time there.
 
 ## iPad like a computer
 
-- Three columns: the **outline** of headings on the left, the pages in the middle, the **inspector** on the right. A chapter collapses and expands from the outline's context menu.
-- With a keyboard, the **menu bar** has the Insert and Format menus, the review commands in the Edit menu, Print and Export As in the File menu, in the View menu **Go to Page…**, **Collapse All Headings** and **Expand All Headings**, **Go Back** and **Go Forward**, Pageless, Typewriter Scrolling, Text Analysis, Focus Mode and page appearance, and in the Help menu **Documenta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>). The same shortcuts as on the Mac work; see [Keyboard shortcuts](/en/projects/documenta/docs/keyboard-shortcuts).
+- Three columns: the **outline** of headings on the left, the pages in the middle, the **inspector** on the right. From the outline's context menu a chapter collapses and expands, moves with **Move Up** and **Move Down**, and changes level with **Promote** and **Demote**.
+- With a keyboard, the **menu bar** has the Insert and Format menus, **Find** and the review commands in the Edit menu, Print and Export As in the File menu, in the View menu **Go to Page…**, **Collapse All Headings** and **Expand All Headings**, **Go Back** and **Go Forward**, Pageless, Typewriter Scrolling, Text Analysis, Focus Mode and page appearance, and in the Help menu **Documenta Commands** (<kbd>⌘</kbd> <kbd>?</kbd>). Shortcuts use the same keys as on the Mac; the ones that work on iPad are listed in [Keyboard shortcuts](/en/projects/documenta/docs/keyboard-shortcuts).
 - On iPad you can open several Documenta windows.
 
 ## Scan, draw, handwrite
@@ -109,7 +112,10 @@ Text recognition happens on the device; photos are picked with the system picker
 | Check Document, text analysis, citations, Paste as Changes | ✓ | ✓ |
 | Word protection and form fields | ✓ | ✓ |
 | Collapsed headings, Go Back and Forward | ✓ | iPad |
-| Ruler, copy and paste style, style editing, image reduction | ✓ | — |
+| Sixteen ready-made templates with a choice of color | ✓ | ✓ |
+| Copy and paste style, clear formatting, move and sort paragraphs | ✓ | ✓ |
+| Moving chapters from the outline | ✓ | iPad |
+| Ruler, style editing, image reduction | ✓ | — |
 | Scanning sheets, text from image, hand drawings | — | ✓ |
 | Menu bar and shortcuts | ✓ | iPad with keyboard |
 | Commands… (search for menu commands) | ✓ | — |

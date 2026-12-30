@@ -12,12 +12,12 @@ La rete eD2k ha due parti che OmniPeer usa insieme: i **server**, a cui ci si co
 
 Apri **Server eD2k** nella barra laterale. Sotto il nome della voce c'è lo stato: «Connesso · nome del server», «Connessione in corso…» o «Non connesso».
 
-La tabella dei server ha le colonne **Stato**, **Nome Server**, **Indirizzo IP:Porta**, **Ping**, **Utenti Online**, **File Indicizzati** e **Descrizione**. Il campo di ricerca della barra degli strumenti filtra l'elenco.
+La tabella dei server ha le colonne **Stato**, **Nome del server**, **Indirizzo IP:porta**, **Ping**, **Utenti online**, **File indicizzati** e **Descrizione**. Il campo di ricerca della barra degli strumenti filtra l'elenco.
 
-- **Connettersi**: seleziona un server e premi **Connetti al Selezionato**, oppure usa **Connetti a questo server** nel menu contestuale. Si è connessi a un solo server alla volta. Se il server non risponde entro 20 secondi, il tentativo si annulla.
+- **Connettersi**: seleziona un server e premi **Connetti al selezionato**, oppure usa **Connetti a questo server** nel menu contestuale. Si è connessi a un solo server alla volta. Se il server non risponde entro 20 secondi, il tentativo si annulla.
 - **Disconnettersi**: **Disconnetti**.
 - **Togliere un server**: menu contestuale › **Rimuovi dalla lista**.
-- **Aggiungere un server a mano**: **Aggiungi Server**, poi nome, indirizzo IP o nome host e porta TCP.
+- **Aggiungere un server a mano**: **Aggiungi server**, poi nome, indirizzo IP o nome host e porta TCP. Anche un link `ed2k://|server|…|/` aperto dal browser aggiunge il server.
 
 ### Aggiornare l'elenco
 
@@ -27,20 +27,20 @@ Al primo avvio, con l'elenco vuoto, OmniPeer scarica da solo il `server.met` pre
 
 ## Rete Kad
 
-Apri **Rete Kad** nella barra laterale. In alto il pulsante **Connetti a Kad** (o **Disconnetti**) accende e spegne Kad: la scelta è la stessa di **Abilita Rete Kademlia** nelle [Impostazioni](/progetti/omnipeer/docs/impostazioni) e riavvia il motore.
+Apri **Rete Kad** nella barra laterale. In alto il pulsante **Connetti a Kad** (o **Disconnetti**) accende e spegne Kad: la scelta è la stessa di **Abilita la rete Kademlia** nelle [Impostazioni](/progetti/omnipeer/docs/impostazioni) e riavvia il motore, dopo una conferma: i trasferimenti si fermano per qualche secondo.
 
 La pagina mostra:
 
-- **Stato Connessione**: Disconnesso, Connessione in corso..., Connesso (Firewalled / LowID) se la porta è chiusa, Connesso (Open / HighID) se è aperta;
-- **Nodi Attivi**: quanti nodi Kad conosce OmniPeer;
+- **Stato della connessione**: Disconnesso, Connessione in corso..., Connesso (Firewalled / LowID) se la porta è chiusa, Connesso (Open / HighID) se è aperta;
+- **Nodi attivi**: quanti nodi Kad conosce OmniPeer;
 - **Porta UDP Kad**: la porta in uso;
-- **Indirizzo IP Pubblico**: noto solo con un server eD2k connesso e la porta aperta.
+- **Indirizzo IP pubblico**: noto solo con un server eD2k connesso e la porta aperta.
 
 Con la porta chiusa Kad funziona lo stesso, ma alcune fonti non possono raggiungerti. Per aprirla vedi [Porte e router](/progetti/omnipeer/docs/porte-e-router); il riquadro **Porte sul router** è in fondo a questa pagina.
 
 ### Bootstrap
 
-Per entrare in Kad servono dei nodi iniziali. OmniPeer salva quelli che conosce e al riavvio li riusa; se sono pochi carica un file `nodes.dat`. Nel riquadro **Inizializzazione (Bootstrap Kad)** puoi farlo anche a mano:
+Per entrare in Kad servono dei nodi iniziali. OmniPeer salva quelli che conosce e al riavvio li riusa; se sono pochi carica un file `nodes.dat`. Nel riquadro **Inizializzazione (bootstrap Kad)** puoi farlo anche a mano:
 
 - **Bootstrap da nodo noto**: scrivi l'IP e la porta UDP di un client Kad e premi **Bootstrap**. I contatti arrivano nei secondi successivi.
 - **Aggiorna nodi da URL (nodes.dat)**: l'indirizzo predefinito è `https://upd.emule-security.org/nodes.dat`; **Scarica** carica i contatti e dice quanti ne ha trovati.

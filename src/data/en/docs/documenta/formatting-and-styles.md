@@ -32,7 +32,7 @@ From the **Format › Font** menu and the Font section of the inspector:
 - **Small Caps** and **All Caps**: the text stays as typed and is shown in capitals. **Change Case** instead really changes the text (UPPERCASE, lowercase, Title Case, Sentence case).
 - **Superscript** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>=</kbd>) and **Subscript** (<kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>-</kbd>), **Bigger** (<kbd>⌘</kbd> <kbd>+</kbd>) and **Smaller** (<kbd>⌘</kbd> <kbd>-</kbd>).
 - Text color, highlight, letter spacing, **Effects** (letter outline and shadow).
-- **Copy Style** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>) and **Paste Style** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>) carry font and paragraph formatting from one place to another; **Clear Formatting** brings the text back to its paragraph style.
+- **Copy Style** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>C</kbd>) and **Paste Style** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>V</kbd>) carry font and paragraph formatting from one place to another; **Clear Formatting** brings the text back to its paragraph style. On iPhone and iPad they are in the Style tab and in the style menu above the keyboard.
 
 ## Paragraph
 

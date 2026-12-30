@@ -1,6 +1,6 @@
 ---
 title: "Uninstalling and going back"
-description: "Removing an app with its related files and restoring the previous version after an update: what goes to the Trash and what is deleted."
+description: "Removing one or more apps with their related files and restoring the previous version after an update: what goes to the Trash and what is deleted."
 project: "recens"
 order: 5
 section: "Your apps"
@@ -19,6 +19,18 @@ Among the related files, those recognized by the app's identifier are already se
 For Homebrew apps there is also **Also remove its settings and support files (zap)**. Be careful: Homebrew deletes these files and they **don't go through the Trash**.
 
 If you already removed an app without Recens, look for what it left in [Leftover files](/en/projects/recens/docs/leftover-files).
+
+## Uninstalling several apps at once
+
+1. In **Installed Apps** press **Select** and click the apps to remove, in the grid too. The checkboxes, <kbd>⌘</kbd> click, <kbd>⇧</kbd> click and <kbd>⌘</kbd> <kbd>A</kbd> work as well.
+2. Press **Uninstall … Apps…** in the bar at the bottom, or <kbd>⌘</kbd> <kbd>⌫</kbd>.
+3. In the confirmation sheet check the apps, and open a row to see its related files. At the bottom you read how many apps and files you are about to remove, and the space they take.
+
+Related files and the zap option follow the same rules as for a single app; zap applies to all the selected Homebrew apps. Apps that are part of macOS are listed as impossible to uninstall.
+
+Apps are removed one at a time, and if one fails the others go on. Those that belong to the administrator are handed to the Finder together, so the password is asked once; casks installed with a package may ask for it on their own. At the end a summary tells you which apps were removed, the space freed or moved to the Trash, and why any app stayed.
+
+In the right column, the unused apps card has a **Choose What to Uninstall…** button: it opens the same sheet with the apps not opened for more than 90 days, none of them selected.
 
 ## Previous versions
 

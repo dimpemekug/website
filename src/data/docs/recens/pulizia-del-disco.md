@@ -6,7 +6,7 @@ order: 8
 section: "Pulizia"
 ---
 
-In **Pulizia del Mac › Disco** premi **Avvia scansione**. La scansione legge soltanto: non elimina niente e si può annullare.
+In **Pulizia del Mac › Disco** premi **Avvia scansione**. La scansione legge soltanto: non elimina niente e si può annullare. La barra mostra la percentuale e la categoria che Recens sta misurando.
 
 ## I tre livelli
 

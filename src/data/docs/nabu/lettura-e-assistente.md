@@ -14,7 +14,7 @@ section: "Leggere e confrontare"
 
 ## Sola lettura
 
-**Sola lettura** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) blocca tutto ciò che cambierebbe il documento: utile per leggere senza paura di spostare qualcosa. Si accende da sola per i file firmati digitalmente, per quelli che non si possono modificare e per l'azione di Comandi Rapidi **Apri PDF in sola lettura**. Estrarre o esportare pagine resta possibile, perché crea un file nuovo.
+**Sola lettura** (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>R</kbd> sul Mac, sezione **Vista** del menu del titolo su iPhone e iPad) blocca tutto ciò che cambierebbe il documento: utile per leggere senza paura di spostare qualcosa. Si accende da sola per i file firmati digitalmente, per quelli che non si possono modificare o che Nabu non sa leggere, e per l'azione di Comandi Rapidi **Apri PDF in sola lettura**. Estrarre o esportare pagine resta possibile, perché crea un file nuovo.
 
 ## Vista di lettura
 
@@ -28,7 +28,7 @@ Nello stesso menu, la sezione **Traduzione** traduce tutto il testo della vista 
 
 ## Leggi ad alta voce
 
-Dalla vista di lettura, **Leggi ad alta voce** parte dal punto visibile, o da un paragrafo con **Leggi ad alta voce da qui**. La vista segue il paragrafo e la parola letti. Ci sono **Paragrafo precedente**, **Paragrafo successivo**, **Pausa** e **Interrompi lettura**; la lettura si comanda anche dalle cuffie, dai tasti multimediali e dal Centro di Controllo.
+Dalla vista di lettura, **Leggi ad alta voce** parte dal punto visibile, o da un paragrafo con **Leggi ad alta voce da qui**. La vista segue il paragrafo e la parola letti. Ci sono **Paragrafo precedente**, **Paragrafo successivo**, **Pausa** e **Interrompi lettura**; la lettura si comanda anche dalle cuffie, dai tasti multimediali e dal Centro di Controllo. Su iPhone e iPad ferma la musica e gli altri suoni.
 
 In **Voce e velocità** scegli la **Voce** (all'inizio la voce di sistema) e la **Velocità**, da 0,5× a 2×. Nabu le ricorda per ogni lingua dei documenti. Le voci migliori (Avanzata, Premium) si scaricano nelle impostazioni di sistema, in Accessibilità › Contenuto letto.
 

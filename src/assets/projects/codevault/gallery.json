@@ -43,6 +43,14 @@
     "10-settings": {
       "it": "Impostazioni: stile, tema, colore accento, lingua, navigazione ed editor",
       "en": "Settings: style, theme, accent colour, language, navigation and editor"
+    },
+    "mac/04-snippet": {
+      "it": "Uno snippet Kotlin su Mac, accanto all'elenco, con evidenziazione della sintassi e numeri di riga",
+      "en": "A Kotlin snippet on Mac, next to the list, with syntax highlighting and line numbers"
+    },
+    "ipad/10-settings": {
+      "it": "Impostazioni su iPad: stile, tema, colore accento, lingua ed editor, con la larghezza della tabulazione",
+      "en": "Settings on iPad: style, theme, accent colour, language and editor, with the tab width"
     }
   }
 }

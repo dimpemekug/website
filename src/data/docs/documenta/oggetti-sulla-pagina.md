@@ -13,7 +13,7 @@ Dal menu **Inserisci**:
 - **Casella di testo**;
 - **WordArt**: una casella con il testo curvo;
 - **Forma**: rettangolo, rettangolo arrotondato, ellisse, triangolo, rombo, esagono, stella, freccia larga, fumetto, linea e freccia. Nelle forme chiuse si può scrivere;
-- **Immagine sulla pagina…**: un'immagine libera sulla pagina, a differenza di **Immagine…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>I</kbd>), che la mette nella riga del testo. **Formato › Oggetto › Metti sulla pagina** sposta sulla pagina un'immagine che era nella riga.
+- **Immagine sulla pagina…**: un'immagine libera sulla pagina, a differenza di **Immagine…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>I</kbd>), che la mette nella riga del testo. **Formato › Oggetto › Metti sulla pagina** sposta sulla pagina un'immagine che era nella riga; su iPhone e iPad è in **+ › Oggetti**.
 
 Ogni oggetto è ancorato a un paragrafo: si sposta con lui se **Si sposta con il testo** è attivo, altrimenti resta fermo sulla pagina.
 

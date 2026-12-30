@@ -81,7 +81,7 @@ Un `!` davanti al collegamento mostra la nota dentro il documento, invece del so
 - `![[Batteria]]`: tutta la nota, senza il front matter;
 - `![[Batteria#Autonomia]]`: solo quella sezione.
 
-Il collegamento deve stare da solo nel suo paragrafo. Nel WYSIWYG la nota compare in un riquadro con il suo titolo; anche l'anteprima, l'esportazione in HTML e PDF, la stampa e le [presentazioni](/progetti/charta/docs/presentazioni) la includono (in Word ed EPUB resta il nome della nota). Il testo si legge dalla nota ogni volta, quindi segue le sue modifiche; nel file resta il collegamento, che un altro editor mostra come tale. Una nota incorporata può incorporarne altre, fino a tre livelli, così due note che si incorporano a vicenda non vanno avanti all'infinito.
+Il collegamento deve stare da solo nel suo paragrafo. Nel WYSIWYG la nota compare in un riquadro con il suo titolo; anche l'anteprima, tutte le esportazioni, la stampa e le [presentazioni](/progetti/charta/docs/presentazioni) la includono. Il testo si legge dalla nota ogni volta, quindi segue le sue modifiche; nel file resta il collegamento, che un altro editor mostra come tale. Una nota incorporata può incorporarne altre, fino a tre livelli, così due note che si incorporano a vicenda non vanno avanti all'infinito.
 
 Nelle cartelle la nota si cerca come per i collegamenti; in un documento aperto da solo, accanto al file. Le note incorporate contano come collegamenti: compaiono nei collegamenti in entrata e si aggiornano quando rinomini la nota.
 

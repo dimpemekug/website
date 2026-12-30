@@ -20,7 +20,7 @@ Switch between the two with <kbd>⌘</kbd> <kbd>E</kbd> or with the view switche
 - **A file**: on the Mac from the welcome window, with **File › Open…** or from Finder; on iPhone and iPad from the Files app or from Charta's launch screen.
 - **A folder**: with **File › Open Folder…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>O</kbd>) on the Mac, or **Open Folder** on the launch screen on iPhone and iPad. The folder becomes a project, with a note tree, search, `[[note]]` links and the graph. See [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes).
 
-On the Mac, at launch, the **Welcome to Charta** window has **New Document**, **Open Folder…** and, on the right, three tabs: **Recent** (recently opened projects and documents), **Templates** and **My Templates**. Reopen it from **Window › Welcome to Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); recent documents are also in **File › Recent Documents**. On iPhone and iPad the launch screen has **New Document**, **Open Folder** and the **Templates** row. See [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
+On the Mac, at launch, the **Welcome to Charta** window has **New Document**, **Open Folder…** and, on the right, three tabs: **Recent** (recently opened projects and documents), **Templates** and **My Templates**. Reopen it from **Window › Welcome to Charta** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>1</kbd>); recent documents are also in **File › Recent Documents**. On iPhone and iPad the launch screen has **New Document**, a menu with a blank document and the templates, and **Open Folder**. See [Templates, daily notes and versions](/en/projects/charta/docs/templates-daily-notes-and-versions).
 
 In folders, notes save themselves shortly after each change. On the Mac, the save status appears under the window title (for example "Saved 2 min ago").
 
@@ -28,7 +28,7 @@ In folders, notes save themselves shortly after each change. On the Mac, the sav
 
 - [WYSIWYG and code editor](/en/projects/charta/docs/wysiwyg-and-code-editor): the two modes, the preview, the heading outline and the status bar
 - [Supported Markdown](/en/projects/charta/docs/supported-markdown): tables, math, diagrams, footnotes, front matter and the other extensions
-- [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing): menus, right-click, lists, tables, paste, word goal, Focus and Typewriter Mode
+- [Formatting, tables and writing](/en/projects/charta/docs/formatting-tables-and-writing): menus, right-click, lists, tables, find and replace, paste, word goal, Focus and Typewriter Mode
 - [Citations and bibliography](/en/projects/charta/docs/citations-and-bibliography): `[@key]` citations from a BibTeX or CSL JSON file
 - [Style check and pasted text](/en/projects/charta/docs/style-check-and-pasted-text): filler words, clichés and repetitions, dimmed pasted text, Writing Tools
 - [Folders and linked notes](/en/projects/charta/docs/folders-and-linked-notes): projects, links, graph, search and images

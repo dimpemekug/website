@@ -24,7 +24,7 @@ This guide describes the Mac app; what changes on iPhone and iPad is in [iPhone 
 
 - **Toolbar**: to the right of the title, which always stays whole, paragraph style, font and size, bold, italic, underline, color and highlight, alignment, line spacing, indents, lists, table, text box, shapes and the <kbd>+</kbd> button for other insertions; at the far right Find, Focus and the inspector button. In narrow windows the less used commands move into the <kbd>+</kbd> menu or stay in the inspector and the Format menu.
 - **Sidebar** (on the left): the **Outline** of headings (<kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>O</kbd>), indented by level, and the list of **Comments** (**View › Show Comments**). See [Long documents](/en/projects/documenta/docs/long-documents) and [Comments and tracked changes](/en/projects/documenta/docs/comments-and-tracked-changes).
-- **Inspector** (on the right, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>): text, paragraph, page, document and the selected object or table. In **Settings › Appearance › Inspector layout** you choose how it looks:
+- **Inspector** (on the right, <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>I</kbd>): text, paragraph, page, document and the selected object or table. It reopens as wide as you left it. In **Settings › Appearance › Inspector layout** you choose how it looks:
   - **Cards** (the initial choice): Pages-style tabs with the sections in rounded cards, as on iPad;
   - **Tabs**: Style, Page and Document, as in Pages, plus a tab for the selected table or object;
   - **Sections**: one column of sections you expand and collapse;

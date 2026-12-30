@@ -10,7 +10,7 @@ Nabu per iPhone e iPad è la stessa app del Mac, con gli stessi documenti e quas
 
 ## Dove stanno i comandi
 
-- **Schermata iniziale**: il browser dei documenti di sistema, con **Nuovo documento** (**Nuovo PDF vuoto**, **Nuovo dagli appunti**, **Nuovo da file…**) e **Scansiona documenti**. Su iPad le foto trascinate qui diventano un PDF (vedi [Immagini in PDF](/progetti/nabu/docs/immagini-in-pdf)).
+- **Schermata iniziale**: il browser dei documenti di sistema, chiaro o scuro come il dispositivo, con **Nuovo documento** (**Nuovo PDF vuoto**, **Nuovo dagli appunti**, **Nuovo da file…**) e **Scansiona documenti**. Su iPad le foto trascinate qui diventano un PDF (vedi [Immagini in PDF](/progetti/nabu/docs/immagini-in-pdf)).
 - **Barra in alto**: **Annulla**, **Ripristina** e **Pagine** (le miniature), sempre in vista; poi **Contenuti** (segnalibri, annotazioni, allegati e livelli) e la lente, al centro della barra su iPad e nel menu **…** su iPhone. Un tocco sulla lente apre **Trova e sostituisci**; tenendola premuta c'è anche **Trova e oscura**.
 - **Menu del titolo** (tocca il nome del documento), dall'alto:
   - una fila con **Esporta…**, **Stampa…** e **AirDrop**;
@@ -19,6 +19,7 @@ Nabu per iPhone e iPad è la stessa app del Mac, con gli stessi documenti e quas
   - **Pagine**: **Ritaglia pagina**, **Rifila margini…**, **Uniforma formato…**, **Intestazione e piè di pagina…**, **Filigrana…** ed **Etichette delle pagine…**;
   - **Protezione**: **Password e permessi…**, **Firma digitalmente…** e **Togli informazioni nascoste…**;
   - **Proprietà…**;
+  - **Rinomina**, per cambiare il nome del file;
   - in fondo **Apri in una nuova finestra** (iPad), **Recenti** e **Impostazioni…**.
 
   In **Sola lettura** le voci che cambierebbero il documento non compaiono.
@@ -39,7 +40,7 @@ Su iPad puoi tenere più documenti in finestre diverse (**Apri in una nuova fine
 | Evidenzia campi e Duplica sulle pagine | Sì | No |
 | Proprietà dei campi dei moduli (nome, opzioni) | Sì, nell'inspector | No |
 | Certificati per la firma digitale | Portachiavi o file .p12 | File .p12 |
-| Condividi una copia già oscurata | Sì | No |
+| Manda una copia già oscurata | Con Condividi e AirDrop | Con AirDrop |
 | Esporta una tabella dal menu contestuale | Sì | No (con Esporta › Tabelle) |
 | Lettura ad alta voce a schermo spento | — | Sì |
 | Date di creazione e modifica in Proprietà | No | Sì |

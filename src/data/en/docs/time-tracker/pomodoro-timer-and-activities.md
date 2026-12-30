@@ -15,7 +15,7 @@ Time Tracker's **Pomodoro** panel is a stopwatch for focused work sessions:
 - **Easy-to-read clock**: the time shows minutes and seconds, with hours only when needed (*18:28*, *1:05:12*).
 - **Anchored to the system clock**: elapsed time doesn't depend on an in-memory count but on the saved start time, so it stays correct even if the app is suspended or closed.
 - **Saved as an activity**: when you stop the timer, the session is logged as an activity on the chosen project, with the activity name as its title. Sessions shorter than a minute aren't saved.
-- **Cycle ring**: a ring in the project's color fills up toward the end of each cycle, and below the time you see the current cycle and how long is left (e.g. *Pomodoro 1 · 06:31 left*). The timer is still a stopwatch: it logs all the elapsed time, and the cycles are only a goal to aim for. A cycle lasts 25 minutes; on Android you can change it in Settings under **Pomodoro length**: 15, 20, 25, 30, 45, 50, 60 or 90 minutes.
+- **Cycle ring**: a ring in the project's color fills up toward the end of each cycle, and below the time you see the current cycle and how long is left (e.g. *Pomodoro 1 · 06:31 left*). The timer is still a stopwatch: it logs all the elapsed time, and the cycles are only a goal to aim for. A cycle lasts 25 minutes; you can change it in Settings under **Pomodoro length**: 15, 20, 25, 30, 45, 50, 60 or 90 minutes.
 - **Undo**: after you stop, the panel shows *Saved to* and the project name, with an **Undo** button that deletes the activity that was just saved.
 
 ---
@@ -41,7 +41,9 @@ Below the times are the **quick times**:
 - **Ended now** moves the end to the current minute and shifts the start with it, so the duration stays the same;
 - **15 min**, **30 min**, **1 hr** and **2 hr** give the activity that duration and keep the end where it is: you usually log work you've just finished.
 
-When you edit an existing activity, **Delete** is at the bottom of the page.
+Moving the start moves the end too, so the duration doesn't change. If you switch to the daily total and back, you find the previous times again.
+
+When you edit an existing activity, **Delete** is at the bottom of the page. If you close the editor with unsaved changes, the app asks whether to discard them.
 
 A new activity starts on the project of the last activity you logged, if it's still active; otherwise on the first active project.
 

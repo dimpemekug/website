@@ -1,6 +1,6 @@
 ---
 title: "Note Markdown e collegamenti"
-description: "Come si scrivono le note Markdown in CodeVault: barra sopra la tastiera, tabelle, menu dell'editor, anteprima, PDF e collegamenti fra note con [[Titolo]]."
+description: "Come si scrivono le note Markdown in CodeVault: barra sopra la tastiera, tabelle, menu dell'editor, anteprima, PDF e link a note e snippet con [[Titolo]]."
 project: "codevault"
 order: 3
 section: "Funzionalità"
@@ -53,9 +53,9 @@ Tieni premuto nel testo (clic destro su Mac). A seconda di dove sei, il menu pro
 
 ---
 
-## Collegamenti fra note
+## Collegamenti a note e snippet
 
-Nelle note Markdown colleghi una nota all'altra scrivendo il titolo fra doppie parentesi quadre:
+Nelle note Markdown colleghi un'altra nota o uno snippet scrivendone il titolo fra doppie parentesi quadre:
 
 | Scrivi | Ottieni |
 | :--- | :--- |
@@ -64,13 +64,13 @@ Nelle note Markdown colleghi una nota all'altra scrivendo il titolo fra doppie p
 | `[[Release Runbook\|il runbook]]` | un collegamento alla nota che mostra «il runbook» |
 | `[[#Build]]` | un salto al titolo *Build* della stessa nota |
 
-- **Mentre scrivi**: dopo `[[` compaiono i titoli delle altre note, sopra la tastiera su iPhone e iPad e nella lista dei completamenti su Mac; dopo `[[#` compaiono i titoli della nota aperta.
-- **Nell'anteprima**: un tocco sul collegamento apre la nota. Se la nota non esiste il collegamento si vede rotto, e torna a funzionare quando crei una nota con quel titolo.
+- **Mentre scrivi**: dopo `[[` compaiono i titoli delle altre note e degli snippet, sopra la tastiera su iPhone e iPad e nella lista dei completamenti su Mac; dopo `[[#` compaiono i titoli della nota aperta.
+- **Nell'anteprima**: un tocco sul collegamento apre la nota o lo snippet. Se non esiste niente con quel titolo il collegamento si vede rotto, e torna a funzionare quando crei una nota con quel titolo.
 - **Collegata da**: in fondo a ogni nota c'è l'elenco delle note che rimandano a lei, con la riga del collegamento.
 
 Da sapere:
 
 - Il titolo si confronta senza badare a maiuscole, accenti e spazi ai bordi: `[[release runbook]]` va bene.
-- I collegamenti valgono fra note, non verso gli snippet.
+- Se una nota e uno snippet hanno lo stesso titolo, si apre la nota.
 - Dentro i blocchi di codice `[[…]]` resta testo.
-- Se rinomini una nota, i collegamenti nelle altre non cambiano da soli: vanno aggiornati a mano.
+- Se rinomini una nota o uno snippet, i collegamenti nelle note si aggiornano da soli. Restano com'erano se il vecchio titolo appartiene ancora a un'altra nota.

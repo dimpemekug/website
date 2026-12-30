@@ -16,7 +16,7 @@ Le reti P2P funzionano meglio se gli altri client possono collegarsi a te. Per q
 | Porta UDP Kad | 4672 | rete Kad |
 | Porta BitTorrent | 6881 | connessioni BitTorrent e DHT |
 
-Si cambiano in **Impostazioni › Connessione & Porte**. Le nuove porte valgono dopo **Riavvia motore**: vedi [Impostazioni](/progetti/omnipeer/docs/impostazioni).
+Si cambiano in **Impostazioni › Connessione e porte**. Le nuove porte valgono dopo **Riavvia motore**: vedi [Impostazioni](/progetti/omnipeer/docs/impostazioni).
 
 ## Apertura automatica
 

@@ -14,6 +14,8 @@ Un riquadro nero disegnato sopra un testo lo nasconde alla vista, ma il testo re
 
 - **Strumento Oscura** (sezione **Oscura** della barra Marcatura sul Mac, pulsante **Oscura** su iPhone e iPad): trascina sulle aree da togliere; su iPhone e iPad un tocco su una parola la segna.
 - **Trova e oscura…** (sul Mac nel menu **Strumenti**; su iPhone e iPad tieni premuta la lente nella barra in alto, o toccala con lo strumento Oscura acceso): cerca parole e frasi così come sono scritte, con **Maiuscole e minuscole** e **Solo parole intere**. In **Trova anche** puoi far cercare a Nabu **Indirizzi email**, **Numeri di telefono**, **IBAN** (con il controllo delle cifre) e **Codici fiscali**. **Segna da oscurare** segna i risultati. Le pagine senza testo (scansioni non riconosciute) non si possono cercare e vengono elencate.
+  - **Dove cerca**: nel testo delle pagine, nei campi compilati, nelle caselle di testo e nei commenti con le loro risposte. Trova anche ciò che è diviso tra due righe o tra due pagine.
+  - **Cosa non può coprire**: se la parola o il dato è anche nei segnalibri, nelle proprietà del documento o in commenti e campi nascosti, il foglio avvisa «Si trova anche dove l'oscuramento non arriva» e dice dove: lì va cambiato o tolto a mano.
 - **Oscura pagine** segna pagine intere, compresa la parte nascosta dal ritaglio; su iPhone e iPad scegli le pagine in **Pagine intere**.
 
 Le aree segnate non cambiano ancora il documento: puoi controllarle, spostarle o toglierle.
@@ -29,11 +31,11 @@ Per le aree segnate scegli il **Colore di riempimento** (nero, grigio, bianco, r
 - toglie i caratteri toccati dall'area, anche solo in parte;
 - toglie i disegni che stanno dentro l'area, e dai disegni più grandi solo la parte coperta;
 - rende neri nel file i pixel delle immagini sotto l'area;
-- toglie le annotazioni che toccano l'area.
+- toglie le annotazioni che toccano l'area, con le loro risposte.
 
 Il resto della pagina resta testo vero, che si cerca e si copia. Se in un caso particolare Nabu non riesce a togliere solo la parte coperta, quella pagina diventa un'immagine a 200 dpi e il suo testo non si può più selezionare.
 
-Anche prima di applicare, Esporta, Estrai pagine e le altre uscite producono una copia già oscurata. Sul Mac, **Condividi** manda una copia oscurata senza cambiare il documento aperto.
+Anche prima di applicare, Esporta, Estrai pagine, la stampa e le altre uscite producono una copia già oscurata. **Invia con AirDrop…** e, sul Mac, **Condividi** mandano una copia oscurata senza cambiare il documento aperto.
 
 ## Togli informazioni nascoste
 

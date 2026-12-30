@@ -53,20 +53,20 @@
       "en": "Saved articles, available even offline"
     },
     "04-categorie": {
-      "it": "Le categorie: tutte le rubriche di pt39.it",
-      "en": "Categories: all of pt39.it's columns"
+      "it": "Le categorie: le rubriche di pt39.it, ognuna con la sua icona colorata e il numero di articoli",
+      "en": "Categorie (categories): pt39.it's columns, each with its own colored icon and article count"
     },
     "05-ricerca": {
-      "it": "La ricerca tra gli articoli",
-      "en": "Searching the articles"
+      "it": "I risultati della ricerca «castagna» tra gli articoli",
+      "en": "Search results for «castagna» (chestnut) across the articles"
     },
     "05-impostazioni": {
-      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile e colori",
-      "en": "Settings: new-article alerts, theme, style and colors"
+      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile, colore accento e colore della sezione",
+      "en": "Settings: new-article alerts, theme, style, accent color and section color"
     },
     "06-impostazioni": {
-      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile e colori",
-      "en": "Settings: new-article alerts, theme, style and colors"
+      "it": "Impostazioni: avvisi dei nuovi articoli, tema, stile, colore accento e colore della sezione",
+      "en": "Settings: new-article alerts, theme, style, accent color and section color"
     },
     "06-home-tema-scuro": {
       "it": "La home con il tema scuro",

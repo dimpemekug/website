@@ -35,6 +35,8 @@ Open the settings with <kbd>⌘</kbd> <kbd>,</kbd> or from **Settings** at the b
 | Show formulae (command-line tools) | On |
 | Update with “mas” instead of opening the App Store | Off |
 
+If `mas` is missing and you have Homebrew, there is also **Install “mas”** here; if Homebrew is missing, **Set Up Homebrew…**.
+
 With **Manually** Recens checks only when it opens or when you ask.
 
 ## Apps

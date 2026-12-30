@@ -13,7 +13,7 @@ Charta ha due tipi di modelli: quelli per un **documento nuovo**, nel benvenuto,
 Charta ha dieci modelli pronti, scritti nella lingua dell'app e con la data di oggi: **Vuoto**, **Appunti**, **Riunione**, **Diario** (con un obiettivo di parole), **Progetto**, **Articolo** (con front matter e sommario `[TOC]`), **README**, **Da fare**, **Lettera** e **Studio**.
 
 - **Mac**: la finestra **Benvenuto in Charta** ha tre schede, **Recenti**, **Modelli** e **I tuoi modelli**. Un clic su un modello apre un documento nuovo senza titolo con quel testo. **Archivio › Nuovo da modello…** (<kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>N</kbd>) apre il benvenuto sulla scheda dei modelli.
-- **iPhone e iPad**: nella schermata iniziale, sotto **Nuovo documento** e **Apri cartella**, c'è la fila **Modelli** con le miniature dei modelli (tranne **Vuoto**: per quello c'è **Nuovo documento**). Un tocco crea il documento.
+- **iPhone e iPad**: nella schermata iniziale **Nuovo documento** apre un menu con **Documento vuoto**, gli ultimi quattro modelli pronti che hai usato (all'inizio **Appunti**, **Riunione**, **Diario** e **Da fare**), il sottomenu **I tuoi modelli**, se ne hai, e **Tutti i modelli…**. Quest'ultima voce apre la galleria **Modelli**, con le miniature di quelli pronti e dei tuoi: un tocco crea il documento.
 
 ### I tuoi modelli
 
@@ -21,7 +21,7 @@ Un tuo modello è un normale file Markdown che resta dove l'hai salvato: Charta 
 
 - **Salva come modello…** salva il testo del documento aperto in un file nuovo e lo aggiunge ai modelli. Sul Mac è nel menu **Archivio**, su iPhone e iPad nel menu **Altro** (…) della barra; c'è anche nel riquadro dei comandi.
 - **Mac**: nella scheda **I tuoi modelli**, **Aggiungi modello…** aggiunge file Markdown che hai già. Con il tasto destro su un modello: **Nuovo documento**, **Mostra nel Finder** e **Togli dall'elenco**.
-- **iPhone e iPad**: in fondo alla fila dei modelli, **Aggiungi…** sceglie i file dall'app File. Tenendo premuto un tuo modello compare **Togli dai modelli**.
+- **iPhone e iPad**: in fondo alla galleria, sotto **I tuoi modelli**, **Aggiungi…** sceglie i file dall'app File. Tenendo premuto un tuo modello compare **Togli dai modelli**.
 
 Togliere un modello dall'elenco non cancella il file.
 
