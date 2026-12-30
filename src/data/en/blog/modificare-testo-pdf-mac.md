@@ -6,7 +6,7 @@ pubDatetime: 2026-12-11T08:00:00Z
 related:
   - convertire-heic-jpeg-mac-iphone
   - togliere-posizione-gps-foto-iphone-mac
-  - rinominare-file-in-blocco-mac
+  - oscurare-dati-pdf-mac
 relatedProjects:
   - nabu
 tags:
@@ -49,7 +49,7 @@ Many tools, when they can't rewrite the text, hide it: they put a white box over
 
 This isn't theoretical. In January 2019 Paul Manafort's lawyers filed a court document with some passages covered by black bars: anyone could select the text under the bars, copy it and paste it elsewhere to read it. The story made headlines, and it has been a textbook example in redaction training ever since.
 
-For an old phone number the harm is small; for an amount, a name or personal data it may not be. If the point of the edit is to remove information, you need a real redaction tool, one that deletes the text from the page and not just from view.
+For an old phone number the harm is small; for an amount, a name or personal data it may not be. If the point of the edit is to remove information, you need a [real redaction tool](/en/posts/oscurare-dati-pdf-mac/), one that deletes the text from the page and not just from view.
 
 > **Tip:** after a correction, search the PDF for the old text with <kbd>⌘</kbd> <kbd>F</kbd>, or select the corrected area and paste it into a note. If the previous version shows up, the text was covered, not replaced.
 

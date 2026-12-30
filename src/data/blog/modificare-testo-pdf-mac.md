@@ -6,7 +6,7 @@ pubDatetime: 2026-12-11T08:00:00Z
 related:
   - convertire-heic-jpeg-mac-iphone
   - togliere-posizione-gps-foto-iphone-mac
-  - rinominare-file-in-blocco-mac
+  - oscurare-dati-pdf-mac
 relatedProjects:
   - nabu
 tags:
@@ -49,7 +49,7 @@ Molti strumenti, quando non sanno riscrivere il testo, lo nascondono: ci mettono
 
 Non è un problema teorico. Nel gennaio 2019 gli avvocati di Paul Manafort depositarono in tribunale un documento con alcune parti coperte da barre nere: bastava selezionare il testo sotto le barre, copiarlo e incollarlo altrove per leggerlo. La notizia fece il giro dei giornali, e da allora è un esempio classico nei corsi sull'oscuramento dei documenti.
 
-Per un numero di telefono vecchio il danno è piccolo; per un importo, un nome o un dato personale può non esserlo. Se il motivo della modifica è togliere un'informazione, serve uno strumento di oscuramento vero, che cancelli il testo dalla pagina e non solo dalla vista.
+Per un numero di telefono vecchio il danno è piccolo; per un importo, un nome o un dato personale può non esserlo. Se il motivo della modifica è togliere un'informazione, serve uno [strumento di oscuramento vero](/posts/oscurare-dati-pdf-mac/), che cancelli il testo dalla pagina e non solo dalla vista.
 
 > **Suggerimento:** dopo una correzione, cerca nel PDF il testo vecchio con <kbd>⌘</kbd> <kbd>F</kbd>, oppure seleziona la zona corretta e incollala in una nota. Se ricompare la versione precedente, il testo è stato coperto, non sostituito.
 

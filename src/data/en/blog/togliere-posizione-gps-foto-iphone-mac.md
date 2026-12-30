@@ -5,7 +5,7 @@ description: Every photo taken with a phone can carry the coordinates of the pla
 seoDescription: "How to remove the GPS location from photos on iPhone and Mac before sending them, which apps strip it for you and when it stays in the file."
 pubDatetime: 2026-11-18T08:00:00Z
 related:
-  - aprire-rar-protetto-mac
+  - oscurare-dati-pdf-mac
   - local-first-app-offline-sincronizzazione-2026
   - data-scatto-sbagliata-foto-mac
 relatedProjects:

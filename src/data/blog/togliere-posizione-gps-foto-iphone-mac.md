@@ -5,7 +5,7 @@ description: Ogni foto scattata con il telefono può portarsi dietro le coordina
 seoDescription: "Come togliere la posizione GPS dalle foto su iPhone e Mac prima di inviarle, quali app la eliminano da sole e quando invece resta nel file."
 pubDatetime: 2026-11-18T08:00:00Z
 related:
-  - aprire-rar-protetto-mac
+  - oscurare-dati-pdf-mac
   - local-first-app-offline-sincronizzazione-2026
   - data-scatto-sbagliata-foto-mac
 relatedProjects:
