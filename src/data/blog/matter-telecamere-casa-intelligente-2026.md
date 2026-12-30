@@ -4,6 +4,16 @@ seoTitle: "Matter e telecamere: l'ultimo silo della casa intelligente"
 seoDescription: "Con Matter 1.5 telecamere e videocitofoni entrano nello standard comune della casa connessa."
 description: "Con Matter 1.5 telecamere e videocitofoni entrano nello standard comune della casa connessa. Cosa significa per chi ha già lampadine e termostati di marche diverse, perché il video resta il pezzo più difficile e cosa controllare prima di comprare."
 pubDatetime: 2026-09-17T08:00:00Z
+sources:
+  - title: "Matter 1.5 Introduces Cameras, Closures, and Enhanced Energy Management Capabilities"
+    publisher: "Connectivity Standards Alliance"
+    url: "https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/"
+  - title: "Matter 1.5.1: Enhancing Camera Performance and Expanding Device Flexibility"
+    publisher: "Connectivity Standards Alliance"
+    url: "https://csa-iot.org/newsroom/matter-1-5-1-enhancing-camera-performance-and-expanding-device-flexibility/"
+  - title: "Samsung SmartThings Becomes the Industry's First to Support Matter Cameras"
+    publisher: "Samsung"
+    url: "https://news.samsung.com/uk/samsung-smartthings-becomes-the-industrys-first-to-support-matter-cameras"
 tags:
   - smart-home
   - iot
@@ -15,12 +25,14 @@ related:
   - wifi-8-router-affidabilita-2026
 ---
 
-Chi ha messo insieme una casa connessa un pezzo alla volta conosce il problema: le lampadine di una marca, il termostato di un'altra, le prese di una terza, e tre app diverse per accenderle. Matter è nato nel 2022 proprio per questo, e negli anni ha assorbito luci, prese, sensori, serrature, elettrodomestici. Un pezzo però era rimasto fuori, ed era il più delicato: le telecamere.
+Chi ha messo insieme una casa connessa un pezzo alla volta conosce il problema: le lampadine di una marca, il termostato di un'altra, le prese di una terza, e tre app diverse per accenderle. Matter è nato nel 2022 proprio per questo, e negli anni ha assorbito luci, prese, sensori, serrature, [elettrodomestici](/posts/ai-dispositivi-quotidiani-smart-home/). Un pezzo però era rimasto fuori, ed era il più delicato: le telecamere.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1752262167753-37a0ec83f614?w=1200&q=80"
     alt="Hub bianco per la casa intelligente appoggiato su un tavolino di legno accanto a un telecomando e a una pianta"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     L'hub è il punto in cui gli standard si incontrano: se parlano la stessa lingua, le app diventano una sola.

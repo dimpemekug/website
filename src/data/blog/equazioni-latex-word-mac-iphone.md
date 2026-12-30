@@ -4,12 +4,26 @@ description: Scrivi le formule in LaTeX ma devi consegnare un file .docx? Come W
 seoTitle: "Equazioni LaTeX in Word su Mac, iPhone e iPad"
 seoDescription: "Come scrivere equazioni in LaTeX e salvarle come vere equazioni di Word o LibreOffice su Mac, iPhone e iPad, e quali errori evitare nello scambio dei file."
 pubDatetime: 2026-11-27T08:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - note-markdown-collegate-mac-iphone
   - local-first-app-offline-sincronizzazione-2026
   - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - documenta
+sources:
+  - title: "LaTeX Support in Microsoft 365"
+    publisher: "Microsoft"
+    url: "https://learn.microsoft.com/en-us/office/math/latex"
+  - title: "Make math inclusive for everyone with Microsoft 365"
+    publisher: "Microsoft"
+    url: "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/make-math-inclusive-for-everyone-with-microsoft-365/4489147"
+  - title: "Add mathematical equations in Pages on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/pages/add-mathematical-equations-tanca5a4fbd9/mac"
+  - title: "Import formula"
+    publisher: "The Document Foundation (LibreOffice Help)"
+    url: "https://help.libreoffice.org/latest/en-US/text/smath/01/06020000.html"
 tags:
   - macos
   - productivity
@@ -23,6 +37,8 @@ Una tesi con trenta formule, una relazione di laboratorio, gli esercizi da manda
   <img
     src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=1200&q=80"
     alt="Primo piano di un foglio stampato con un sistema di quattro equazioni lineari, con le ultime righe a fuoco"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Un sistema di equazioni stampato: perché resti modificabile, nel file deve essere un'equazione, non un'immagine.
@@ -45,8 +61,8 @@ Nelle versioni di Word per Microsoft 365 l'editor di equazioni accetta il LaTeX.
 
 I limiti da conoscere:
 
-1. **Niente ambienti.** Word non accetta `\begin{...}` ed `\end{...}`: le matrici si scrivono con la sua sintassi, come `\matrix{...}`, non con `pmatrix`.
-2. **Non tutto il LaTeX.** Alcuni comandi non sono riconosciuti e non si possono definire macro proprie.
+1. **Gli ambienti dipendono dalla versione.** Word per Microsoft 365 accetta `pmatrix`, `cases` o `align*` dalla versione 2606 su Windows e 16.110 su Mac. In quelle precedenti il supporto è parziale: se `\begin{...}` non funziona, le matrici si scrivono con la sintassi di Word, come `\matrix{...}`.
+2. **Non tutto il LaTeX.** Alcuni comandi non sono riconosciuti. Le macro proprie si definiscono con `\newcommand`, `\renewcommand` e `\def`, sempre nelle versioni recenti; `\DeclareMathOperator` non è accettato.
 3. **Nessuna conversione automatica.** La formula resta in forma lineare finché non chiedi la conversione: con molte equazioni conviene imparare la scorciatoia.
 
 ## In Pages
@@ -63,7 +79,7 @@ LibreOffice Math non usa il LaTeX: ha una sua sintassi (per esempio `a over b` p
 
 1. **LaTeX con anteprima.** Scrivi la formula e vedi subito il risultato; i modelli (frazione, radice, somma, integrale, matrice, casi…) inseriscono lo scheletro da completare.
 2. **Ambienti compresi.** `pmatrix`, `bmatrix`, `cases` e `align*` funzionano come in LaTeX.
-3. **Equazioni vere nei file.** Nel .docx diventano equazioni di Word, nel .odt formule di LibreOffice, nel Markdown restano LaTeX tra `$`; anche le equazioni dei documenti ricevuti si aprono e si correggono.
+3. **Equazioni vere nei file.** Nel .docx diventano equazioni di Word, nel .odt formule di LibreOffice, nel [Markdown](/posts/note-markdown-collegate-mac-iphone/) restano LaTeX tra `$`; anche le equazioni dei documenti ricevuti si aprono e si correggono.
 4. **Nel testo o su una riga da sola.** Una formula può stare nella riga come una parola o, più grande, su una riga sua.
 
 La [guida alle equazioni](/progetti/documenta/docs/equazioni/) elenca i comandi riconosciuti e cosa succede in ogni formato. Come in ogni programma, nei formati che non hanno le equazioni (RTF, il vecchio .doc) le formule diventano immagini.

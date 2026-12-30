@@ -37,6 +37,8 @@ type Props = {
   structuredData?: Record<string, unknown> | Record<string, unknown>[] | null;
   languageAlternates?: { href: string | URL; hrefLang: string }[];
   tags?: string[];
+  /** Sources of an article, for `citation` in its structured data. */
+  citations?: { title: string; publisher: string; url: string }[];
   articleSection?: string;
 };
 
@@ -60,6 +62,7 @@ const {
   structuredData: structuredDataProp,
   languageAlternates: languageAlternatesProp,
   tags,
+  citations = [],
   articleSection,
 } = Astro.props;
 
@@ -182,6 +185,14 @@ const finalStructuredData = structuredDataProp ?? (
             : { "@type": "Person", name: author, ...(profile && { url: profile }) },
         ],
         publisher: { "@id": personId },
+        ...(citations.length > 0 && {
+          citation: citations.map(({ title: name, publisher, url }) => ({
+            "@type": "CreativeWork",
+            name,
+            url,
+            publisher: { "@type": "Organization", name: publisher },
+          })),
+        }),
       },
       breadcrumbStructuredData([
         { name: "Home", href: lang === "en" ? "/en/" : "/" },

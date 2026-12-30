@@ -9,6 +9,16 @@ related:
   - oscurare-dati-pdf-mac
 relatedProjects:
   - nabu
+sources:
+  - title: "Annotate a PDF in Preview on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+  - title: "Edit a PDF"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/en-us/word/training/edit-a-pdf"
+  - title: "How a Simple Copy/Paste Revealed Explosive New Detail in Manafort's Case"
+    publisher: "Vice (Motherboard)"
+    url: "https://www.vice.com/en/article/paul-manafort-russia-case-redaction-fail/"
 tags:
   - macos
   - productivity
@@ -22,6 +32,8 @@ Your résumé has an old phone number, a quote has the wrong date, a contract ha
   <img
     src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&q=80"
     alt="A clipboard holding a sheet titled My Resume on a marble table, next to a pen and an open laptop"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Résumés, quotes and contracts travel as PDFs, and sooner or later something needs fixing.

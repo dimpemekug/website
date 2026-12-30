@@ -4,6 +4,19 @@ seoTitle: "Quantum computers and cybersecurity: why 2026 matters"
 seoDescription: "Between error-corrected qubits and the migration to post-quantum cryptography, 2026 marks a turning point for cybersecurity."
 description: Between breakthroughs in error-corrected qubits and the migration to post-quantum cryptography, 2026 marks a turning point for cybersecurity in the quantum computing era.
 pubDatetime: 2026-06-18T08:00:00Z
+sources:
+  - title: "Quantum error correction below the surface code threshold"
+    publisher: "arXiv / Nature"
+    url: "https://arxiv.org/abs/2408.13687"
+  - title: "NIST Releases First 3 Finalized Post-Quantum Encryption Standards"
+    publisher: "NIST"
+    url: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  - title: "Quantum-Readiness: Migration to Post-Quantum Cryptography"
+    publisher: "CISA, NSA, NIST"
+    url: "https://www.nccoe.nist.gov/sites/default/files/2023-08/quantum-readiness-fact-sheet.pdf"
+  - title: "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc10024.html"
 tags:
   - quantum-computing
   - cybersecurity
@@ -21,6 +34,8 @@ For years, quantum computing was treated as a distant promise — great for head
   <img
     src="https://images.unsplash.com/photo-1681908571122-97f349e1ace0?w=1200&q=80"
     alt="Inside a quantum computer: gold-plated tiers linked by dense bundles of silver wiring, against a black background"
+    width="1200"
+    height="1600"
   />
   <figcaption class="text-center">
     Every advance in quantum computing also moves the cryptography clock forward.

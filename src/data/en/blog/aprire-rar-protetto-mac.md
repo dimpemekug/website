@@ -9,6 +9,19 @@ related:
   - togliere-posizione-gps-foto-iphone-mac
 relatedProjects:
   - archiva
+sources:
+  - title: "RAR 5.0 archive format"
+    publisher: "RARLAB"
+    url: "https://www.rarlab.com/technote.htm"
+  - title: "WinRAR Encryption Technology FAQ"
+    publisher: "win.rar GmbH"
+    url: "https://www.win-rar.com/encryption-faq.html"
+  - title: "I Have Forgotten the Password for my RAR Archive. How can I Recover it?"
+    publisher: "win.rar GmbH"
+    url: "https://www.win-rar.com/faq0.html"
+  - title: "UnRAR License"
+    publisher: "SPDX"
+    url: "https://spdx.org/licenses/UnRAR.html"
 tags:
   - macos
   - privacy
@@ -22,6 +35,8 @@ Someone sends you a `.rar` file with its password, you double-click it and your 
   <img
     src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80"
     alt="Person at a café table with a MacBook open on a messaging app and a smartphone in hand"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Protected archives often arrive by email or in a chat, together with their password.

@@ -4,6 +4,13 @@ seoTitle: "Dall'hype ai risultati: il 2026 è l'anno dell'AI matura?"
 seoDescription: "Aziende e sviluppatori passano dalla sperimentazione a casi d'uso concreti e misurabili."
 description: Aziende e sviluppatori passano dalla sperimentazione a casi d'uso concreti e misurabili. Analizziamo dati, ostacoli e segnali che indicano la maturità dell'AI nel 2026.
 pubDatetime: 2026-06-02T08:00:00Z
+sources:
+  - title: "Deep dive: The state of AI adoption in 2026"
+    publisher: "TechTarget"
+    url: "https://www.techtarget.com/news/deep-dive-the-state-of-ai-adoption-in-2026/874290/"
+  - title: "Manage - AIRC"
+    publisher: "NIST"
+    url: "https://airc.nist.gov/airmf-resources/playbook/manage/"
 tags:
   - ai
   - enterprise
@@ -22,6 +29,8 @@ Negli ultimi anni, ogni gennaio è arrivato accompagnato dalla stessa previsione
   <img
     src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80"
     alt="Dashboard aziendale con grafici e indicatori di performance su uno schermo"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     Dalla sperimentazione ai numeri: il 2026 chiede risultati misurabili, non solo demo impressionanti.

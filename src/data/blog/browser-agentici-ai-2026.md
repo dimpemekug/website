@@ -3,6 +3,16 @@ title: "Browser agentici: l'AI che naviga il web al posto tuo"
 seoDescription: "I nuovi browser con AI integrata non si limitano a rispondere a domande. Cliccano, compilano moduli e completano acquisti al posto dell'utente."
 description: I nuovi browser con AI integrata non si limitano a rispondere a domande. Cliccano, compilano moduli e completano acquisti al posto dell'utente. Ecco come funzionano davvero e dove si inceppano ancora.
 pubDatetime: 2026-07-10T08:00:00Z
+sources:
+  - title: "Ask Gemini in Chrome to complete tasks for you with auto browse"
+    publisher: "Google Chrome Help"
+    url: "https://support.google.com/chrome/answer/16821166?hl=en"
+  - title: "Architecting Security for Agentic Capabilities in Chrome"
+    publisher: "Google"
+    url: "https://blog.google/security/architecting-security-for-agentic/"
+  - title: "Computer use tool"
+    publisher: "Anthropic"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
 tags:
   - ai-agents
   - browser
@@ -20,6 +30,8 @@ Per vent'anni il browser è stato uno strumento fondamentalmente passivo: mostra
   <img
     src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?w=1200&q=80"
     alt="Mani su una tastiera davanti a uno schermo con finestre di browser e codice aperte"
+    width="1200"
+    height="900"
   />
   <figcaption class="text-center">
     Il browser smette di essere solo una finestra sul web e diventa un attore che agisce al posto tuo.

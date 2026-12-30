@@ -4,6 +4,19 @@ seoTitle: "Synthetic data: AI trained on data it generated itself"
 seoDescription: "The web's supply of human-written text no longer satisfies the biggest models' appetite for data."
 description: The web's supply of human-written text no longer satisfies the biggest models' appetite for data. The industry's answer is to generate the missing data with AI itself — a convenient fix that carries a risk rarely discussed.
 pubDatetime: 2026-08-06T08:00:00Z
+sources:
+  - title: "AI models collapse when trained on recursively generated data"
+    publisher: "Nature"
+    url: "https://www.nature.com/articles/s41586-024-07566-y"
+  - title: "Will we run out of data? Limits of LLM scaling based on human-generated data"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2211.04325"
+  - title: "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2404.01413"
+  - title: "Synthetic Data"
+    publisher: "European Data Protection Supervisor"
+    url: "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/synthetic-data_en"
 tags:
   - synthetic-data
   - machine-learning
@@ -21,6 +34,8 @@ For years the recipe for a better model was simple: more data, pulled from the p
   <img
     src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&q=80"
     alt="Columns of green code-style characters scrolling on a black background"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     No longer just text scraped from the web: increasingly, text generated specifically to teach another model.
@@ -33,7 +48,7 @@ The simplest use is filling a gap: if examples of a certain kind of reasoning or
 
 - **Data that's verifiable by construction.** In domains like math or programming, a model can generate a problem together with its correct solution, automatically checked by running the code or verifying the proof. That's a quality hard to guarantee on data scraped from the web, where error is as common as correctness.
 - **Coverage of rare cases.** Situations that rarely occur in reality — an unusual user interaction, a rare system failure — can be generated in sufficient quantity for training, something impossible if you wait for them to happen naturally often enough.
-- **Privacy by design.** A synthetic dataset that reproduces the statistical properties of sensitive data — medical records, financial transactions — without containing any real record lets teams train and share models without exposing the people behind the original data.
+- **More privacy, but it has to be checked.** A synthetic dataset that reproduces the statistical properties of sensitive data — medical records, financial transactions — without containing any real record lets teams train and share models with a lower risk of exposing the people behind the original data. It isn't an automatic guarantee: some studies have managed to tell who was in the source data, and the European Data Protection Supervisor asks for a case-by-case assessment.
 
 ## The risk that grows quietly
 

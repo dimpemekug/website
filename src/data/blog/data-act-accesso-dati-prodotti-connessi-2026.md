@@ -4,6 +4,13 @@ seoTitle: "Data Act: i dispositivi connessi devono aprire i loro dati"
 seoDescription: "Dal 12 settembre 2026 auto, elettrodomestici e app collegate devono rendere i dati disponibili a chi li usa. Cosa cambia con il Data Act."
 description: "Dal 12 settembre 2026 auto, elettrodomestici, macchinari e app collegate immessi sul mercato devono rendere i dati disponibili a chi li usa, in un formato leggibile da una macchina. Cosa cambia con il Data Act per chi compra e per chi sviluppa."
 pubDatetime: 2026-09-18T08:00:00Z
+sources:
+  - title: "Regulation (EU) 2023/2854 of the European Parliament and of the Council of 13 December 2023 (Data Act)"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng"
+  - title: "Data Act explained"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained"
 tags:
   - compliance
   - iot
@@ -22,6 +29,8 @@ Un'auto moderna produce centinaia di parametri al secondo, una caldaia connessa 
   <img
     src="https://images.unsplash.com/photo-1585014165903-6d6c6ebad3e9?w=1200&q=80"
     alt="Cruscotto digitale di un'auto visto dal posto di guida, con la strada al tramonto oltre il parabrezza"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     I dati generati dai prodotti connessi devono essere accessibili a chi li usa, non solo a chi li ha costruiti.
@@ -64,6 +73,6 @@ Per chi costruisce hardware connesso o le app che lo accompagnano, il lavoro è 
 
 ## Cosa aspettarsi da qui in avanti
 
-La prossima scadenza è il **12 gennaio 2027**: da quel giorno i fornitori di servizi cloud non potranno più applicare corrispettivi per il passaggio a un altro fornitore, dopo la riduzione graduale iniziata nel 2025. È l'altra metà del Data Act, quella che punta al lock-in dei servizi invece che a quello dei dispositivi.
+La prossima scadenza è il **12 gennaio 2027**: da quel giorno i fornitori di servizi cloud non potranno più applicare corrispettivi per il passaggio a un altro fornitore, dopo la riduzione iniziata nel gennaio 2024. È l'altra metà del Data Act, quella che punta al lock-in dei servizi invece che a quello dei dispositivi.
 
 Messe insieme, le due parti raccontano la stessa idea: i dati che produci usando un prodotto o un servizio non sono un sottoprodotto che spetta a chi te lo ha venduto. Per chi sviluppa, la conseguenza pratica è che l'esportazione dei dati smette di essere una funzione da mettere in fondo alla lista e diventa parte della progettazione — che, va detto, è anche il modo in cui si costruiscono app di cui gli utenti si fidano.

@@ -4,6 +4,16 @@ seoTitle: "World model: l'AI che prova a capire il mondo"
 seoDescription: "Un modello linguistico prevede la parola successiva. Un world model prova a prevedere cosa succede dopo in una scena reale."
 description: Un modello linguistico prevede la parola successiva. Un world model prova a prevedere cosa succede dopo in una scena reale. È una differenza tecnica precisa, ed è il motivo per cui la robotica sta guardando altrove rispetto ai chatbot.
 pubDatetime: 2026-08-07T08:00:00Z
+sources:
+  - title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2506.09985"
+  - title: "Cosmos World Foundation Model Platform for Physical AI"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2501.03575"
+  - title: "Genie 3: A new frontier for world models"
+    publisher: "Google DeepMind"
+    url: "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
 tags:
   - world-models
   - robotics
@@ -21,6 +31,8 @@ Un modello linguistico è addestrato a prevedere la parola successiva in un test
   <img
     src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&q=80"
     alt="Un piccolo robot umanoide seduto su una panchina di legno mentre osserva un foglio"
+    width="1200"
+    height="1500"
   />
   <figcaption class="text-center">
     Prevedere la mossa successiva su una scacchiera è un problema. Prevedere cosa succede se sposti la sedia è un altro.
@@ -31,7 +43,7 @@ Un modello linguistico è addestrato a prevedere la parola successiva in un test
 
 Si potrebbe pensare che un modello linguistico sufficientemente grande, addestrato su abbastanza testo e immagini, arrivi da solo a capire come funziona il mondo fisico. In pratica non succede: un testo descrive il mondo, non lo simula. Sapere che "l'acqua bagna" non equivale a prevedere la traiettoria di un liquido versato in condizioni specifiche. I world model vengono addestrati diversamente — spesso su video, su simulazioni fisiche, su interazioni reali di un robot con l'ambiente — proprio perché l'obiettivo non è generare una descrizione plausibile ma una previsione utilizzabile per agire.
 
-Questo è il motivo per cui la robotica ci punta con più insistenza dei chatbot: un braccio robotico che deve afferrare un oggetto ha bisogno di prevedere l'effetto fisico di un movimento prima di eseguirlo, non di descriverlo bene a parole.
+Questo è il motivo per cui la [robotica](/posts/robot-umanoidi-2026/) ci punta con più insistenza dei chatbot: un braccio robotico che deve afferrare un oggetto ha bisogno di prevedere l'effetto fisico di un movimento prima di eseguirlo, non di descriverlo bene a parole.
 
 ## Dove si vede già la differenza
 
@@ -51,4 +63,4 @@ Questo è il motivo per cui la robotica ci punta con più insistenza dei chatbot
 
 ## Cosa aspettarsi da qui in avanti
 
-I world model non sostituiranno i modelli linguistici, ne sono il complemento naturale per tutto ciò che riguarda agire nel mondo fisico piuttosto che conversare su di esso. La robotica, la guida autonoma e la generazione video di qualità dipendono tutte, in modi diversi, da quanto bene questi modelli impareranno a prevedere non solo cosa appare plausibile, ma cosa succede davvero.
+I world model non sostituiranno i modelli linguistici, ne sono il complemento naturale per tutto ciò che riguarda agire nel mondo fisico piuttosto che conversare su di esso. La robotica, la guida autonoma e la [generazione video](/posts/video-ai-generativa-2026/) di qualità dipendono tutte, in modi diversi, da quanto bene questi modelli impareranno a prevedere non solo cosa appare plausibile, ma cosa succede davvero.

@@ -3,6 +3,16 @@ title: "Wi-Fi 8: i primi router arrivano ora, lo standard nel 2028"
 seoDescription: "Il Wi-Fi di nuova generazione non promette più velocità di picco, ma meno pacchetti persi, meno latenza e una copertura migliore ai bordi della casa."
 description: "Il Wi-Fi di nuova generazione non promette più velocità di picco, ma meno pacchetti persi, meno latenza e una copertura migliore ai bordi della casa. I primi apparecchi arrivano da ottobre, la certificazione fra due anni. Conviene aspettare?"
 pubDatetime: 2026-09-15T08:00:00Z
+sources:
+  - title: "IEEE P802.11 — Task Group BN (UHR) — Group Information Update"
+    publisher: "IEEE 802.11 Working Group"
+    url: "https://grouper.ieee.org/groups/802/11/Reports/tgbn_update.htm"
+  - title: "What Will Wi-Fi 8 Be? A Primer on IEEE 802.11bn Ultra High Reliability"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2303.10442"
+  - title: "TP-Link announces a Wi-Fi 8 router even though the standard doesn't exist yet"
+    publisher: "Engadget"
+    url: "https://www.engadget.com/2181798/tp-link-wifi-8-router-archer-8/"
 tags:
   - connectivity
   - hardware
@@ -22,6 +32,8 @@ Per vent'anni ogni generazione di Wi-Fi si è presentata con lo stesso argomento
   <img
     src="https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=1200&q=80"
     alt="Router Wi-Fi bianco con due antenne e un cavo di rete blu collegato, su un piano chiaro"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     La parte più importante della rete di casa è anche quella che si guarda di meno.

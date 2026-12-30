@@ -11,9 +11,10 @@ import expressiveCode from 'astro-expressive-code';
 
 import { SITE } from './src/config';
 import { postLastmod } from './src/utils/postLastmod';
-import { pageIndex } from './src/utils/pageIndex';
+import { pageIndex, thinCategoryPaths } from './src/utils/pageIndex';
 import rehypeTableScroll from './src/utils/rehypeTableScroll';
 import rehypeTrailingSlash from "./src/utils/rehypeTrailingSlash";
+import rehypeArticlePhotos from "./src/utils/rehypeArticlePhotos";
 
 const isGitHubActions = process.env.GITHUB_ACTIONS === 'true';
 const customSite = process.env.SITE_URL;
@@ -27,6 +28,7 @@ const isProjectPage =
 
 const resolvedSite = customSite || SITE.website;
 const pages = pageIndex();
+const thinCategories = thinCategoryPaths();
 const lastmodByPath = new Map([...pages.lastmod, ...postLastmod()]);
 
 const resolvedBase =
@@ -41,7 +43,7 @@ export default defineConfig({
     defaultStrategy: "hover",
   },
   markdown: {
-    processor: unified({ rehypePlugins: [rehypeTableScroll, rehypeTrailingSlash] }),
+    processor: unified({ rehypePlugins: [rehypeTableScroll, rehypeTrailingSlash, rehypeArticlePhotos] }),
   },
   integrations: [
     expressiveCode(),
@@ -54,6 +56,7 @@ export default defineConfig({
         if (/^(\/en)?\/(archives|search|tags|galleries)\/$/.test(path)) return false;
         if (/^(\/en)?\/posts\/\d+\/$/.test(path)) return false;
         if (/^(\/en)?\/(categorie|categories)\/[^/]+\/\d+\/$/.test(path)) return false;
+        if (thinCategories.has(path)) return false;
         // Privacy policies must stay reachable for the stores, but never rank: keep them out of the queue
         if (path.endsWith("/privacy/")) return false;
         if (path.startsWith("/404")) return false;

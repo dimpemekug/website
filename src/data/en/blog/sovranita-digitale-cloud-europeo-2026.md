@@ -4,6 +4,13 @@ seoTitle: "Digital sovereignty: what moving data to Europe really means"
 seoDescription: "European cloud, in-house models, data residency: the concrete choices and trade-offs behind a word that has become a slogan."
 description: European cloud, models trained in-house, data residency requirements. Behind a word that has become a slogan sit concrete technical choices — and trade-offs worth understanding before adopting them.
 pubDatetime: 2026-07-31T08:00:00Z
+sources:
+  - title: "Cloud Sovereignty Framework"
+    publisher: "European Commission"
+    url: "https://commission.europa.eu/document/09579818-64a6-4dd5-9577-446ab6219113_en"
+  - title: "18 U.S. Code § 2713 - Required preservation and disclosure of communications and records"
+    publisher: "Legal Information Institute, Cornell Law School"
+    url: "https://www.law.cornell.edu/uscode/text/18/2713"
 tags:
   - digital-sovereignty
   - cloud-computing
@@ -21,6 +28,8 @@ related:
   <img
     src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80"
     alt="A data center aisle lined with server racks and network cables"
+    width="1200"
+    height="673"
   />
   <figcaption class="text-center">
     Data sovereignty isn't settled in a contract: it's settled by which rack the data actually lands in.
@@ -54,4 +63,4 @@ On the infrastructure side, the path most actually taken isn't wholesale replace
 
 ## What to expect from here
 
-The direction is clear and doesn't depend on fashion: more contractual requirements on data residency, more attention to who holds the keys, more locally runnable models that are good enough. But useful digital sovereignty isn't a label to display: it's the ability to answer precisely where the data is, who can read it, and what it would take to move it elsewhere. Anyone who can answer those three questions is already more sovereign than someone who merely switched their cloud region.
+The direction is clear and doesn't depend on fashion: more contractual requirements on data residency, more attention to who holds the keys, more [locally runnable models](/en/posts/modelli-ai-on-device-2026/) that are good enough. But useful digital sovereignty isn't a label to display: it's the ability to answer precisely where the data is, who can read it, and what it would take to move it elsewhere. Anyone who can answer those three questions is already more sovereign than someone who merely switched their cloud region.

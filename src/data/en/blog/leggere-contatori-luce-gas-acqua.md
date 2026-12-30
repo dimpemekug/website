@@ -10,6 +10,16 @@ related:
   - matter-telecamere-casa-intelligente-2026
 relatedProjects:
   - domometer
+sources:
+  - title: "Cosa sono i prezzi per fasce?"
+    publisher: "ARERA"
+    url: "https://www.arera.it/atlante-per-il-consumatore/elettricita/il-mercato-dellenergia/le-offerte-commerciali/cosa-sono-i-prezzi-per-fasce"
+  - title: "È consentita l'autolettura del contatore?"
+    publisher: "ARERA"
+    url: "https://www.arera.it/atlante-per-il-consumatore/gas/la-bolletta/letture-e-consumi/e-consentita-lautolettura-del-contatore"
+  - title: "Modifiche e integrazioni all'Allegato A alla deliberazione 5 maggio 2016, 218/2016/R/idr"
+    publisher: "ARERA"
+    url: "https://www.arera.it/fileadmin/allegati/docs/21/609-21alla.pdf"
 tags:
   - smart-home
   - sustainability
@@ -23,6 +33,8 @@ The bill tells you about your usage weeks late, sometimes estimates it, and by t
   <img
     src="https://images.unsplash.com/photo-1604177420682-0c840feb01de?w=1200&q=80"
     alt="Wall with neat rows of round electricity meters with digital displays, in black and white"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Meters measure every day what the bill reports weeks later.

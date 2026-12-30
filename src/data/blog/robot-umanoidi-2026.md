@@ -4,6 +4,16 @@ seoTitle: "Robot umanoidi: perché nel 2026 escono dai laboratori"
 seoDescription: "Da Tesla Optimus a Figure, i robot umanoidi stanno lasciando i video dimostrativi per entrare in magazzini e fabbriche reali."
 description: Da Tesla Optimus a Figure, i robot umanoidi stanno lasciando i video dimostrativi per entrare in magazzini e fabbriche reali. Ecco a che punto siamo davvero e cosa resta da risolvere.
 pubDatetime: 2026-06-30T08:00:00Z
+sources:
+  - title: "Global Sales of Professional Service Robots Surge 24%"
+    publisher: "International Federation of Robotics"
+    url: "https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent"
+  - title: "Global Humanoid Robot Shipments Soar Nearly 300% YoY in H1 2026, Driven by Commercial Deployments"
+    publisher: "Counterpoint Research"
+    url: "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026"
+  - title: "Five million robots now work in factories as humanoid hype faces reality check"
+    publisher: "Euronews"
+    url: "https://www.euronews.com/2026/09/29/five-million-robots-now-work-in-factories-as-humanoid-hype-faces-reality-check"
 tags:
   - robotics
   - automation
@@ -21,6 +31,8 @@ Per anni i robot umanoidi sono stati soprattutto un esercizio di stile: video pa
   <img
     src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=1200&q=80"
     alt="Robot umanoide con testa e mano dall'aspetto futuristico durante una dimostrazione pubblica"
+    width="1200"
+    height="821"
   />
   <figcaption class="text-center">
     Dai palchi delle fiere ai magazzini: il 2026 è l'anno in cui gli umanoidi iniziano a lavorare davvero.
@@ -29,7 +41,7 @@ Per anni i robot umanoidi sono stati soprattutto un esercizio di stile: video pa
 
 ## Cosa è cambiato rispetto agli umanoidi del passato
 
-I primi tentativi di robot umanoidi si scontravano con un collo di bottiglia preciso: anche un robot capace di camminare in modo stabile non sapeva generalizzare. Doveva essere riprogrammato quasi da zero per ogni nuovo compito. Quello che è cambiato negli ultimi due anni è l'arrivo di **modelli fondazionali per il movimento**, addestrati su enormi quantità di dati video e di simulazione: lo stesso approccio che ha reso i modelli linguistici capaci di generalizzare ora permette a un robot di afferrare un oggetto mai visto prima o adattarsi a un pavimento irregolare senza una riga di codice scritta apposta per quel caso.
+I primi tentativi di robot umanoidi si scontravano con un collo di bottiglia preciso: anche un robot capace di camminare in modo stabile non sapeva generalizzare. Doveva essere riprogrammato quasi da zero per ogni nuovo compito. Quello che è cambiato negli ultimi due anni è l'arrivo di **modelli fondazionali per il movimento**, addestrati su enormi quantità di dati video e di [simulazione](/posts/world-model-ai-simulazione-2026/): lo stesso approccio che ha reso i modelli linguistici capaci di generalizzare ora permette a un robot di afferrare un oggetto mai visto prima o adattarsi a un pavimento irregolare senza una riga di codice scritta apposta per quel caso.
 
 A questo si aggiungono batterie più dense dal punto di vista energetico, attuatori più economici da produrre in serie e, soprattutto, una catena di fornitura che si è consolidata attorno a pochi standard condivisi, riducendo drasticamente i costi rispetto ai prototipi artigianali di un decennio fa.
 

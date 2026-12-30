@@ -9,6 +9,19 @@ related:
   - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - lectio
+sources:
+  - title: "Kindle E-Readers Released in 2012 or Earlier"
+    publisher: "Amazon"
+    url: "https://www.amazon.com/gp/help/customer/display.html?nodeId=TRXsYxKJr4WTdsVs2P"
+  - title: "Amazon to end support for older Kindle devices"
+    publisher: "TechCrunch"
+    url: "https://techcrunch.com/2026/04/08/amazon-to-end-support-for-older-kindle-devices-2012/"
+  - title: "Kindle: Amazon stops direct downloads for USB transfer of e-books"
+    publisher: "heise online"
+    url: "https://www.heise.de/en/news/Kindle-Amazon-stops-direct-downloads-for-USB-transfer-of-e-books-10281763.html"
+  - title: "E-book conversion"
+    publisher: "calibre"
+    url: "https://manual.calibre-ebook.com/conversion.html"
 tags:
   - hardware
   - right-to-repair
@@ -23,6 +36,8 @@ Dal 20 maggio 2026 Amazon ha chiuso il Kindle Store ai lettori Kindle usciti nel
   <img
     src="https://images.unsplash.com/photo-1455541504462-57ebb2a9cec1?w=1200&q=80"
     alt="Un Kindle nero con la pagina di un libro sullo schermo, tenuto accanto a una tazza su un tavolo bianco"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Senza il negozio, un vecchio Kindle legge ancora i libri che gli dai tu.
@@ -57,7 +72,7 @@ Il cavo USB funziona come sempre, ed è da qui che passano i libri nuovi. Basta 
 
 > **Suggerimento:** prima di convertire tutto in AZW3, controlla la versione del software del Kindle nelle impostazioni, alla voce con le informazioni sul dispositivo. Con una versione 4.1 o successiva gli AZW3 vanno bene; con una più vecchia usa il MOBI, che anche i firmware precedenti leggono.
 
-Non contare invece sull'invio dei libri via email con «Send to Kindle»: il servizio passa dal cloud di Amazon, e Amazon non ha detto se su questi modelli i documenti personali continuano ad arrivare. Il cavo non dipende da nessun servizio ed è la strada sicura.
+Non contare invece sull'invio dei libri via email con «Send to Kindle»: Amazon conferma che su questi modelli non è più disponibile e che i documenti personali si trasferiscono via USB. Il cavo non dipende da nessun servizio ed è la strada sicura.
 
 ## Quando ha senso un sistema diverso
 

@@ -9,6 +9,19 @@ related:
   - aprire-rar-protetto-mac
 relatedProjects:
   - nabu
+sources:
+  - title: "Provvedimento del 7 ottobre 2026 [10312587]"
+    publisher: "Garante per la protezione dei dati personali"
+    url: "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10312587"
+  - title: "Story Beyond the Eye: Glyph Positions Break PDF Text Redaction"
+    publisher: "Proceedings on Privacy Enhancing Technologies"
+    url: "https://petsymposium.org/popets/2023/popets-2023-0069.pdf"
+  - title: "Annotate a PDF in Preview on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+  - title: "How effective and safe is Preview's redaction tool?"
+    publisher: "The Eclectic Light Company"
+    url: "https://eclecticlight.co/2020/12/11/how-effective-and-safe-is-previews-redaction-tool/"
 tags:
   - macos
   - privacy
@@ -22,6 +35,8 @@ A landlord asks for a payslip, a residents' association wants to publish its min
   <img
     src="https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=1200&q=80"
     alt="Tall stacks of folders and paper documents in an office, under fluorescent lights"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     On paper, a marker covers the page. In a PDF, everything underneath may still be there.

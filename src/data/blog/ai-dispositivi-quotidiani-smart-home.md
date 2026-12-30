@@ -4,6 +4,16 @@ seoTitle: "AI nei dispositivi quotidiani: dalla Smart TV al frigorifero"
 seoDescription: "Dai chip NPU nei PC alle smart TV e agli elettrodomestici, l'AI on-device sta uscendo dal cloud per entrare nella vita di tutti i giorni."
 description: Dai chip NPU nei PC alle smart TV e agli elettrodomestici, l'AI on-device sta uscendo dal cloud per entrare nella vita di tutti i giorni. Ecco cosa cambia per privacy e prestazioni.
 pubDatetime: 2026-06-10T08:00:00Z
+sources:
+  - title: "All about neural processing units (NPUs)"
+    publisher: "Microsoft Support"
+    url: "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-neural-processing-units-npus"
+  - title: "HomeKit camera security"
+    publisher: "Apple Support"
+    url: "https://support.apple.com/guide/security/sec525461d19/web"
+  - title: "Samsung To Unveil AI Vision Built With Google Gemini at CES 2026"
+    publisher: "Samsung Newsroom"
+    url: "https://news.samsung.com/au/samsung-to-unveil-ai-vision-built-with-google-gemini-at-ces-2026"
 tags:
   - edge-ai
   - iot
@@ -21,6 +31,8 @@ Quando si parla di intelligenza artificiale, l'immagine che viene in mente è qu
   <img
     src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80"
     alt="Dispositivi smart connessi in un ambiente domestico moderno, con icone luminose di rete"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     L'intelligenza artificiale lascia il data center per entrare nella vita quotidiana.
@@ -35,10 +47,10 @@ Quello che è cambiato è duplice: da un lato i modelli sono diventati più picc
 
 ## Dove si vede già oggi, oltre il PC
 
-I primi dispositivi a beneficiare delle NPU sono stati i PC, ma la tendenza più interessante del 2026 è quanto velocemente l'edge AI si stia diffondendo in categorie di prodotto molto più quotidiane:
+Le NPU sono arrivate prima negli smartphone e poi nei PC, ma la tendenza più interessante del 2026 è quanto velocemente l'edge AI si stia diffondendo in categorie di prodotto molto più quotidiane:
 
 - **Smart TV.** Funzioni come l'upscaling intelligente dell'immagine, il riconoscimento vocale locale e i suggerimenti sui contenuti elaborati direttamente sul dispositivo, senza dover inviare ogni comando vocale a un server.
-- **Elettrodomestici.** Frigoriferi che riconoscono gli alimenti al loro interno e suggeriscono ricette, lavatrici che adattano il ciclo in base al carico rilevato tramite sensori e modelli locali, tutto elaborato senza una connessione continua al cloud.
+- **Elettrodomestici.** Frigoriferi che riconoscono gli alimenti al loro interno e suggeriscono ricette, lavatrici che adattano il ciclo in base al carico rilevato tramite sensori e modelli locali, con una parte dell'elaborazione sul dispositivo. Non sempre basta: per riconoscere più alimenti, i frigoriferi Samsung del 2026 si appoggiano anche al cloud di Google.
 - **Dispositivi indossabili.** Smartwatch e auricolari che analizzano dati biometrici in tempo reale per individuare anomalie, senza dover trasmettere costantemente dati sensibili all'esterno.
 - **Telecamere e dispositivi di sicurezza domestica.** Riconoscimento di persone, animali o eventi rilevanti elaborato localmente, riducendo sia la latenza che la quantità di video effettivamente inviato altrove.
 

@@ -4,6 +4,16 @@ seoTitle: "AI in everyday devices: from the Smart TV to the fridge"
 seoDescription: "From NPU chips in PCs to smart TVs and home appliances, on-device AI is leaving the cloud behind and becoming part of everyday life."
 description: From NPU chips in PCs to smart TVs and home appliances, on-device AI is leaving the cloud behind and becoming part of everyday life. Here's what changes for privacy and performance.
 pubDatetime: 2026-06-10T08:00:00Z
+sources:
+  - title: "All about neural processing units (NPUs)"
+    publisher: "Microsoft Support"
+    url: "https://support.microsoft.com/en-us/windows/experience/compatibility/all-about-neural-processing-units-npus"
+  - title: "HomeKit camera security"
+    publisher: "Apple Support"
+    url: "https://support.apple.com/guide/security/sec525461d19/web"
+  - title: "Samsung To Unveil AI Vision Built With Google Gemini at CES 2026"
+    publisher: "Samsung Newsroom"
+    url: "https://news.samsung.com/au/samsung-to-unveil-ai-vision-built-with-google-gemini-at-ces-2026"
 tags:
   - edge-ai
   - iot
@@ -21,6 +31,8 @@ When people talk about artificial intelligence, the image that comes to mind is 
   <img
     src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&q=80"
     alt="Connected smart devices in a modern home environment, with glowing network icons"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Artificial intelligence is leaving the data center to enter everyday life.
@@ -35,10 +47,10 @@ What's changed is twofold: on one hand, models have become smaller and more effi
 
 ## Where it already shows up, beyond the PC
 
-PCs were the first devices to benefit from NPUs, but the most interesting trend of 2026 is how quickly edge AI is spreading into far more everyday product categories:
+NPUs arrived in smartphones first and then in PCs, but the most interesting trend of 2026 is how quickly edge AI is spreading into far more everyday product categories:
 
 - **Smart TVs.** Features like intelligent image upscaling, local voice recognition, and content recommendations processed directly on the device, without sending every voice command to a server.
-- **Home appliances.** Fridges that recognize the food stored inside and suggest recipes, washing machines that adjust the cycle based on the load detected through sensors and local models — all processed without a constant connection to the cloud.
+- **Home appliances.** Fridges that recognize the food stored inside and suggest recipes, washing machines that adjust the cycle based on the load detected through sensors and local models — with part of the processing done on the device. That isn't always enough: to recognize more foods, Samsung's 2026 fridges also rely on Google's cloud.
 - **Wearables.** Smartwatches and earbuds that analyze biometric data in real time to detect anomalies, without having to constantly transmit sensitive data elsewhere.
 - **Cameras and home security devices.** Recognition of people, pets, or relevant events processed locally, cutting both latency and the amount of video actually sent off-device.
 

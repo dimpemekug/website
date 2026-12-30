@@ -4,6 +4,13 @@ seoTitle: "Cyber Resilience Act: segnalare le vulnerabilità in 24 ore"
 seoDescription: "Dall'11 settembre 2026 chi vende software o dispositivi connessi nell'UE deve segnalare vulnerabilità sfruttate e incidenti gravi. Cosa cambia."
 description: "Dall'11 settembre 2026 scattano i primi obblighi del regolamento europeo sulla cybersicurezza dei prodotti digitali: chi vende software o dispositivi connessi nell'Unione deve segnalare vulnerabilità sfruttate e incidenti gravi. Cosa cambia e come prepararsi."
 pubDatetime: 2026-09-11T08:00:00Z
+sources:
+  - title: "Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 (Cyber Resilience Act)"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+  - title: "Cyber Resilience Act - Reporting obligations"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
 tags:
   - cybersecurity
   - compliance
@@ -22,6 +29,8 @@ Per anni la sicurezza di un'app o di un dispositivo connesso è stata soprattutt
   <img
     src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80"
     alt="Circuito elettronico illuminato su una superficie scura"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     Il Cyber Resilience Act tratta software e dispositivi connessi allo stesso modo: prodotti che devono restare sicuri per tutta la loro vita.

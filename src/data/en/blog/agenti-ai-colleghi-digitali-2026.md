@@ -4,6 +4,13 @@ seoTitle: "AI agents as coworkers: what changes with their own account"
 seoDescription: "An AI agent with a calendar, an inbox, and access to internal systems: what it actually means to bring one onto a team."
 description: No longer a tool you open when you need it, but an identity that works autonomously inside the organization, with a calendar, an inbox, and access to internal systems. What it actually means to bring an AI agent onto a team.
 pubDatetime: 2026-08-09T08:00:00Z
+sources:
+  - title: "Learn about the agent's user account in Microsoft Entra Agent ID"
+    publisher: "Microsoft Learn"
+    url: "https://learn.microsoft.com/en-us/entra/agent-id/agent-users"
+  - title: "Accelerating the Adoption of Software and AI Agent Identity and Authorization (concept paper)"
+    publisher: "NIST NCCoE"
+    url: "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
 tags:
   - ai-agents
   - enterprise
@@ -21,6 +28,8 @@ Until recently, an AI assistant at work was a browser tab: you opened it when yo
   <img
     src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80"
     alt="A team gathered in a meeting room in front of a wall of colorful sticky notes"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     The agent isn't sitting at the table, but the work it turns in lands in the same place as the team's.
@@ -51,4 +60,4 @@ That introduces a category of questions a single-use tool simply never raised: w
 
 ## What to expect from here
 
-The likelier direction isn't a company run by autonomous agents, but hybrid teams where some recurring tasks are permanently taken over by a non-human identity, governed by the same controls — permissions, audits, access revocation — that apply to any other account. Organizations that treat these agents as hires to onboard carefully, rather than scripts to launch, will be the ones that benefit without getting burned by the first incident.
+The likelier direction isn't a company run by [autonomous agents](/en/posts/intelligenza-artificiale-agentica-2026/), but hybrid teams where some recurring tasks are permanently taken over by a non-human identity, governed by the same controls — permissions, audits, access revocation — that apply to any other account. Organizations that treat these agents as hires to onboard carefully, rather than scripts to launch, will be the ones that benefit without getting burned by the first incident.

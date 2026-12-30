@@ -4,6 +4,13 @@ seoTitle: "Cyber Resilience Act: report exploited flaws within 24 hours"
 seoDescription: "As of September 11, 2026, anyone selling software or connected devices in the EU must report exploited vulnerabilities. What changes."
 description: "As of September 11, 2026, the first obligations of the EU cybersecurity rules for digital products apply: anyone selling software or connected devices in the Union must report exploited vulnerabilities and severe incidents. What changes, and how to prepare."
 pubDatetime: 2026-09-11T08:00:00Z
+sources:
+  - title: "Regulation (EU) 2024/2847 of the European Parliament and of the Council of 23 October 2024 (Cyber Resilience Act)"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng"
+  - title: "Cyber Resilience Act - Reporting obligations"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting"
 tags:
   - cybersecurity
   - compliance
@@ -22,6 +29,8 @@ For years, the security of an app or a connected device was mostly a matter of g
   <img
     src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80"
     alt="An illuminated electronic circuit on a dark surface"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     The Cyber Resilience Act treats software and connected devices alike: products that must stay secure for their whole lifetime.

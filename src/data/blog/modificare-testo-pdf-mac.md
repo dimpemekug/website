@@ -9,6 +9,16 @@ related:
   - oscurare-dati-pdf-mac
 relatedProjects:
   - nabu
+sources:
+  - title: "Annotate a PDF in Preview on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+  - title: "Edit a PDF"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/en-us/word/training/edit-a-pdf"
+  - title: "How a Simple Copy/Paste Revealed Explosive New Detail in Manafort's Case"
+    publisher: "Vice (Motherboard)"
+    url: "https://www.vice.com/en/article/paul-manafort-russia-case-redaction-fail/"
 tags:
   - macos
   - productivity
@@ -22,6 +32,8 @@ Nel curriculum c'è un numero di telefono vecchio, nel preventivo una data sbagl
   <img
     src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&q=80"
     alt="Una cartellina con un foglio intitolato My Resume su un tavolo di marmo, accanto a una penna e a un portatile aperto"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Curricula, preventivi e contratti girano in PDF, e prima o poi qualcosa va corretto.

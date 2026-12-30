@@ -4,6 +4,16 @@ seoTitle: "AI's energy hunger puts nuclear power back on the table"
 seoDescription: "The data centers that train and run AI models are consuming power at a pace never seen before."
 description: The data centers that train and run AI models are consuming power at a pace never seen before. Here's why big tech companies are now signing direct deals with nuclear plants and small modular reactors.
 pubDatetime: 2026-06-30T09:00:00Z
+sources:
+  - title: "Executive summary – Energy and AI"
+    publisher: "International Energy Agency"
+    url: "https://www.iea.org/reports/energy-and-ai/executive-summary"
+  - title: "Constellation to Launch Crane Clean Energy Center, Restoring Jobs and Carbon-Free Power to The Grid"
+    publisher: "Constellation Energy"
+    url: "https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html"
+  - title: "Our first advanced nuclear reactor project with Kairos Power and Tennessee Valley Authority"
+    publisher: "Google"
+    url: "https://blog.google/company-news/outreach-and-initiatives/sustainability/google-first-advanced-nuclear-reactor-project-with-kairos-power-and-tennessee-valley-authority/"
 tags:
   - ai
   - nuclear-energy
@@ -21,6 +31,8 @@ There's a detail that rarely shows up in announcements about new AI models: how 
   <img
     src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200&q=80"
     alt="High-voltage transmission towers and power lines at sunset, symbolizing the electrical grid"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Behind every AI model is a power grid that has to carry the load.
@@ -37,7 +49,7 @@ Estimates vary a lot depending on the source, but nearly every energy-sector ana
 
 Nuclear power offers a combination that's hard to find elsewhere: constant 24/7 output, independent of weather, with a very low carbon footprint. For a data center that can't afford voltage dips, that stability is worth more than the price per kilowatt-hour.
 
-- **Restarting existing plants.** Some energy operators have brought reactors that had been shut down for years back online, signing multi-year supply contracts directly with individual tech companies.
+- **Restarting existing plants.** Some energy operators are preparing to restart reactors that had been shut down for years, signing multi-year supply contracts directly with individual tech companies.
 - **Direct investment in new capacity.** Several big tech firms have started funding the construction of new plants in exchange for priority purchase rights on the power they produce.
 - **Small modular reactors (SMRs).** Reactors much smaller than a traditional plant, designed to be built faster and sited close to the data center they need to power, cutting transmission losses.
 
@@ -52,4 +64,4 @@ Nuclear power offers a combination that's hard to find elsewhere: constant 24/7 
 
 ## What to expect from here
 
-The race for energy to power AI is becoming just as decisive as the race for chips in determining who can afford to train and run the largest models. Nuclear power, after years on the margins of the energy debate, is back at the center — not for ideological reasons, but for a very pragmatic calculation: it's one of the few sources that can guarantee the continuity a data center needs. How quickly this bet turns into real new capacity, rather than just announcements, is the question that will shape the next few years of the industry.
+The race for energy to power AI is becoming just as decisive as the [race for chips](/en/posts/chip-ai-personalizzati-big-tech-2026/) in determining who can afford to train and run the largest models. Nuclear power, after years on the margins of the energy debate, is back at the center — not for ideological reasons, but for a very pragmatic calculation: it's one of the few sources that can guarantee the continuity a data center needs. How quickly this bet turns into real new capacity, rather than just announcements, is the question that will shape the next few years of the industry.

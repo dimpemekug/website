@@ -10,6 +10,19 @@ related:
   - app-mac-connessioni-internet-firewall
 relatedProjects:
   - omnipeer
+sources:
+  - title: "The BitTorrent Protocol Specification"
+    publisher: "BitTorrent.org"
+    url: "https://www.bittorrent.org/beps/bep_0003.html"
+  - title: "Disposizioni per la prevenzione e la repressione della diffusione illecita di contenuti tutelati dal diritto d'autore mediante le reti di comunicazione elettronica (legge n. 93 del 2023)"
+    publisher: "Camera dei deputati"
+    url: "https://temi.camera.it/leg19/provvedimento/diffusione-illecita.html"
+  - title: "Legge 22 aprile 1941, n. 633, art. 171"
+    publisher: "Normattiva"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633~art171"
+  - title: "Updates to runtime protection in macOS Sequoia"
+    publisher: "Apple"
+    url: "https://developer.apple.com/news/?id=saqachfa"
 tags:
   - cybersecurity
   - privacy
@@ -24,6 +37,8 @@ BitTorrent is not a synonym for piracy: Linux distributions use it to hand out i
   <img
     src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200&q=80"
     alt="Network patch panel with numbered ports and blue and grey Ethernet cables plugged in"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     On a peer-to-peer network every computer is a reachable node, and therefore a visible one.

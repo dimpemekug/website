@@ -3,6 +3,19 @@ title: "Smartphones via satellite: when the signal comes from space"
 seoDescription: "Messages, location, and eventually data, with no ground antenna for miles around."
 description: Messages, location, and eventually data, with no ground antenna for miles around. Direct links between satellites and ordinary phones are leaving the experimental phase. What already works, what doesn't, and why it matters even for city dwellers.
 pubDatetime: 2026-08-31T08:00:00Z
+sources:
+  - title: "Non-Terrestrial Networks (NTN)"
+    publisher: "3GPP"
+    url: "https://www.3gpp.org/technologies/deep-dive/ntn-overview"
+  - title: "Satellite direct-to-device communication: two approaches for 3GPP global connectivity"
+    publisher: "Ericsson"
+    url: "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/satellite-direct-to-device-communication"
+  - title: "Connect to a satellite with your iPhone"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/105097"
+  - title: "IRIS² reinforced and accelerated as implementation advances"
+    publisher: "European Space Agency"
+    url: "https://www.esa.int/articles/iris2-reinforced-and-accelerated-as-implementation-advances"
 tags:
   - satellite
   - connectivity
@@ -20,6 +33,8 @@ For decades, the satellite phone was gear for polar expeditions and ships in mid
   <img
     src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&q=80"
     alt="Earth seen from orbit, covered in clouds, with part of a spacecraft in the foreground"
+    width="1200"
+    height="799"
   />
   <figcaption class="text-center">
     From low orbit, one satellite covers a huge area: the problem isn't reaching the phone, it's sharing the bandwidth.

@@ -11,6 +11,22 @@ related:
 relatedProjects:
   - charta
   - documenta
+sources:
+  - title: "Pandoc User's Guide"
+    publisher: "Pandoc"
+    url: "https://pandoc.org/MANUAL.html"
+  - title: "How do I export my Zotero library?"
+    publisher: "Zotero"
+    url: "https://www.zotero.org/support/kb/exporting"
+  - title: "Automatic export"
+    publisher: "Better BibTeX for Zotero"
+    url: "https://retorque.re/zotero-better-bibtex/exporting/auto/"
+  - title: "Citation Keys"
+    publisher: "Better BibTeX for Zotero"
+    url: "https://retorque.re/zotero-better-bibtex/citing/"
+  - title: "Zotero does not have permission to control Word"
+    publisher: "Zotero"
+    url: "https://www.zotero.org/support/kb/mac_word_permissions_missing"
 tags:
   - productivity
   - macos
@@ -18,12 +34,14 @@ tags:
 draft: false
 ---
 
-Una tesi con ottanta fonti, un articolo da mandare a una rivista, una relazione che cita norme e studi: le citazioni scritte a mano reggono finché non cambia qualcosa. Il relatore chiede un altro stile, una fonte va tolta, un anno era sbagliato, e la bibliografia in fondo non corrisponde più al testo. La soluzione è tenere le fonti in un gestore di riferimenti e farle arrivare nel documento da un file. Il formato più diffuso per farlo è BibTeX, e lo leggono sia gli strumenti per il Markdown sia alcuni elaboratori di testi.
+Una tesi con ottanta fonti, un articolo da mandare a una rivista, una relazione che cita norme e studi: le citazioni scritte a mano reggono finché non cambia qualcosa. Il relatore chiede un altro stile, una fonte va tolta, un anno era sbagliato, e la bibliografia in fondo non corrisponde più al testo. La soluzione è tenere le fonti in un gestore di riferimenti e farle arrivare nel documento da un file. Il formato più diffuso per farlo è BibTeX, e lo leggono sia gli [strumenti per il Markdown](/posts/note-markdown-collegate-mac-iphone/) sia alcuni elaboratori di testi.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80"
     alt="Scaffali di una biblioteca pieni di libri, visti dal corridoio tra le file"
+    width="1200"
+    height="1109"
   />
   <figcaption class="text-center">
     Le fonti vanno raccolte una volta sola: dal gestore di riferimenti passano a ogni documento.
@@ -45,7 +63,7 @@ Un file `.bib` è un semplice file di testo con una voce per ogni fonte. Ogni vo
 }
 ```
 
-Nel documento non si scrivono autore e anno, ma la chiave: `rossi2020`. È il programma che, al momento di mostrare o esportare il testo, mette al suo posto la citazione nello stile scelto e costruisce la bibliografia con le sole fonti citate. Nato con LaTeX, il formato è diventato una specie di lingua comune tra gestori di riferimenti, editor e convertitori.
+Nel documento non si scrivono autore e anno, ma la chiave: `rossi2020`. È il programma che, al momento di mostrare o esportare il testo, mette al suo posto la citazione nello stile scelto e costruisce la bibliografia con le sole fonti citate. Nato con [LaTeX](/posts/equazioni-latex-word-mac-iphone/), il formato è diventato una specie di lingua comune tra gestori di riferimenti, editor e convertitori.
 
 Esiste anche **CSL JSON**, lo stesso contenuto in formato JSON, pensato per gli strumenti che usano gli stili CSL (Citation Style Language). Alcuni editor Markdown lo preferiscono perché si legge più in fretta; BibTeX resta il più compatibile, per esempio con LaTeX e Overleaf.
 

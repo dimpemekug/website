@@ -4,6 +4,16 @@ seoTitle: "Solid-state batteries: how they could reshape electric cars"
 seoDescription: "More range, faster charging, and a lower fire risk. Solid-state batteries are moving out of research labs and into the first pilot production lines."
 description: More range, faster charging, and a lower fire risk. Solid-state batteries are moving out of research labs and into the first pilot production lines. Here's where things actually stand.
 pubDatetime: 2026-05-16T08:00:00Z
+sources:
+  - title: "Final Investment Decision and Construction Start for Large Pilot Facility for Solid Electrolytes (All-Solid-State Battery Material)"
+    publisher: "Idemitsu Kosan"
+    url: "https://www.idemitsu.com/jp/news/2025/260129_en.pdf"
+  - title: "Honda Unveils Demonstration Production Line for All-Solid-State Batteries"
+    publisher: "Honda"
+    url: "https://global.honda/en/newsroom/news/2024/c241121eng.html"
+  - title: "Solid-state batteries"
+    publisher: "MIT Technology Review"
+    url: "https://www.technologyreview.com/2026/10/21/1146137/solid-state-batteries-impossible-issue"
 tags:
   - ev
   - batteries
@@ -21,6 +31,8 @@ For more than a decade, lithium-ion batteries have made the modern electric car 
   <img
     src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=1200&q=80"
     alt="A charging connector plugged into an electric car's charging port"
+    width="1200"
+    height="798"
   />
   <figcaption class="text-center">
     Same plug, completely different battery chemistry underneath.

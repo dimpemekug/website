@@ -4,6 +4,19 @@ seoTitle: "Prompt injection: la falla degli agenti AI senza patch"
 seoDescription: "Quando un assistente legge email, pagine web e documenti, qualsiasi testo può trasformarsi in un ordine."
 description: Quando un assistente legge email, pagine web e documenti, qualsiasi testo può trasformarsi in un ordine. Perché la prompt injection è diventata il problema di sicurezza principale dei sistemi basati su modelli linguistici, e come limitarne i danni.
 pubDatetime: 2026-09-09T08:00:00Z
+sources:
+  - title: "LLM01:2025 Prompt Injection"
+    publisher: "OWASP Gen AI Security Project"
+    url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+  - title: "OWASP 2026 LLM Top 10: \"The model will be fooled\""
+    publisher: "Help Net Security"
+    url: "https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/"
+  - title: "The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+    publisher: "Simon Willison"
+    url: "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
+  - title: "Defeating Prompt Injections by Design"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2503.18813"
 tags:
   - cybersecurity
   - llm
@@ -21,6 +34,8 @@ Vent'anni fa l'informatica ha imparato una lezione a caro prezzo: mai mescolare 
   <img
     src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=1200&q=80"
     alt="Persona con cuffie davanti a due monitor pieni di codice in una stanza buia"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Per un modello linguistico non c'è un confine netto tra le istruzioni ricevute e il testo che legge mentre lavora.
@@ -47,7 +62,7 @@ I filtri che cercano frasi sospette si aggirano riformulando. I modelli addestra
 
 ## Come limitare i danni
 
-1. **Privilegio minimo.** Un agente che riassume pagine web non ha bisogno di poter inviare email. Ogni permesso in meno è un attacco in meno possibile.
+1. **Privilegio minimo.** Un [agente che riassume pagine web](/posts/browser-agentici-ai-2026/) non ha bisogno di poter inviare email. Ogni permesso in meno è un attacco in meno possibile.
 2. **Conferma umana per le azioni irreversibili.** Pagamenti, invii, cancellazioni e pubblicazioni dovrebbero passare da un clic di chi usa il sistema, con un riepilogo chiaro di cosa sta per succedere.
 3. **Separare i contesti.** Il componente che legge contenuti non fidati non dovrebbe avere, nello stesso momento, accesso ai dati sensibili e agli strumenti per comunicare verso l'esterno.
 4. **Chiudere i canali di uscita.** Niente rendering automatico di immagini o link verso domini arbitrari, niente richieste di rete libere se il compito non le richiede.

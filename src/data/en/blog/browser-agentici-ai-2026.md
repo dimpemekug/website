@@ -3,6 +3,16 @@ title: "Agentic browsers: the AI that browses the web for you"
 seoDescription: "The new generation of AI-powered browsers doesn't just answer questions. It clicks, fills out forms, and completes purchases on your behalf."
 description: The new generation of AI-powered browsers doesn't just answer questions. It clicks, fills out forms, and completes purchases on your behalf. Here's how they actually work, and where they still trip up.
 pubDatetime: 2026-07-10T08:00:00Z
+sources:
+  - title: "Ask Gemini in Chrome to complete tasks for you with auto browse"
+    publisher: "Google Chrome Help"
+    url: "https://support.google.com/chrome/answer/16821166?hl=en"
+  - title: "Architecting Security for Agentic Capabilities in Chrome"
+    publisher: "Google"
+    url: "https://blog.google/security/architecting-security-for-agentic/"
+  - title: "Computer use tool"
+    publisher: "Anthropic"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
 tags:
   - ai-agents
   - browser
@@ -20,6 +30,8 @@ For twenty years, the browser has been a fundamentally passive tool: it displaye
   <img
     src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?w=1200&q=80"
     alt="Hands on a keyboard in front of a screen with browser windows and code open"
+    width="1200"
+    height="900"
   />
   <figcaption class="text-center">
     The browser stops being just a window onto the web and becomes an actor that acts on your behalf.

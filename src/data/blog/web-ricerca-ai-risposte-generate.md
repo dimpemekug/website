@@ -3,6 +3,22 @@ title: "Il Web dopo i motori di ricerca: siamo entrati nell'era delle risposte g
 seoTitle: "Il Web dopo i motori di ricerca: l'era delle risposte AI"
 description: AI Overviews, ChatGPT Search e Perplexity stanno ridefinendo come troviamo informazioni online. Cosa significa per utenti, siti web e content creator nel 2026.
 pubDatetime: 2026-06-24T08:00:00Z
+sources:
+  - title: "Google users are less likely to click on links when an AI summary appears in the results"
+    publisher: "Pew Research Center"
+    url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+  - title: "GEO: Generative Engine Optimization"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2311.09735"
+  - title: "Google's Guide to Optimizing for Generative AI Features on Google Search"
+    publisher: "Google Search Central"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  - title: "AI Preferences (aipref)"
+    publisher: "IETF"
+    url: "https://datatracker.ietf.org/wg/aipref/about/"
+  - title: "A timeline of the major deals between publishers and AI tech companies in 2026"
+    publisher: "Digiday"
+    url: "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/"
 tags:
   - ai
   - seo
@@ -20,6 +36,8 @@ Per oltre vent'anni, "cercare qualcosa online" ha significato una cosa precisa: 
   <img
     src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=1200&q=80"
     alt="Schermo che mostra un'interfaccia di ricerca digitale con risultati e dati interconnessi"
+    width="1200"
+    height="864"
   />
   <figcaption class="text-center">
     Dalla lista di link alla risposta sintetizzata: il nuovo volto della ricerca online.

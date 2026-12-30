@@ -10,6 +10,19 @@ related:
   - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - charta
+sources:
+  - title: "CommonMark Spec"
+    publisher: "CommonMark"
+    url: "https://spec.commonmark.org/0.31.2/"
+  - title: "CommonMark"
+    publisher: "CommonMark"
+    url: "https://commonmark.org/"
+  - title: "Niklas-Luhmann-Archiv"
+    publisher: "Bielefeld University"
+    url: "https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/"
+  - title: "Internal links"
+    publisher: "Obsidian"
+    url: "https://obsidian.md/help/links"
 tags:
   - productivity
   - macos
@@ -24,6 +37,8 @@ Notes have one flaw: they take a second to write and an age to find. The meeting
   <img
     src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=1200&q=80"
     alt="Open lined notebook with the word Notes written on it, a fountain pen resting on top and a pair of glasses in the background"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     A notebook has a limit files don't: one page can't take you to another with a click.

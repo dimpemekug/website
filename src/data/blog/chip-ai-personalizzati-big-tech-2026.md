@@ -4,6 +4,19 @@ seoTitle: "Chip AI su misura: perché le Big Tech li progettano da sole"
 seoDescription: "Google, Amazon, Microsoft e Meta stanno investendo miliardi per costruire chip AI proprietari e ridurre la dipendenza da Nvidia."
 description: Google, Amazon, Microsoft e Meta stanno investendo miliardi per costruire chip AI proprietari e ridurre la dipendenza da Nvidia. Ecco perché conviene farlo, e quanto è davvero difficile.
 pubDatetime: 2026-07-17T08:00:00Z
+sources:
+  - title: "Maia 200: The AI accelerator built for inference"
+    publisher: "Microsoft"
+    url: "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
+  - title: "Expanding Meta's Custom Silicon to Power Our AI Workloads"
+    publisher: "Meta"
+    url: "https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/"
+  - title: "AWS Trainium"
+    publisher: "Amazon Web Services"
+    url: "https://aws.amazon.com/ai/machine-learning/trainium/"
+  - title: "Introduction to Cloud TPU"
+    publisher: "Google Cloud"
+    url: "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
 tags:
   - ai-chips
   - semiconductors
@@ -21,6 +34,8 @@ Per anni, chi voleva addestrare o far girare modelli AI di grandi dimensioni ave
   <img
     src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=80"
     alt="Primo piano di un circuito stampato con microchip e componenti elettronici"
+    width="1200"
+    height="798"
   />
   <figcaption class="text-center">
     Dietro ogni modello AI in produzione c'è ormai anche una scommessa sul silicio che lo fa girare.
@@ -29,7 +44,7 @@ Per anni, chi voleva addestrare o far girare modelli AI di grandi dimensioni ave
 
 ## Perché farsi il chip in casa, invece di comprarlo
 
-Un chip proprietario, ottimizzato esclusivamente per i propri carichi di lavoro — inferenza su un certo tipo di modello, un determinato formato di dati, una specifica infrastruttura di rete interna — può risultare più efficiente per watt e per dollaro rispetto a una GPU generalista pensata per andare bene ovunque. Su scale di migliaia di data center, anche un miglioramento del dieci per cento nell'efficienza energetica si traduce in risparmi enormi.
+Un chip proprietario, ottimizzato esclusivamente per i propri carichi di lavoro — inferenza su un certo tipo di modello, un determinato formato di dati, una specifica infrastruttura di rete interna — può risultare più efficiente per watt e per dollaro rispetto a una GPU generalista pensata per andare bene ovunque. Su scale di migliaia di data center, anche un miglioramento del dieci per cento nell'[efficienza energetica](/posts/ai-energia-nucleare-2026/) si traduce in risparmi enormi.
 
 C'è poi una ragione più strategica: chi dipende da un solo fornitore di chip è esposto ai suoi tempi di consegna, ai suoi prezzi e alle sue priorità commerciali. Avere un'alternativa proprietaria, anche parziale, sposta potere contrattuale e riduce il rischio di collo di bottiglia nella propria roadmap.
 

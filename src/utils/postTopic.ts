@@ -177,6 +177,9 @@ export const TOPICS: readonly Topic[] = [
   },
 ];
 
+/** Categories with fewer articles than this are noindex and out of the sitemap: too little to rank. */
+export const MIN_INDEXED_ARTICLES = 3;
+
 /** The topic of an article: the first in TOPICS with one of its tags. */
 export const topicOf = (tags: readonly string[] = []): Topic | undefined => {
   const own = new Set(tags.map(tag => tag.toLowerCase()));

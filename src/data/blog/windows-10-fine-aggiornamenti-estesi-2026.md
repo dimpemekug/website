@@ -1,9 +1,20 @@
 ---
-title: "Windows 10, ultimo giro: cosa fare prima della fine degli aggiornamenti estesi"
-seoTitle: "Windows 10: cosa fare prima della fine degli aggiornamenti"
-seoDescription: "Il supporto ordinario è finito a ottobre 2025 e il programma di aggiornamenti di sicurezza estesi per i privati si chiude a metà ottobre 2026."
-description: Il supporto ordinario è finito a ottobre 2025 e il programma di aggiornamenti di sicurezza estesi per i privati si chiude a metà ottobre 2026. Le opzioni reali per chi ha ancora un PC con Windows 10, dal passaggio a Windows 11 alle alternative.
+title: "Windows 10, aggiornamenti estesi fino a ottobre 2027: come averli e cosa fare dopo"
+seoTitle: "Windows 10: aggiornamenti estesi fino a ottobre 2027"
+seoDescription: "Gli aggiornamenti di sicurezza estesi di Windows 10 per i privati durano fino al 12 ottobre 2027: come iscriversi e quali alternative valutare intanto."
+description: Il supporto ordinario è finito a ottobre 2025, ma gli aggiornamenti di sicurezza estesi per i privati durano fino al 12 ottobre 2027. Come iscriversi e le opzioni reali per chi ha ancora un PC con Windows 10, dal passaggio a Windows 11 alle alternative.
 pubDatetime: 2026-09-06T08:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
+sources:
+  - title: "Windows 10 Extended Security Updates"
+    publisher: "Microsoft"
+    url: "https://www.microsoft.com/en-ie/windows/extended-security-updates"
+  - title: "Windows 10 support has ended on October 14, 2025"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"
+  - title: "Windows 11 on devices that don't meet minimum system requirements"
+    publisher: "Microsoft"
+    url: "https://support.microsoft.com/en-us/windows/experience/compatibility/windows-11-on-devices-that-don-t-meet-minimum-system-requirements"
 tags:
   - windows
   - cybersecurity
@@ -15,23 +26,34 @@ related:
   - smartphone-riparabilita-ecodesign-2026
 ---
 
-Un anno fa, il 14 ottobre 2025, Windows 10 ha smesso di ricevere il supporto ordinario. Per molti non è cambiato nulla, e non per distrazione: Microsoft ha offerto ai privati un anno di aggiornamenti di sicurezza estesi (ESU), in Europa senza costi per chi accede con un account Microsoft. Quell'anno di tregua finisce il 13 ottobre 2026. Mancano poco più di cinque settimane, ed è il momento giusto per decidere con calma invece di scoprirlo a cose fatte.
+Il 14 ottobre 2025 Windows 10 ha smesso di ricevere il supporto ordinario. Per molti non è cambiato nulla, e non per distrazione: Microsoft offre ai privati gli aggiornamenti di sicurezza estesi (ESU), in Europa senza costi per chi accede con un account Microsoft. Il programma doveva durare un anno, fino a ottobre 2026; ora arriva al 12 ottobre 2027. C'è più tempo, ma vale solo per chi è iscritto, ed è il momento giusto per decidere con calma.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=1200&q=80"
     alt="Postazione con monitor che mostra il desktop di Windows, tastiera meccanica e casse su una scrivania bianca"
+    width="1200"
+    height="675"
   />
   <figcaption class="text-center">
     Il PC continuerà ad accendersi come sempre: a cambiare è ciò che succede quando qualcuno scopre una falla.
   </figcaption>
 </figure>
 
-## Cosa succede davvero a metà ottobre
+## Cosa succede senza aggiornamenti estesi
 
-Il computer non si blocca e i file restano dove sono. Semplicemente, il sistema operativo smette di ricevere correzioni per le vulnerabilità. Ogni falla scoperta dopo quella data resta aperta per sempre, e i sistemi non più aggiornati sono proprio quelli su cui gli attaccanti concentrano gli sforzi: il lavoro di trovare un exploit rende di più quando si sa che non verrà mai chiuso.
+Il computer non si blocca e i file restano dove sono. Semplicemente, un PC non iscritto non riceve più correzioni per le vulnerabilità, e dopo il 12 ottobre 2027 varrà per tutti i privati. Ogni falla scoperta da quel momento resta aperta, e i sistemi non più aggiornati sono proprio quelli su cui gli attaccanti concentrano gli sforzi: il lavoro di trovare un exploit rende di più quando si sa che non verrà mai chiuso.
 
 Alcuni programmi, come browser e antivirus, continueranno a ricevere aggiornamenti per un po'. Ma proteggono ciò che sta sopra il sistema, non il sistema stesso.
+
+## Come avere gli aggiornamenti fino al 2027
+
+- **Se sei già iscritto**, non devi fare nulla: la copertura continua da sola fino al 12 ottobre 2027.
+- **Se non lo sei**, puoi iscriverti fino a quella data. Servono Windows 10 versione 22H2 con gli ultimi aggiornamenti e un account amministratore. L'iscrizione si fa da Impostazioni, nella pagina di Windows Update.
+- **Quanto costa.** Nello Spazio economico europeo è gratis se accedi al PC con un account Microsoft e continui a usarlo: se smetti, gli aggiornamenti possono fermarsi dopo un massimo di 60 giorni. Con un account locale si paga una volta sola, 30 dollari o l'equivalente più le tasse.
+- **Cosa copre.** Solo le correzioni di sicurezza critiche e importanti: niente funzioni nuove né assistenza tecnica.
+
+Gli aggiornamenti estesi danno tempo, non una soluzione definitiva: una delle strade qui sotto servirà comunque.
 
 ## Le opzioni reali
 

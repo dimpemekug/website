@@ -8,6 +8,22 @@ related:
   - macos-27-golden-gate-fine-intel-2026
   - prompt-injection-sicurezza-agenti-ai-2026
   - modelli-ai-on-device-2026
+sources:
+  - title: "Due to DMA, Siri AI delayed in EU for iOS 27 and iPadOS 27"
+    publisher: "Apple"
+    url: "https://www.apple.com/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/"
+  - title: "Siri AI is available in more languages starting today"
+    publisher: "Apple"
+    url: "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+  - title: "About iOS 27 Updates"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/149076"
+  - title: "TN3187: Migrating to the UIKit scene-based life cycle"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/documentation/technotes/tn3187-migrating-to-the-uikit-scene-based-life-cycle"
+  - title: "UIDesignRequiresCompatibility"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/documentation/bundleresources/information-property-list/uidesignrequirescompatibility"
 tags:
   - operating-systems
   - mobile
@@ -22,6 +38,8 @@ On September 14, 2026 Apple released iOS 27 and iPadOS 27, alongside [macOS 27 G
   <img
     src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=1200&q=80"
     alt="An iPhone in a brown leather case with its lock screen on, lying on a wooden table next to a pair of AirPods Pro"
+    width="1200"
+    height="2121"
   />
   <figcaption class="text-center">
     An iPhone 11 is enough to install iOS 27; Siri AI needs at least an iPhone 15 Pro, and a country outside the EU.
@@ -49,7 +67,7 @@ The practical result, checked at the release of iOS 27.2 on October 26:
 
 1. **On iPhone, iPad and Apple Watch** there is no Siri AI: no Siri app to pick up past conversations, no Siri mode in the Camera, no writing tools built into Siri. Apple Watch is excluded because it depends on the paired iPhone.
 2. **On Mac and Apple Vision Pro** Siri AI works in Europe too, as long as the device is set to a supported language.
-3. **Italian, German and other EU languages are not there yet.** Siri AI launched in English only, as a beta with a waitlist; version 27.2 added French, Japanese, Korean, Portuguese and Spanish.
+3. **Italian, German and other EU languages are not there yet.** Siri AI launched in English only, as a beta with a waitlist; version 27.2 added French, Japanese, Korean, Portuguese and Spanish, and 27.3 added Traditional Chinese, Vietnamese, Turkish and Norwegian.
 4. **European developers** cannot test or use the new Siri AI features in their apps on iOS, iPadOS and watchOS.
 
 ## What still reaches iPhone and iPad
@@ -77,6 +95,6 @@ Apple has not yet announced a date after which App Store Connect will only accep
 
 ## What to expect next
 
-iOS 27.3 has been in beta since November 3 and Apple keeps adding languages to Siri AI, but the European sticking point is not technical: it depends on an agreement with the Commission that has no deadline today. Even once Italian or German joins the language list, iPhones sold in the EU will still need that agreement.
+iOS 27.3 came out on December 14, 2026 and Apple keeps adding languages to Siri AI, but the European sticking point is not technical: it depends on an agreement with the Commission that has no deadline today. Even once Italian or German joins the language list, iPhones sold in the EU will still need that agreement.
 
 In the meantime, for people using iPhones and iPads in Europe, iOS 27 is mostly a refinement update: more readable, faster, with parental controls that are finally serious. For developers it is the year two convenient postponements, the old life cycle and the old look, stop working: better to find out on a test build than from the reviews.

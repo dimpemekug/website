@@ -2,8 +2,18 @@
 title: "Batterie allo stato solido: la tecnologia che potrebbe cambiare le auto elettriche nel 2026"
 seoTitle: "Batterie allo stato solido: come cambiano le auto elettriche"
 seoDescription: "Più autonomia, ricariche più veloci e meno rischio di incendio: a che punto sono davvero le batterie allo stato solido."
-description: Più autonomia, ricariche più veloci e meno rischio di incendio. Le batterie allo stato solido stanno passando dai laboratori alle prime linee di produzione in serie. Ecco a che punto siamo davvero.
+description: Più autonomia, ricariche più veloci e meno rischio di incendio. Le batterie allo stato solido stanno passando dai laboratori alle prime linee di produzione pilota. Ecco a che punto siamo davvero.
 pubDatetime: 2026-05-16T08:00:00Z
+sources:
+  - title: "Final Investment Decision and Construction Start for Large Pilot Facility for Solid Electrolytes (All-Solid-State Battery Material)"
+    publisher: "Idemitsu Kosan"
+    url: "https://www.idemitsu.com/jp/news/2025/260129_en.pdf"
+  - title: "Honda Unveils Demonstration Production Line for All-Solid-State Batteries"
+    publisher: "Honda"
+    url: "https://global.honda/en/newsroom/news/2024/c241121eng.html"
+  - title: "Solid-state batteries"
+    publisher: "MIT Technology Review"
+    url: "https://www.technologyreview.com/2026/10/21/1146137/solid-state-batteries-impossible-issue"
 tags:
   - ev
   - batteries
@@ -21,6 +31,8 @@ Per più di un decennio le batterie agli ioni di litio hanno reso possibile l'au
   <img
     src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=1200&q=80"
     alt="Connettore di ricarica inserito nella presa di un'auto elettrica"
+    width="1200"
+    height="798"
   />
   <figcaption class="text-center">
     Stessa presa, chimica della batteria completamente diversa.

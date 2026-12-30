@@ -9,6 +9,19 @@ related:
   - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - lectio
+sources:
+  - title: "Kindle E-Readers Released in 2012 or Earlier"
+    publisher: "Amazon"
+    url: "https://www.amazon.com/gp/help/customer/display.html?nodeId=TRXsYxKJr4WTdsVs2P"
+  - title: "Amazon to end support for older Kindle devices"
+    publisher: "TechCrunch"
+    url: "https://techcrunch.com/2026/04/08/amazon-to-end-support-for-older-kindle-devices-2012/"
+  - title: "Kindle: Amazon stops direct downloads for USB transfer of e-books"
+    publisher: "heise online"
+    url: "https://www.heise.de/en/news/Kindle-Amazon-stops-direct-downloads-for-USB-transfer-of-e-books-10281763.html"
+  - title: "E-book conversion"
+    publisher: "calibre"
+    url: "https://manual.calibre-ebook.com/conversion.html"
 tags:
   - hardware
   - right-to-repair
@@ -23,6 +36,8 @@ Since May 20, 2026, Amazon has shut the Kindle Store to Kindle e-readers release
   <img
     src="https://images.unsplash.com/photo-1455541504462-57ebb2a9cec1?w=1200&q=80"
     alt="A black Kindle showing a book page, held next to a cup on a white table"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Without the store, an old Kindle still reads the books you give it.
@@ -57,7 +72,7 @@ The USB cable works as it always has, and this is how new books get in. Just cop
 
 > **Tip:** before converting everything to AZW3, check the Kindle's software version in the settings, under the device information. With version 4.1 or later AZW3 is fine; with an older one use MOBI, which earlier firmware reads too.
 
-Don't count on emailing books with "Send to Kindle", though: the service goes through Amazon's cloud, and Amazon has not said whether personal documents still reach these models. The cable depends on no service at all and is the safe route.
+Don't count on emailing books with "Send to Kindle", though: Amazon confirms it is no longer available on these models and that personal documents are transferred over USB. The cable depends on no service at all and is the safe route.
 
 ## When a different system makes sense
 

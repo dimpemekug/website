@@ -4,6 +4,13 @@ seoTitle: "AI sul telefono: perché crescono i modelli on-device"
 seoDescription: "I produttori di smartphone e laptop stanno spostando sempre più funzioni AI dal cloud al dispositivo."
 description: "I produttori di smartphone e laptop stanno spostando sempre più funzioni AI dal cloud al dispositivo. Più privacy, meno latenza e nessuna connessione necessaria: ecco perché i piccoli modelli locali sono diventati un argomento caldissimo."
 pubDatetime: 2026-04-16T08:00:00Z
+sources:
+  - title: "Apple Intelligence Foundation Language Models Tech Report 2025"
+    publisher: "Apple Machine Learning Research"
+    url: "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025"
+  - title: "Gemini Nano"
+    publisher: "Android Developers"
+    url: "https://developer.android.com/ai/gemini-nano"
 tags:
   - on-device-ai
   - edge-ai
@@ -21,6 +28,8 @@ Per anni "usare l'AI" ha significato quasi sempre la stessa cosa: mandare una ri
   <img
     src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1200&q=80"
     alt="Schermo di un laptop con righe di codice colorato"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Sempre più intelligenza si sposta dal data center al dispositivo che hai in mano.
@@ -29,7 +38,7 @@ Per anni "usare l'AI" ha significato quasi sempre la stessa cosa: mandare una ri
 
 ## Cosa sono i modelli on-device
 
-Si tratta di versioni "compresse" dei grandi modelli linguistici, ottimizzate per girare con poche centinaia di megabyte di memoria invece dei giga necessari ai modelli da data center. Le tecniche di quantizzazione e distillazione permettono di mantenere buona parte delle capacità del modello originale riducendone drasticamente le dimensioni e il consumo energetico.
+Si tratta di versioni "compresse" dei grandi modelli linguistici, ottimizzate per girare con poche centinaia di megabyte di memoria invece dei giga necessari ai modelli da data center. Le tecniche di quantizzazione e distillazione permettono di mantenere buona parte delle capacità del modello originale riducendone drasticamente le dimensioni e il [consumo energetico](/posts/ai-energia-nucleare-2026/).
 
 Il risultato è un'AI capace di trascrivere audio, riassumere testi, tradurre in tempo reale o suggerire risposte direttamente sul dispositivo, anche in modalità aereo.
 

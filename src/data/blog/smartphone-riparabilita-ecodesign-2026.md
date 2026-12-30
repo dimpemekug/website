@@ -4,6 +4,16 @@ seoTitle: "Smartphone che durano di più: le regole UE sull'ecodesign"
 seoDescription: "Aggiornamenti garantiti per anni, ricambi disponibili, batterie più resistenti e un'etichetta che dà un voto alla riparabilità."
 description: Aggiornamenti garantiti per anni, ricambi disponibili, batterie più resistenti e un'etichetta che dà un voto alla riparabilità. A poco più di un anno dall'entrata in vigore delle regole UE, cosa conviene guardare prima di comprare un telefono.
 pubDatetime: 2026-09-03T08:00:00Z
+sources:
+  - title: "Commission Regulation (EU) 2023/1670 of 16 June 2023 laying down ecodesign requirements for smartphones, mobile phones other than smartphones, cordless phones and slate tablets"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2023/1670/oj/eng"
+  - title: "Smartphones and Tablets"
+    publisher: "European Commission"
+    url: "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en"
+  - title: "Commission guidelines to facilitate the harmonised application of provisions on the removability and replaceability of portable and LMT batteries in Regulation (EU) 2023/1542"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/C/2026/5531/oj/eng"
 tags:
   - smartphones
   - right-to-repair
@@ -21,6 +31,8 @@ Per anni la vita di uno smartphone è stata decisa da tre fattori quasi mai scri
   <img
     src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80"
     alt="Smartphone con la schermata home accesa appoggiato su una scrivania bianca accanto a un portatile"
+    width="1200"
+    height="1200"
   />
   <figcaption class="text-center">
     Durata degli aggiornamenti, ricambi e batteria: le informazioni che contano di più sono finalmente obbligatorie.
@@ -31,7 +43,7 @@ Per anni la vita di uno smartphone è stata decisa da tre fattori quasi mai scri
 
 Il regolamento europeo sull'ecodesign di smartphone e tablet fissa un minimo comune per tutti i produttori che vendono nell'Unione:
 
-- **Aggiornamenti del sistema operativo per almeno cinque anni** dalla fine della commercializzazione del modello. Il conteggio non parte dal lancio, ma da quando il modello smette di essere venduto.
+- **Aggiornamenti gratuiti per almeno cinque anni** dalla fine della commercializzazione del modello: quelli che il produttore pubblica devono arrivare a tutte le unità, quelli di sicurezza entro quattro mesi. Il conteggio non parte dal lancio, ma da quando il modello smette di essere venduto.
 - **Ricambi disponibili per sette anni**, sempre dalla fine della commercializzazione: schermo, batteria, fotocamere, connettori e altri componenti essenziali, con tempi di consegna definiti.
 - **Batterie che reggono almeno 800 cicli** di carica mantenendo l'80% della capacità iniziale.
 - **Robustezza minima** contro cadute accidentali, graffi, polvere e acqua.
@@ -54,4 +66,4 @@ Ogni etichetta ha un codice QR che rimanda a EPREL, il database europeo dei prod
 
 ## Cosa aspettarsi da qui in avanti
 
-Il prossimo passo arriva dal regolamento europeo sulle batterie: dal 2027 quelle dei dispositivi portatili dovranno essere sostituibili dall'utente, con alcune eccezioni per i modelli particolarmente resistenti. Insieme alle regole sull'ecodesign, il risultato atteso è un mercato in cui tenere lo stesso telefono cinque o sei anni diventa normale, e in cui il ricondizionato smette di essere una scelta di ripiego. Per chi compra, il cambiamento più grande è anche il più semplice: le informazioni per scegliere un telefono che dura ci sono, basta guardarle.
+Dal 18 febbraio 2027 il regolamento europeo sulle batterie chiederà che siano sostituibili dall'utente anche quelle di molti altri dispositivi portatili. Per smartphone e tablet valgono invece già le regole sull'ecodesign, che prevedono un'eccezione per i modelli con batterie particolarmente resistenti. Il risultato atteso è un mercato in cui tenere lo stesso telefono cinque o sei anni diventa normale, e in cui il ricondizionato smette di essere una scelta di ripiego. Per chi compra, il cambiamento più grande è anche il più semplice: le informazioni per scegliere un telefono che dura ci sono, basta guardarle.

@@ -4,12 +4,29 @@ seoTitle: "Earthquakes: magnitude, intensity and official sources"
 description: After a quake the numbers pour in, and they change within minutes. What magnitude and intensity measure, why estimates get revised, which sources to follow and what phone alerts can really do.
 seoDescription: "The difference between an earthquake's magnitude and intensity, why first estimates change and which official sources to follow in Italy after a quake."
 pubDatetime: 2026-11-18T09:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - satelliti-smartphone-direct-to-cell-2026
   - web-ricerca-ai-risposte-generate
   - video-ai-generativa-2026
 relatedProjects:
   - rquake
+sources:
+  - title: "Guida al sito – INGV Osservatorio Nazionale Terremoti"
+    publisher: "INGV"
+    url: "https://terremoti.ingv.it/help"
+  - title: "Catalogo Time Domain Moment Tensor"
+    publisher: "INGV"
+    url: "https://terremoti.ingv.it/tdmt"
+  - title: "Comprendere i Campi Flegrei – le risposte dell'INGV"
+    publisher: "INGV – Osservatorio Vesuviano"
+    url: "https://www.ov.ingv.it/index.php/divulgazione/comprendere-i-campi-flegrei"
+  - title: "IT-alert: dal 13 febbraio operativo per quattro tipologie di rischio"
+    publisher: "Italian Civil Protection Department"
+    url: "https://www.protezionecivile.gov.it/it/comunicato-stampa/it-alert-dal-13-febbraio-operativo-quattro-tipologie-di-rischio/"
+  - title: "Il sistema di allerte terremoti di Android è ora disponibile anche in Italia"
+    publisher: "Google"
+    url: "https://blog.google/intl/it-it/prodotti/android-chrome-play/il-sistema-di-allerte-terremoti-di-android-e-ora-disponibile-anche-in-italia/"
 tags:
   - earthquakes
   - emergency-alerts
@@ -23,6 +40,8 @@ The ground shakes, and within minutes your phone fills up with numbers: magnitud
   <img
     src="https://images.unsplash.com/photo-1584265937505-4b705ae1ddb5?w=1200&q=80"
     alt="Seismologist in a suit and tie plotting the position of an epicentre on a map, with a globe behind him"
+    width="1200"
+    height="818"
   />
   <figcaption class="text-center">
     Epicentres used to be plotted by hand; today the first estimates arrive within seconds, and then get revised.
@@ -68,7 +87,7 @@ That's why "a level V Mercalli earthquake" isn't a measurement of the earthquake
 
 IT-alert, Italy's public warning system that sends messages to every phone in an area, has been operational since 13 February 2024 for four risks only: nuclear accidents or radiological emergencies, major accidents at industrial plants, the collapse of a large dam, and volcanic activity at Campi Flegrei, Vesuvius and Vulcano. It doesn't warn of earthquakes, and the Civil Protection Department states that at Campi Flegrei it isn't meant for bradyseism, the slow rise and fall of the ground.
 
-The earthquake alert system built into Android, available in many countries, is not active in Italy according to the Italian outlets that checked. Apps that show earthquakes, such as [rQuake](/en/projects/rquake/), work with published data instead: they notify you once the event has been located, which is useful for knowing what happened and where, not for warning you ahead of it. rQuake also estimates the likely intensity at your location and at your saved places, and compares the same event as measured by INGV, USGS, EMSC and GFZ GEOFON; the [event details](/en/projects/rquake/docs/event-details-and-intensity/) guide explains how.
+Android phones do have Google's earthquake alert system, active in Italy too since November 19, 2026 and on by default. It detects shaking through the sensors of phones near the epicenter and can warn you a few seconds before it arrives, for events of magnitude 4.5 and above: Google warns that it doesn't detect them all and that the alert may also come during or after the shaking. Apps that show earthquakes, such as [rQuake](/en/projects/rquake/), work with published data: they notify you once the event has been located, which is useful for knowing what happened and where, not for warning you ahead of it. rQuake also estimates the likely intensity at your location and at your saved places, and compares the same event as measured by INGV, USGS, EMSC and GFZ GEOFON; the [event details](/en/projects/rquake/docs/event-details-and-intensity/) guide explains how.
 
 > **Tip:** the most useful thing to do with your phone comes before the quake, not after. Save 112, the European emergency number, find out on your council's website where the nearest assembly area is, and agree on a meeting point with your family: in an emergency the lines get congested and messages arrive late.
 

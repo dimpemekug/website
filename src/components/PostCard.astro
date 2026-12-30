@@ -16,6 +16,7 @@ import ProjectIcon from "./ProjectIcon.astro";
 import { SITE } from "@/config";
 import { getEntryPath } from "@/utils/contentEntry";
 import { postImage } from "@/utils/postImage";
+import { photoSrcset } from "@/utils/firstImage";
 import { getReadingTime } from "@/utils/readingTime";
 import { postTopicLink } from "@/utils/postTopic";
 
@@ -56,6 +57,8 @@ const updated =
       {image ? (
         <img
           src={image}
+          srcset={photoSrcset(image, [240, 480, 800, 1200])}
+          sizes={`${eager ? "" : "auto, "}(min-width: 768px) ${featured ? 640 : 400}px, 100vw`}
           alt=""
           width="800"
           height="450"

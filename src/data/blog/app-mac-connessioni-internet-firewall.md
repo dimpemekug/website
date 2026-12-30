@@ -9,6 +9,16 @@ related:
   - aggiornare-app-mac-app-store-homebrew
 relatedProjects:
   - excubia
+sources:
+  - title: "Block connections to your Mac with a firewall"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/block-connections-to-your-mac-with-a-firewall-mh34041/mac"
+  - title: "LuLu"
+    publisher: "Objective-See"
+    url: "https://objective-see.org/products/lulu.html"
+  - title: "Content filter providers"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/documentation/networkextension/content-filter-providers"
 tags:
   - macos
   - cybersecurity
@@ -17,12 +27,14 @@ tags:
 draft: false
 ---
 
-Un editor di testo che controlla gli aggiornamenti, un'utility che manda statistiche d'uso, un programma che verifica la licenza ogni volta che lo apri, un componente installato anni fa di cui non ricordi nemmeno il nome. Sul Mac molte app si collegano a internet senza mostrarlo, e la maggior parte lo fa per ragioni innocue. Il punto è un altro: di solito non lo sai, e non hai modo di decidere. Vederlo è facile; scegliere chi passa richiede uno strumento in più.
+Un editor di testo che [controlla gli aggiornamenti](/posts/aggiornare-app-mac-app-store-homebrew/), un'utility che manda statistiche d'uso, un programma che verifica la licenza ogni volta che lo apri, un componente installato anni fa di cui non ricordi nemmeno il nome. Sul Mac molte app si collegano a internet senza mostrarlo, e la maggior parte lo fa per ragioni innocue. Il punto è un altro: di solito non lo sai, e non hai modo di decidere. Vederlo è facile; scegliere chi passa richiede uno strumento in più.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1516044734145-07ca8eef8731?w=1200&q=80"
     alt="Spie verdi accese su un router con due antenne, con una decorazione natalizia sfocata in primo piano"
+    width="1200"
+    height="797"
   />
   <figcaption class="text-center">
     Le luci del router lampeggiano anche quando non stai facendo niente: qualche app sta parlando con un server.

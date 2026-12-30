@@ -4,6 +4,19 @@ seoTitle: "Custom AI chips: why Big Tech designs its own processors"
 seoDescription: "Google, Amazon, Microsoft, and Meta are investing billions to build proprietary AI chips and cut their dependence on Nvidia."
 description: Google, Amazon, Microsoft, and Meta are investing billions to build proprietary AI chips and cut their dependence on Nvidia. Here's why it makes sense, and just how hard it really is.
 pubDatetime: 2026-07-17T08:00:00Z
+sources:
+  - title: "Maia 200: The AI accelerator built for inference"
+    publisher: "Microsoft"
+    url: "https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/"
+  - title: "Expanding Meta's Custom Silicon to Power Our AI Workloads"
+    publisher: "Meta"
+    url: "https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/"
+  - title: "AWS Trainium"
+    publisher: "Amazon Web Services"
+    url: "https://aws.amazon.com/ai/machine-learning/trainium/"
+  - title: "Introduction to Cloud TPU"
+    publisher: "Google Cloud"
+    url: "https://docs.cloud.google.com/tpu/docs/intro-to-tpu"
 tags:
   - ai-chips
   - semiconductors
@@ -21,6 +34,8 @@ For years, anyone who wanted to train or run large-scale AI models essentially h
   <img
     src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=80"
     alt="Close-up of a printed circuit board with microchips and electronic components"
+    width="1200"
+    height="798"
   />
   <figcaption class="text-center">
     Behind every AI model in production, there's now also a bet on the silicon that runs it.
@@ -29,7 +44,7 @@ For years, anyone who wanted to train or run large-scale AI models essentially h
 
 ## Why build your own chip instead of buying one
 
-A proprietary chip, optimized exclusively for your own workloads — inference on a particular type of model, a specific data format, a particular internal network infrastructure — can end up more efficient per watt and per dollar than a general-purpose GPU designed to work well everywhere. At the scale of thousands of data centers, even a ten percent improvement in energy efficiency translates into enormous savings.
+A proprietary chip, optimized exclusively for your own workloads — inference on a particular type of model, a specific data format, a particular internal network infrastructure — can end up more efficient per watt and per dollar than a general-purpose GPU designed to work well everywhere. At the scale of thousands of data centers, even a ten percent improvement in [energy efficiency](/en/posts/ai-energia-nucleare-2026/) translates into enormous savings.
 
 There's also a more strategic reason: depending on a single chip supplier exposes you to its delivery times, its prices, and its commercial priorities. Having a proprietary alternative, even a partial one, shifts bargaining power and reduces the risk of a bottleneck in your own roadmap.
 

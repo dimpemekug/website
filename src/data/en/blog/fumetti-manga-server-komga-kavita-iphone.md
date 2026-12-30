@@ -10,6 +10,22 @@ related:
   - vecchio-kindle-senza-kindle-store-2026
 relatedProjects:
   - legendum
+sources:
+  - title: "Read with any OPDS reader"
+    publisher: "Komga"
+    url: "https://komga.org/docs/guides/opds/"
+  - title: "Read with Kobo"
+    publisher: "Komga"
+    url: "https://komga.org/docs/guides/kobo/"
+  - title: "OPDS"
+    publisher: "Kavita"
+    url: "https://wiki.kavitareader.com/guides/features/opds/"
+  - title: "Kavita+"
+    publisher: "Kavita"
+    url: "https://wiki.kavitareader.com/kavita+/"
+  - title: "Books"
+    publisher: "Jellyfin"
+    url: "https://jellyfin.org/docs/general/server/media/books/"
 tags:
   - mobile
   - open-source
@@ -23,6 +39,8 @@ Anyone with a digital collection of comics and manga soon ends up with hundreds 
   <img
     src="https://images.unsplash.com/photo-1601639426179-45168809390a?w=1200&q=80"
     alt="Shelves in a Japanese bookstore full of manga volumes, sorted by series with colorful spines"
+    width="1200"
+    height="900"
   />
   <figcaption class="text-center">
     A reading server does for files what a shelf does for volumes: it keeps them in order, series by series.

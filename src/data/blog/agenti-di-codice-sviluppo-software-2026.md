@@ -3,6 +3,19 @@ title: "Agenti di codice: quando l'AI non suggerisce più, ma scrive"
 seoDescription: "Gli assistenti per programmatori sono passati dal completare una riga all'aprire pull request da soli."
 description: Gli assistenti per programmatori sono passati dal completare una riga all'aprire pull request da soli. Cosa cambia davvero nel lavoro quotidiano di chi sviluppa, e quali abitudini diventano indispensabili.
 pubDatetime: 2026-07-24T08:00:00Z
+sources:
+  - title: "Application card: GitHub Copilot Agents"
+    publisher: "GitHub Docs"
+    url: "https://docs.github.com/en/copilot/responsible-use/agents"
+  - title: "State of AI-assisted Software Development 2025"
+    publisher: "DORA (Google Cloud)"
+    url: "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf"
+  - title: "Do Users Write More Insecure Code with AI Assistants?"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2211.03622"
+  - title: "Building effective AI agents"
+    publisher: "Anthropic"
+    url: "https://www.anthropic.com/research/building-effective-agents"
 tags:
   - ai-agents
   - software-development
@@ -22,6 +35,8 @@ Il primo salto lo abbiamo visto qualche anno fa, quando l'editor ha iniziato a c
   <img
     src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=80"
     alt="Schermo di un computer con righe di codice colorato in un editor di testo"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     Dal completamento della riga all'apertura di una pull request: lo strumento è lo stesso, il ruolo no.
@@ -30,7 +45,7 @@ Il primo salto lo abbiamo visto qualche anno fa, quando l'editor ha iniziato a c
 
 ## Cosa distingue un agente da un autocompletamento
 
-Un assistente classico lavora su una finestra ristretta: vede il file aperto, forse qualche file vicino, e propone la continuazione più probabile. Un agente di codice lavora invece a cicli: riceve un obiettivo scritto in linguaggio naturale, esplora il progetto per capire dove intervenire, modifica più file, lancia i comandi di build o di test, legge gli errori e riprova finché il risultato non è coerente.
+Un assistente classico lavora su una finestra ristretta: vede il file aperto, forse qualche file vicino, e propone la continuazione più probabile. Un agente di codice [lavora invece a cicli](/posts/intelligenza-artificiale-agentica-2026/): riceve un obiettivo scritto in linguaggio naturale, esplora il progetto per capire dove intervenire, modifica più file, lancia i comandi di build o di test, legge gli errori e riprova finché il risultato non è coerente.
 
 La differenza non è la qualità del codice generato riga per riga — su quello i due strumenti si somigliano più di quanto si creda. È l'autonomia: l'agente prende decisioni intermedie che nessuno rivede, e arriva davanti allo sviluppatore con un risultato già formato, non con un suggerimento da accettare o rifiutare.
 

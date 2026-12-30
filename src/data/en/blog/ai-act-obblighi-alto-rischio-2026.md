@@ -5,6 +5,13 @@ seoDescription: "The Digital Omnibus delays high-risk AI obligations to December
 description: Obligations for high-risk AI systems have slipped to December 2027, but the work remains. It isn't just a legal problem anymore — it's a problem of architecture, documentation, and process.
 pubDatetime: 2026-08-10T08:00:00Z
 modDatetime: 2026-10-31T08:00:00Z
+sources:
+  - title: "Regulation (EU) 2026/1744 of the European Parliament and of the Council of 8 July 2026 (Digital Omnibus on AI)"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
+  - title: "AI Act"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
 tags:
   - ai-regulation
   - compliance
@@ -22,6 +29,8 @@ For two years the AI Act was mostly a conference topic: distant deadlines, gener
   <img
     src="https://images.unsplash.com/photo-1436450412740-6b988f486c6b?w=1200&q=80"
     alt="Low-angle view of the pediment and columns of an institutional building"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     The text of the regulation arrived years ago. The practical consequences of ignoring it are only postponed.

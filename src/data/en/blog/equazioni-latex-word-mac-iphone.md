@@ -4,12 +4,26 @@ description: You write formulas in LaTeX but have to hand in a .docx file? How W
 seoTitle: "LaTeX equations in Word on Mac, iPhone and iPad"
 seoDescription: "How to type equations in LaTeX and save them as real Word or LibreOffice equations on Mac, iPhone and iPad, and which mistakes to avoid when sharing files."
 pubDatetime: 2026-11-27T08:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - note-markdown-collegate-mac-iphone
   - local-first-app-offline-sincronizzazione-2026
   - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - documenta
+sources:
+  - title: "LaTeX Support in Microsoft 365"
+    publisher: "Microsoft"
+    url: "https://learn.microsoft.com/en-us/office/math/latex"
+  - title: "Make math inclusive for everyone with Microsoft 365"
+    publisher: "Microsoft"
+    url: "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/make-math-inclusive-for-everyone-with-microsoft-365/4489147"
+  - title: "Add mathematical equations in Pages on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/pages/add-mathematical-equations-tanca5a4fbd9/mac"
+  - title: "Import formula"
+    publisher: "The Document Foundation (LibreOffice Help)"
+    url: "https://help.libreoffice.org/latest/en-US/text/smath/01/06020000.html"
 tags:
   - macos
   - productivity
@@ -23,6 +37,8 @@ A thesis with thirty formulas, a lab report, homework to send to a teacher: peop
   <img
     src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=1200&q=80"
     alt="Close-up of a printed page with a system of four linear equations, the last lines in focus"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     A printed system of equations: to stay editable, it has to be an equation in the file, not a picture.
@@ -45,8 +61,8 @@ In the Microsoft 365 versions of Word, the equation editor accepts LaTeX. You in
 
 The limits worth knowing:
 
-1. **No environments.** Word doesn't accept `\begin{...}` and `\end{...}`: matrices are written in its own syntax, such as `\matrix{...}`, not with `pmatrix`.
-2. **Not all of LaTeX.** Some commands aren't recognized, and you can't define your own macros.
+1. **Environments depend on the version.** Word for Microsoft 365 accepts `pmatrix`, `cases` or `align*` from version 2606 on Windows and 16.110 on Mac. Earlier versions support them only in part: if `\begin{...}` doesn't work, matrices are written in Word's own syntax, such as `\matrix{...}`.
+2. **Not all of LaTeX.** Some commands aren't recognized. You can define your own macros with `\newcommand`, `\renewcommand` and `\def`, again in recent versions; `\DeclareMathOperator` isn't accepted.
 3. **No automatic conversion.** The formula stays in linear form until you ask for the conversion: with many equations, it pays to learn the shortcut.
 
 ## In Pages
@@ -63,7 +79,7 @@ LibreOffice Math doesn't use LaTeX: it has its own syntax (for example `a over b
 
 1. **LaTeX with a preview.** Type the formula and see the result right away; templates (fraction, root, sum, integral, matrix, cases…) insert the skeleton to fill in.
 2. **Environments included.** `pmatrix`, `bmatrix`, `cases` and `align*` work as in LaTeX.
-3. **Real equations in the files.** In a .docx they become Word equations, in an .odt LibreOffice formulas, in Markdown they stay LaTeX between `$` signs; equations in documents you receive open and can be corrected too.
+3. **Real equations in the files.** In a .docx they become Word equations, in an .odt LibreOffice formulas, in [Markdown](/en/posts/note-markdown-collegate-mac-iphone/) they stay LaTeX between `$` signs; equations in documents you receive open and can be corrected too.
 4. **Inline or on their own line.** A formula can sit in the line like a word or, larger, on a line of its own.
 
 The [equations guide](/en/projects/documenta/docs/equations/) lists the supported commands and what happens in each format. As in any program, formats that have no equations (RTF, the old .doc) turn formulas into pictures.

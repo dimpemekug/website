@@ -11,6 +11,16 @@ related:
 relatedProjects:
   - rexif
   - resizo
+sources:
+  - title: "Manage location metadata in Photos"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web"
+  - title: "See where a photo was taken using Preview on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/preview/see-where-a-photo-was-taken-prvw19865/mac"
+  - title: "File Structure Analysis of Media Files Sent and Received Over WhatsApp"
+    publisher: "University of Colorado Denver"
+    url: "https://www.ucdenver.edu/docs/librariesprovider27/ncmf-docs/theses/risemberg_thesis_spring2020.pdf"
 tags:
   - privacy
   - macos
@@ -24,6 +34,8 @@ You send a photo of the cat on the sofa, the kids in the garden or something you
   <img
     src="https://images.unsplash.com/photo-1665054546585-11413bcdfb52?w=1200&q=80"
     alt="Person seen from behind photographing a city street with yellow taxis on a smartphone"
+    width="1200"
+    height="1800"
   />
   <figcaption class="text-center">
     A photo taken with a phone can also hold the coordinates of the place, invisible in the picture itself.
@@ -71,7 +83,7 @@ Preview and Photos only deal with the location. Date, device model, serial numbe
 
 When there are lots of photos, or you also want to remove the other personal data, an app that works in bulk is the better choice. [rExif](/en/projects/rexif/), free on the Mac App Store, has an **Export Copies Without Personal Data** feature: it creates copies without GPS, serial numbers or edit history, keeps only the fields you choose (date and author, for example) and doesn't recompress the image. The originals stay untouched; the details are in the guide to [metadata clean-up](/en/projects/rexif/docs/metadata-scrubbing/).
 
-If you also need to shrink the photos or convert them from HEIC to JPEG for a website or an online form, [Resizo](/en/projects/resizo/) removes the metadata, location included, by default. Both work on the Mac without uploading your photos anywhere, unlike the websites that offer to clean them online and need to receive them to do it.
+If you also need to shrink the photos or [convert them from HEIC to JPEG](/en/posts/convertire-heic-jpeg-mac-iphone/) for a website or an online form, [Resizo](/en/projects/resizo/) removes the metadata, location included, by default. Both work on the Mac without uploading your photos anywhere, unlike the websites that offer to clean them online and need to receive them to do it.
 
 > **Tip:** before listing something for sale or posting a photo of a room, also look at what the picture shows. A house number, a doorbell, the view from the window or a document on the desk give away the place even when the metadata is clean.
 

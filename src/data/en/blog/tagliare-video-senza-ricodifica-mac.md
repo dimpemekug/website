@@ -10,6 +10,13 @@ related:
   - togliere-posizione-gps-foto-iphone-mac
 relatedProjects:
   - rmux
+sources:
+  - title: "ffmpeg Documentation"
+    publisher: "FFmpeg"
+    url: "https://ffmpeg.org/ffmpeg.html"
+  - title: "Web video codec guide"
+    publisher: "MDN Web Docs"
+    url: "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs"
 tags:
   - video
   - macos
@@ -23,6 +30,8 @@ You need to remove the first twenty seconds of a recording and the last two minu
   <img
     src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=80"
     alt="Timeline of a video editing program on a screen, with colored clips and audio tracks"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Where you cut decides whether the video gets copied or recalculated.

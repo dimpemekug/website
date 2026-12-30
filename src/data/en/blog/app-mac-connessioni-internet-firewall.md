@@ -10,6 +10,16 @@ related:
   - aggiornare-app-mac-app-store-homebrew
 relatedProjects:
   - excubia
+sources:
+  - title: "Block connections to your Mac with a firewall"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/block-connections-to-your-mac-with-a-firewall-mh34041/mac"
+  - title: "LuLu"
+    publisher: "Objective-See"
+    url: "https://objective-see.org/products/lulu.html"
+  - title: "Content filter providers"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/documentation/networkextension/content-filter-providers"
 tags:
   - macos
   - cybersecurity
@@ -18,12 +28,14 @@ tags:
 draft: false
 ---
 
-A text editor checking for updates, a utility sending usage statistics, a program verifying its licence every time you open it, a component installed years ago whose name you no longer remember. On a Mac many apps connect to the internet without showing it, and most do so for harmless reasons. The point is a different one: you usually don't know, and you have no way to decide. Seeing it is easy; choosing who gets through takes one more tool.
+A text editor [checking for updates](/en/posts/aggiornare-app-mac-app-store-homebrew/), a utility sending usage statistics, a program verifying its licence every time you open it, a component installed years ago whose name you no longer remember. On a Mac many apps connect to the internet without showing it, and most do so for harmless reasons. The point is a different one: you usually don't know, and you have no way to decide. Seeing it is easy; choosing who gets through takes one more tool.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1516044734145-07ca8eef8731?w=1200&q=80"
     alt="Green status lights on a router with two antennas, with a blurred Christmas decoration in the foreground"
+    width="1200"
+    height="797"
   />
   <figcaption class="text-center">
     The router lights blink even when you aren't doing anything: some app is talking to a server.

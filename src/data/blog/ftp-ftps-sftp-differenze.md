@@ -9,6 +9,22 @@ related:
   - backup-iphone-webdav-s3
 relatedProjects:
   - portus
+sources:
+  - title: "RFC 959: File Transfer Protocol (FTP)"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc959.html"
+  - title: "RFC 4217: Securing FTP with TLS"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc4217.html"
+  - title: "SSH File Transfer Protocol (draft-ietf-secsh-filexfer-13)"
+    publisher: "IETF"
+    url: "https://datatracker.ietf.org/doc/html/draft-ietf-secsh-filexfer-13"
+  - title: "Stopping FTP support in Firefox 90"
+    publisher: "Mozilla"
+    url: "https://blog.mozilla.org/security/2021/07/20/stopping-ftp-support-in-firefox-90/"
+  - title: "Servers and shared computers you can connect to on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/servers-shared-computers-connect-mac-mchlp3015/mac"
 tags:
   - networking
   - cybersecurity
@@ -22,6 +38,8 @@ Apri il pannello dell'hosting per caricare un sito, o le impostazioni del NAS pe
   <img
     src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1200&q=80"
     alt="Il prompt di un terminale Linux con il nome utente in verde e il comando sudo in bianco su fondo nero"
+    width="1200"
+    height="900"
   />
   <figcaption class="text-center">
     SFTP passa dalla stessa connessione SSH che si usa per i comandi sul server.
@@ -68,7 +86,7 @@ Se il pannello dell'hosting mostra le credenziali FTP, prova a collegarti in SFT
 
 ## Quale client usare
 
-Il Finder del Mac si collega a un server FTP con **Vai › Connessione al server…**, ma solo in lettura: Apple stessa rimanda a un'app apposita per caricare file. Per lavorare davvero serve un client che supporti SFTP e FTPS in entrambe le varianti, che mostri le impronte da confermare invece di accettarle in silenzio e che tenga le password nel Portachiavi. [Portus](/progetti/portus/), gratuita e in arrivo sull'App Store per iPhone, iPad e Mac, fa questo insieme a WebDAV e Amazon S3, e la sua guida spiega [cosa fare con le impronte](/progetti/portus/docs/blocco-e-server-fidati/).
+Il Finder del Mac si collega a un server FTP con **Vai › Connessione al server…**, ma solo in lettura: Apple stessa rimanda a un'app apposita per caricare file. Per lavorare davvero serve un client che supporti SFTP e FTPS in entrambe le varianti, che mostri le impronte da confermare invece di accettarle in silenzio e che tenga le password nel Portachiavi. [Portus](/progetti/portus/), gratuita e in arrivo sull'App Store per iPhone, iPad e Mac, fa questo insieme a [WebDAV e Amazon S3](/posts/backup-iphone-webdav-s3/), e la sua guida spiega [cosa fare con le impronte](/progetti/portus/docs/blocco-e-server-fidati/).
 
 ## In sintesi
 

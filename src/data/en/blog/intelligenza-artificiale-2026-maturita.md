@@ -4,6 +4,13 @@ seoTitle: "From hype to results: is 2026 the year AI grows up?"
 seoDescription: "Companies and developers are shifting from experimentation to concrete, measurable use cases."
 description: Companies and developers are shifting from experimentation to concrete, measurable use cases. We look at the data, the obstacles, and the signals pointing to AI maturity in 2026.
 pubDatetime: 2026-06-02T08:00:00Z
+sources:
+  - title: "Deep dive: The state of AI adoption in 2026"
+    publisher: "TechTarget"
+    url: "https://www.techtarget.com/news/deep-dive-the-state-of-ai-adoption-in-2026/874290/"
+  - title: "Manage - AIRC"
+    publisher: "NIST"
+    url: "https://airc.nist.gov/airmf-resources/playbook/manage/"
 tags:
   - ai
   - enterprise
@@ -22,6 +29,8 @@ Every January for the past few years has arrived with the same prediction: "this
   <img
     src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80"
     alt="Business dashboard with charts and performance indicators on a screen"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     From experimentation to numbers: 2026 demands measurable results, not just impressive demos.

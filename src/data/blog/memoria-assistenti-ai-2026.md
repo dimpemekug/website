@@ -4,6 +4,19 @@ seoTitle: "Assistenti che ricordano: quando l'AI non riparte da zero"
 seoDescription: "Dopo anni di conversazioni che finivano nel nulla a ogni sessione, gli assistenti AI iniziano a portarsi dietro un ricordo di chi sei e di cosa hai già detto."
 description: Dopo anni di conversazioni che finivano nel nulla a ogni sessione, gli assistenti AI iniziano a portarsi dietro un ricordo di chi sei e di cosa hai già detto. È comodo, ma sposta altrove una domanda che finora si era rimandata.
 pubDatetime: 2026-08-08T08:00:00Z
+sources:
+  - title: "Memory in ChatGPT"
+    publisher: "OpenAI Help Center"
+    url: "https://help.openai.com/en/articles/8590148-memory-in-chatgpt"
+  - title: "The Algorithmic Self-Portrait: Deconstructing Memory in ChatGPT"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2602.01450"
+  - title: "Import and export your memory from Claude"
+    publisher: "Anthropic"
+    url: "https://support.claude.com/en/articles/12123587-managing-memory-from-past-chats"
+  - title: "Import from other AI platforms to Gemini Apps"
+    publisher: "Google"
+    url: "https://support.google.com/gemini/answer/16868299?hl=en"
 tags:
   - llm
   - personalization
@@ -21,6 +34,8 @@ Per anni il limite più frustrante di un assistente AI non è stato quanto sapes
   <img
     src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?w=1200&q=80"
     alt="Forme astratte fluide blu e viola che si intrecciano nel buio"
+    width="1200"
+    height="675"
   />
   <figcaption class="text-center">
     Una memoria che si accumula nel tempo, non un archivio: è questa la differenza che si nota per prima.
@@ -46,7 +61,7 @@ Il costo è meno visibile ma non meno concreto. Una memoria che si accumula per 
 ## I problemi ancora da risolvere
 
 1. **Cancellare è più difficile che salvare.** Rimuovere un singolo fatto errato da una memoria costruita per inferenza spesso non è un'operazione pulita: il sistema potrebbe aver già derivato altre conclusioni da quel fatto, e quelle non spariscono insieme all'originale.
-2. **La portabilità non esiste ancora.** Cambiare assistente oggi significa perdere mesi di contesto accumulato, un costo di switching che nessun fornitore ha interesse a ridurre.
+2. **La portabilità è ancora parziale.** Claude permette di importare ed esportare la memoria e Gemini di importarla da altri assistenti, ma non in Europa. Fuori da questi casi, cambiare assistente significa ancora perdere buona parte del contesto accumulato.
 3. **La correzione silenziosa.** Se il sistema ha inferito qualcosa di sbagliato su di te, spesso non lo scopri finché non ne vedi l'effetto in una risposta fuori posto — e a quel punto è difficile capire cosa, esattamente, correggere.
 4. **Il confine tra personalizzazione e persuasione.** Un sistema che sa cosa ti convince tende a usarlo, non solo per essere più utile ma anche per essere più coinvolgente. La linea tra le due cose non è sempre visibile dall'esterno.
 

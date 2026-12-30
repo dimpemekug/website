@@ -4,6 +4,13 @@ seoTitle: "Occhiali smart e computing spaziale: il dopo smartphone"
 seoDescription: "Da Meta ad Apple, i grandi nomi della tecnologia stanno scommettendo sugli occhiali smart come prossima piattaforma di calcolo personale."
 description: Da Meta ad Apple, i grandi nomi della tecnologia stanno scommettendo sugli occhiali smart come prossima piattaforma di calcolo personale. Ecco cosa sanno fare davvero oggi e cosa li separa ancora dallo smartphone.
 pubDatetime: 2026-05-25T08:00:00Z
+sources:
+  - title: "Meta Ray-Ban Display glasses offer an AR display for $799"
+    publisher: "Engadget"
+    url: "https://www.engadget.com/wearables/meta-ray-ban-display-glasses-offer-an-ar-display-for-799-002921925.html"
+  - title: "There’s Groundbreaking Waveguide Tech Inside Meta’s $800 AR Glasses But Don’t Count on Fixing Them"
+    publisher: "iFixit"
+    url: "https://www.ifixit.com/News/113543/theres-groundbreaking-waveguide-tech-inside-metas-800-ar-glasses-but-dont-count-on-fixing-them"
 tags:
   - wearables
   - ar-vr
@@ -21,6 +28,8 @@ Ogni pochi anni l'industria tecnologica annuncia "il prossimo grande dispositivo
   <img
     src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=1200&q=80"
     alt="Persona che indossa un visore per realtà virtuale con controller in entrambe le mani"
+    width="1200"
+    height="1206"
   />
   <figcaption class="text-center">
     Dal visore ingombrante agli occhiali quasi normali: la forma del computing spaziale sta cambiando in fretta.
@@ -40,7 +49,7 @@ La prima generazione di occhiali "intelligenti" di successo commerciale puntava 
 
 ## Perché ora e non prima
 
-Tre fattori convergenti spiegano perché il 2026 sembra finalmente il momento giusto: display **micro-LED** abbastanza piccoli ed efficienti da stare in una montatura normale, batterie più dense capaci di reggere un'intera giornata d'uso, e — soprattutto — modelli di visione computerizzata abbastanza leggeri da girare direttamente sul dispositivo, senza dover inviare ogni fotogramma a un server remoto per essere interpretato.
+Tre fattori convergenti spiegano perché il 2026 sembra finalmente il momento giusto: **display** abbastanza piccoli ed efficienti da stare in una montatura normale, batterie più dense, che arrivano a circa sei ore di uso misto, e — soprattutto — modelli di visione computerizzata abbastanza leggeri da [girare direttamente sul dispositivo](/posts/modelli-ai-on-device-2026/), senza dover inviare ogni fotogramma a un server remoto per essere interpretato.
 
 ## I limiti che frenano l'adozione di massa
 

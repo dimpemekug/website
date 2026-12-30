@@ -1,7 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
-import { TOPICS, categoriesPath, topicPath } from "./postTopic";
+import { MIN_INDEXED_ARTICLES, TOPICS, categoriesPath, topicOf, topicPath } from "./postTopic";
 
 // Plain Node module (no astro:* imports) so it also runs inside astro.config.mjs,
 // where the sitemap needs the same IT/EN pairs and dates as the pages.
@@ -154,6 +154,23 @@ export function pageIndex(): PageIndex {
 
   cached = { alternates, lastmod };
   return cached;
+}
+
+/** Pages of the categories with too few articles to be indexed (CategoryPage.astro has the same rule). */
+export function thinCategoryPaths() {
+  const paths = new Set<string>();
+  for (const [lang, dir] of [["it", "src/data/blog"], ["en", "src/data/en/blog"]] as const) {
+    const topics = walk(dir).flatMap(file => {
+      const source = readFileSync(file, "utf8");
+      if (isDraft(source)) return [];
+      const list = /^tags:[ \t]*\n((?:[ \t]+-.*\n)+)/m.exec(source)?.[1] ?? "";
+      return [topicOf(list.split("\n").map(line => line.replace(/^\s*-\s*|["']/g, "").trim()).filter(Boolean))];
+    });
+    for (const topic of TOPICS) {
+      if (topics.filter(found => found === topic).length < MIN_INDEXED_ARTICLES) paths.add(topicPath(topic, lang));
+    }
+  }
+  return paths;
 }
 
 /** Counterpart of `path` in `lang`, when the slugs differ between languages. */

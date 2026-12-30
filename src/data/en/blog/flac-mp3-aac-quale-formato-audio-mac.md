@@ -9,6 +9,22 @@ related:
   - vecchio-kindle-senza-kindle-store-2026
 relatedProjects:
   - tonalis
+sources:
+  - title: "RFC 9639: Free Lossless Audio Codec (FLAC)"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc9639.html"
+  - title: "mp3"
+    publisher: "Fraunhofer IIS"
+    url: "https://www.iis.fraunhofer.de/en/ff/amm/consumer-electronics/mp3.html"
+  - title: "Convert a song to a different file format on your Mac with the Apple Music app"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/108961"
+  - title: "About lossless audio in Apple Music"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/118295"
+  - title: "Lossless audio and ultra-low latency audio come to AirPods Max"
+    publisher: "Apple"
+    url: "https://www.apple.com/newsroom/2025/03/lossless-audio-and-ultra-low-latency-audio-come-to-airpods-max/"
 tags:
   - macos
   - audio
@@ -22,6 +38,8 @@ You bought an album in FLAC from an independent music store, and the Music app o
   <img
     src="https://images.unsplash.com/photo-1484704849700-f032a568e944?w=1200&q=80"
     alt="Headphones with metal ear cups and a brown leather headband resting on a table, with the cable in the foreground"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     The same song can take 2 MB or 10 MB per minute: the difference is in the format, not always in what you hear.

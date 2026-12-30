@@ -4,6 +4,19 @@ seoTitle: "EUDI Wallet: Europe's identity wallet reaches its deadline"
 seoDescription: "By December 24, 2026, every EU country must offer a digital wallet for identity and documents."
 description: "By December 24, 2026, every EU country must offer a digital wallet for identity and documents. Italy's IT-Wallet is among the furthest ahead, while many others will be late. What it does, what it guarantees, and what changes for developers."
 pubDatetime: 2026-10-22T08:00:00Z
+sources:
+  - title: "Regulation (EU) 2024/1183 of the European Parliament and of the Council of 11 April 2024 (European Digital Identity Framework)"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
+  - title: "EU digital wallet: 24 of 27 members will miss the deadline"
+    publisher: "Euronews"
+    url: "https://www.euronews.com/2026/09/16/eu-digital-wallet-24-of-27-members-will-miss-the-deadline"
+  - title: "IT-Wallet supera quota 10 milioni di attivazioni su App IO: 17,3 milioni di documenti già caricati"
+    publisher: "Dipartimento per la trasformazione digitale"
+    url: "https://innovazione.gov.it/notizie/articoli/it-wallet-supera-quota-10-milioni-di-attivazioni-su-app-io-17-3-milioni-di-documenti-gia-caricati/"
+  - title: "Digitale Brieftasche soll 2027 starten"
+    publisher: "Deutscher Bundestag"
+    url: "https://www.bundestag.de/presse/hib/kurzmeldungen-1201330"
 tags:
   - digital-identity
   - privacy
@@ -22,6 +35,8 @@ Two months to go until the date the European digital identity regulation set lon
   <img
     src="https://images.unsplash.com/photo-1614260938313-a7fc1a7ad0d2?w=1200&q=80"
     alt="Two hands opening an empty brown leather wallet, with a smartphone tucked into one of its pockets"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     Documents are moving out of the leather wallet and into the phone: the bet is doing it without losing control of your own data.
@@ -62,6 +77,6 @@ For anyone building apps and services, that means preparing for three things: re
 
 ## What to expect next
 
-December will not be the day every European has a digital identity in their pocket, and 2027 probably won't be either. The Commission's stated goal is for 80% of citizens to be using a digital identity solution by 2030. The road there runs through countries that, like Italy, already have millions of users, and through the EU age-verification app, which is designed to fold into the national wallets.
+December will not be the day every European has a digital identity in their pocket, and 2027 probably won't be either. The EU's target for 2030 is for every citizen to have access to a secure digital identity: access, not an obligation to use it. The road there runs through countries that, like Italy, already have millions of users, and through the EU age-verification app, which is designed to fold into the national wallets.
 
 The real contest, though, is about trust. A wallet holding all our documents is only useful if we are confident it will not become a way to follow us from one service to the next. The technical choices of the coming months — how a credential is revoked, which data is mandatory, what the verifier gets to see — will matter more than the launch date.

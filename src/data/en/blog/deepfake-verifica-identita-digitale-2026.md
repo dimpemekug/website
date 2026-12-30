@@ -4,6 +4,22 @@ seoTitle: "Deepfakes and identity verification: the new security race"
 seoDescription: "As deepfakes get more convincing, banks, companies, and social platforms are racing to harden their identity verification systems."
 description: As deepfakes get more convincing, banks, companies, and social platforms are racing to harden their identity verification systems. Here's why the topic is at the top of cybersecurity searches in 2026.
 pubDatetime: 2026-04-24T08:00:00Z
+sources:
+  - title: "Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud"
+    publisher: "FBI Internet Crime Complaint Center"
+    url: "https://www.ic3.gov/PSA/2024/PSA241203"
+  - title: "FinCEN Issues Alert on Fraud Schemes Involving Deepfake Media Targeting Financial Institutions"
+    publisher: "FinCEN"
+    url: "https://www.fincen.gov/news/news-releases/fincen-issues-alert-fraud-schemes-involving-deepfake-media-targeting-financial"
+  - title: "A deepfake 'CFO' tricked the British design firm behind the Sydney Opera House in $25 million scam"
+    publisher: "Fortune"
+    url: "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/"
+  - title: "Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2301.02111"
+  - title: "Deepfake-Eval-2024: A Multi-Modal In-the-Wild Benchmark of Deepfakes Circulated in 2024"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2503.02857"
 tags:
   - deepfake
   - cybersecurity
@@ -15,12 +31,14 @@ related:
   - video-ai-generativa-2026
 ---
 
-A video call with the face and voice of a company's own CEO authorizing a multi-million-dollar wire transfer. A phone call that sounds exactly like a relative in distress, using their real voice. These aren't hypothetical scenarios anymore: in 2026 they've become real cases, and the volume of deepfake-based fraud attempts has grown enough to push banks, companies, and platforms to rethink their identity verification systems from the ground up.
+A video call with the face and voice of a company's own CEO authorizing a multi-million-dollar wire transfer. A phone call that sounds exactly like a relative in distress, using their real voice. These aren't hypothetical scenarios anymore: real cases have been documented since at least 2024, and the volume of deepfake-based fraud attempts has grown enough to push banks, companies, and platforms to rethink their identity verification systems from the ground up.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1750096319146-6310519b5af2?w=1200&q=80"
     alt="A digital face covered in lines of code, its eyes glowing orange against a light blue background"
+    width="1200"
+    height="1500"
   />
   <figcaption class="text-center">
     Telling what's real from what's generated has become a daily challenge for digital security.
@@ -29,7 +47,7 @@ A video call with the face and voice of a company's own CEO authorizing a multi-
 
 ## Why deepfakes became a real problem
 
-The same advances that make it possible to generate realistic video and voice for creative purposes (see generative AI video) also lower the barrier for malicious use. Cloning a voice now takes just seconds of reference audio, often publicly available from interviews or social content. The result is a leap in the quality of social-engineering scams: no longer just suspicious emails, but calls and video calls that look and sound authentic down to the last detail.
+The same advances that make it possible to generate realistic video and voice for creative purposes (see [generative AI video](/en/posts/video-ai-generativa-2026/)) also lower the barrier for malicious use. Cloning a voice now takes just seconds of reference audio, often publicly available from interviews or social content. The result is a leap in the quality of social-engineering scams: no longer just suspicious emails, but calls and video calls that look and sound authentic down to the last detail.
 
 ## How companies and institutions are responding
 

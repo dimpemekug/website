@@ -4,6 +4,13 @@ seoTitle: "Smart glasses and spatial computing: the race after phones"
 seoDescription: "From Meta to Apple, the biggest names in tech are betting on smart glasses as the next personal computing platform."
 description: From Meta to Apple, the biggest names in tech are betting on smart glasses as the next personal computing platform. Here's what they can actually do today, and what still separates them from the smartphone.
 pubDatetime: 2026-05-25T08:00:00Z
+sources:
+  - title: "Meta Ray-Ban Display glasses offer an AR display for $799"
+    publisher: "Engadget"
+    url: "https://www.engadget.com/wearables/meta-ray-ban-display-glasses-offer-an-ar-display-for-799-002921925.html"
+  - title: "There’s Groundbreaking Waveguide Tech Inside Meta’s $800 AR Glasses But Don’t Count on Fixing Them"
+    publisher: "iFixit"
+    url: "https://www.ifixit.com/News/113543/theres-groundbreaking-waveguide-tech-inside-metas-800-ar-glasses-but-dont-count-on-fixing-them"
 tags:
   - wearables
   - ar-vr
@@ -21,6 +28,8 @@ Every few years, the tech industry announces "the next big device after the smar
   <img
     src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=1200&q=80"
     alt="A person wearing a virtual reality headset with a controller in each hand"
+    width="1200"
+    height="1206"
   />
   <figcaption class="text-center">
     From bulky headsets to near-normal-looking glasses: the shape of spatial computing is changing fast.
@@ -40,7 +49,7 @@ The first commercially successful generation of "smart" glasses focused on simpl
 
 ## Why now, and not earlier
 
-Three converging factors explain why 2026 finally feels like the right moment: **micro-LED** displays small and efficient enough to fit into a normal frame, denser batteries able to last a full day of use, and — above all — computer vision models light enough to run directly on the device, without having to send every frame to a remote server to be interpreted.
+Three converging factors explain why 2026 finally feels like the right moment: **displays** small and efficient enough to fit into a normal frame, denser batteries that reach about six hours of mixed use, and — above all — computer vision models light enough to [run directly on the device](/en/posts/modelli-ai-on-device-2026/), without having to send every frame to a remote server to be interpreted.
 
 ## The limits holding back mass adoption
 

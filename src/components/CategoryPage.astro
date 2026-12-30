@@ -1,8 +1,8 @@
 ---
 /**
  * One page of a category (topic): /categorie/<slug>/ and /en/categories/<slug>/. The first page is
- * indexed and has its own title, description and CollectionPage; the next ones are noindex, like
- * the article list after page 1.
+ * indexed (from MIN_INDEXED_ARTICLES articles up) and has its own title, description and
+ * CollectionPage; the next ones are noindex, like the article list after page 1.
  */
 import type { Page } from "astro";
 import type { CollectionEntry } from "astro:content";
@@ -19,7 +19,7 @@ import { SITE } from "@/config";
 import { getEntryPath } from "@/utils/contentEntry";
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
 import { withTrailingSlash } from "@/utils/rehypeTrailingSlash";
-import { topicPath, type Topic } from "@/utils/postTopic";
+import { MIN_INDEXED_ARTICLES, topicPath, type Topic } from "@/utils/postTopic";
 
 type Article = CollectionEntry<"blog"> | CollectionEntry<"blogEn">;
 type Props = { lang: "it" | "en"; topic: Topic; total: number; page: Page<Article> };
@@ -71,7 +71,7 @@ const structuredData = page.currentPage > 1 ? null : [
   description={metaDesc}
   prev={prevURL}
   next={nextURL}
-  noindex={page.currentPage > 1}
+  noindex={page.currentPage > 1 || total < MIN_INDEXED_ARTICLES}
   structuredData={structuredData}
 >
   <Header />

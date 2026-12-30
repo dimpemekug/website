@@ -9,6 +9,16 @@ related:
   - aprire-rar-protetto-mac
 relatedProjects:
   - rname
+sources:
+  - title: "Rename files, folders, and disks on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/rename-files-folders-and-disks-on-mac-mchlp1144/mac"
+  - title: "File Naming Conventions"
+    publisher: "Harvard Medical School"
+    url: "https://datamanagement.hms.harvard.edu/plan-design/file-naming-conventions"
+  - title: "Naming Files, Paths, and Namespaces"
+    publisher: "Microsoft"
+    url: "https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file"
 tags:
   - macos
   - productivity
@@ -22,6 +32,8 @@ Trecento foto di un matrimonio che si chiamano `IMG_4821.HEIC`, `IMG_4822.HEIC` 
   <img
     src="https://images.unsplash.com/photo-1544396821-4dd40b938ad3?w=1200&q=80"
     alt="Scaffale di legno con file di raccoglitori ad anelli colorati, ognuno con un'etichetta sul dorso"
+    width="1200"
+    height="798"
   />
   <figcaption class="text-center">
     Un buon nome è come l'etichetta sul dorso di un raccoglitore: dice cosa c'è dentro senza doverlo aprire.

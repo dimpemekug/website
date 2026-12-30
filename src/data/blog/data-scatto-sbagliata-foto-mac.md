@@ -10,6 +10,13 @@ related:
   - rinominare-file-in-blocco-mac
 relatedProjects:
   - rexif
+sources:
+  - title: "Add titles, captions, and more to photos and videos on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/photos/add-titles-captions-and-more-phta4e5a733f/mac"
+  - title: "File Structure Analysis of Media Files Sent and Received Over WhatsApp"
+    publisher: "University of Colorado Denver"
+    url: "https://www.ucdenver.edu/docs/librariesprovider27/ncmf-docs/theses/risemberg_thesis_spring2020.pdf"
 tags:
   - macos
   - photography
@@ -23,6 +30,8 @@ Apri la libreria e le foto delle vacanze del 2019 compaiono in mezzo a quelle di
   <img
     src="https://images.unsplash.com/photo-1528569937393-ee892b976859?w=1200&q=80"
     alt="Mani che sfogliano un vecchio album con fotografie in bianco e nero di persone, cavalli e automobili d'epoca"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Le foto stampate hanno una data scritta a mano sul retro; le loro scansioni, quasi sempre, quella del giorno in cui le hai digitalizzate.
@@ -33,7 +42,7 @@ Apri la libreria e le foto delle vacanze del 2019 compaiono in mezzo a quelle di
 
 Un file fotografico può avere quattro date diverse, e le app non sempre usano la stessa.
 
-1. **La data di scatto.** È scritta nei metadati EXIF dalla fotocamera nel momento in cui scatti. È quella che usano Foto, Lightroom e la maggior parte delle app per ordinare la libreria.
+1. **La data di scatto.** È scritta nei [metadati EXIF](/posts/togliere-posizione-gps-foto-iphone-mac/) dalla fotocamera nel momento in cui scatti. È quella che usano Foto, Lightroom e la maggior parte delle app per ordinare la libreria.
 2. **La data di digitalizzazione.** Per una scansione è il giorno in cui l'immagine è diventata un file.
 3. **La data di creazione del file.** La registra il sistema operativo quando il file nasce sul disco, e cambia spesso quando lo copi o lo scarichi.
 4. **La data di modifica.** L'ultima volta che il file è stato toccato.
@@ -65,7 +74,7 @@ Quando le foto stanno in cartelle e non nella libreria, o quando sono centinaia 
 4. **Scansioni senza data.** Assegna una data di partenza e un intervallo fisso, oppure calcola quelle mancanti dalle foto vicine nella serie.
 5. **Date del file allineate.** Porta la data di creazione e di modifica del file alla data di scatto, così anche il Finder le ordina bene.
 
-Ogni modifica compare in anteprima, foto per foto, prima di essere scritta; JPEG e HEIC vengono aggiornati senza ricomprimere l'immagine. Tutte le modalità sono descritte nella guida alla [gestione delle date](/progetti/rexif/docs/gestione-date/).
+Ogni modifica compare in anteprima, foto per foto, prima di essere scritta; [JPEG e HEIC](/posts/convertire-heic-jpeg-mac-iphone/) vengono aggiornati senza ricomprimere l'immagine. Tutte le modalità sono descritte nella guida alla [gestione delle date](/progetti/rexif/docs/gestione-date/).
 
 > **Suggerimento:** prima di partire per un viaggio, scatta una foto all'orologio del telefono con la fotocamera che userai. Al ritorno, quella foto ti dirà di quanto sbagliava l'orologio, e potrai correggere tutto il viaggio in un passaggio.
 

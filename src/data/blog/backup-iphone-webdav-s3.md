@@ -3,12 +3,29 @@ title: "Backup dall'iPhone su WebDAV o S3: NAS di casa e cloud"
 description: Foto, scansioni e documenti dell'iPhone possono finire anche su un NAS di casa o su uno spazio S3, oltre che su iCloud. Cosa sono WebDAV e S3, cosa preparare sul server e come caricare i file a mano o in automatico con Comandi Rapidi.
 seoDescription: "Come fare una copia dei file dell'iPhone su un NAS con WebDAV o su uno spazio S3: cosa preparare, come caricare i file e come automatizzare tutto."
 pubDatetime: 2026-12-13T08:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - ftp-ftps-sftp-differenze
   - local-first-app-offline-sincronizzazione-2026
   - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - portus
+sources:
+  - title: "Back Up Business Data"
+    publisher: "CISA"
+    url: "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+  - title: "Delete and recover photos and videos on iCloud.com"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/icloud/delete-and-recover-photos-and-videos-mm08b49040b5/icloud"
+  - title: "HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc4918.html"
+  - title: "Uploading objects"
+    publisher: "Amazon Web Services"
+    url: "https://docs.aws.amazon.com/AmazonS3/latest/userguide/upload-objects.html"
+  - title: "Pricing"
+    publisher: "Cloudflare"
+    url: "https://developers.cloudflare.com/r2/pricing/"
 tags:
   - mobile
   - cloud-computing
@@ -22,6 +39,8 @@ Sull'iPhone le foto, i PDF scansionati e i documenti di lavoro di solito stanno 
   <img
     src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1200&q=80"
     alt="Un disco rigido aperto, con il piatto e la testina di lettura illuminati da una luce arancione"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Ogni disco prima o poi si guasta: per questo una copia dei file conviene tenerla da un'altra parte.
@@ -63,7 +82,7 @@ Un backup che dipende dalla memoria di chi lo fa, prima o poi, salta. Con l'app 
 
 1. **Crea un'automazione personale** con un evento come **Ora del giorno**, per esempio ogni sera alle 23.
 2. **Aggiungi le azioni**: **Trova foto**, con un filtro sulle foto degli ultimi giorni, e poi **Carica file** di Portus, con il server e una cartella come `Backup/iPhone/Foto`. Se la cartella manca, viene creata.
-3. **Togli la conferma**: nell'automazione disattiva **Chiedi prima di eseguire**. Per alcuni eventi, come l'ora del giorno, iOS lo consente; per altri chiede sempre.
+3. **Togli la conferma**: con iOS 26 e precedenti disattiva **Chiedi prima di eseguire** nell'automazione. Con iOS 27 l'automazione si aggiunge dentro il comando (**Modifica**, poi **Automazione**), e l'esecuzione senza conferma si attiva dai dettagli del comando, alla voce **Privacy**. Per alcuni eventi, come l'ora del giorno, iOS lo consente; per altri chiede sempre.
 
 Con **Sostituisci i file con lo stesso nome** spenta, un file che esiste già sul server viene caricato con un nome nuovo invece di sovrascrivere quello vecchio. Per i video lunghi conviene la coda dell'app: l'azione di Comandi Rapidi carica i file in un colpo solo, mentre la coda mostra l'avanzamento e si può mettere in pausa.
 

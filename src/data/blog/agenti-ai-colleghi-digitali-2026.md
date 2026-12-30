@@ -4,6 +4,13 @@ seoTitle: "Agenti AI come colleghi: cosa cambia con un account proprio"
 seoDescription: "Un agente AI con calendario, casella di posta e accessi ai sistemi interni: cosa significa davvero integrarlo in un team."
 description: Non più uno strumento aperto quando serve, ma un'identità che lavora in autonomia dentro l'organizzazione, con un calendario, una casella di posta e un accesso ai sistemi interni. Cosa significa davvero integrare un agente AI in un team.
 pubDatetime: 2026-08-09T08:00:00Z
+sources:
+  - title: "Learn about the agent's user account in Microsoft Entra Agent ID"
+    publisher: "Microsoft Learn"
+    url: "https://learn.microsoft.com/en-us/entra/agent-id/agent-users"
+  - title: "Accelerating the Adoption of Software and AI Agent Identity and Authorization (concept paper)"
+    publisher: "NIST NCCoE"
+    url: "https://www.nccoe.nist.gov/sites/default/files/2026-02/accelerating-the-adoption-of-software-and-ai-agent-identity-and-authorization-concept-paper.pdf"
 tags:
   - ai-agents
   - enterprise
@@ -21,6 +28,8 @@ Fino a poco tempo fa un assistente AI in azienda era una scheda aperta in un bro
   <img
     src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80"
     alt="Un team riunito in una sala riunioni davanti a una parete di note adesive colorate"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     L'agente non è seduto al tavolo, ma il lavoro che consegna finisce nello stesso posto di quello del team.
@@ -51,4 +60,4 @@ Questo introduce una categoria di domande che con uno strumento a uso singolo se
 
 ## Cosa aspettarsi da qui in avanti
 
-La direzione più probabile non è un'azienda gestita da agenti autonomi, ma team ibridi in cui alcuni compiti ricorrenti vengono presi in carico stabilmente da un'identità non umana, con gli stessi meccanismi di controllo — permessi, audit, revoca degli accessi — che si applicano a qualsiasi altro account. Le organizzazioni che tratteranno questi agenti come persone da onboardare con attenzione, invece che come script da lanciare, saranno quelle che ne trarranno beneficio senza restare scottate dal primo incidente.
+La direzione più probabile non è un'azienda gestita da [agenti autonomi](/posts/intelligenza-artificiale-agentica-2026/), ma team ibridi in cui alcuni compiti ricorrenti vengono presi in carico stabilmente da un'identità non umana, con gli stessi meccanismi di controllo — permessi, audit, revoca degli accessi — che si applicano a qualsiasi altro account. Le organizzazioni che tratteranno questi agenti come persone da onboardare con attenzione, invece che come script da lanciare, saranno quelle che ne trarranno beneficio senza restare scottate dal primo incidente.

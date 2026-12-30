@@ -4,6 +4,19 @@ seoTitle: "Video generato dall'AI: virale e indistinguibile nel 2026"
 seoDescription: "I modelli di generazione video sono passati da clip di pochi secondi e poco realistiche a contenuti quasi indistinguibili da un girato reale."
 description: I modelli di generazione video sono passati da clip di pochi secondi e poco realistiche a contenuti quasi indistinguibili da un girato reale. Ecco perché l'AI video è uno degli argomenti più cercati del momento e cosa significa per creator, media e pubblicità.
 pubDatetime: 2026-04-07T08:00:00Z
+sources:
+  - title: "Perceptual Judgments of Video Authenticity: An Examination of Viewing Duration, Confidence, Content, and Strategies"
+    publisher: "University of California, Berkeley"
+    url: "https://hfarid.org/downloads/publications/cvprw26a.pdf"
+  - title: "Synthetic Realities: Evaluating Human Ability to Distinguish AI-Generated Videos from Real Footage"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2611.01990"
+  - title: "Meta, ByteDance Hit With YouTubers' AI Copyright Scraping Suits"
+    publisher: "Bloomberg Law"
+    url: "https://news.bloomberglaw.com/litigation/meta-bytedance-hit-with-youtubers-ai-copyright-scraping-suits"
+  - title: "Code of Practice on Transparency of AI-generated Content"
+    publisher: "European Commission"
+    url: "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
 tags:
   - generative-ai
   - video
@@ -21,6 +34,8 @@ Fino a poco tempo fa i video generati dall'AI si riconoscevano a colpo d'occhio:
   <img
     src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=80"
     alt="Poltrone vuote di una sala cinematografica"
+    width="1200"
+    height="811"
   />
   <figcaption class="text-center">
     Il confine tra contenuti girati e contenuti generati si fa sempre più sottile.
@@ -50,4 +65,4 @@ A spingere ulteriormente la curiosità del pubblico sono i casi virali: spot pub
 
 ## Cosa aspettarsi nei prossimi mesi
 
-L'AI video sta seguendo la stessa traiettoria già vista con i modelli di testo e immagine: qualità in rapida crescita, costi di generazione in calo e adozione che si allarga dai laboratori di ricerca agli strumenti di consumo. La vera domanda non è più se questi strumenti diventeranno mainstream, ma quanto velocemente l'industria dei contenuti — e le normative che la regolano — riusciranno ad adattarsi a un mondo in cui "visto con i miei occhi" non è più una garanzia di autenticità.
+L'AI video sta seguendo la stessa traiettoria già vista con i modelli di testo e immagine: qualità in rapida crescita, costi di generazione in calo e adozione che si allarga dai laboratori di ricerca agli strumenti di consumo. La vera domanda non è più se questi strumenti diventeranno mainstream, ma quanto velocemente l'industria dei contenuti — e le normative che la regolano — riusciranno ad adattarsi a un mondo in cui "visto con i miei occhi" non è più una [garanzia di autenticità](/posts/deepfake-verifica-identita-digitale-2026/).

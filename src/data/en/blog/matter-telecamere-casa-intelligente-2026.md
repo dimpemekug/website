@@ -4,6 +4,16 @@ seoTitle: "Matter and cameras: the smart home's last silo is cracking"
 seoDescription: "With Matter 1.5, cameras and video doorbells finally join the common standard for connected homes."
 description: With Matter 1.5, cameras and video doorbells finally join the common standard for connected homes. What that means if you already own bulbs and thermostats from different brands, why video is the hardest piece, and what to check before you buy.
 pubDatetime: 2026-09-17T08:00:00Z
+sources:
+  - title: "Matter 1.5 Introduces Cameras, Closures, and Enhanced Energy Management Capabilities"
+    publisher: "Connectivity Standards Alliance"
+    url: "https://csa-iot.org/newsroom/matter-1-5-introduces-cameras-closures-and-enhanced-energy-management-capabilities/"
+  - title: "Matter 1.5.1: Enhancing Camera Performance and Expanding Device Flexibility"
+    publisher: "Connectivity Standards Alliance"
+    url: "https://csa-iot.org/newsroom/matter-1-5-1-enhancing-camera-performance-and-expanding-device-flexibility/"
+  - title: "Samsung SmartThings Becomes the Industry's First to Support Matter Cameras"
+    publisher: "Samsung"
+    url: "https://news.samsung.com/uk/samsung-smartthings-becomes-the-industrys-first-to-support-matter-cameras"
 tags:
   - smart-home
   - iot
@@ -15,12 +25,14 @@ related:
   - wifi-8-router-affidabilita-2026
 ---
 
-Anyone who has built a connected home one piece at a time knows the problem: bulbs from one brand, a thermostat from another, plugs from a third, and three different apps to turn them on. Matter was created in 2022 for exactly this, and over the years it has absorbed lights, plugs, sensors, locks, and appliances. One piece stayed outside, though, and it was the most delicate one: cameras.
+Anyone who has built a connected home one piece at a time knows the problem: bulbs from one brand, a thermostat from another, plugs from a third, and three different apps to turn them on. Matter was created in 2022 for exactly this, and over the years it has absorbed lights, plugs, sensors, locks, and [appliances](/en/posts/ai-dispositivi-quotidiani-smart-home/). One piece stayed outside, though, and it was the most delicate one: cameras.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1752262167753-37a0ec83f614?w=1200&q=80"
     alt="A white smart home hub on a small wooden table next to a remote control and a plant"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     The hub is where the standards meet: if they speak the same language, the apps collapse into one.

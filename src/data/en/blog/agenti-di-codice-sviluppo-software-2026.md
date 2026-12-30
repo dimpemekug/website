@@ -4,6 +4,19 @@ seoTitle: "Coding agents: when AI stops suggesting and starts writing"
 seoDescription: "Developer assistants have gone from completing a single line to opening pull requests on their own."
 description: Developer assistants have gone from completing a single line to opening pull requests on their own. Here's what actually changes in day-to-day development work, and which habits become non-negotiable.
 pubDatetime: 2026-07-24T08:00:00Z
+sources:
+  - title: "Application card: GitHub Copilot Agents"
+    publisher: "GitHub Docs"
+    url: "https://docs.github.com/en/copilot/responsible-use/agents"
+  - title: "State of AI-assisted Software Development 2025"
+    publisher: "DORA (Google Cloud)"
+    url: "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf"
+  - title: "Do Users Write More Insecure Code with AI Assistants?"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2211.03622"
+  - title: "Building effective AI agents"
+    publisher: "Anthropic"
+    url: "https://www.anthropic.com/research/building-effective-agents"
 tags:
   - ai-agents
   - software-development
@@ -23,6 +36,8 @@ The first leap happened a few years ago, when the editor started finishing the l
   <img
     src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&q=80"
     alt="A computer screen showing colored lines of code in a text editor"
+    width="1200"
+    height="801"
   />
   <figcaption class="text-center">
     From line completion to opening a pull request: the tool is the same, the role isn't.
@@ -31,7 +46,7 @@ The first leap happened a few years ago, when the editor started finishing the l
 
 ## What separates an agent from autocomplete
 
-A classic assistant works within a narrow window: it sees the open file, maybe a few neighboring ones, and proposes the most likely continuation. A coding agent works in loops instead: it takes a goal written in plain language, explores the project to figure out where to act, edits multiple files, runs build or test commands, reads the errors, and tries again until the result holds together.
+A classic assistant works within a narrow window: it sees the open file, maybe a few neighboring ones, and proposes the most likely continuation. A coding agent [works in loops](/en/posts/intelligenza-artificiale-agentica-2026/) instead: it takes a goal written in plain language, explores the project to figure out where to act, edits multiple files, runs build or test commands, reads the errors, and tries again until the result holds together.
 
 The difference isn't the quality of the code line by line — the two tools are more alike there than people assume. It's autonomy: the agent makes intermediate decisions nobody reviews, and shows up in front of the developer with a finished result rather than a suggestion to accept or reject.
 

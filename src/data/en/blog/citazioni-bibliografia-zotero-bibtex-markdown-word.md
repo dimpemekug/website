@@ -11,6 +11,22 @@ related:
 relatedProjects:
   - charta
   - documenta
+sources:
+  - title: "Pandoc User's Guide"
+    publisher: "Pandoc"
+    url: "https://pandoc.org/MANUAL.html"
+  - title: "How do I export my Zotero library?"
+    publisher: "Zotero"
+    url: "https://www.zotero.org/support/kb/exporting"
+  - title: "Automatic export"
+    publisher: "Better BibTeX for Zotero"
+    url: "https://retorque.re/zotero-better-bibtex/exporting/auto/"
+  - title: "Citation Keys"
+    publisher: "Better BibTeX for Zotero"
+    url: "https://retorque.re/zotero-better-bibtex/citing/"
+  - title: "Zotero does not have permission to control Word"
+    publisher: "Zotero"
+    url: "https://www.zotero.org/support/kb/mac_word_permissions_missing"
 tags:
   - productivity
   - macos
@@ -18,12 +34,14 @@ tags:
 draft: false
 ---
 
-A thesis with eighty sources, a paper for a journal, a report citing regulations and studies: citations typed by hand hold up until something changes. Your supervisor asks for a different style, a source has to go, a year was wrong, and the bibliography at the end no longer matches the text. The answer is to keep your sources in a reference manager and bring them into the document from a file. The most widely used format for that is BibTeX, and both Markdown tools and some word processors can read it.
+A thesis with eighty sources, a paper for a journal, a report citing regulations and studies: citations typed by hand hold up until something changes. Your supervisor asks for a different style, a source has to go, a year was wrong, and the bibliography at the end no longer matches the text. The answer is to keep your sources in a reference manager and bring them into the document from a file. The most widely used format for that is BibTeX, and both [Markdown tools](/en/posts/note-markdown-collegate-mac-iphone/) and some word processors can read it.
 
 <figure>
   <img
     src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&q=80"
     alt="Library shelves full of books, seen from the aisle between the rows"
+    width="1200"
+    height="1109"
   />
   <figcaption class="text-center">
     Collect your sources once: from the reference manager they flow into every document.
@@ -45,7 +63,7 @@ A `.bib` file is a plain text file with one entry per source. Each entry has a t
 }
 ```
 
-In your document you don't type author and year, just the key: `rossi2020`. When the text is shown or exported, the program replaces it with a citation in the chosen style and builds a bibliography of the sources you actually cited. Born with LaTeX, the format has become a common language between reference managers, editors and converters.
+In your document you don't type author and year, just the key: `rossi2020`. When the text is shown or exported, the program replaces it with a citation in the chosen style and builds a bibliography of the sources you actually cited. Born with [LaTeX](/en/posts/equazioni-latex-word-mac-iphone/), the format has become a common language between reference managers, editors and converters.
 
 There's also **CSL JSON**, the same content in JSON, designed for tools that use CSL (Citation Style Language) styles. Some Markdown editors prefer it because it loads faster; BibTeX remains the most compatible, for example with LaTeX and Overleaf.
 

@@ -1,10 +1,9 @@
 import type { APIRoute } from "astro";
 
+// No Disallow for the search pages: they are noindex, and Google must read a page to see that
 const getRobotsTxt = (sitemapURL: URL) => `
 User-agent: *
 Allow: /
-Disallow: /search/
-Disallow: /en/search/
 
 Sitemap: ${sitemapURL.href}
 `.trim() + "\n";

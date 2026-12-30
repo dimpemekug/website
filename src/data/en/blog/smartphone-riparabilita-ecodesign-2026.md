@@ -4,6 +4,16 @@ seoTitle: "Smartphones that last longer: the EU ecodesign rules"
 seoDescription: "Guaranteed updates for years, available spare parts, tougher batteries, and a label that grades repairability."
 description: Guaranteed updates for years, available spare parts, tougher batteries, and a label that grades repairability. Just over a year after the EU rules took effect, here's what to look at before buying a phone.
 pubDatetime: 2026-09-03T08:00:00Z
+sources:
+  - title: "Commission Regulation (EU) 2023/1670 of 16 June 2023 laying down ecodesign requirements for smartphones, mobile phones other than smartphones, cordless phones and slate tablets"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/reg/2023/1670/oj/eng"
+  - title: "Smartphones and Tablets"
+    publisher: "European Commission"
+    url: "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en"
+  - title: "Commission guidelines to facilitate the harmonised application of provisions on the removability and replaceability of portable and LMT batteries in Regulation (EU) 2023/1542"
+    publisher: "EUR-Lex"
+    url: "https://eur-lex.europa.eu/eli/C/2026/5531/oj/eng"
 tags:
   - smartphones
   - right-to-repair
@@ -21,6 +31,8 @@ For years, a smartphone's lifespan was decided by three things almost never prin
   <img
     src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80"
     alt="A smartphone with its home screen on, lying on a white desk next to a laptop"
+    width="1200"
+    height="1200"
   />
   <figcaption class="text-center">
     Update lifespan, spare parts, and battery: the information that matters most is finally mandatory.
@@ -31,7 +43,7 @@ For years, a smartphone's lifespan was decided by three things almost never prin
 
 The EU ecodesign regulation for smartphones and tablets sets a common floor for every manufacturer selling in the Union:
 
-- **Operating system updates for at least five years** after the model stops being sold. The clock doesn't start at launch, but when the model is taken off the market.
+- **Free updates for at least five years** after the model stops being sold: the ones the manufacturer releases must reach every unit, security updates within four months. The clock doesn't start at launch, but when the model is taken off the market.
 - **Spare parts available for seven years**, also counted from the end of sales: screen, battery, cameras, connectors, and other essential components, with defined delivery times.
 - **Batteries that last at least 800 charge cycles** while keeping 80% of their original capacity.
 - **Minimum durability** against accidental drops, scratches, dust, and water.
@@ -54,4 +66,4 @@ Every label carries a QR code linking to EPREL, the European product database, w
 
 ## What to expect from here
 
-The next step comes from the EU battery regulation: from 2027, batteries in portable devices will have to be replaceable by the user, with some exceptions for particularly durable models. Together with the ecodesign rules, the expected result is a market where keeping the same phone for five or six years becomes normal, and where refurbished stops being a fallback choice. For buyers, the biggest change is also the simplest: the information needed to choose a phone that lasts is there — you just have to look at it.
+From February 18, 2027, the EU battery regulation will require batteries in many other portable devices to be replaceable by the user too. Smartphones and tablets are already covered by the ecodesign rules, which make an exception for models with particularly durable batteries. The expected result is a market where keeping the same phone for five or six years becomes normal, and where refurbished stops being a fallback choice. For buyers, the biggest change is also the simplest: the information needed to choose a phone that lasts is there — you just have to look at it.

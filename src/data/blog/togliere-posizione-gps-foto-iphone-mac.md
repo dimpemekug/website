@@ -11,6 +11,16 @@ related:
 relatedProjects:
   - rexif
   - resizo
+sources:
+  - title: "Manage location metadata in Photos"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web"
+  - title: "See where a photo was taken using Preview on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/preview/see-where-a-photo-was-taken-prvw19865/mac"
+  - title: "File Structure Analysis of Media Files Sent and Received Over WhatsApp"
+    publisher: "University of Colorado Denver"
+    url: "https://www.ucdenver.edu/docs/librariesprovider27/ncmf-docs/theses/risemberg_thesis_spring2020.pdf"
 tags:
   - privacy
   - macos
@@ -24,6 +34,8 @@ Mandi la foto del gatto sul divano, del bambino in giardino o dell'oggetto da ve
   <img
     src="https://images.unsplash.com/photo-1665054546585-11413bcdfb52?w=1200&q=80"
     alt="Persona di spalle che fotografa con lo smartphone una via di città con taxi gialli"
+    width="1200"
+    height="1800"
   />
   <figcaption class="text-center">
     Una foto scattata con il telefono può contenere anche le coordinate del luogo, invisibili nell'immagine.
@@ -71,7 +83,7 @@ Anteprima e Foto si occupano solo della posizione. Data, modello del dispositivo
 
 Quando le foto sono tante, o vuoi togliere anche gli altri dati personali, conviene un'app che lavori in blocco. [rExif](/progetti/rexif/), gratuita sul Mac App Store, ha la funzione **Esporta copie senza dati personali**: crea copie senza GPS, numeri di serie e cronologia delle modifiche, lascia solo i campi che scegli (per esempio data e autore) e non ricomprime l'immagine. Gli originali restano intatti; i dettagli sono nella guida alla [pulizia dei metadati](/progetti/rexif/docs/pulizia-metadati/).
 
-Se invece devi anche rimpicciolire le foto o convertirle da HEIC in JPEG per un sito o un modulo online, [Resizo](/progetti/resizo/) toglie i metadati, posizione compresa, già nell'impostazione iniziale. Entrambe lavorano sul Mac senza caricare le foto da nessuna parte, a differenza dei siti che promettono di ripulirle online e che per farlo devono riceverle.
+Se invece devi anche rimpicciolire le foto o [convertirle da HEIC in JPEG](/posts/convertire-heic-jpeg-mac-iphone/) per un sito o un modulo online, [Resizo](/progetti/resizo/) toglie i metadati, posizione compresa, già nell'impostazione iniziale. Entrambe lavorano sul Mac senza caricare le foto da nessuna parte, a differenza dei siti che promettono di ripulirle online e che per farlo devono riceverle.
 
 > **Suggerimento:** prima di mettere in vendita un oggetto o pubblicare la foto di una stanza, guarda anche cosa si vede nell'immagine. Il numero civico, il campanello, la vista dalla finestra o un documento sulla scrivania rivelano il luogo anche quando i metadati sono puliti.
 

@@ -11,6 +11,19 @@ related:
   - macos-27-golden-gate-fine-intel-2026
 relatedProjects:
   - recens
+sources:
+  - title: "Use the App Store to update apps on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/app-store/update-purchased-apps-fir9b01adda3/mac"
+  - title: "FAQ (Frequently Asked Questions)"
+    publisher: "Homebrew"
+    url: "https://docs.brew.sh/FAQ"
+  - title: "Homebrew 5.0.0"
+    publisher: "Homebrew"
+    url: "https://brew.sh/2025/11/12/homebrew-5.0.0/"
+  - title: "MacUpdater Shuts Down, Leaving Users Searching for Alternatives"
+    publisher: "TidBITS"
+    url: "https://tidbits.com/2026/01/09/macupdater-shuts-down-leaving-users-searching-for-alternatives/"
 tags:
   - macos
   - cybersecurity
@@ -24,6 +37,8 @@ You open the App Store, go to Updates, click Update All and think you're done. I
   <img
     src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=1200&q=80"
     alt="An open MacBook on a wooden table, with app icons in the Dock at the bottom of the screen"
+    width="1200"
+    height="1800"
   />
   <figcaption class="text-center">
     In the Dock all apps look alike, but each one may get its updates from a different source.

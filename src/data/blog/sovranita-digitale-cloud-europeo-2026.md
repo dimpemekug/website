@@ -4,6 +4,13 @@ seoTitle: "Sovranità digitale: cosa vuol dire spostare i dati in Europa"
 seoDescription: "Cloud europeo, modelli AI addestrati in casa, requisiti di residenza dei dati."
 description: Cloud europeo, modelli AI addestrati in casa, requisiti di residenza dei dati. Dietro una parola diventata slogan ci sono scelte tecniche concrete, e compromessi che vale la pena conoscere prima di adottarle.
 pubDatetime: 2026-07-31T08:00:00Z
+sources:
+  - title: "Cloud Sovereignty Framework"
+    publisher: "European Commission"
+    url: "https://commission.europa.eu/document/09579818-64a6-4dd5-9577-446ab6219113_en"
+  - title: "18 U.S. Code § 2713 - Required preservation and disclosure of communications and records"
+    publisher: "Legal Information Institute, Cornell Law School"
+    url: "https://www.law.cornell.edu/uscode/text/18/2713"
 tags:
   - digital-sovereignty
   - cloud-computing
@@ -21,6 +28,8 @@ related:
   <img
     src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80"
     alt="Corridoio di un data center con rack di server e cavi di rete"
+    width="1200"
+    height="673"
   />
   <figcaption class="text-center">
     La sovranità dei dati non si decide in un contratto: si decide in quale rack finiscono davvero.
@@ -54,4 +63,4 @@ Sul lato infrastruttura, la strada più praticata non è la sostituzione integra
 
 ## Cosa aspettarsi da qui in avanti
 
-La direzione è chiara e non dipende dalle mode: più requisiti contrattuali sulla residenza dei dati, più attenzione a chi detiene le chiavi, più modelli eseguibili in locale con qualità sufficiente. Ma la sovranità digitale utile non è un'etichetta da esibire: è la capacità di rispondere con precisione a dove sono i dati, chi può leggerli e cosa serve per spostarli altrove. Chi sa rispondere a quelle tre domande è già più sovrano di chi ha solo cambiato regione al proprio cloud.
+La direzione è chiara e non dipende dalle mode: più requisiti contrattuali sulla residenza dei dati, più attenzione a chi detiene le chiavi, più [modelli eseguibili in locale](/posts/modelli-ai-on-device-2026/) con qualità sufficiente. Ma la sovranità digitale utile non è un'etichetta da esibire: è la capacità di rispondere con precisione a dove sono i dati, chi può leggerli e cosa serve per spostarli altrove. Chi sa rispondere a quelle tre domande è già più sovrano di chi ha solo cambiato regione al proprio cloud.

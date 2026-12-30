@@ -4,6 +4,19 @@ seoTitle: "Smartphone via satellite: il segnale arriva dallo spazio"
 seoDescription: "Messaggi e posizione senza antenne a terra: il collegamento diretto tra satelliti e telefoni comuni. Cosa funziona già e cosa no."
 description: "Messaggi, posizione e più avanti anche dati, senza un'antenna a terra nel raggio di chilometri: il collegamento diretto tra satelliti e telefoni comuni esce dalla fase sperimentale. Cosa funziona già, cosa no, e perché conta anche in città."
 pubDatetime: 2026-08-31T08:00:00Z
+sources:
+  - title: "Non-Terrestrial Networks (NTN)"
+    publisher: "3GPP"
+    url: "https://www.3gpp.org/technologies/deep-dive/ntn-overview"
+  - title: "Satellite direct-to-device communication: two approaches for 3GPP global connectivity"
+    publisher: "Ericsson"
+    url: "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/satellite-direct-to-device-communication"
+  - title: "Connect to a satellite with your iPhone"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/105097"
+  - title: "IRIS² reinforced and accelerated as implementation advances"
+    publisher: "European Space Agency"
+    url: "https://www.esa.int/articles/iris2-reinforced-and-accelerated-as-implementation-advances"
 tags:
   - satellite
   - connectivity
@@ -21,6 +34,8 @@ Per decenni il telefono satellitare è stato un oggetto per spedizioni polari e 
   <img
     src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&q=80"
     alt="La Terra vista dall'orbita, coperta di nuvole, con una parte di un veicolo spaziale in primo piano"
+    width="1200"
+    height="799"
   />
   <figcaption class="text-center">
     Dall'orbita bassa, un satellite copre un'area enorme: il problema non è raggiungere il telefono, ma condividere la banda.

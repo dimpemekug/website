@@ -4,6 +4,19 @@ seoTitle: "Local-first: app che funzionano offline e sincronizzano dopo"
 seoDescription: "I dati sul dispositivo, il server come copia: cosa vuol dire local-first nel 2026, cosa si guadagna e dove fa ancora male."
 description: "I dati sul dispositivo, il server come copia e non come padrone. Nel 2026 il local-first ha librerie mature, motori di sincronizzazione in produzione e una track dedicata al FOSDEM. Cosa vuol dire, cosa si guadagna e dove fa ancora male."
 pubDatetime: 2026-09-14T08:00:00Z
+sources:
+  - title: "Local-first software: You own your data, in spite of the cloud"
+    publisher: "Ink & Switch"
+    url: "https://www.inkandswitch.com/essay/local-first/"
+  - title: "Local-First, sync engines, CRDTs"
+    publisher: "FOSDEM"
+    url: "https://archive.fosdem.org/2026/schedule/track/local-first/"
+  - title: "Electric joins Databricks to bring WASM Postgres to AI agent sandboxes"
+    publisher: "Databricks"
+    url: "https://www.databricks.com/blog/electric-joins-databricks-bring-wasm-postgres-ai-agent-sandboxes"
+  - title: "Automerge 3.0"
+    publisher: "Automerge"
+    url: "https://automerge.org/blog/automerge-3/"
 tags:
   - software-development
   - developer-tools
@@ -23,6 +36,8 @@ Se il treno entra in galleria, quasi tutte le app che usi smettono di essere app
   <img
     src="https://images.unsplash.com/photo-1777913308049-a2c79af7380a?w=1200&q=80"
     alt="Portatile aperto su un tavolo di legno sotto una tettoia di paglia, affacciato su una valle al tramonto"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Il vero test di un'app local-first è banale: funziona anche dove la rete non arriva?
@@ -43,7 +58,7 @@ L'idea nasce da un saggio del laboratorio Ink & Switch del 2019 e sta in una fra
 
 Il pezzo tecnico che ha reso praticabile l'idea sono i **CRDT** (Conflict-free Replicated Data Types): strutture dati progettate perché due copie modificate separatamente possano essere unite senza un arbitro e arrivando allo stesso risultato, in qualunque ordine arrivino le modifiche.
 
-Le librerie sono mature. **Yjs** è la più diffusa e sta dietro l'editing collaborativo di parecchi prodotti noti; **Automerge**, arrivato alla versione 3 alla fine del 2025, ha riscritto il formato di archiviazione riducendo di quasi la metà la dimensione dei documenti — che era il suo limite storico.
+Le librerie sono mature. **Yjs** è la più diffusa e sta dietro l'editing collaborativo di parecchi prodotti noti; **Automerge**, arrivato alla versione 3 nel luglio 2025, usa oltre dieci volte meno memoria quando apre documenti con una lunga cronologia — che era il suo limite storico.
 
 Accanto ai CRDT sono cresciuti i **motori di sincronizzazione**, che risolvono il problema un livello più in alto: ElectricSQL sincronizza Postgres con SQLite sul client, PowerSync fa qualcosa di simile per stack esistenti, Zero e Triplit puntano invece a gestire l'intera catena — archiviazione locale, sincronizzazione, conflitti, aggiornamenti in tempo reale — per chi parte da zero.
 

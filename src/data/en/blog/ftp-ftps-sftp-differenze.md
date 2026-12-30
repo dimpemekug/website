@@ -9,6 +9,22 @@ related:
   - backup-iphone-webdav-s3
 relatedProjects:
   - portus
+sources:
+  - title: "RFC 959: File Transfer Protocol (FTP)"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc959.html"
+  - title: "RFC 4217: Securing FTP with TLS"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc4217.html"
+  - title: "SSH File Transfer Protocol (draft-ietf-secsh-filexfer-13)"
+    publisher: "IETF"
+    url: "https://datatracker.ietf.org/doc/html/draft-ietf-secsh-filexfer-13"
+  - title: "Stopping FTP support in Firefox 90"
+    publisher: "Mozilla"
+    url: "https://blog.mozilla.org/security/2021/07/20/stopping-ftp-support-in-firefox-90/"
+  - title: "Servers and shared computers you can connect to on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/servers-shared-computers-connect-mac-mchlp3015/mac"
 tags:
   - networking
   - cybersecurity
@@ -22,6 +38,8 @@ You open your hosting panel to upload a website, or your NAS settings to reach y
   <img
     src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=1200&q=80"
     alt="A Linux terminal prompt with the username in green and the sudo command in white on a black background"
+    width="1200"
+    height="900"
   />
   <figcaption class="text-center">
     SFTP runs over the same SSH connection used to type commands on the server.
@@ -68,7 +86,7 @@ If your hosting panel shows FTP credentials, try connecting over SFTP with the s
 
 ## Which client to use
 
-The Mac's Finder connects to an FTP server with **Go › Connect to Server…**, but read-only: Apple itself points to a dedicated app for uploading files. To really work you need a client that supports SFTP and both kinds of FTPS, shows fingerprints for you to confirm instead of accepting them silently, and keeps passwords in the Keychain. [Portus](/en/projects/portus/), free and coming to the App Store for iPhone, iPad and Mac, does this along with WebDAV and Amazon S3, and its guide explains [what to do with fingerprints](/en/projects/portus/docs/lock-and-trusted-servers/).
+The Mac's Finder connects to an FTP server with **Go › Connect to Server…**, but read-only: Apple itself points to a dedicated app for uploading files. To really work you need a client that supports SFTP and both kinds of FTPS, shows fingerprints for you to confirm instead of accepting them silently, and keeps passwords in the Keychain. [Portus](/en/projects/portus/), free and coming to the App Store for iPhone, iPad and Mac, does this along with [WebDAV and Amazon S3](/en/posts/backup-iphone-webdav-s3/), and its guide explains [what to do with fingerprints](/en/projects/portus/docs/lock-and-trusted-servers/).
 
 ## In short
 

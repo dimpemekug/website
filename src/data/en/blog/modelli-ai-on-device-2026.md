@@ -4,6 +4,13 @@ seoTitle: "AI on your phone: why on-device models are trending"
 seoDescription: "Smartphone and laptop makers are shifting more and more AI features from the cloud to the device itself."
 description: Smartphone and laptop makers are shifting more and more AI features from the cloud to the device itself. More privacy, less latency, no connection required — here's why small local models have become a hot topic.
 pubDatetime: 2026-04-16T08:00:00Z
+sources:
+  - title: "Apple Intelligence Foundation Language Models Tech Report 2025"
+    publisher: "Apple Machine Learning Research"
+    url: "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025"
+  - title: "Gemini Nano"
+    publisher: "Android Developers"
+    url: "https://developer.android.com/ai/gemini-nano"
 tags:
   - on-device-ai
   - edge-ai
@@ -21,6 +28,8 @@ For years, "using AI" meant almost the same thing every time: send a request to 
   <img
     src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=1200&q=80"
     alt="Laptop screen showing lines of colorful code"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     More and more intelligence is moving from the data center to the device in your hand.
@@ -29,7 +38,7 @@ For years, "using AI" meant almost the same thing every time: send a request to 
 
 ## What on-device models actually are
 
-These are "compressed" versions of large language models, optimized to run on a few hundred megabytes of memory instead of the gigabytes required by data-center-scale models. Quantization and distillation techniques preserve much of the original model's capability while drastically cutting its size and power draw.
+These are "compressed" versions of large language models, optimized to run on a few hundred megabytes of memory instead of the gigabytes required by data-center-scale models. Quantization and distillation techniques preserve much of the original model's capability while drastically cutting its size and [power draw](/en/posts/ai-energia-nucleare-2026/).
 
 The result is AI that can transcribe audio, summarize text, translate in real time, or suggest replies directly on the device — even in airplane mode.
 

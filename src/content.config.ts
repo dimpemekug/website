@@ -19,6 +19,8 @@ const blogSchema = ({ image }: SchemaContext) =>
     seoDescription: z.string().optional(),
     related: z.array(z.string()).default([]),
     relatedProjects: z.array(z.string()).default([]),
+    // Reliable pages that back the facts of the article, the same in both languages
+    sources: z.array(z.object({ title: z.string(), publisher: z.string(), url: z.url() })).default([]),
     featured: z.boolean().optional(),
     draft: z.boolean().optional(),
     tags: z.array(z.string()).default(["others"]),

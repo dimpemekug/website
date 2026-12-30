@@ -11,7 +11,7 @@ import Breadcrumb from "@/components/Breadcrumb.astro";
 import PageHero from "@/components/PageHero.astro";
 import HeroPill from "@/components/HeroPill.astro";
 import { postTopicLink } from "@/utils/postTopic";
-import { firstImageFromBody } from "@/utils/firstImage";
+import { firstImageFromBody, photoSrcset } from "@/utils/firstImage";
 import { lowerFirst, projectSubtitle } from "@/utils/projectPlatforms";
 import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc";
@@ -85,6 +85,7 @@ const layoutProps = {
   ogImage,
   ogImageAlt: title,
   tags,
+  citations: post.data.sources,
   articleSection: "Technology",
   scrollSmooth: true,
 };
@@ -185,7 +186,7 @@ const nextPost =
       </Fragment>
       {cover && (
         <figure slot="aside" class="post-hero-cover hidden lg:block" aria-hidden="true">
-          <img src={cover.src} alt="" width="800" height="450" loading="eager" fetchpriority="high" decoding="async" />
+          <img src={cover.src} srcset={photoSrcset(cover.src, [480, 800, 1200])} sizes="(min-width: 1024px) 480px, 100vw" alt="" width="800" height="450" loading="eager" fetchpriority="high" decoding="async" />
         </figure>
       )}
     </PageHero>
@@ -212,6 +213,31 @@ const nextPost =
         <Content components={{ GalleryEmbed }} />
       </article>
     )}
+
+    {
+      post.data.sources.length > 0 && (
+        <section class="mt-10 max-w-app" aria-labelledby="sources-title">
+          <h2 id="sources-title" class="mb-3 text-xl font-bold tracking-tight text-foreground">
+            {t("posts.sources")}
+          </h2>
+          <ul class="space-y-2 text-sm leading-relaxed text-foreground/75">
+            {post.data.sources.map(source => (
+              <li>
+                {source.publisher},{" "}
+                <a
+                  href={source.url}
+                  target="_blank"
+                  rel="noopener"
+                  class="text-foreground underline decoration-accent/50 underline-offset-4 transition-colors hover:text-accent"
+                >
+                  {source.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     <!-- ═══════ Post footer section ═══════ -->
     <hr class="mt-12 mb-8 border-border/30" />

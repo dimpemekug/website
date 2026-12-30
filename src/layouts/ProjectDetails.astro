@@ -132,6 +132,7 @@ const projectStructuredData = [
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": new URL(`${projectPath}#app`, SITE.website).href,
     name: title,
     description,
     url: new URL(Astro.url.pathname, SITE.website).href,
@@ -150,7 +151,9 @@ const projectStructuredData = [
     inLanguage: lang === "it" ? "it-IT" : "en-US",
     author: {
       "@type": "Person",
+      "@id": new URL("/#person", SITE.website).href,
       name: SITE.author,
+      url: SITE.website,
     },
   },
   breadcrumbStructuredData([

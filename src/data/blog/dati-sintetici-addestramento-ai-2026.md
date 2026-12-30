@@ -4,6 +4,19 @@ seoTitle: "Dati sintetici: l'AI che si allena su dati generati da sola"
 seoDescription: "Il web di testo scritto da persone non basta più a soddisfare la fame di dati dei modelli più grandi."
 description: Il web di testo scritto da persone non basta più a soddisfare la fame di dati dei modelli più grandi. La risposta dell'industria è generare i dati mancanti con l'AI stessa — una soluzione comoda che porta con sé un rischio poco discusso.
 pubDatetime: 2026-08-06T08:00:00Z
+sources:
+  - title: "AI models collapse when trained on recursively generated data"
+    publisher: "Nature"
+    url: "https://www.nature.com/articles/s41586-024-07566-y"
+  - title: "Will we run out of data? Limits of LLM scaling based on human-generated data"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2211.04325"
+  - title: "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2404.01413"
+  - title: "Synthetic Data"
+    publisher: "European Data Protection Supervisor"
+    url: "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/synthetic-data_en"
 tags:
   - synthetic-data
   - machine-learning
@@ -21,6 +34,8 @@ Per anni la ricetta per un modello migliore è stata semplice: più dati, presi 
   <img
     src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&q=80"
     alt="Colonne di caratteri verdi in stile codice che scorrono su sfondo nero"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Non più solo testo raccolto dal web: sempre più spesso, testo generato apposta per insegnare a un altro modello.
@@ -33,7 +48,7 @@ L'uso più semplice è colmare un vuoto: se mancano esempi di un certo tipo di r
 
 - **Dati verificabili per definizione.** In ambiti come la matematica o la programmazione, un modello può generare un problema insieme alla sua soluzione corretta, verificata automaticamente eseguendo il codice o controllando la dimostrazione. È una qualità difficile da garantire su dati raccolti dal web, dove l'errore è la norma quanto la correttezza.
 - **Copertura di casi rari.** Situazioni che nella realtà accadono poco spesso — un'interazione insolita con un utente, un guasto raro in un sistema — possono essere generate in quantità sufficiente per l'addestramento, cosa impossibile aspettando che accadano naturalmente abbastanza volte.
-- **Privacy per costruzione.** Un dataset sintetico che riproduce le proprietà statistiche di dati sensibili — cartelle cliniche, transazioni finanziarie — senza contenere nessun record reale, permette di addestrare e condividere modelli senza esporre le persone dietro ai dati originali.
+- **Più privacy, ma da verificare.** Un dataset sintetico che riproduce le proprietà statistiche di dati sensibili — cartelle cliniche, transazioni finanziarie — senza contenere nessun record reale, permette di addestrare e condividere modelli riducendo il rischio di esporre le persone dietro ai dati originali. Non è una garanzia automatica: alcuni studi sono riusciti a risalire a chi era presente nei dati di partenza, e il Garante europeo della protezione dei dati chiede una valutazione caso per caso.
 
 ## Il rischio che cresce silenziosamente
 

@@ -4,6 +4,19 @@ seoTitle: "Computer quantistici e cybersicurezza: perché il 2026 conta"
 seoDescription: "Tra qubit corretti e migrazione alla crittografia post-quantistica, il 2026 segna una svolta per la sicurezza informatica."
 description: Tra i progressi sui qubit corretti e la migrazione alla crittografia post-quantistica, il 2026 segna una svolta per la sicurezza informatica nell'era del calcolo quantistico.
 pubDatetime: 2026-06-18T08:00:00Z
+sources:
+  - title: "Quantum error correction below the surface code threshold"
+    publisher: "arXiv / Nature"
+    url: "https://arxiv.org/abs/2408.13687"
+  - title: "NIST Releases First 3 Finalized Post-Quantum Encryption Standards"
+    publisher: "NIST"
+    url: "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
+  - title: "Quantum-Readiness: Migration to Post-Quantum Cryptography"
+    publisher: "CISA, NSA, NIST"
+    url: "https://www.nccoe.nist.gov/sites/default/files/2023-08/quantum-readiness-fact-sheet.pdf"
+  - title: "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc10024.html"
 tags:
   - quantum-computing
   - cybersecurity
@@ -21,6 +34,8 @@ Per anni il calcolo quantistico è stato trattato come una promessa lontana, buo
   <img
     src="https://images.unsplash.com/photo-1681908571122-97f349e1ace0?w=1200&q=80"
     alt="L'interno di un computer quantistico: piani dorati collegati da fitti fasci di cavi argentati, su sfondo nero"
+    width="1200"
+    height="1600"
   />
   <figcaption class="text-center">
     Ogni progresso nel calcolo quantistico sposta in avanti anche l'orologio della crittografia.

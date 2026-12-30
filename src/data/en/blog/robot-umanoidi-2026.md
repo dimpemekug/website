@@ -4,6 +4,16 @@ seoTitle: "Humanoid robots: why 2026 is getting them out of the lab"
 seoDescription: "From Tesla Optimus to Figure, humanoid robots are moving past polished demo videos and into real warehouses and factory floors."
 description: From Tesla Optimus to Figure, humanoid robots are moving past polished demo videos and into real warehouses and factory floors. Here's where things actually stand, and what's still unsolved.
 pubDatetime: 2026-06-30T08:00:00Z
+sources:
+  - title: "Global Sales of Professional Service Robots Surge 24%"
+    publisher: "International Federation of Robotics"
+    url: "https://ifr.org/ifr-press-releases/news/global-sales-of-professional-service-robots-surge-24-percent"
+  - title: "Global Humanoid Robot Shipments Soar Nearly 300% YoY in H1 2026, Driven by Commercial Deployments"
+    publisher: "Counterpoint Research"
+    url: "https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026"
+  - title: "Five million robots now work in factories as humanoid hype faces reality check"
+    publisher: "Euronews"
+    url: "https://www.euronews.com/2026/09/29/five-million-robots-now-work-in-factories-as-humanoid-hype-faces-reality-check"
 tags:
   - robotics
   - automation
@@ -21,6 +31,8 @@ For years, humanoid robots were mostly a style exercise: glossy videos of protot
   <img
     src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=1200&q=80"
     alt="Humanoid robot with a futuristic head and hand during a public demonstration"
+    width="1200"
+    height="821"
   />
   <figcaption class="text-center">
     From trade-show stages to warehouse floors: 2026 is the year humanoids start actually working.
@@ -29,7 +41,7 @@ For years, humanoid robots were mostly a style exercise: glossy videos of protot
 
 ## What's different from the humanoids of the past
 
-Early attempts at humanoid robots ran into a very specific bottleneck: even a robot that could walk in a stable way couldn't generalize. It had to be reprogrammed almost from scratch for every new task. What's changed over the past two years is the arrival of **foundation models for movement**, trained on huge amounts of video and simulation data — the same approach that made language models capable of generalizing now lets a robot grasp an object it has never seen before, or adapt to an uneven floor, without a single line of code written specifically for that case.
+Early attempts at humanoid robots ran into a very specific bottleneck: even a robot that could walk in a stable way couldn't generalize. It had to be reprogrammed almost from scratch for every new task. What's changed over the past two years is the arrival of **foundation models for movement**, trained on huge amounts of video and [simulation data](/en/posts/world-model-ai-simulazione-2026/) — the same approach that made language models capable of generalizing now lets a robot grasp an object it has never seen before, or adapt to an uneven floor, without a single line of code written specifically for that case.
 
 On top of that, batteries with higher energy density, actuators that are cheaper to mass-produce, and a supply chain that has consolidated around a handful of shared standards have all sharply driven down costs compared with the hand-built prototypes of a decade ago.
 

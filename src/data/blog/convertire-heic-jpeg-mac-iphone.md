@@ -9,6 +9,16 @@ related:
   - modificare-testo-pdf-mac
 relatedProjects:
   - resizo
+sources:
+  - title: "Using HEIF or HEVC media on Apple devices"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/116944"
+  - title: "High Efficiency Image File Format, HEIC/HEIX brands"
+    publisher: "Library of Congress"
+    url: "https://www.loc.gov/preservation/digital/formats/fdd/fdd000526.shtml"
+  - title: "Perform quick actions in the Finder on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/mac"
 tags:
   - macos
   - mobile
@@ -22,6 +32,8 @@ Devi caricare la foto di un documento su un portale, allegare un'immagine a un m
   <img
     src="https://images.unsplash.com/photo-1759588071838-d560be56b2a2?w=1200&q=80"
     alt="Primo piano in bianco e nero del modulo fotografico di uno smartphone con tre obiettivi e il flash"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Le fotocamere dell'iPhone salvano di serie in HEIC, un formato che occupa meno spazio del JPEG.

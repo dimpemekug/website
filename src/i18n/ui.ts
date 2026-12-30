@@ -41,6 +41,7 @@ export const ui = {
     "posts.min_read": "min di lettura",
     "posts.views": "Visualizzazioni",
     "posts.related": "Articoli correlati",
+    "posts.sources": "Fonti",
     // Projects
     "projects.title": "App",
     "projects.description": "App e siti web che ho sviluppato.",
@@ -153,6 +154,7 @@ export const ui = {
     "posts.min_read": "min read",
     "posts.views": "Views",
     "posts.related": "Related articles",
+    "posts.sources": "Sources",
     "posts.page": "Page",
     "posts.empty": "No posts yet",
     "posts.empty_desc": "Come back later to read our upcoming articles.",

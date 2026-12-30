@@ -10,6 +10,13 @@ related:
   - rinominare-file-in-blocco-mac
 relatedProjects:
   - rexif
+sources:
+  - title: "Add titles, captions, and more to photos and videos on Mac"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/photos/add-titles-captions-and-more-phta4e5a733f/mac"
+  - title: "File Structure Analysis of Media Files Sent and Received Over WhatsApp"
+    publisher: "University of Colorado Denver"
+    url: "https://www.ucdenver.edu/docs/librariesprovider27/ncmf-docs/theses/risemberg_thesis_spring2020.pdf"
 tags:
   - macos
   - photography
@@ -23,6 +30,8 @@ You open your library and the 2019 holiday photos show up among yesterday's, the
   <img
     src="https://images.unsplash.com/photo-1528569937393-ee892b976859?w=1200&q=80"
     alt="Hands leafing through an old album of black-and-white photographs of people, horses and vintage cars"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Printed photos have a date handwritten on the back; their scans almost always carry the day you digitised them.
@@ -33,7 +42,7 @@ You open your library and the 2019 holiday photos show up among yesterday's, the
 
 A photo file can have four different dates, and apps don't always use the same one.
 
-1. **The capture date.** The camera writes it into the EXIF metadata when you take the picture. It's the one Photos, Lightroom and most apps use to sort the library.
+1. **The capture date.** The camera writes it into the [EXIF metadata](/en/posts/togliere-posizione-gps-foto-iphone-mac/) when you take the picture. It's the one Photos, Lightroom and most apps use to sort the library.
 2. **The digitisation date.** For a scan, it's the day the image became a file.
 3. **The file creation date.** The operating system records it when the file appears on disk, and it often changes when you copy or download it.
 4. **The modification date.** The last time the file was touched.
@@ -65,7 +74,7 @@ When the photos sit in folders rather than in the library, or when there are hun
 4. **Scans with no date.** Set a starting date and a fixed interval, or let it work out the missing ones from the neighbouring photos in the series.
 5. **File dates aligned.** It sets the file's creation and modification dates to the capture date, so the Finder sorts them correctly too.
 
-Every change shows up in a preview, photo by photo, before it's written; JPEG and HEIC files are updated without recompressing the image. All the modes are described in the guide to [date management](/en/projects/rexif/docs/date-management/).
+Every change shows up in a preview, photo by photo, before it's written; [JPEG and HEIC](/en/posts/convertire-heic-jpeg-mac-iphone/) files are updated without recompressing the image. All the modes are described in the guide to [date management](/en/projects/rexif/docs/date-management/).
 
 > **Tip:** before a trip, take a picture of your phone's clock with the camera you'll be using. When you get back, that photo will tell you how far off the camera clock was, and you can fix the whole trip in one go.
 

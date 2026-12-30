@@ -10,6 +10,7 @@ import HeroPill from "@/components/HeroPill.astro";
 import PageHero from "@/components/PageHero.astro";
 import type { BreadcrumbItem } from "@/utils/breadcrumbs";
 import { breadcrumbStructuredData } from "@/utils/breadcrumbStructuredData";
+import { pageIndex } from "@/utils/pageIndex";
 import { SITE } from "@/config";
 
 interface Props {
@@ -63,17 +64,34 @@ const formatDocHref = (slug: string) => {
   return lang === "en" ? `/en/projects/${projectId}/docs/${slug}/` : `/progetti/${projectId}/docs/${slug}/`;
 };
 
+// Titles that already name the app ("Introduzione a Nabu") don't repeat it
+const namesApp = title.toLowerCase().includes(projectName.toLowerCase());
+const isDocsRoot = currentSlug === "" || currentSlug === "index";
+const fullTitle = !namesApp
+  ? `${title} · ${projectName}`
+  : isDocsRoot
+    ? `${title}: ${lang === "en" ? "user guide" : "guida all'uso"}`
+    : title;
+const ogImage = `${projectHref}og.png`;
+const path = Astro.url.pathname.replace(/\/?$/, "/");
+const dateModified = pageIndex().lastmod.get(path);
+
 const docStructuredData = [
   {
     "@context": "https://schema.org",
     "@type": "TechArticle",
-    headline: `${title} - ${projectName}`,
+    headline: namesApp ? title : `${title} - ${projectName}`,
     description: description ?? `${title} - Documentazione per ${projectName}`,
-    url: new URL(Astro.url.pathname, SITE.website).href,
+    url: new URL(path, SITE.website).href,
+    image: new URL(ogImage, SITE.website).href,
+    ...(dateModified && { dateModified }),
+    about: { "@type": "SoftwareApplication", "@id": new URL(`${projectHref}#app`, SITE.website).href, name: projectName },
     inLanguage: lang === "en" ? "en-US" : "it-IT",
     author: {
       "@type": "Person",
+      "@id": new URL("/#person", SITE.website).href,
       name: SITE.author,
+      url: SITE.website,
     },
   },
   breadcrumbStructuredData([
@@ -84,8 +102,10 @@ const docStructuredData = [
 ---
 
 <Layout
-  title={`${title} · ${projectName}`}
-  ogTitle={`${title} - ${projectName} Docs`}
+  title={fullTitle}
+  ogTitle={fullTitle}
+  ogImage={ogImage}
+  ogImageAlt={projectName}
   description={description ?? `${title} - Documentazione per ${projectName}`}
   articleSection={`${projectName} Docs`}
   structuredData={docStructuredData}

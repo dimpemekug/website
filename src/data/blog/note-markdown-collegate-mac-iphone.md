@@ -10,6 +10,19 @@ related:
   - citazioni-bibliografia-zotero-bibtex-markdown-word
 relatedProjects:
   - charta
+sources:
+  - title: "CommonMark Spec"
+    publisher: "CommonMark"
+    url: "https://spec.commonmark.org/0.31.2/"
+  - title: "CommonMark"
+    publisher: "CommonMark"
+    url: "https://commonmark.org/"
+  - title: "Niklas-Luhmann-Archiv"
+    publisher: "Bielefeld University"
+    url: "https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/"
+  - title: "Internal links"
+    publisher: "Obsidian"
+    url: "https://obsidian.md/help/links"
 tags:
   - productivity
   - macos
@@ -24,6 +37,8 @@ Gli appunti hanno un difetto: si scrivono in un attimo e si ritrovano a fatica. 
   <img
     src="https://images.unsplash.com/photo-1517842645767-c639042777db?w=1200&q=80"
     alt="Quaderno a righe aperto con la scritta Notes, una penna stilografica appoggiata sopra e un paio di occhiali sullo sfondo"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Il quaderno ha un limite che i file non hanno: una pagina non può rimandare a un'altra con un clic.

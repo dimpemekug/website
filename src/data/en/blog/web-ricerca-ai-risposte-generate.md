@@ -3,6 +3,22 @@ title: "The Web after search engines: have we entered the era of AI-generated an
 seoTitle: "The Web after search engines: the era of AI answers"
 description: AI Overviews, ChatGPT Search, and Perplexity are redefining how we find information online. What it means for users, websites, and content creators in 2026.
 pubDatetime: 2026-06-24T08:00:00Z
+sources:
+  - title: "Google users are less likely to click on links when an AI summary appears in the results"
+    publisher: "Pew Research Center"
+    url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/"
+  - title: "GEO: Generative Engine Optimization"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2311.09735"
+  - title: "Google's Guide to Optimizing for Generative AI Features on Google Search"
+    publisher: "Google Search Central"
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  - title: "AI Preferences (aipref)"
+    publisher: "IETF"
+    url: "https://datatracker.ietf.org/wg/aipref/about/"
+  - title: "A timeline of the major deals between publishers and AI tech companies in 2026"
+    publisher: "Digiday"
+    url: "https://digiday.com/media/a-timeline-of-the-major-deals-between-publishers-and-ai-tech-companies-in-2026/"
 tags:
   - ai
   - seo
@@ -20,6 +36,8 @@ For more than two decades, "searching for something online" meant one specific t
   <img
     src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=1200&q=80"
     alt="Screen showing a digital search interface with interconnected results and data"
+    width="1200"
+    height="864"
   />
   <figcaption class="text-center">
     From a list of links to a synthesized answer: the new face of online search.

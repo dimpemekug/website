@@ -4,6 +4,19 @@ seoTitle: "Prompt injection: the AI agent flaw no patch can close"
 seoDescription: "When an assistant reads emails, web pages, and documents, any text can turn into a command."
 description: When an assistant reads emails, web pages, and documents, any text can turn into a command. Why prompt injection has become the main security problem of systems built on language models, and how to limit the damage.
 pubDatetime: 2026-09-09T08:00:00Z
+sources:
+  - title: "LLM01:2025 Prompt Injection"
+    publisher: "OWASP Gen AI Security Project"
+    url: "https://genai.owasp.org/llmrisk/llm01-prompt-injection/"
+  - title: "OWASP 2026 LLM Top 10: \"The model will be fooled\""
+    publisher: "Help Net Security"
+    url: "https://www.helpnetsecurity.com/2026/08/06/owasp-2026-llm-top-10-released/"
+  - title: "The lethal trifecta for AI agents: private data, untrusted content, and external communication"
+    publisher: "Simon Willison"
+    url: "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/"
+  - title: "Defeating Prompt Injections by Design"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2503.18813"
 tags:
   - cybersecurity
   - llm
@@ -21,6 +34,8 @@ Twenty years ago, computing learned an expensive lesson: never mix data and comm
   <img
     src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=1200&q=80"
     alt="A person wearing headphones in front of two monitors full of code in a dark room"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     For a language model there's no clean line between the instructions it receives and the text it reads while working.
@@ -47,7 +62,7 @@ Filters that look for suspicious phrases are bypassed by rewording. Models train
 
 ## How to limit the damage
 
-1. **Least privilege.** An agent that summarizes web pages doesn't need to be able to send email. Every permission removed is one fewer possible attack.
+1. **Least privilege.** An [agent that summarizes web pages](/en/posts/browser-agentici-ai-2026/) doesn't need to be able to send email. Every permission removed is one fewer possible attack.
 2. **Human confirmation for irreversible actions.** Payments, sends, deletions, and publications should go through a click from the person using the system, with a clear summary of what's about to happen.
 3. **Separate contexts.** The component that reads untrusted content shouldn't, at the same time, have access to sensitive data and to tools that communicate outward.
 4. **Close the exit channels.** No automatic rendering of images or links to arbitrary domains, no open network requests unless the task requires them.

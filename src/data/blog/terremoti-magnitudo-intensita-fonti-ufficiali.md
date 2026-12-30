@@ -4,12 +4,29 @@ seoTitle: "Terremoti: magnitudo, intensità e fonti ufficiali"
 description: Dopo una scossa arrivano numeri diversi, che cambiano nel giro di pochi minuti. Cosa misurano magnitudo e intensità, perché le stime vengono corrette, quali fonti seguire e cosa possono fare davvero gli avvisi sul telefono.
 seoDescription: "La differenza tra magnitudo e intensità di un terremoto, perché le prime stime cambiano e quali fonti ufficiali seguire in Italia dopo una scossa."
 pubDatetime: 2026-11-18T09:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - satelliti-smartphone-direct-to-cell-2026
   - web-ricerca-ai-risposte-generate
   - video-ai-generativa-2026
 relatedProjects:
   - rquake
+sources:
+  - title: "Guida al sito – INGV Osservatorio Nazionale Terremoti"
+    publisher: "INGV"
+    url: "https://terremoti.ingv.it/help"
+  - title: "Catalogo Time Domain Moment Tensor"
+    publisher: "INGV"
+    url: "https://terremoti.ingv.it/tdmt"
+  - title: "Comprendere i Campi Flegrei – le risposte dell'INGV"
+    publisher: "INGV – Osservatorio Vesuviano"
+    url: "https://www.ov.ingv.it/index.php/divulgazione/comprendere-i-campi-flegrei"
+  - title: "IT-alert: dal 13 febbraio operativo per quattro tipologie di rischio"
+    publisher: "Italian Civil Protection Department"
+    url: "https://www.protezionecivile.gov.it/it/comunicato-stampa/it-alert-dal-13-febbraio-operativo-quattro-tipologie-di-rischio/"
+  - title: "Il sistema di allerte terremoti di Android è ora disponibile anche in Italia"
+    publisher: "Google"
+    url: "https://blog.google/intl/it-it/prodotti/android-chrome-play/il-sistema-di-allerte-terremoti-di-android-e-ora-disponibile-anche-in-italia/"
 tags:
   - earthquakes
   - emergency-alerts
@@ -23,6 +40,8 @@ La terra trema, e nel giro di pochi minuti il telefono si riempie di numeri: mag
   <img
     src="https://images.unsplash.com/photo-1584265937505-4b705ae1ddb5?w=1200&q=80"
     alt="Sismologo in giacca e cravatta che traccia su una carta geografica la posizione di un epicentro, con un mappamondo alle spalle"
+    width="1200"
+    height="818"
   />
   <figcaption class="text-center">
     Un tempo l'epicentro si tracciava a mano; oggi le prime stime arrivano in pochi secondi, e poi vengono corrette.
@@ -68,7 +87,7 @@ Per questo «un terremoto del quinto grado Mercalli» non è una misura del terr
 
 IT-alert, il sistema di allarme pubblico che manda messaggi a tutti i telefoni di una zona, è operativo dal 13 febbraio 2024 solo per quattro rischi: incidenti nucleari o emergenze radiologiche, incidenti rilevanti negli stabilimenti industriali, collasso di una grande diga e attività vulcanica ai Campi Flegrei, al Vesuvio e a Vulcano. Non avvisa dei terremoti, e la stessa Protezione civile precisa che ai Campi Flegrei non è previsto per il bradisismo.
 
-Anche il sistema di allerta sismica integrato in Android, attivo in molti paesi, secondo le testate che lo hanno verificato in Italia non è attivo. Le app che mostrano i terremoti, come [rQuake](/progetti/rquake/), lavorano invece sui dati pubblicati: avvisano quando l'evento è già stato localizzato, utili per sapere cosa è successo e dove, non per anticiparlo. rQuake stima anche l'intensità probabile nella tua posizione e nei luoghi salvati, e confronta lo stesso evento come l'hanno misurato INGV, USGS, EMSC e GFZ GEOFON; la [scheda dell'evento](/progetti/rquake/docs/scheda-evento-e-intensita/) spiega come.
+Sui telefoni Android c'è invece il sistema di allerta terremoti di Google, attivo anche in Italia dal 19 novembre 2026 e acceso per impostazione predefinita. Rileva la scossa con i sensori dei telefoni vicini all'epicentro e può avvisare pochi secondi prima che arrivi, per eventi di magnitudo 4.5 o superiore: Google avverte che non li rileva tutti e che l'avviso può arrivare anche durante o dopo. Le app che mostrano i terremoti, come [rQuake](/progetti/rquake/), lavorano sui dati pubblicati: avvisano quando l'evento è già stato localizzato, utili per sapere cosa è successo e dove, non per anticiparlo. rQuake stima anche l'intensità probabile nella tua posizione e nei luoghi salvati, e confronta lo stesso evento come l'hanno misurato INGV, USGS, EMSC e GFZ GEOFON; la [scheda dell'evento](/progetti/rquake/docs/scheda-evento-e-intensita/) spiega come.
 
 > **Suggerimento:** la cosa più utile da fare con il telefono non è dopo la scossa, ma prima. Salva il numero di emergenza 112, scopri sul sito del tuo Comune qual è l'area di attesa più vicina e concorda con la famiglia un punto di ritrovo: in un'emergenza le linee si intasano e i messaggi arrivano in ritardo.
 

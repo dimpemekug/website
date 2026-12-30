@@ -1,9 +1,19 @@
 ---
 title: "Passkey: il 2026 è l'anno in cui le password iniziano davvero a sparire"
 seoTitle: "Passkey: nel 2026 le password iniziano davvero a sparire"
-seoDescription: "Apple, Google e Microsoft hanno reso le passkey il metodo di accesso predefinito sui loro servizi."
-description: Apple, Google e Microsoft hanno reso le passkey il metodo di accesso predefinito sui loro servizi. Ecco come funzionano, perché sono più sicure di una password e cosa cambia per chi gestisce account online.
+seoDescription: "Google e Microsoft propongono le passkey come accesso predefinito e Apple le sincronizza tra i dispositivi: come funzionano e perché sono più sicure."
+description: Google e Microsoft propongono le passkey come metodo di accesso predefinito, e Apple le sincronizza tra i suoi dispositivi. Ecco come funzionano, perché sono più sicure di una password e cosa cambia per chi gestisce account online.
 pubDatetime: 2026-05-08T08:00:00Z
+sources:
+  - title: "About the security of passkeys"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/102195"
+  - title: "Passwordless by default: Make the switch to passkeys"
+    publisher: "Google"
+    url: "https://blog.google/innovation-and-ai/technology/safety-security/passkeys-default-google-accounts/"
+  - title: "Pushing passkeys forward: Microsoft's latest updates for simpler, safer sign-ins"
+    publisher: "Microsoft"
+    url: "https://www.microsoft.com/en-us/security/blog/2025/05/01/pushing-passkeys-forward-microsofts-latest-updates-for-simpler-safer-sign-ins/"
 tags:
   - cybersecurity
   - passkeys
@@ -21,6 +31,8 @@ Per decenni la password è stata l'unico vero standard per accedere a un account
   <img
     src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200&q=80"
     alt="Lucchetto metallico appoggiato su una tastiera, simbolo della sicurezza degli accessi online"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Il lucchetto resta, ma la chiave non è più una parola che puoi dimenticare o farti rubare.
@@ -29,7 +41,7 @@ Per decenni la password è stata l'unico vero standard per accedere a un account
 
 ## Cos'è davvero una passkey
 
-Una passkey non è una password più complicata: è una coppia di chiavi crittografiche generata dal tuo dispositivo. Una chiave resta privata e non lascia mai il telefono, il computer o la chiave di sicurezza fisica; l'altra viene condivisa con il servizio a cui ti stai registrando. Per accedere non devi ricordare nulla: sblocchi il dispositivo con l'impronta, il volto o il PIN, e quello sblocco autorizza l'uso della chiave privata per dimostrare che sei tu, senza che nessuna password venga mai digitata o trasmessa.
+Una passkey non è una password più complicata: è una coppia di chiavi crittografiche generata dal tuo dispositivo. Una chiave resta privata e non viene mai inviata al servizio: sta sul telefono, sul computer o su una chiave di sicurezza fisica, oppure si sincronizza cifrata tra i tuoi dispositivi; l'altra viene condivisa con il servizio a cui ti stai registrando. Per accedere non devi ricordare nulla: sblocchi il dispositivo con l'impronta, il volto o il PIN, e quello sblocco autorizza l'uso della chiave privata per dimostrare che sei tu, senza che nessuna password venga mai digitata o trasmessa.
 
 ## Perché sono più sicure di una password
 

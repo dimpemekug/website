@@ -3,6 +3,19 @@ title: "macOS Golden Gate: the first Mac without Intel"
 seoDescription: "With version 27, released on September 14, macOS runs on Apple silicon only."
 description: "With version 27, released on September 14, macOS runs on Apple silicon only. Intel Macs stay on Tahoe, Rosetta 2 is on its last stretch, and anyone shipping an app has a check to run today. What changes for Mac users and for developers."
 pubDatetime: 2026-09-16T08:00:00Z
+sources:
+  - title: "macOS 27 Golden Gate is compatible with these computers"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/127255"
+  - title: "Upcoming changes to Rosetta support for Intel-based macOS apps"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/news/?id=w5ngl9k2"
+  - title: "About the Rosetta translation environment"
+    publisher: "Apple Developer"
+    url: "https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment"
+  - title: "Using Intel-based apps on a Mac with Apple silicon"
+    publisher: "Apple"
+    url: "https://support.apple.com/en-us/102527"
 tags:
   - macos
   - operating-systems
@@ -23,6 +36,8 @@ On September 14 Apple released macOS 27, Golden Gate, and with it closed a trans
   <img
     src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=1200&q=80"
     alt="A silver iMac with its screen off on a white desk, keyboard and trackpad in front of it"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Intel Macs are not going away: they stay on Tahoe, which will keep receiving security updates.
@@ -37,7 +52,7 @@ What changes is the future: no new system features, and above all a gap that wid
 
 ## What changes if you build apps
 
-Here the interesting part is Rosetta 2, the translator that let Intel apps run on Apple silicon. Golden Gate is **the last version with full Rosetta 2**: from macOS 28, expected in 2027, only a reduced form will remain, meant for older games that depend on Intel frameworks. Apple has been saying so for a while, and macOS 26.4, back in February, already started warning about installed apps that will stop working.
+Here the interesting part is Rosetta 2, the translator that let Intel apps run on Apple silicon. Golden Gate is **the last version with full Rosetta 2**: from macOS 28, expected in 2027, only a reduced form will remain, meant for older games that depend on Intel frameworks. Apple has been saying so for a while, and macOS 26.4, released on March 24, 2026, already started warning you when you open an app that will stop working.
 
 The check takes two minutes. On a binary, or inside a bundle:
 
@@ -54,8 +69,8 @@ If you ship software, it is worth checking what sits *inside* the app too, which
 
 1. **Precompiled dependencies.** Libraries that arrive as ready-made binaries are where the transition stalls: if the upstream project never publishes an arm64 build, the problem is not yours but you are the one stuck with it.
 2. **Software nobody maintains any more.** Professional utilities, audio plugins, internal company tools: plenty of working software has no one left to update it. For that code, macOS 28 is the end.
-3. **x86 virtual machines.** With Boot Camp gone and Rosetta no longer complete, anyone who needs to run x86 Windows or Linux will have to go through emulation, with the performance that entails.
-4. **Fleets in the workplace.** A 2020 Intel Mac is five years old: in many fleets it is still perfectly serviceable, and replacement planning now has a date attached.
+3. **x86 virtual machines.** Boot Camp is gone, and Rosetta never translated software that virtualizes an entire x86 computer: anyone who needs full x86 Windows or Linux goes through emulation, with the performance that entails. Apple will keep supporting Intel programs inside ARM Linux virtual machines, though.
+4. **Fleets in the workplace.** A 2020 Intel Mac is six years old: in many fleets it is still perfectly serviceable, and replacement planning now has a date attached.
 
 > **Tip:** open Activity Monitor, add the "Kind" column, and sort by it. You will see at a glance which running apps are still Intel. It is the fastest way to find out what is ahead of you, and the list is usually shorter than you feared.
 

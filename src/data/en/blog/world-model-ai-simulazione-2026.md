@@ -4,6 +4,16 @@ seoTitle: "World models: the AI that tries to understand the world"
 seoDescription: "A language model predicts the next word. A world model tries to predict what happens next in a real scene."
 description: A language model predicts the next word. A world model tries to predict what happens next in a real scene. It's a precise technical difference, and it's why robotics is looking elsewhere than chatbots.
 pubDatetime: 2026-08-07T08:00:00Z
+sources:
+  - title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2506.09985"
+  - title: "Cosmos World Foundation Model Platform for Physical AI"
+    publisher: "arXiv"
+    url: "https://arxiv.org/abs/2501.03575"
+  - title: "Genie 3: A new frontier for world models"
+    publisher: "Google DeepMind"
+    url: "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
 tags:
   - world-models
   - robotics
@@ -21,6 +31,8 @@ A language model is trained to predict the next word in a piece of text. That wo
   <img
     src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&q=80"
     alt="A small humanoid robot sitting on a wooden bench while looking at a sheet of paper"
+    width="1200"
+    height="1500"
   />
   <figcaption class="text-center">
     Predicting the next move on a chessboard is one problem. Predicting what happens if you move the chair is another.
@@ -31,7 +43,7 @@ A language model is trained to predict the next word in a piece of text. That wo
 
 You might assume a large enough language model, trained on enough text and images, would eventually work out how the physical world behaves on its own. In practice that doesn't happen: text describes the world, it doesn't simulate it. Knowing that "water makes things wet" isn't the same as predicting the trajectory of a liquid poured under specific conditions. World models are trained differently — often on video, on physics simulations, on a robot's real interactions with its environment — precisely because the goal isn't to generate a plausible description but a prediction useful for acting.
 
-That's why robotics is pushing harder in this direction than chatbots are: a robotic arm that needs to pick up an object has to predict the physical effect of a movement before executing it, not describe it well in words.
+That's why [robotics](/en/posts/robot-umanoidi-2026/) is pushing harder in this direction than chatbots are: a robotic arm that needs to pick up an object has to predict the physical effect of a movement before executing it, not describe it well in words.
 
 ## Where the difference already shows
 
@@ -51,4 +63,4 @@ That's why robotics is pushing harder in this direction than chatbots are: a rob
 
 ## What to expect from here
 
-World models won't replace language models — they're the natural complement for anything that involves acting in the physical world rather than talking about it. Robotics, autonomous driving, and high-quality video generation all depend, in different ways, on how well these models learn to predict not just what looks plausible, but what actually happens.
+World models won't replace language models — they're the natural complement for anything that involves acting in the physical world rather than talking about it. Robotics, autonomous driving, and high-quality [video generation](/en/posts/video-ai-generativa-2026/) all depend, in different ways, on how well these models learn to predict not just what looks plausible, but what actually happens.

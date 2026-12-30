@@ -4,6 +4,16 @@ seoTitle: "AI agentica: dalle risposte degli assistenti all'azione"
 seoDescription: "Gli agenti AI capaci di pianificare ed eseguire compiti in autonomia sono una delle tendenze tecnologiche più discusse del 2026."
 description: Gli agenti AI capaci di pianificare ed eseguire compiti in autonomia sono una delle tendenze tecnologiche più discusse del 2026. Ecco come funzionano e dove si usano già.
 pubDatetime: 2026-06-29T08:00:00Z
+sources:
+  - title: "Building effective AI agents"
+    publisher: "Anthropic"
+    url: "https://www.anthropic.com/research/building-effective-agents"
+  - title: "Specification - Model Context Protocol"
+    publisher: "Model Context Protocol"
+    url: "https://modelcontextprotocol.io/specification/latest"
+  - title: "Computer use tool"
+    publisher: "Anthropic"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
 tags:
   - ai-agents
   - automation
@@ -22,6 +32,8 @@ Fino a poco tempo fa, un assistente AI faceva una cosa sola: rispondere. Gli dav
   <img
     src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&q=80"
     alt="Braccio robotico che esegue un'azione automatizzata in un ambiente tecnologico"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Dal "rispondere" al "fare": il passaggio che definisce l'AI agentica.
@@ -39,12 +51,12 @@ La differenza non è solo tecnica: è **operativa**. Un chatbot ti dice come pre
 L'idea di agenti software esiste da decenni, ma tre fattori convergenti hanno reso il 2026 l'anno in cui è diventata pratica quotidiana:
 
 - **Modelli più affidabili nel ragionamento multi-step.** I modelli linguistici più recenti commettono meno errori cumulativi lungo catene di ragionamento lunghe, il vero collo di bottiglia degli agenti.
-- **Standard condivisi per collegare i modelli agli strumenti.** Protocolli aperti per l'integrazione tool/dati hanno reso banale collegare un agente a calendari, codice, database o browser, senza dover scrivere un'integrazione su misura per ogni provider.
+- **Standard condivisi per collegare i modelli agli strumenti.** Protocolli aperti per l'integrazione tool/dati hanno reso banale collegare un agente a calendari, codice, database o [browser](/posts/browser-agentici-ai-2026/), senza dover scrivere un'integrazione su misura per ogni provider.
 - **Interfacce "computer use".** I modelli più recenti sanno interpretare schermate e interagire con interfacce grafiche pensate per gli umani, non solo con API strutturate — un salto enorme per automatizzare software legacy che non ha mai esposto un'API.
 
 ## Dove si vedono già i risultati concreti
 
-- **Agenti di sviluppo software.** Strumenti come gli agenti di coding integrati negli IDE non si limitano più ad autocompletare una riga: leggono l'intero repository, scrivono codice su più file, eseguono i test, leggono l'errore e correggono da soli, in un ciclo che può durare diversi minuti senza supervisione continua.
+- **Agenti di sviluppo software.** Strumenti come gli [agenti di coding](/posts/agenti-di-codice-sviluppo-software-2026/) integrati negli IDE non si limitano più ad autocompletare una riga: leggono l'intero repository, scrivono codice su più file, eseguono i test, leggono l'errore e correggono da soli, in un ciclo che può durare diversi minuti senza supervisione continua.
 - **Automazione di processi aziendali (back office).** Triage di ticket di supporto, riconciliazione di fatture, compilazione di report ricorrenti: attività ripetitive a basso rischio dove un agente può operare con supervisione minima.
 - **Ricerca e sintesi di informazioni.** Agenti che esplorano decine di fonti, le confrontano e producono un report strutturato, riducendo da ore a minuti il lavoro di raccolta dati.
 - **Agenti personali.** Assistenti che gestiscono email, calendari e prenotazioni con un livello di autonomia che, due anni fa, sarebbe parso prematuro.

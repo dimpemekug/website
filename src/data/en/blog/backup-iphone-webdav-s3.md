@@ -3,12 +3,29 @@ title: "Back Up Your iPhone to WebDAV or S3: Home NAS and Cloud"
 description: Your iPhone's photos, scans, and documents can go to a home NAS or an S3 storage space, not just iCloud. What WebDAV and S3 are, what to set up on the server, and how to upload files by hand or automatically with Shortcuts.
 seoDescription: "How to keep a copy of your iPhone files on a NAS over WebDAV or in S3 storage: what to set up, how to upload files, and how to automate it."
 pubDatetime: 2026-12-13T08:00:00Z
+modDatetime: 2026-12-30T08:00:00Z
 related:
   - ftp-ftps-sftp-differenze
   - local-first-app-offline-sincronizzazione-2026
   - fumetti-manga-server-komga-kavita-iphone
 relatedProjects:
   - portus
+sources:
+  - title: "Back Up Business Data"
+    publisher: "CISA"
+    url: "https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data"
+  - title: "Delete and recover photos and videos on iCloud.com"
+    publisher: "Apple"
+    url: "https://support.apple.com/guide/icloud/delete-and-recover-photos-and-videos-mm08b49040b5/icloud"
+  - title: "HTTP Extensions for Web Distributed Authoring and Versioning (WebDAV)"
+    publisher: "IETF"
+    url: "https://www.rfc-editor.org/rfc/rfc4918.html"
+  - title: "Uploading objects"
+    publisher: "Amazon Web Services"
+    url: "https://docs.aws.amazon.com/AmazonS3/latest/userguide/upload-objects.html"
+  - title: "Pricing"
+    publisher: "Cloudflare"
+    url: "https://developers.cloudflare.com/r2/pricing/"
 tags:
   - mobile
   - cloud-computing
@@ -22,6 +39,8 @@ On an iPhone, photos, scanned PDFs, and work documents usually live in one place
   <img
     src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?w=1200&q=80"
     alt="An open hard drive, with its platter and read head lit by an orange light"
+    width="1200"
+    height="800"
   />
   <figcaption class="text-center">
     Every drive fails sooner or later: that's why a copy of your files belongs somewhere else.
@@ -63,7 +82,7 @@ A backup that depends on someone remembering it will be skipped sooner or later.
 
 1. **Create a personal automation** with a trigger like **Time of Day**, for example every evening at 11 p.m.
 2. **Add the actions**: **Find Photos**, filtered to the photos of the last few days, then Portus's **Upload Files**, with the server and a folder such as `Backup/iPhone/Photos`. If the folder is missing, it's created.
-3. **Remove the confirmation**: in the automation, turn off **Ask Before Running**. For some triggers, like time of day, iOS allows it; for others it always asks.
+3. **Remove the confirmation**: on iOS 26 and earlier, turn off **Ask Before Running** in the automation. On iOS 27 you add the automation inside the shortcut (**Edit**, then **Automation**), and you allow it to run without asking from the shortcut's details, under **Privacy**. For some triggers, like time of day, iOS allows it; for others it always asks.
 
 With **Replace Files with the Same Name** off, a file that already exists on the server is uploaded under a new name instead of overwriting the old one. For long videos the app's queue is the better choice: the Shortcuts action uploads files in one go, while the queue shows progress and can be paused.
 
