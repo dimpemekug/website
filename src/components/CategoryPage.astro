@@ -92,7 +92,7 @@ const structuredData = page.currentPage > 1 ? null : [
       <PostsViewToggle lang={lang} />
     </div>
 
-    <PostsList posts={page.data} lang={lang} />
+    <PostsList posts={page.data} lang={lang} byMonth />
     <Pagination {page} />
   </main>
   <Footer noMarginTop={page.lastPage > 1} />

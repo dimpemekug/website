@@ -38,7 +38,7 @@ export const projectSubtitle = (seoTitle: string | undefined, description: strin
   return /^[a-z]{2}/.test(short) ? short.charAt(0).toUpperCase() + short.slice(1) : short;
 };
 
-/** Apps shown first, in this order, on the home page and in the app list. */
+/** Apps shown first, in this order, in the app list and beside the titles of the list and the 404 page. */
 export const PINNED_PROJECT_IDS = [
   "recens", "portus", "nabu", "tonalis", "lectio", "excubia", "charta",
   "omnipeer", "documenta", "archiva", "rexif", "codevault", "rmux",
@@ -53,6 +53,22 @@ export const sortProjects = <T extends { id: string; data: { pubDatetime: Date }
     (a, b) => rank(a.id) - rank(b.id) || b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime()
   );
 };
+
+/** Add-ons for other apps: they have a page of their own but do not count as an app on the home page. */
+const ADD_ON_PROJECT_IDS = ["manga-extensions"];
+
+/** How many apps the home page shows. */
+export const HOME_APPS = 16;
+
+/**
+ * The newest apps by publication date, for the home page. Nothing to maintain by hand: a newly
+ * published app takes the first place and the oldest one drops out.
+ */
+export const getHomeApps = <T extends { id: string; data: { pubDatetime: Date } }>(projects: T[]): T[] =>
+  projects
+    .filter(project => !ADD_ON_PROJECT_IDS.includes(project.id))
+    .sort((a, b) => b.data.pubDatetime.getTime() - a.data.pubDatetime.getTime() || a.id.localeCompare(b.id))
+    .slice(0, HOME_APPS);
 
 /** Kind of app, from the schema.org applicationCategory each app declares. */
 export type AppType = "utilities" | "media" | "work" | "dev" | "fun" | "other";

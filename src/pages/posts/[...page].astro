@@ -102,7 +102,7 @@ const latestPost = getSortedPosts(await getCollection("blog", ({ data }) => !dat
             </p>
           </div>
         ) : (
-          <PostsList posts={page.data} lang="it" featureFirst={page.currentPage === 1} />
+          <PostsList posts={page.data} lang="it" featureFirst={page.currentPage === 1} byMonth />
         )
       }
       

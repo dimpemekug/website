@@ -1,111 +1,94 @@
 ---
+/**
+ * Latest articles on the home page: the newest as a large card, the others beside it (below it on
+ * phones) as rows with a thumbnail. The photo of the card takes the height left, so the two columns
+ * end together. `data-posts-fixed` keeps the view chosen in the article list from changing these.
+ */
 import type { CollectionEntry } from "astro:content";
-import dayjs from "dayjs";
-import utc from "dayjs/plugin/utc";
-import timezone from "dayjs/plugin/timezone";
-import "dayjs/locale/it";
 import PostCard from "./PostCard.astro";
-import { getEntryPath, type ContentEntry } from "@/utils/contentEntry";
-import { getLangFromUrl } from "@/i18n/utils";
-import { SITE } from "@/config";
-
-dayjs.extend(utc);
-dayjs.extend(timezone);
+import type { ContentEntry } from "@/utils/contentEntry";
+import { getAppForPost } from "@/utils/postApp";
 
 type Props = {
   /** Gallery entries (off in SITE) are skipped. */
   posts: ContentEntry[];
+  lang: "it" | "en";
 };
 
-const posts = Astro.props.posts.filter(
+const { lang } = Astro.props;
+const [latest, ...others] = Astro.props.posts.filter(
   (entry): entry is CollectionEntry<"blog"> | CollectionEntry<"blogEn"> => entry.collection !== "galleries"
 );
-const lang = getLangFromUrl(Astro.url);
-
-// Latest post as a full card, the next ones as a compact list beside it. On wide screens the list is
-// as tall as the card and shows only the rows that fit (script below); on phones it shows 4.
-const [latest, ...others] = posts;
-
-const formatDate = (date: Date) =>
-  dayjs(date).tz(SITE.timezone).locale(lang).format("D MMM YYYY");
+const appFor = await getAppForPost(lang);
 ---
 
-{
-  latest && (
-    <div class="grid grid-cols-1 md:grid-cols-[1.15fr_1fr] gap-5 items-stretch">
-      <ul data-posts-view="grid" class="[&>li]:h-full">
-        <PostCard post={latest} lang={lang} eager />
+{latest && (
+  <div class="recent-posts">
+    <ul data-posts-view="grid" data-posts-fixed class="recent-cover">
+      <PostCard post={latest} lang={lang} app={appFor(latest)} />
+    </ul>
+    {others.length > 0 && (
+      <ul data-posts-view="list" data-posts-fixed class="recent-rows">
+        {others.map(post => <PostCard post={post} lang={lang} app={appFor(post)} />)}
       </ul>
+    )}
+  </div>
+)}
 
-      {others.length > 0 && (
-        <div class="md:relative md:min-h-64" data-recent-fit>
-        <ul class="flex flex-col overflow-hidden rounded-2xl border border-border/30 bg-(--card) px-4 py-1 max-md:[&>li:nth-child(n+5)]:hidden md:absolute md:inset-0">
-          {others.map(post => (
-            <li class="flex border-b border-border/20 last:border-b-0 [&.is-last]:border-b-0 in-data-fitted:flex-1">
-              <a
-                href={getEntryPath(post)}
-                class="group/row -mx-2 flex w-full self-center flex-col gap-1 rounded-xl px-2 py-3.5 transition-colors duration-200 hover:bg-muted/20 sm:flex-row sm:items-baseline sm:gap-4"
-              >
-                <time
-                  datetime={post.data.pubDatetime.toISOString()}
-                  class="shrink-0 text-xs text-foreground/65 sm:w-24"
-                >
-                  {formatDate(post.data.pubDatetime)}
-                </time>
-                <span class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover/row:text-accent">
-                  {post.data.title}
-                </span>
-              </a>
-            </li>
-          ))}
-        </ul>
-        </div>
-      )}
-    </div>
-  )
-}
-
-<script>
-  // Shows in the list only the rows that fit entirely in the height of the card on its left, and
-  // spreads the space left over among them, so the two columns end together. Rows that do not fit are hidden (not just clipped), so the keyboard
-  // never lands on them.
-  const WIDE = "(min-width: 768px)";
-  let observer: ResizeObserver | null = null;
-
-  function fit(wrapper: HTMLElement) {
-    const list = wrapper.querySelector("ul");
-    if (!list) return;
-    const rows = [...list.children] as HTMLElement[];
-    // Measure the rows at their natural height, then let the visible ones share the space left over
-    delete list.dataset.fitted;
-    rows.forEach(row => {
-      row.hidden = false;
-      row.classList.remove("is-last");
-    });
-    if (!window.matchMedia(WIDE).matches) return;
-
-    const bottom = list.clientHeight - parseFloat(getComputedStyle(list).paddingBottom);
-    let lastVisible: HTMLElement | undefined;
-    rows.forEach((row, index) => {
-      const fits = row.offsetTop + row.offsetHeight <= bottom;
-      // Always keep the first row, even in a very short column
-      row.hidden = !fits && index > 0;
-      if (!row.hidden) lastVisible = row;
-    });
-    lastVisible?.classList.add("is-last");
-    list.dataset.fitted = "";
+<style>
+  .recent-posts {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
   }
 
-  function initRecentFit() {
-    observer?.disconnect();
-    const wrappers = document.querySelectorAll<HTMLElement>("[data-recent-fit]");
-    if (wrappers.length === 0) return;
-    observer = new ResizeObserver(entries => entries.forEach(entry => fit(entry.target as HTMLElement)));
-    wrappers.forEach(wrapper => {
-      fit(wrapper);
-      observer?.observe(wrapper);
-    });
+  .recent-rows {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
   }
 
-  document.addEventListener("astro:page-load", initRecentFit);
-</script>
+  /* `.recent-posts` in front makes these win over the styles of PostCard, whatever the file order.
+     Rows narrower than those of the article list: smaller thumbnail, no description */
+  .recent-posts .recent-rows :global(.post-card-link) {
+    padding: 0;
+  }
+
+  .recent-posts .recent-rows :global(.post-card-media) {
+    width: 6.5rem;
+    aspect-ratio: 4 / 3;
+  }
+
+  .recent-posts .recent-rows :global(.post-card-title) {
+    font-size: 1rem;
+  }
+
+  .recent-posts .recent-rows :global(.post-card-desc) {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    .recent-posts {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+
+    .recent-posts .recent-cover :global(.post-card) {
+      height: 100%;
+    }
+
+    .recent-posts .recent-cover :global(.post-card-media) {
+      flex: 1;
+      min-height: 15rem;
+      aspect-ratio: auto;
+    }
+
+    .recent-posts .recent-cover :global(.post-card-body) {
+      flex: none;
+    }
+
+    .recent-posts .recent-cover :global(.post-card-title) {
+      font-size: 1.375rem;
+    }
+  }
+</style>

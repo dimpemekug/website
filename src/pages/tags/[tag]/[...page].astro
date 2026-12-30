@@ -82,7 +82,7 @@ const nextURL = page.url.next ? new URL(withTrailingSlash(page.url.next), SITE.w
         <div class="mb-6 flex justify-end">
           <PostsViewToggle lang="it" />
         </div>
-        <PostsList posts={page.data} lang="it" />
+        <PostsList posts={page.data} lang="it" byMonth />
       </>
     )}
 

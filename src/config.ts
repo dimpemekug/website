@@ -6,9 +6,8 @@ export const SITE = {
   title: "dimpemekug.com",
   ogImage: "og.png",
   lightAndDarkMode: true,
-  // Home "recent articles": the latest as a card plus up to 15 rows beside it; the rows that do not
-  // fit next to the card are hidden (HomeRecentPosts), phones show 4.
-  postPerIndex: 16,
+  // Home "recent articles": the latest as a large card plus five rows beside it (HomeRecentPosts)
+  postPerIndex: 6,
   postPerPage: 12,
   scheduledPostMargin: 15 * 60 * 1000,
   showArchives: true,

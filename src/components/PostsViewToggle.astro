@@ -1,7 +1,8 @@
 ---
 /**
  * Two buttons that switch the article lists on the page between grid and list. The choice is
- * saved in localStorage ("posts-view") and applied by PostsList on the next pages.
+ * saved in localStorage ("posts-view") and applied by PostsList on the next pages. Lists marked
+ * `data-posts-fixed` (home page) keep their own view.
  */
 type Props = { lang: "it" | "en" };
 const { lang } = Astro.props;
@@ -66,7 +67,7 @@ const labels = lang === "en"
   const KEY = "posts-view";
 
   function applyView(view: "grid" | "list") {
-    document.querySelectorAll<HTMLElement>("[data-posts-view]").forEach(list => {
+    document.querySelectorAll<HTMLElement>("[data-posts-view]:not([data-posts-fixed])").forEach(list => {
       list.dataset.postsView = view;
     });
     document.querySelectorAll<HTMLButtonElement>("[data-posts-view-toggle] [data-view]").forEach(button => {

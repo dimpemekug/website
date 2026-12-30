@@ -1,7 +1,7 @@
 ---
 /**
  * Body of the home page, shared by / and /en/: a short promise with the newest app, shortcuts by
- * device and the site's numbers beside a mosaic of app icons, then the app catalogue as icon
+ * device and the site's numbers beside a mosaic of app icons, then the newest apps as icon
  * tiles, then the latest articles.
  */
 import { getCollection } from "astro:content";
@@ -15,8 +15,8 @@ import getSortedPosts from "@/utils/getSortedPosts";
 import { SITE } from "@/config";
 import { useTranslations } from "@/i18n/utils";
 import {
-  PINNED_PROJECT_IDS,
   PLATFORM_LABELS,
+  getHomeApps,
   getNewApp,
   getPlatforms,
   projectSubtitle,
@@ -32,9 +32,8 @@ const [posts, projects] = await Promise.all([
 ]);
 const sortedPosts = getSortedPosts(posts);
 
-const pinned = PINNED_PROJECT_IDS
-  .map(id => projects.find(project => project.id === id))
-  .filter((project): project is (typeof projects)[number] => Boolean(project));
+// The newest apps: a new one enters first and the oldest drops out
+const homeApps = getHomeApps(projects);
 
 const projectsHref = lang === "en" ? "/en/projects/" : "/progetti/";
 
@@ -81,7 +80,7 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
 
   <!-- Wide screens: the icons of the apps listed just below, as a picture of what the site is about -->
   {/* Twelve icons fill three full rows of four */}
-  <HeroIcons items={pinned.slice(0, 12).map(project => ({ id: project.id, title: project.data.title, href: projectHref(project.id) }))} />
+  <HeroIcons items={homeApps.slice(0, 12).map(project => ({ id: project.id, title: project.data.title, href: projectHref(project.id) }))} />
 </section>
 
 
@@ -96,8 +95,8 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
     </a>
   </div>
 
-  <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-    {pinned.map((project, index) => {
+  <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+    {homeApps.map((project, index) => {
       const subtitle = projectSubtitle(project.data.seoTitle, project.data.description);
       const platforms = getPlatforms(project.data.tags)
         .map(platform => PLATFORM_LABELS[lang][platform])
@@ -135,6 +134,6 @@ const allPostsLabel = lang === "en" ? "All articles" : "Tutti gli articoli";
         <IconArrowRight class="size-3.5 rtl:-rotate-180" />
       </a>
     </div>
-    <HomeRecentPosts posts={sortedPosts.slice(0, SITE.postPerIndex)} />
+    <HomeRecentPosts posts={sortedPosts.slice(0, SITE.postPerIndex)} lang={lang} />
   </section>
 )}

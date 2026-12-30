@@ -43,7 +43,7 @@ I principi guida del progetto e del software ospitato sono:
 - **App (`/progetti/`, `/en/projects/`)**: elenco di tutte le app con ricerca per nome, filtri per piattaforma e per tipo, interruttore «Solo disponibili» e filtri ricordati nell'indirizzo (`?q=…&platform=mac&type=media&available=1`). Le app scaricabili vengono prima di quelle in arrivo.
 - **Pagina di un'app (`/progetti/<app>/`)**: icona e nome, pulsanti degli store, guida e privacy, prima schermata accanto al titolo, galleria di screenshot per dispositivo e gli articoli che parlano dell'app. Ogni app ha anche la sua informativa (`/progetti/<app>/privacy/`); PT39 News rimanda a quella su pt39.it (`privacyUrl`).
 - **Guide (`/docs/`, `/en/docs/`)**: indice delle guide d'uso con filtri per piattaforma e ricerca; ogni guida (`/progetti/<app>/docs/`) ha barra laterale a capitoli, indice della pagina e pagina precedente/successiva.
-- **Articoli (`/posts/`, `/en/posts/`)**: blog su intelligenza artificiale, sicurezza, privacy e software, con vista a griglia o a elenco (scelta ricordata), ricerca Pagefind e paginazione.
+- **Articoli (`/posts/`, `/en/posts/`)**: blog su intelligenza artificiale, sicurezza, privacy e software, con vista a griglia (la prima pagina si apre con un articolo a tutta larghezza e due medi) o a elenco diviso per mese (scelta ricordata), ricerca Pagefind e paginazione.
 - **Chi sono (`/about/`, `/en/about/`)**: chi scrive le app e perché, piattaforme e strumenti, le app anno per anno e i contatti.
 - **Archivio (`/archives/`, `/en/archives/`)**: tutti gli articoli in ordine di data, una riga ciascuno (giorno, titolo, descrizione), raggruppati per anno e mese ([`ArchiveTimeline.astro`](src/components/ArchiveTimeline.astro)).
 - **Ricerca (`/search/`, `/en/search/`)**: ricerca full-text su tutto il sito con Pagefind, con un indice per lingua; la stessa ricerca si apre ovunque con ⌘K.
@@ -91,7 +91,8 @@ Tutte le app sono gratuite, senza pubblicità né acquisti in-app. Nel frontmatt
 
 - **stato sugli store**: `appStore`, `playStore` o `download`; in loro assenza `storeStatus` (`testing` oppure `coming-soon`);
 - **tipo di app** (filtro «Tipo» dell'elenco e percorso della pagina): `applicationCategory` di schema.org;
-- **app in evidenza** (ordine dell'elenco e mosaico della home): `PINNED_PROJECT_IDS` in [`src/utils/projectPlatforms.ts`](src/utils/projectPlatforms.ts).
+- **app nella home**: le 16 più recenti per `pubDatetime`, scelte da `getHomeApps` in [`src/utils/projectPlatforms.ts`](src/utils/projectPlatforms.ts) (numero in `HOME_APPS`): una nuova app entra da sola al primo posto e la più vecchia esce;
+- **app in evidenza** (ordine dell'elenco delle app e icone accanto al titolo): `PINNED_PROJECT_IDS` nello stesso file.
 
 ---
 

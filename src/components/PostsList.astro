@@ -2,10 +2,21 @@
 /**
  * Article list in the view chosen with PostsViewToggle (grid by default). The inline script applies
  * the saved view before the list is painted, so a reader who picked the list never sees the grid first.
+ * Grid: cards, with the first page opened by one full-width card and two half-width ones
+ * (`featureFirst`). List: rows, under their month when `byMonth` is set.
  */
-import { getCollection, type CollectionEntry } from "astro:content";
+import type { CollectionEntry } from "astro:content";
+import dayjs from "dayjs";
+import utc from "dayjs/plugin/utc";
+import timezone from "dayjs/plugin/timezone";
+import "dayjs/locale/it";
 import PostCard from "./PostCard.astro";
-import type { ContentEntry } from "@/utils/contentEntry";
+import { SITE } from "@/config";
+import { getEntryPublishedMs, type ContentEntry } from "@/utils/contentEntry";
+import { getAppForPost } from "@/utils/postApp";
+
+dayjs.extend(utc);
+dayjs.extend(timezone);
 
 type Article = CollectionEntry<"blog"> | CollectionEntry<"blogEn">;
 
@@ -13,38 +24,58 @@ type Props = {
   /** Gallery entries (off in SITE) are skipped: the cards are made for articles. */
   posts: ContentEntry[];
   lang: "it" | "en";
-  /** Show the first article as a wide card (first page of the article list). */
+  /** Open the grid with one wide card and two medium ones (first page of the article list). */
   featureFirst?: boolean;
+  /** Group the rows of the list view by month: only for posts sorted with getSortedPosts. */
+  byMonth?: boolean;
 };
 
-const { lang, featureFirst = false } = Astro.props;
+const { lang, featureFirst = false, byMonth = false } = Astro.props;
 const posts = Astro.props.posts.filter((entry): entry is Article => entry.collection !== "galleries");
+const appFor = await getAppForPost(lang);
 
-const projects = await getCollection(lang === "en" ? "projectsEn" : "projects", ({ data }) => !data.draft);
-const appFor = (post: Article) => {
-  const project = post.data.relatedProjects
-    .map(id => projects.find(candidate => candidate.id === id))
-    .find(Boolean);
-  return project ? { id: project.id, title: project.data.title } : undefined;
-};
+// Months follow the date the posts are sorted by (the update, when there is one), so none repeats
+const months: { key: string; name: string; year: string; posts: Article[] }[] = [];
+for (const post of posts) {
+  const date = dayjs(getEntryPublishedMs(post)).tz(SITE.timezone).locale(lang);
+  const key = date.format("YYYY-MM");
+  if (months.at(-1)?.key !== key) {
+    const name = date.format("MMMM");
+    months.push({ key, name: name.charAt(0).toUpperCase() + name.slice(1), year: date.format("YYYY"), posts: [] });
+  }
+  months.at(-1)?.posts.push(post);
+}
 ---
 
-<ul data-posts-view="grid" class="posts-list">
-  {posts.map((post, index) => (
-    <PostCard
-      post={post}
-      lang={lang}
-      app={appFor(post)}
-      featured={featureFirst && index === 0}
-      eager={index < 3}
-    />
+<ul data-posts-view="grid" class:list={["posts-list", { "is-magazine": featureFirst, "by-month": byMonth }]}>
+  {months.map(month => (
+    <>
+      {byMonth && (
+        <li class="posts-month" style={`--rows: ${month.posts.length}`}>
+          <h2>{month.name} <span>{month.year}</span></h2>
+        </li>
+      )}
+      {month.posts.map(post => {
+        const index = posts.indexOf(post);
+        return (
+          <PostCard
+            post={post}
+            lang={lang}
+            app={appFor(post)}
+            featured={featureFirst && index === 0}
+            medium={featureFirst && (index === 1 || index === 2)}
+            eager={index < 3}
+          />
+        );
+      })}
+    </>
   ))}
 </ul>
 <script is:inline>
   (function () {
     var view = localStorage.getItem("posts-view");
     if (view !== "list") return;
-    document.querySelectorAll("[data-posts-view]").forEach(function (list) {
+    document.querySelectorAll("[data-posts-view]:not([data-posts-fixed])").forEach(function (list) {
       list.setAttribute("data-posts-view", "list");
     });
   })();
@@ -67,11 +98,89 @@ const appFor = (post: Article) => {
     .posts-list[data-posts-view="grid"] {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
+    /* 1 full-width + 2 half-width + 9 cards: with 12 articles per page every row is full */
+    .posts-list.is-magazine[data-posts-view="grid"] {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .is-magazine[data-posts-view="grid"] :global(.post-card) {
+      grid-column: span 2;
+    }
+
+    .is-magazine[data-posts-view="grid"] :global(.post-card.is-medium) {
+      grid-column: span 3;
+    }
+
+    .is-magazine[data-posts-view="grid"] :global(.post-card.is-featured) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .posts-list[data-posts-view="grid"] .posts-month {
+    display: none;
   }
 
   .posts-list[data-posts-view="list"] {
     display: flex;
     flex-direction: column;
-    border-top: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
+  }
+
+  .posts-month {
+    padding-top: 1.25rem;
+    border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+  }
+
+  .posts-month:not(:first-child) {
+    margin-top: 1.25rem;
+  }
+
+  .posts-month h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .posts-month span {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: color-mix(in srgb, var(--foreground) 65%, transparent);
+  }
+
+  /* Wide screens: the month sits in a column of its own, as tall as its articles, and stays in
+     sight while they scroll */
+  @media (min-width: 768px) {
+    .posts-list.by-month[data-posts-view="list"] {
+      display: grid;
+      grid-template-columns: 11rem minmax(0, 1fr);
+    }
+
+    .posts-month {
+      grid-column: 1;
+      grid-row: span var(--rows);
+    }
+
+    .posts-month:not(:first-child) {
+      margin-top: 0;
+    }
+
+    .posts-month h2 {
+      position: sticky;
+      top: 5.5rem;
+    }
+
+    .posts-month span {
+      display: block;
+    }
+
+    .by-month[data-posts-view="list"] :global(.post-card) {
+      grid-column: 2;
+    }
+
+    .by-month[data-posts-view="list"] .posts-month + :global(.post-card) {
+      padding-top: 0.5rem;
+      border-top: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+    }
   }
 </style>

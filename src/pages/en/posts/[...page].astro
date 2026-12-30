@@ -96,7 +96,7 @@ const latestPost = getSortedPosts(await getCollection("blogEn", ({ data }) => !d
           <p class="empty-desc">{t("posts.empty_desc")}</p>
         </div>
       ) : (
-        <PostsList posts={page.data} lang="en" featureFirst={page.currentPage === 1} />
+        <PostsList posts={page.data} lang="en" featureFirst={page.currentPage === 1} byMonth />
       )}
       <div data-pagination-wrapper>
         <Pagination {page} />

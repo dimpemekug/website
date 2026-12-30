@@ -2,8 +2,9 @@
 /**
  * One article in the article lists. The same markup serves both views: the list it sits in
  * (`[data-posts-view="grid"]` or `"list"`) decides whether it is a card with the photo on top or
- * a compact row with a thumbnail. `featured` makes it a 2×2 tile in the wide grid (first article).
- * The title link stretches over the whole card (`::after`), so the topic pill can be a link of its
+ * a row with a thumbnail. In the wide grid `featured` lays it out sideways, photo beside the text
+ * (first article), and `medium` gives it a larger title (the two after it).
+ * The title link stretches over the whole card (`::after`), so the topic can be a link of its
  * own to the category page without nesting one link in another.
  */
 import type { CollectionEntry } from "astro:content";
@@ -27,21 +28,29 @@ type Props = {
   /** The app the article is about, from `relatedProjects`. */
   app?: { id: string; title: string };
   featured?: boolean;
+  medium?: boolean;
   eager?: boolean;
 };
 
-const { post, lang, app, featured = false, eager = false } = Astro.props;
-const { title, description, pubDatetime, tags } = post.data;
+const { post, lang, app, featured = false, medium = false, eager = false } = Astro.props;
+const { title, description, pubDatetime, modDatetime, tags } = post.data;
 const href = getEntryPath(post);
 const image = postImage(post);
 const topicLink = postTopicLink(tags, lang);
 const topic = topicLink?.label;
 const topicHref = topicLink?.href;
 const readingTime = post.body ? getReadingTime(post.body, lang) : null;
-const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYYY");
+const formatDate = (value: Date) => dayjs(value).tz(SITE.timezone).locale(lang).format("D MMM YYYY");
+const date = formatDate(pubDatetime);
+// Lists are sorted by update: in the list view an article updated in a later month says so, since it
+// sits under that month
+const updated =
+  modDatetime && dayjs(modDatetime).tz(SITE.timezone).format("YYYY-MM") !== dayjs(pubDatetime).tz(SITE.timezone).format("YYYY-MM")
+    ? modDatetime
+    : null;
 ---
 
-<li class:list={["post-card", { "is-featured": featured }]}>
+<li class:list={["post-card", { "is-featured": featured, "is-medium": medium }]}>
   <div class="post-card-link group">
     <span class="post-card-media" aria-hidden="true">
       {image ? (
@@ -63,8 +72,12 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
       <a href={href} class="post-card-title">{title}</a>
       <span class="post-card-desc">{description}</span>
       <span class="post-card-meta">
-        {topic && <a href={topicHref} class="post-card-topic post-card-topic-inline">{topic}</a>}
         <time datetime={pubDatetime.toISOString()}>{date}</time>
+        {updated && (
+          <span class="post-card-updated">
+            {lang === "en" ? "updated" : "aggiornato"} <time datetime={updated.toISOString()}>{formatDate(updated)}</time>
+          </span>
+        )}
         {readingTime && <span aria-hidden="true">·</span>}
         {readingTime && <span>{readingTime}</span>}
         {app && (
@@ -94,7 +107,10 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     background: color-mix(in srgb, var(--muted) 70%, transparent);
   }
 
+  /* Out of the flow: the box alone sets the height, or a tall photo would stretch the grid rows */
   .post-card-media img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -128,18 +144,15 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     position: relative;
     z-index: 1;
     align-self: flex-start;
-    border-radius: 999px;
-    padding: 0.05rem 0.55rem;
     font-size: 0.75rem;
     font-weight: 600;
     color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
-    transition: background-color 0.2s ease;
   }
 
   .post-card-topic:hover,
   .post-card-topic:focus-visible {
-    background: color-mix(in srgb, var(--accent) 20%, transparent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   /* The title link covers the whole card: photo, description and meta open the article too */
@@ -199,10 +212,6 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     color: color-mix(in srgb, var(--foreground) 55%, transparent);
   }
 
-  .post-card-topic-inline {
-    margin-inline-end: 0.15rem;
-  }
-
   /* No "·" before the app: its icon already separates it, and a dot would start the line when the
      meta row wraps on a phone. */
   .post-card-app {
@@ -240,51 +249,55 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     font-size: 1.0625rem;
   }
 
-  /* First article of the first page: a 2×2 tile in the three-column grid, so with 12 articles
-     per page the rows stay full (4 + 11 cells = 5 rows). Narrower grids show it as a normal card. */
+  :global([data-posts-view="grid"]) .post-card-updated {
+    display: none;
+  }
+
   @media (min-width: 1024px) {
-    :global([data-posts-view="grid"]) .post-card.is-featured {
-      grid-column: span 2;
-      grid-row: span 2;
+    :global([data-posts-view="grid"]) .is-medium .post-card-title {
+      font-size: 1.25rem;
+    }
+
+    :global([data-posts-view="grid"]) .is-featured .post-card-link {
+      flex-direction: row;
     }
 
     :global([data-posts-view="grid"]) .is-featured .post-card-media {
-      flex: 1;
-      min-height: 16rem;
-      aspect-ratio: auto;
+      width: 56%;
     }
 
     :global([data-posts-view="grid"]) .is-featured .post-card-body {
-      flex: none;
+      justify-content: center;
       gap: 0.5rem;
-      padding: 1.5rem 1.75rem 1.75rem;
+      padding: 2rem;
     }
 
     :global([data-posts-view="grid"]) .is-featured .post-card-title {
-      font-size: 1.625rem;
+      font-size: 1.75rem;
+      -webkit-line-clamp: 3;
     }
 
     :global([data-posts-view="grid"]) .is-featured .post-card-desc {
       font-size: 1rem;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 4;
+    }
+
+    :global([data-posts-view="grid"]) .is-featured .post-card-meta {
+      margin-top: 0;
     }
   }
 
-  /* ── List: compact row with a thumbnail ── */
-  :global([data-posts-view="list"]) .post-card {
-    border-bottom: 1px solid color-mix(in srgb, var(--border) 30%, transparent);
-  }
-
+  /* ── List: row with a thumbnail ── */
   :global([data-posts-view="list"]) .post-card-link {
     flex-direction: row;
     align-items: center;
     gap: 1rem;
-    padding: 0.9rem 0;
+    padding: 0.75rem 0;
   }
 
   :global([data-posts-view="list"]) .post-card-media {
-    width: 4rem;
-    height: 4rem;
+    width: 6.5rem;
+    aspect-ratio: 4 / 3;
     border-radius: 0.75rem;
   }
 
@@ -292,24 +305,19 @@ const date = dayjs(pubDatetime).tz(SITE.timezone).locale(lang).format("D MMM YYY
     gap: 0.2rem;
   }
 
+  /* Beside the thumbnail a title wraps more than in a card: on phones two lines would cut it */
   :global([data-posts-view="list"]) .post-card-title {
-    font-size: 1rem;
-  }
-
-  :global([data-posts-view="list"]) .post-card-desc {
-    -webkit-line-clamp: 1;
-  }
-
-  /* In the list the topic joins the date line instead of sitting above the title */
-  :global([data-posts-view="list"]) .post-card-body > .post-card-topic,
-  :global([data-posts-view="grid"]) .post-card-topic-inline {
-    display: none;
+    -webkit-line-clamp: 3;
   }
 
   @media (min-width: 640px) {
     :global([data-posts-view="list"]) .post-card-media {
-      width: 6rem;
-      height: 6rem;
+      width: 11rem;
+      aspect-ratio: 16 / 10;
+    }
+
+    :global([data-posts-view="list"]) .post-card-title {
+      font-size: 1.125rem;
     }
   }
 
